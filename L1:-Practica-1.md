@@ -38,10 +38,11 @@
 
 En esta asignatura vamos a programar los [procesadores RISC-V](https://es.wikipedia.org/wiki/RISC-V) en lenguaje ensamblador, para entender su funcionamiento y su arquitectura. En las prácticas del laboratorio utilizaremos un **simulador** que ejecutaremos en el PC. Sin embargo, no hay que perder de vista que **estamos programando un procesador**, a bajo nivel
 
-Esta es la pinta que tiene un RISC-V, sintetizado en una **FPGA**. Está ejecutando un programa que realiza una cuenta de 8 bits, que se muestra por los LEDs
+Esta es la pinta que tiene un RISC-V, sintetizado en una **FPGA**. Está ejecutando un programa que realiza una cuenta de 8 bits, que se muestra por los LEDs. La placa usada es la [Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki)
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/intro-01.jpg)
 
+Los detalles de la implementación del RISC-V en la FPGA no son de esta asignatura, pero si tienes curiosidad e interés, puedes encontrar más información en este repositorio: [RISC-V-FPGA](https://github.com/Obijuan/RISC-V-FPGA) (Proyecto en construcción)
 
 ## Actividades guiadas
 
