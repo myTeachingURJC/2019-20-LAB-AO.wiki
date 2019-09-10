@@ -303,7 +303,7 @@ Estas actividades están pensadas para que las **hagas por tu cuenta**, sin guí
 
 # Autores
 
-* Katia Leal Algara
+* [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
 ![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
