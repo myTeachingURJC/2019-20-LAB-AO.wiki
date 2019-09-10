@@ -277,7 +277,17 @@ Los **registros** se encuentran en la **parte derecha** del simulador. Podemos v
 
 Además, hay un registro especial llamado **PC**, que se encuentra abajo del todo. Este registro se denomina **contador de programa** (program counter) y contiene la **dirección** de la **siguiente instrucción a ejecutar**
 
-TODO
+Arrancamos la ejecución del "hola mundo", paso a paso. Antes de ejecutar ninguna instrucción, el PC tiene la dirección de la **primera instrucción**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-02.png)
+
+Ejecutamos la instrucción (damos un paso). Ahora el PC tiene la dirección de la siguiente instrucción a ejecutar:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-03.png)
+
+Repetimos el proceso hasta llegar a la **última instrucción**:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-04.png)
 
 ### Instrucción de suma: addi
 
