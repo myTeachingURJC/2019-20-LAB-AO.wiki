@@ -90,11 +90,11 @@ Nos aparecerá una **pantalla** como la siguiente
 
 ##### Arrancando rars desde el terminal de linux
 
-También lo podemos arrancar desde el **terminal de Linux**. Sólo hay que escribir el comando *rars**:
+También lo podemos arrancar desde el **terminal de Linux**. Sólo hay que escribir el comando *rars*:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/rars-01.png)
 
-#### I
+#### Instalando RARs en el ordenador de mi casa
  
 
 ### Probando el "Hola mundo"
