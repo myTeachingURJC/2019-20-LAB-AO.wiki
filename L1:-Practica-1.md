@@ -14,6 +14,7 @@
 ## Contenido
 
 * [Actividades guiadas](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L1:-Practica-1#actividades-guiadas)
+  * [Previo: Ver la ventana del profesor](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1#previo-ver-la-ventana-del-profesor)
   * [Puesta en marcha del simulador RARS](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L1:-Practica-1#puesta-en-marcha-del-simulador-rars)
   * [Probando el hola mundo](#probando-el-hola-mundo)
   * [Instrucción de suma addi](#instrucci%C3%B3n-de-suma-addi)
