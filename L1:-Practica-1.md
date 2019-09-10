@@ -15,6 +15,7 @@
 
 * [Actividades guiadas](#actividades-guiadas)
   * [Previo: Ver la ventana del profesor](#previo-ver-la-ventana-del-profesor)
+  * [El simulador RARS](#el-simulador-rars)
   * [Puesta en marcha del simulador RARS](#puesta-en-marcha-del-simulador-rars)
   * [Probando el hola mundo](#probando-el-hola-mundo)
   * [Instrucción de suma addi](#instrucci%C3%B3n-de-suma-addi)
