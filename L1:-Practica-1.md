@@ -38,11 +38,11 @@ Estas **actividades** se realizan en vivo. Sigue las **indicaciones del profesor
 ```
 share-screen
 ```
-* Para visualizar el **escritorio del profesor** ejecutar la aplicación **visor de escritorio**
-  * Pincha en el menu superior: **Actividades**
-  * En la **caja de búsqueda** escribe "Visor": En la izquierda verás el icono: Pínchalo
+Para visualizar el **escritorio del profesor** ejecutar la aplicación **visor de escritorio**
+* Pincha en el menu superior: **Actividades**
+* En la **caja de búsqueda** escribe "Visor": En la izquierda verás el icono: Pínchalo
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-01.png)
 
 
 
