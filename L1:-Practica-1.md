@@ -289,74 +289,38 @@ Repetimos el proceso hasta llegar a la **última instrucción**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-04.png)
 
-### Instrucción de suma: addi
+### Un programa contador
 
-* ([addi.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/addi.asm))
-
-```asm
-    .text
-    #-- t0 = x0 + 1  (x0 es un registro que siempre está a 0)
-    addi t0, zero, 1
-	
-    #--- Al llegar aquí el simulador se detiene pero....
-    #--- ¡¡¡¡el procesador real NO!!!
-``` 
-
-El **código máquina** de esa instrucción es: **0x00100293**. ¡Vamos a comprobarlo!
-
-* [Consultar la chuleta de referencia del RISC-V](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/RISC-V-Reference-Data.pdf)
-
-### Un programa a bajo nivel
-
-* ([init-t0.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/init-t0.asm))
-
-```asm
-       .text
-	#-- t0 = x0 + 1
-	addi t0, zero, 1
-	
-	#-- Bucle infinito: no queremos que el procesador
-	#-- haga nada más
-stop:	j stop
-
-	#-- Hay que forzar la parada en el simulador para
-	#-- terminarlo
-```
-
-### Haciendo un contador
-
-* ([contador.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/contador.asm))
+El siguiente programa implementa un **contador de 32 bits** en el **registro x5**. Bájalo de este enlace: [contador.asm](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/downloads/contador.asm). Ábrelo en el simulador
 
 ```asm
 	.text
 	
-	#-- Inicializar t0 (t0 = 1)
-	addi t0, zero, 1
+	#-- Inicializar el registro x5 a 0
+	li x5, 0
 	
 bucle:
-	#-- Incrementar el registro t0 en una unidad
-	addi t0, t0, 1  #-- t0 = t0 + 1
+	#-- Incrementar el registro x5 en una unidad
+	addi x5, x5, 1  #-- x5 = x5 + 1
 	
 	#-- Repetir indefinidamente		
-	j bucle
+	b bucle
 ```
 
-Para probar este programa, hay que **bajar la velocidad** de ejecución. Por ejemplo, ponemos una velocidad de una instrucción/segundo
+* Ejecuta el programa paso a paso
+* Observa cómo el registro 5 se incrementa cada vez
 
-* ¿Cual es el programa en código máquina?: [contador.hex](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/contador.hex). Este fichero lo obtenemos con la opción "Dump memory" del simulador, volcamos el segmento de código (.text)
+El **valor de los registros** se muestra por defecto en **hexadecimal**. Pero lo puedes cambiar a decimal desde el menú, en la opción **Settings/Values displayed in hexadecimal**
 
-```
-00100293
-00128293
-ffdff06f
-```
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-05.png)
 
-Estos tres números de 32 bits representan el **verdadero programa** que el microprocesador entiende. Están almacenados en **memoria**, y el procesador los lee de uno en uno, **secuencialmente**
+Ahora vemos el valor del **contador** en **decimal**:
 
-### Volvemos al programa "Hola Mundo" del sistema
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-06.png)
 
-* Hay un sistema operativo por debajo
-* **Mapa de memoria**: código del sistema operativo, zona de instrucciones y zona de datos
+Si ejecutamos el programa, sin paso a paso, no veremos nada en el registro, porque el programa se ejecuta muy rápido y el simulador no lo refresca. Pero podemos **bajar la velocidad de ejecución** y entonces sí veremos cómo cuenta
+
+
 
 ## Actividades NO guiadas
 
