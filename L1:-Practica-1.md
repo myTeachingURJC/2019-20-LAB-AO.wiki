@@ -155,8 +155,11 @@ Puedes [instalar JAVA desde este enlace](https://www.java.com/es/download/win10.
 
 ### Probando el "Hola mundo"
 
-*  [Hay más información en este enlace](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/Simulador-RARS,-para-procesadores-RISC-V#probando-un-programa-hola-mundo)
-* Fichero: [hola_mundo.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/downloads/hola_mundo.asm)
+Arrancamos el simulador. Todavía **NO lo sabemos manejar**, ni sabemos nada del **procesador RISC-V**, pero vamos a **ejecutar nuestro primer programa** para comprobar que todo está funcionando, y **familiarizarnos** un poco con el entorno
+
+* **Paso 1:** Descargar el fichero en ensamblador con el programa hola mundo: hola_mundo.asm (Pulsar el botón derecho y la opción "Save Link as...")
+
+El **programa** es este:
 
 ```asm
 #-- Programa hola mundo en RISC-V
@@ -174,7 +177,9 @@ main:
 	
 	li a7, 10
 	ecall
+	
 ```
+
 
 ### Instrucción de suma: addi
 
