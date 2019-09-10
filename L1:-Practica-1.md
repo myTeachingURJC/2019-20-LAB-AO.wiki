@@ -65,6 +65,8 @@ En este GIF animado se resume todo el proceso
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-04.png)
 
+El tener la ventana de profesor en tu escritorio también te permite **tomar pantallazos** en cualquier momento (tecla fn + Impr-Pant), o incluso **grabar vídeos**. ¡Tú decides! :-)
+
 ¡Listos para empezar nuestro viaje!
 
 ### El simulador RARS
@@ -91,6 +93,7 @@ También lo podemos arrancar desde el **terminal de Linux**. Sólo hay que escri
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/rars-01.png)
 
+#### I
  
 
 ### Probando el "Hola mundo"
