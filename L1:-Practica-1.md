@@ -1,0 +1,152 @@
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/Portada/Portada.png)
+
+# Sesión Laboratorio 1: Práctica 1-1
+
+* **Tiempo**: 2h
+* **Fecha**: Viernes, 25-Enero-2019
+* **Objetivos de la sesión**:
+  * Toma de contacto con el simulador [RARS](https://github.com/TheThirdOne/rars), para el procesador **RISC-V**
+  * Ejecutar y depurar los programas "hola mundo"
+  * Comprender cómo está organizada la memoria
+
+## Contenido
+
+* [Actividades guiadas](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L1:-Practica-1#actividades-guiadas)
+  * [Puesta en marcha del simulador RARS](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L1:-Practica-1#puesta-en-marcha-del-simulador-rars)
+  * [Probando el hola mundo](#probando-el-hola-mundo)
+  * [Instrucción de suma addi](#instrucci%C3%B3n-de-suma-addi)
+  * [Un programa a bajo nivel](#un-programa-a-bajo-nivel)
+  * [Haciendo un contador](#haciendo-un-contador)
+  * [Volvemos al programa hola mundo del sistema](#volvemos-al-programa-hola-mundo-del-sistema)
+* [Actividades NO guiadas](#actividades-no-guiadas)
+* [Autores](#autores)
+* [Licencia](#licencia)
+* [Enlaces](#enlaces)
+
+## Actividades guiadas
+
+Estas **actividades** se realizan en vivo. Sigue las **indicaciones del profesor**
+
+### Puesta en marcha del simulador RARS
+
+*  [Hay más información en este enlace](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/Simulador-RARS,-para-procesadores-RISC-V)
+  * Ejecución en Linux (Interfaz gráfica)
+  * Ejecución en Linux (desde consola)
+  * Ejecución en el laboratorio Linux
+
+### Probando el "Hola mundo"
+
+*  [Hay más información en este enlace](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/Simulador-RARS,-para-procesadores-RISC-V#probando-un-programa-hola-mundo)
+* Fichero: [hola_mundo.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/downloads/hola_mundo.asm)
+
+```asm
+#-- Programa hola mundo en RISC-V
+#-- Esto son comentarios
+	.data
+str:	.asciz "Hola mundo en RISC-V!\n"
+	
+	.text
+	
+main:	
+	
+	la a0, str
+	li a7, 4   
+	ecall
+	
+	li a7, 10
+	ecall
+```
+
+### Instrucción de suma: addi
+
+* ([addi.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/addi.asm))
+
+```asm
+    .text
+    #-- t0 = x0 + 1  (x0 es un registro que siempre está a 0)
+    addi t0, zero, 1
+	
+    #--- Al llegar aquí el simulador se detiene pero....
+    #--- ¡¡¡¡el procesador real NO!!!
+``` 
+
+El **código máquina** de esa instrucción es: **0x00100293**. ¡Vamos a comprobarlo!
+
+* [Consultar la chuleta de referencia del RISC-V](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/RISC-V-Reference-Data.pdf)
+
+### Un programa a bajo nivel
+
+* ([init-t0.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/init-t0.asm))
+
+```asm
+       .text
+	#-- t0 = x0 + 1
+	addi t0, zero, 1
+	
+	#-- Bucle infinito: no queremos que el procesador
+	#-- haga nada más
+stop:	j stop
+
+	#-- Hay que forzar la parada en el simulador para
+	#-- terminarlo
+```
+
+### Haciendo un contador
+
+* ([contador.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/contador.asm))
+
+```asm
+	.text
+	
+	#-- Inicializar t0 (t0 = 1)
+	addi t0, zero, 1
+	
+bucle:
+	#-- Incrementar el registro t0 en una unidad
+	addi t0, t0, 1  #-- t0 = t0 + 1
+	
+	#-- Repetir indefinidamente		
+	j bucle
+```
+
+Para probar este programa, hay que **bajar la velocidad** de ejecución. Por ejemplo, ponemos una velocidad de una instrucción/segundo
+
+* ¿Cual es el programa en código máquina?: [contador.hex](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/contador.hex). Este fichero lo obtenemos con la opción "Dump memory" del simulador, volcamos el segmento de código (.text)
+
+```
+00100293
+00128293
+ffdff06f
+```
+
+Estos tres números de 32 bits representan el **verdadero programa** que el microprocesador entiende. Están almacenados en **memoria**, y el procesador los lee de uno en uno, **secuencialmente**
+
+### Volvemos al programa "Hola Mundo" del sistema
+
+* Hay un sistema operativo por debajo
+* **Mapa de memoria**: código del sistema operativo, zona de instrucciones y zona de datos
+
+## Actividades NO guiadas
+
+Estas actividades están pensadas para que las **hagas por tu cuenta**, sin guía del profesor. Queremos que **pienses**. Habrá muchas cosas que no sepas, o que no entiendas: Investiga, lee, prueba, practica
+
+**Recuerda**: El objetivo es que aprendas. No tienes que entregar nada
+
+* **Guión práctica 1**: [PDF](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/guion/practica1.pdf)
+
+# Autores
+
+* Katia Leal Algara
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Enlaces
+
+* [Simulador RARS, en github](https://github.com/TheThirdOne/rars)
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
