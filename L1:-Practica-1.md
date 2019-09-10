@@ -19,6 +19,7 @@
     * [Arrancando el simulador](#arrancando-el-simulador)
       * [Arrancando RARs desde el terminal de Linux](#arrancando-rars-desde-el-terminal-de-linux)
       * [Instalando RARs en el ordenador de mi casa](#instalando-rars-en-el-ordenador-de-mi-casa)
+        * [Instalación en ubuntu 18.04](#instalaci%C3%B3n-en-ubuntu-1804)
         * [Instalación en windows 10](#instalaci%C3%B3n-en-windows-10)
   * [Probando el hola mundo](#probando-el-hola-mundo)
   * [Instrucción de suma addi](#instrucci%C3%B3n-de-suma-addi)
