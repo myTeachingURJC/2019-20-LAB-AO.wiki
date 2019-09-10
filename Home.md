@@ -1,0 +1,39 @@
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Portada/portada.png)
+
+# Información
+
+* **Grados**:
+  * 1º [Ingeniería de Robótica Software](https://www.urjc.es/estudios/grado/3099-ingenieria-de-robotica-software). 2º cuatrimestres. 6 créditos. 
+* **Laboratorio**: L3.202
+* **Descripción**: Comprender la estructura, funcionamiento y diseño de los computadores, así como su programación a nivel de sistemas. Utilizaremos la arquitectura más moderna: [RISC-V](https://es.wikipedia.org/wiki/RISC-V)
+
+# Contenidos
+
+* **Práctica 1**: El simulador RARS. Ensamblador. Formato de instrucciones
+* **Práctica 2**: Llamadas al sistema. Segmento de código. Segmento de datos
+* **Práctica 3**: Bucles. Saltos condicionales
+* **Práctica 4**: Llamada a subrutinas. Pila. Recursividad
+* **Práctica 5**: Memoria dinámica. Listas
+
+# Profesores
+
+* Katia Leal Algara
+* [Juan González-Gómez](https://github.com/Obijuan)
+
+# Autores
+
+* Katia Leal Algara
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Enlaces
+
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
+
+
