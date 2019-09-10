@@ -33,6 +33,16 @@
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
+
+## Introducción
+
+En esta asignatura vamos a programar los [procesadores RISC-V](https://es.wikipedia.org/wiki/RISC-V) en lenguaje ensamblador, para entender su funcionamiento y su arquitectura. En las prácticas del laboratorio utilizaremos un **simulador** que ejecutaremos en el PC. Sin embargo, no hay que perder de vista que **estamos programando un procesador**, a bajo nivel
+
+Esta es la pinta que tiene un RISC-V, sintetizado en una **FPGA**. Está ejecutando un programa que realiza una cuenta de 8 bits, que se muestra por los LEDs
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/intro-01.jpg)
+
+
 ## Actividades guiadas
 
 Estas **actividades** se realizan en vivo. Sigue las **indicaciones del profesor**. Muchas de las cosas que se mostrarán en vivo también están documentadas aquí, para que las puedas repasar posteriormente o realizar por tu cuenta
