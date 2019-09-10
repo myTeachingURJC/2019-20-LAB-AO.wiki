@@ -157,7 +157,7 @@ Puedes [instalar JAVA desde este enlace](https://www.java.com/es/download/win10.
 
 Arrancamos el simulador. Todavía **NO lo sabemos manejar**, ni sabemos nada del **procesador RISC-V**, pero vamos a **ejecutar nuestro primer programa** para comprobar que todo está funcionando, y **familiarizarnos** un poco con el entorno
 
-* **Paso 1:** Descargar el fichero en ensamblador con el programa hola mundo: hola_mundo.asm (Pulsar el botón derecho y la opción "Save Link as...")
+* **Paso 1:** Descargar el fichero en ensamblador con el programa hola mundo: [hola_mundo.asm](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/downloads/hola_mundo.asm) (Pulsar el botón derecho y la opción "Save Link as...")
 
 El **programa** es este:
 
