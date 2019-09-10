@@ -270,9 +270,11 @@ Todavía sabemos muy poco del RISC-V. No sabemos programar ni entendemos las ins
 
 El **RISC-V** que usamos en las prácticas es de **32-bits**. En su interior tiene **32 registros de propósito general**, de 32-bits. Se numeran desde el **0** al **31** y de forma genérica se denotan por la **letra x**. Así, el registro **x5** es el registro número 5
 
-Los registros se encuentran en la parte derecha del simulador. Podemos ver su número y su valor
+Los **registros** se encuentran en la **parte derecha** del simulador. Podemos ver su **número** y su **valor**
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-01.png)
 
+Además, hay un registro especial llamado **PC**, que se encuentra abajo del todo. Este registro se denomina **contador de programa** (program counter) y contiene la **dirección** de la **siguiente instrucción a ejecutar**
 
 TODO
 
