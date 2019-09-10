@@ -23,6 +23,7 @@
         * [Instalación en windows 10](#instalaci%C3%B3n-en-windows-10)
   * [Probando el hola mundo](#probando-el-hola-mundo)
     * [Reto 1: Modificar el texto a imprimir](#reto-1-modificar-el-texto-a-imprimir)
+  * [Ejecutando el programa hola mundo paso a paso](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1#ejecutando-el-programa-hola-mundo-paso-a-paso)
   * [Instrucción de suma addi](#instrucci%C3%B3n-de-suma-addi)
   * [Un programa a bajo nivel](#un-programa-a-bajo-nivel)
   * [Haciendo un contador](#haciendo-un-contador)
