@@ -44,6 +44,22 @@ Para visualizar el **escritorio del profesor** ejecutar la aplicación **visor d
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-01.png)
 
+* Aparece el **visor de escritorio** en blanco:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-02.png)
+
+Para conectarte haz lo siguiente:
+* Pincha en **Conectar** (en la parte superior)
+* Selecciona el **protocolo VNC** (si no lo estaba ya)
+* Pincha en **Buscar**: Aparecerán todos los equipos a los que te podrás conectar. Busca uno en el que ponga **Escritorio remoto de Obijuan**
+* Pincha en **Aceptar**
+* y por último en **Conectar**,en la parte inferior derecha
+
+En este GIF animado se resume todo el proceso
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-03.gif)
+
+¡Ya ves la pantalla del profesor en tu escritorio! 
 
 
 ### Puesta en marcha del simulador RARS
