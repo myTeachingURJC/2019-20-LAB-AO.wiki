@@ -266,6 +266,16 @@ Todavía sabemos muy poco del RISC-V. No sabemos programar ni entendemos las ins
 * ¿Cuantos instrucciones se ejecuten hasta que el programa termina?
 * ¿Cual crees que es la dirección donde está situada la primera instrucción?
 
+### Registros
+
+El **RISC-V** que usamos en las prácticas es de **32-bits**. En su interior tiene **32 registros de propósito general**, de 32-bits. Se numeran desde el **0** al **31** y de forma genérica se denotan por la **letra x**. Así, el registro **x5** es el registro número 5
+
+Los registros se encuentran en la parte derecha del simulador. Podemos ver su número y su valor
+
+
+
+TODO
+
 ### Instrucción de suma: addi
 
 * ([addi.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/addi.asm))
