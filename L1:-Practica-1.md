@@ -18,6 +18,7 @@
   * [El simulador RARS](#el-simulador-rars)
     * [Arrancando el simulador](#arrancando-el-simulador)
       * [Arrancando RARs desde el terminal de Linux](#arrancando-rars-desde-el-terminal-de-linux)
+      * [Instalando RARs en el ordenador de mi casa](#instalando-rars-en-el-ordenador-de-mi-casa)
   * [Probando el hola mundo](#probando-el-hola-mundo)
   * [Instrucción de suma addi](#instrucci%C3%B3n-de-suma-addi)
   * [Un programa a bajo nivel](#un-programa-a-bajo-nivel)
