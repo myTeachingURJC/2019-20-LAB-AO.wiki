@@ -12,6 +12,7 @@
 
 ## Contenido
 
+* [Introducción](#introducci%C3%B3n)
 * [Actividades guiadas](#actividades-guiadas)
   * [Previo: Ver la ventana del profesor](#previo-ver-la-ventana-del-profesor)
   * [El simulador RARS](#el-simulador-rars)
