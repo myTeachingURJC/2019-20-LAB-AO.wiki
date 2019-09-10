@@ -341,7 +341,7 @@ Estas actividades están pensadas para que las **hagas por tu cuenta**, sin guí
 
 **Recuerda**: El objetivo es que aprendas. No tienes que entregar nada
 
-* **Guión práctica 1**: [PDF](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/guion/practica1.pdf)
+TODO
 
 # Autores
 
