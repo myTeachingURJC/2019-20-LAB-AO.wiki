@@ -226,9 +226,21 @@ Todavía no conoces las instrucciones del RISC-V, ni entiendes apenas nada del c
 
 ### Ejecutando el programa "hola mundo" paso a paso
 
-Una ventaja de usar el simulador es que podemos ejecutar las instrucciones paso a paso y entender todo lo que está ocurriendo. Para ejecutar paso a paso hacemos lo siguiente:
+Una ventaja de usar el **simulador** es que podemos ejecutar las instrucciones **paso a paso** y entender todo lo que está ocurriendo. Para ejecutar paso a paso hacemos lo siguiente:
 
-* Desde el editor (pestaña Edit) pinchamos en el botón de ensamblar (igual que antes)
+* Desde el editor (pestaña Edit) pinchamos en el **botón de ensamblar** (igual que antes)
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/rars-paso-paso-01.png)
+
+Se resalta en **amarillo** la primera instrucción. Será la primera que se ejecute
+
+* Pinchamos en el **botón "Run one step at a time"**, justo a la derecha del botón de ejecutar que ya conocemos. Se ejecuta la instrucción actual y se resalta en amarillo la siguiente. También vemos en la derecha un **resaltado en verde**: nos indica el registro que se ha modificado
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/rars-paso-paso-02.png)
+
+* Seguimos pulsando el botón anterior hasta que el **programa termina**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/rars-paso-paso-03.gif)
 
 
 ### Instrucción de suma: addi
