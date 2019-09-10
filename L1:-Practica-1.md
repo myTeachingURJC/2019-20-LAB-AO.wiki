@@ -64,6 +64,7 @@ En este GIF animado se resume todo el proceso
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-04.png)
 
+¡Listos para empezar nuestro viaje!
 
 ### Puesta en marcha del simulador RARS
 
