@@ -97,7 +97,7 @@ También lo podemos arrancar desde el **terminal de Linux**. Sólo hay que escri
 
 #### Instalando RARs en el ordenador de mi casa
 
-Las ***últimas versiones** del RARs las puedes descargar desde esta [página de github](https://github.com/TheThirdOne/rars/releases). Al día de hoy, en el laboratorio tenemos instalada la versión 1.1, sin embargo ya van por la **1.3.1**. Vamos a instalarla para probar
+Las **últimas versiones** del RARs las puedes descargar desde esta [página de github](https://github.com/TheThirdOne/rars/releases). Al día de hoy, en el laboratorio tenemos instalada la versión 1.1, sin embargo ya van por la **1.3.1**. Vamos a instalarla para probar
 
 El RARs está programado en **Java**, y se ejecuta en la **máquina virtual de java**, por lo que el **archivo ejecutable** es el mismo para todas las plataformas: linux, Mac o Windows. Este es el enlace directo para su **descarga**: [rars1_3_1.jar](https://github.com/TheThirdOne/rars/releases/download/v1.3.1/rars1_3_1.jar)
  
