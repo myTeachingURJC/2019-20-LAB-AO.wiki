@@ -219,10 +219,11 @@ Normalmente, para probar nuestros programas tendremos que **ejecutarlos varias v
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-08.gif)
 
-# Reto 1: Modificar el texto a imprimir
+#### Reto 1: Modificar el texto a imprimir
 
-¿Serás capaz de **modificar el programa** hola mundo para que saque por pantalla **otra cadena diferente** en vez de la actual?
+Todavía no conoces las instrucciones del RISC-V, ni entiendes apenas nada del código del "Hola mundo"... pero... 
 
+¿Serás capaz de **modificar el programa** para que saque por pantalla **otra cadena diferente** en vez de la actual? 
 
 ### Instrucción de suma: addi
 
