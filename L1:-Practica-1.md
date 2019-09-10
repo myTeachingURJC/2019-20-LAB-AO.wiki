@@ -59,7 +59,9 @@ En este GIF animado se resume todo el proceso
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-03.gif)
 
-¡Ya ves la pantalla del profesor en tu escritorio! 
+**¡Ya ves la pantalla del profesor en tu escritorio!** Mi recomendación es que dejes la ventana del profesor a tu derecha, a **tamaño real** y que uses la parte izquierda para trabajar. El escritorio del profesor es de baja resolución, por estar conectado al proyector. De esta forma verás claramente todos los detalles, y no te perderás nada :-)
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-04.png)
 
 
 ### Puesta en marcha del simulador RARS
