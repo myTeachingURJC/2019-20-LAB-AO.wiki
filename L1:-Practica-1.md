@@ -108,9 +108,49 @@ Los **pasos** para la instalación son:
 2. Instalar JAVA
 3. Arrancar RARs
 
+##### Instalación en Ubuntu 18.04
+
+* Instala **Java 10**. Desde un terminal ejecuta:
+
+```
+sudo apt-get install default-jdk
+```
+
+* **Dar permisos de ejecución** al fichero rars.jar que hemos descargado antes y haz **doble click**. Aparecerá la ventana principal del simulador
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-04.gif)
+
+* Otra posibilidad es ejecutarlo desde la **terminal**, mediante este comando:
+
+```
+java -jar rars.jar
+```
+
 ##### Instalación en Windows 10
 
-Puedes [instalar JAVA desde este enlace](https://www.java.com/es/download/win10.jsp). Descarga el instalador pinchando en el botón rojo. Se bajará el fichero **JavaSetup8u221.exe**. Haz doble click para ejecutarlo: es el instalador de JAVA. Al cabo de unos segundos lo tendrás instalado 
+Puedes [instalar JAVA desde este enlace](https://www.java.com/es/download/win10.jsp). Descarga el instalador pinchando en el botón rojo. Se bajará el fichero **JavaSetup8u221.exe**. 
+
+* Haz doble click para ejecutarlo: es el instalador de JAVA.
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/java-win-01.png)
+
+* Pincha en **Instalar**. Comienza la instalación
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/java-win-02.png)
+
+* Al cabo de unos segundos se completará. Pinchamos en **Cerrar**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/java-win-03.png)
+
+* Localiza el archivo descargado con el RARs
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/java-win-04.png)
+
+ * Haz doble click para **ejecutarlo**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/java-win-05.png)
+
+¡Ya lo tienes operativo y listo para funcionar!
 
 ### Probando el "Hola mundo"
 
