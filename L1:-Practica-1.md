@@ -222,9 +222,7 @@ Normalmente, para probar nuestros programas tendremos que **ejecutarlos varias v
 
 #### Reto 1: Modificar el texto a imprimir
 
-Todavía no conoces las instrucciones del RISC-V, ni entiendes apenas nada del código del "Hola mundo"... pero... 
-
-¿Serás capaz de **modificar el programa** para que saque por pantalla **otra cadena diferente** en vez de la actual? 
+Todavía no conoces las instrucciones del RISC-V, ni entiendes apenas nada del código del "Hola mundo"... pero... ¿Serías capaz de **modificar el programa** para que saque por pantalla **otra cadena diferente** en vez de la actual? 
 
 ### Instrucción de suma: addi
 
