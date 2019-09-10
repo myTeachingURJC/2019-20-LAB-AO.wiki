@@ -99,8 +99,17 @@ También lo podemos arrancar desde el **terminal de Linux**. Sólo hay que escri
 
 Las **últimas versiones** del RARs las puedes descargar desde esta [página de github](https://github.com/TheThirdOne/rars/releases). Al día de hoy, en el laboratorio tenemos instalada la versión 1.1, sin embargo ya van por la **1.3.1**. Vamos a instalarla para probar
 
-El RARs está programado en **Java**, y se ejecuta en la **máquina virtual de java**, por lo que el **archivo ejecutable** es el mismo para todas las plataformas: linux, Mac o Windows. Este es el enlace directo para su **descarga**: [rars1_3_1.jar](https://github.com/TheThirdOne/rars/releases/download/v1.3.1/rars1_3_1.jar)
- 
+El RARs está programado en **Java**, y se ejecuta en la **máquina virtual de java**, por lo que el **archivo ejecutable** es el mismo para todas las plataformas: linux, Mac o Windows. 
+
+Los **pasos** para la instalación son:
+
+1. Descargar el rars: [rars1_3_1.jar](https://github.com/TheThirdOne/rars/releases/download/v1.3.1/rars1_3_1.jar)
+2. Instalar JAVA
+3. Arrancar RARs
+
+##### Instalación en Windows 10
+
+Puedes [instalar JAVA desde este enlace](https://www.java.com/es/download/win10.jsp). Descarga el instalador pinchando en el botón rojo. Se bajará el fichero **JavaSetup8u221.exe**. Haz doble click para ejecutarlo: es el instalador de JAVA. Al cabo de unos segundos lo tendrás instalado 
 
 ### Probando el "Hola mundo"
 
