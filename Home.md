@@ -5,8 +5,8 @@
 La asignatura de **arquitectura de computadores** se imparte en diferentes grados. El material es común para todas ellas
 
 * **Grados**:
-  * [Grado en Ingeniería de Sistemas Audiovisuales y Multimedia](https://www.urjc.es/estudios/grado/637-ingenieria-en-sistemas-audiovisuales-y-multimedia). 4º curso. 1er cuatrimestre (Q1). 6 créditos. Laboratorio: L3.209
-
+  * [Ingeniería de Sistemas Audiovisuales y Multimedia](https://www.urjc.es/estudios/grado/637-ingenieria-en-sistemas-audiovisuales-y-multimedia). 4º curso. 1er cuatrimestre (Q1). 6 créditos. Laboratorio: L3.209
+  * [Ingeniería en Tecnologías de la Telecomunicación](https://www.urjc.es/estudios/grado/635-ingenieria-en-tecnologias-de-la-telecomunicacion). 3er curso. 1er cuatrimestre (Q1). 6 créditos. L3.208
   * 1º [Ingeniería de Robótica Software](https://www.urjc.es/estudios/grado/3099-ingenieria-de-robotica-software). 2º cuatrimestres. 6 créditos. 
 * **Laboratorio**: L3.202
 * **Descripción**: Comprender la estructura, funcionamiento y diseño de los computadores, así como su programación a nivel de sistemas. Utilizaremos la arquitectura más moderna: [RISC-V](https://es.wikipedia.org/wiki/RISC-V)
