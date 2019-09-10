@@ -22,6 +22,7 @@
         * [Instalación en ubuntu 18.04](#instalaci%C3%B3n-en-ubuntu-1804)
         * [Instalación en windows 10](#instalaci%C3%B3n-en-windows-10)
   * [Probando el hola mundo](#probando-el-hola-mundo)
+    * [Reto 1: Modificar el texto a imprimir](#reto-1-modificar-el-texto-a-imprimir)
   * [Instrucción de suma addi](#instrucci%C3%B3n-de-suma-addi)
   * [Un programa a bajo nivel](#un-programa-a-bajo-nivel)
   * [Haciendo un contador](#haciendo-un-contador)
