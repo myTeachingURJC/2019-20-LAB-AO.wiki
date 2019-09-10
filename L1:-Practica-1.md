@@ -27,7 +27,12 @@
 
 ## Actividades guiadas
 
-Estas **actividades** se realizan en vivo. Sigue las **indicaciones del profesor**
+Estas **actividades** se realizan en vivo. Sigue las **indicaciones del profesor**. En el apartado de Documentación encontrarás más información, para que puedas repetir o repasar las actividades
+
+### Previo: Ver la ventana del profesor
+
+* Todo lo que realiza el profesor lo puedes ver en el **proyector** en cualquier momento
+* Sin embargo es más cómodo **verlo** directamente en **tu monitor**
 
 ### Puesta en marcha del simulador RARS
 
