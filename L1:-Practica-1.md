@@ -16,7 +16,7 @@
 * [Actividades guiadas](#actividades-guiadas)
   * [Previo: Ver la ventana del profesor](#previo-ver-la-ventana-del-profesor)
   * [El simulador RARS](#el-simulador-rars)
-  * [Puesta en marcha del simulador RARS](#puesta-en-marcha-del-simulador-rars)
+  
   * [Probando el hola mundo](#probando-el-hola-mundo)
   * [Instrucción de suma addi](#instrucci%C3%B3n-de-suma-addi)
   * [Un programa a bajo nivel](#un-programa-a-bajo-nivel)
@@ -73,7 +73,15 @@ En esta asignatura trabajaremos con el [procesador RISC-V](https://es.wikipedia.
 
 Los programas los ejecutaremos en el [simulador RARS](https://github.com/TheThirdOne/rars), que es **libre** y **multiplataforma**
 
-### Puesta en marcha del simulador RARS
+#### Arrancando el simulador
+
+En los laboratorios ya está todo listo para ejecutar el simulador. Pincha en la parte superior en **Actividades**, teclea rars y pincha en el icono
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-02.gif)
+
+Nos aparecerá una **pantalla** como la siguiente
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-03.png)
 
 *  [Hay más información en este enlace](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/Simulador-RARS,-para-procesadores-RISC-V)
   * Ejecución en Linux (Interfaz gráfica)
