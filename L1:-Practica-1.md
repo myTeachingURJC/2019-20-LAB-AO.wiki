@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/Portada/Portada.png)
 
 # Sesión Laboratorio 1: Práctica 1-1
 
