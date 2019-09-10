@@ -320,7 +320,7 @@ Ahora vemos el valor del **contador** en **decimal**:
 
 Si ejecutamos el programa, sin paso a paso, no veremos nada en el registro, porque el programa se ejecuta muy rápido y el simulador no lo refresca. Pero podemos **bajar la velocidad de ejecución** y entonces sí veremos cómo cuenta
 
-
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-07.gif)
 
 ## Actividades NO guiadas
 
