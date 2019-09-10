@@ -31,7 +31,7 @@
 
 ## Actividades guiadas
 
-Estas **actividades** se realizan en vivo. Sigue las **indicaciones del profesor**. En el apartado de Documentación encontrarás más información, para que puedas repetir o repasar las actividades
+Estas **actividades** se realizan en vivo. Sigue las **indicaciones del profesor**. Muchas de las cosas que se mostrarán en vivo también están documentadas aquí, para que las puedas repasar posteriormente o realizar por tu cuenta
 
 ### Previo: Ver la ventana del profesor
 
