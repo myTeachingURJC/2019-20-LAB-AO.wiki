@@ -66,6 +66,8 @@ En este GIF animado se resume todo el proceso
 
 ¡Listos para empezar nuestro viaje!
 
+### El simulador RARS
+
 ### Puesta en marcha del simulador RARS
 
 *  [Hay más información en este enlace](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/Simulador-RARS,-para-procesadores-RISC-V)
