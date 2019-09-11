@@ -300,11 +300,43 @@ Repetimos el proceso hasta llegar a la **última instrucción**:
 
 ### Nuestra primera intrucción: addi
 
-Vamos a estudiar nuestra **primera intrucción** del RISC-V: **addi**. Sirve para asignar a un registro la **suma** de otro registro con una constante. La sintáxis de la instrucción es:
+Vamos a estudiar nuestra **primera intrucción** del RISC-V: **addi**. Sirve para asignar a un registro la **suma** de otro registro con una constante. La **sintáxis** de la instrucción es:
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/addi-01.png)
 
-TODO
+El **valor** a sumar puede ser **positivo** o **negativo**
+
+Estos son algunos **ejemplos** de utilización:
+
+* Asignar al registro x3 el valor del registro x2 + 50
+
+```asm
+addi x3, x2, 50
+```
+
+* Asignar al registro x4 el valor de x3 - 5
+
+```asm
+addi x4, x3, -5
+```
+
+* Incrementar el registro x5. Se usa el propio registro x5 como origen y destino
+
+```asm
+addi x5, x5, 1
+```
+
+* Decrementar el registro x5 en dos unidades
+
+```asm
+addi x5, x5, -2
+```
+
+* Assignar el valor 30 al registro x6. Usamos el registro 0 para hacer x6 = x0 + 30 = 30 (porque x0 siempre vale 0)
+
+```asm
+addi x6, x0, 30
+```
 
 ### Un programa contador
 
