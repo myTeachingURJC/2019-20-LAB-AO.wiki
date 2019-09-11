@@ -297,6 +297,10 @@ Repetimos el proceso hasta llegar a la **última instrucción**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-04.png)
 
+### Nuestra primera intrucción: addi
+
+TODO
+
 ### Un programa contador
 
 El siguiente programa implementa un **contador de 32 bits** en el **registro x5**. Bájalo de este enlace: [contador.asm](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/downloads/contador.asm). Ábrelo en el simulador
