@@ -28,6 +28,7 @@
     * [Reto 2](#reto-2)
   * [Registros](#registros)
     * [El registro x0](#el-registro-x0)
+    * [El registro PC: Contador de programa](#el-registro-pc-contador-de-programa)
   * [Un programa contador](#un-programa-contador)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
