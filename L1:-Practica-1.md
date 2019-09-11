@@ -338,6 +338,10 @@ addi x5, x5, -2
 addi x6, x0, 30
 ```
 
+### Nuestro primero programa
+
+TODO
+
 ### Un programa contador
 
 El siguiente programa implementa un **contador de 32 bits** en el **registro x5**. Bájalo de este enlace: [contador.asm](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/downloads/contador.asm). Ábrelo en el simulador
