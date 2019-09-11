@@ -9,6 +9,7 @@
 * **Objetivos de la sesión**:
   * Toma de contacto con el simulador [RARS](https://github.com/TheThirdOne/rars), para el procesador **RISC-V**
   * Ejecutar y depurar los programas "hola mundo"
+  * Instrucción de suma: addi
 
 ## Contenido
 
@@ -271,6 +272,10 @@ El **RISC-V** que usamos en las prácticas es de **32-bits**. En su interior tie
 Los **registros** se encuentran en la **parte derecha** del simulador. Podemos ver su **número** y su **valor**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-01.png)
+
+#### El registro x0
+
+El registro x0 es especial. Siempre vale 0 y NO le podemos asignar otro valor. Lo utilizamos para inicializar otros registros a 0, ó cuando no queremos alterar otros registros al hacer operaciones de suma
 
 Además, hay un registro especial llamado **PC**, que se encuentra abajo del todo. Este registro se denomina **contador de programa** (program counter) y contiene la **dirección** de la **siguiente instrucción a ejecutar**
 
