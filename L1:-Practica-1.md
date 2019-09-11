@@ -431,11 +431,17 @@ Si ejecutamos el programa, sin paso a paso, no veremos nada en el registro, porq
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-07.gif)
 
+Para terminar pichamos en el icono de STOP. Esto para la simulación
+
 ## Actividades NO guiadas
 
 Estas actividades están pensadas para que las **hagas por tu cuenta**, sin guía del profesor. Queremos que **pienses**. Habrá muchas cosas que no sepas, o que no entiendas: Investiga, lee, prueba, practica
 
 **Recuerda**: El objetivo es que aprendas. No tienes que entregar nada
+
+1. **Escribe** un programa para RISC-V que asigne los siguientes valores a los registros indicados: x3=3, x4=4, x5=5, x6=6, x7=7 y x8=8. **Ejecútalo paso a paso** y comprueba que funciona correctamente
+
+
 
 TODO
 
