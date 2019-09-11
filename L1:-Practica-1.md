@@ -445,6 +445,13 @@ Estas actividades están pensadas para que las **hagas por tu cuenta**, sin guí
 
 3. **Escribe** un programa para el RISC-V para que el registro x3 tome los valores 0,1,2,3,4,5..., el x4 0,3,6,9,12,15... y el x5 0,5,10,15,20,25.... indefinidamente. Ejecútalo paso a paso para comprobarlo
 
+4. **Escribe** un programa que ejecute las siguientes acciones:
+  * Inicializar el registro 6 a 0
+  * Restarle 1
+  * Terminar
+  ¿Cual es el valor hexadecimal del registro 6 al terminar el programa?
+
+
 TODO
 
 # Autores
