@@ -423,7 +423,7 @@ Este programa **no termina nunca**. La última instrucción hace que se vuelva a
 * Ejecuta el programa paso a paso
 * Observa cómo el registro 5 se incrementa cada vez
 
-Ahora vemos el valor del **contador** en **decimal**:
+Configuramos el simulador para ver los registros en **decimal**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-06.png)
 
