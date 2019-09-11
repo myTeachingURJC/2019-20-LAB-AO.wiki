@@ -451,8 +451,58 @@ Estas actividades están pensadas para que las **hagas por tu cuenta**, sin guí
   * Terminar
   ¿Cual es el valor hexadecimal del registro 6 al terminar el programa?
 
+5. **Ejecuta** este código paso a paso. ¿Qué es lo que hace?
 
-TODO
+```asm
+	.text
+	
+	addi x3, x0, 10
+a:
+	addi x3,x3,-1
+	bgt x3,x0, a
+	
+	li a7, 10
+	ecall
+```
+
+6. **Ejecuta** este código paso a paso. ¿Qué es lo que hace?
+
+```asm
+	.text
+	
+	addi x5, x0, 5
+	addi x6, x0, 6
+	addi x7, x0, 0
+a:
+	beq x5,x0,fin
+	add x7, x7, x6
+	addi x5, x5, -1
+	b a
+fin:
+	li a7, 10
+	ecall
+```
+
+7. El siguiente código no se ensambla correctamente porque tiene errores. Introdúcelo en el simulador y soluciona los programas para que ensamble correctamente y se pueda ejecutar paso a paso. ¿Qué hace?
+
+```asm
+	addi x17, x0, 10
+	addi x12, x0, 8
+	addii x7, x0, 0
+a:
+	beq x17,x0,fin  ;-- Comprueba terminacion
+	add x7, xx7, x12
+	addi x17, x17, -1
+	
+	;-- repetir 
+	
+	b hola
+	
+fin:
+	li a7, 10
+	ecall
+```
+
 
 # Autores
 
