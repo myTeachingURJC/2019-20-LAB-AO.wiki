@@ -483,7 +483,7 @@ fin:
 	ecall
 ```
 
-7. El siguiente código no se ensambla correctamente porque tiene errores. Introdúcelo en el simulador y soluciona los programas para que ensamble correctamente y se pueda ejecutar paso a paso. ¿Qué hace?
+7. El siguiente código **NO** se ensambla correctamente porque tiene **errores**. Introdúcelo en el simulador y soluciona los programas para que ensamble correctamente y se pueda ejecutar paso a paso. ¿Qué hace?
 
 ```asm
 	addi x17, x0, 10
