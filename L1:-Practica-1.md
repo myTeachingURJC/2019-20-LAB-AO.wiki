@@ -443,7 +443,7 @@ Estas actividades están pensadas para que las **hagas por tu cuenta**, sin guí
 
 2. **Modifica** el programa del contador para que se incremente el registro x5 de dos en dos. Ejecútalo paso a paso para comprobar que funciona bien. ¿Cuál es la dirección de la primera instrucción?
 
-3. **Escribe** un programa para el RISC-V para que el registro x5 tome los valores 0,1,2,3,4,5..., el x4 0,3,6,9,12,15... y el x5 0,5,10,15,20,25.... indefinidamente. Ejecútalo paso a paso para comprobarlo
+3. **Escribe** un programa para el RISC-V para que el registro x3 tome los valores 0,1,2,3,4,5..., el x4 0,3,6,9,12,15... y el x5 0,5,10,15,20,25.... indefinidamente. Ejecútalo paso a paso para comprobarlo
 
 TODO
 
