@@ -27,6 +27,7 @@
   * [Ejecutando el programa hola mundo paso a paso](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1#ejecutando-el-programa-hola-mundo-paso-a-paso)
     * [Reto 2](#reto-2)
   * [Registros](#registros)
+    * [El registro x0](#el-registro-x0)
   * [Un programa contador](#un-programa-contador)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
