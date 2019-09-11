@@ -379,6 +379,8 @@ Se crea una pestaña nueva con el nombre **riscv1.asm**, que es el nombre que le
 
 ¡Ya podemos empezar a escribir nuestro primer programa!
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/addi-04.gif)
+
 
 
 ### Un programa contador
