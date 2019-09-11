@@ -341,7 +341,45 @@ addi x6, x0, 30
 
 ### Nuestro primero programa
 
-TODO
+Vamos a escribir nuestro primero programa desde 0. Será muy sencillo. Simplemente asignaremos el valor 30 al registro x3 y terminaremos. El programa se muestra a continuación, pero en vez de hacer copy & paste, vamos a escribirlo directamente en el simulador. Se han incluido explicaciones adicionales para entenderlo mejor
+
+```asm
+#-- Nuestro primer programa escrito desde cero
+#-- Esto que sale en verde son COMENTARIOS
+#-- y siempre es lo primero que tenemos que hacer
+#-- ¡Somos ingenieros! ¡Hay que documentar!
+
+#-- Programa para asignar el valor 30 al registro x3,
+#-- y terminar
+
+	#-- Esto NO es una instruccion. Lo veremos mas
+	#-- adelante. Es una Directiva. Se usa para 
+	#-- indicar al ensamblador que lo que va a 
+	#-- continuacion es codigo
+	.text
+
+	#-- Mi primera instruccion
+	addi x3, x0, 30   #-- x3 = 0 + 30 = 30
+	
+	#-- Terminar. Estas instrucciones no saben
+	#-- que significan. Lo veremos mas adelante
+	#-- Las usamos para terminar el programa y 
+	#-- devolver el control al sistema operativo
+	li a7, 10
+	ecall
+```
+
+Para comenzar a escribir un programa **pinchamos** en el icono superior izquierdo: "Create a new file for editing"
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/addi-02.png)
+
+Se crea una pestaña nueva con el nombre **riscv1.asm**, que es el nombre que le da el simular por defecto a los nuevos programas
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/addi-03.png)
+
+¡Ya podemos empezar a escribir nuestro primer programa!
+
+
 
 ### Un programa contador
 
