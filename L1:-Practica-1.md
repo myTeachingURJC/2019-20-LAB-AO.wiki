@@ -300,6 +300,10 @@ Repetimos el proceso hasta llegar a la **última instrucción**:
 
 ### Nuestra primera intrucción: addi
 
+Vamos a estudiar nuestra **primera intrucción** del RISC-V: **addi**. Sirve para asignar a un registro la **suma** de otro registro con una constante. La sintáxis de la instrucción es:
+
+(Dibujo)
+
 TODO
 
 ### Un programa contador
