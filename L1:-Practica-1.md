@@ -30,7 +30,7 @@
     * [El registro x0](#el-registro-x0)
     * [El registro PC: Contador de programa](#el-registro-pc-contador-de-programa)
   * [Nuestra primera intrucción: addi](#nuestra-primera-intrucci%C3%B3n-addi)
-  * [Nuestro primero programa](#nuestro-primero-programa)
+  * [Nuestro primero programa](#nuestro-primer-programa)
   * [Un programa contador](#un-programa-contador)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
@@ -299,6 +299,12 @@ Repetimos el proceso hasta llegar a la **última instrucción**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-04.png)
 
+#### Mostrando los registros en decimal/hexadecimal
+
+Por defecto, los registros los vemos en **hexadecimal**. Pero lo puedes cambiar a decimal desde el menú, en la opción **Settings/Values displayed in hexadecimal**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-05.png)
+
 ### Nuestra primera intrucción: addi
 
 Vamos a estudiar nuestra **primera intrucción** del RISC-V: **addi**. Sirve para asignar a un registro la **suma** de otro registro con una constante. La **sintáxis** de la instrucción es:
@@ -339,7 +345,7 @@ addi x5, x5, -2
 addi x6, x0, 30
 ```
 
-### Nuestro primero programa
+### Nuestro primer programa
 
 Vamos a escribir nuestro primero programa **desde 0**. Será muy sencillo. Simplemente **asignaremos** el **valor 30** al **registro x3** y terminaremos. El programa se muestra a continuación, pero en vez de hacer copy & paste, vamos a **escribirlo** directamente en el simulador
 
@@ -393,13 +399,16 @@ Ahora lo **ejecutamos paso a paso** y comprobamos que efectivamente al ejecutar 
 
 ### Un programa contador
 
-El siguiente programa implementa un **contador de 32 bits** en el **registro x5**. Bájalo de este enlace: [contador.asm](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/downloads/contador.asm). Ábrelo en el simulador
+El siguiente programa implementa un **contador de 32 bits** en el **registro x5**. Bájalo de este enlace: [contador.asm](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/downloads/contador.asm) o escríbelo directamente en el simulador
 
 ```asm
+	#-- Programa contador
+#-- El registro x5 se incremeta indefinidamente
+
 	.text
 	
 	#-- Inicializar el registro x5 a 0
-	li x5, 0
+	addi x5, x0, 0
 	
 bucle:
 	#-- Incrementar el registro x5 en una unidad
@@ -409,12 +418,10 @@ bucle:
 	b bucle
 ```
 
+Este programa **no termina nunca**. La última instrucción hace que se vuelva a repetir el bucle indefinidamente. Esta instrucción la veremos más adelante
+
 * Ejecuta el programa paso a paso
 * Observa cómo el registro 5 se incrementa cada vez
-
-El **valor de los registros** se muestra por defecto en **hexadecimal**. Pero lo puedes cambiar a decimal desde el menú, en la opción **Settings/Values displayed in hexadecimal**
-
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-05.png)
 
 Ahora vemos el valor del **contador** en **decimal**:
 
