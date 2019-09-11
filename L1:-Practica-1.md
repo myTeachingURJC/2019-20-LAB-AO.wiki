@@ -341,7 +341,9 @@ addi x6, x0, 30
 
 ### Nuestro primero programa
 
-Vamos a escribir nuestro primero programa desde 0. Será muy sencillo. Simplemente asignaremos el valor 30 al registro x3 y terminaremos. El programa se muestra a continuación, pero en vez de hacer copy & paste, vamos a escribirlo directamente en el simulador. Se han incluido explicaciones adicionales para entenderlo mejor
+Vamos a escribir nuestro primero programa **desde 0**. Será muy sencillo. Simplemente **asignaremos** el **valor 30** al **registro x3** y terminaremos. El programa se muestra a continuación, pero en vez de hacer copy & paste, vamos a **escribirlo** directamente en el simulador
+
+ Se han incluido explicaciones adicionales para entenderlo mejor
 
 ```asm
 #-- Nuestro primer programa escrito desde cero
