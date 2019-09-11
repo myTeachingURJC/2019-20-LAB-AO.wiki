@@ -402,7 +402,7 @@ Ahora lo **ejecutamos paso a paso** y comprobamos que efectivamente al ejecutar 
 El siguiente programa implementa un **contador de 32 bits** en el **registro x5**. Bájalo de este enlace: [contador.asm](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/downloads/contador.asm) o escríbelo directamente en el simulador
 
 ```asm
-	#-- Programa contador
+#-- Programa contador
 #-- El registro x5 se incremeta indefinidamente
 
 	.text
