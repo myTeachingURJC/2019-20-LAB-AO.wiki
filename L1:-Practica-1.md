@@ -30,7 +30,7 @@
     * [El registro x0](#el-registro-x0)
     * [El registro PC: Contador de programa](#el-registro-pc-contador-de-programa)
   * [Nuestra primera intrucción: addi](#nuestra-primera-intrucci%C3%B3n-addi)
-  * [Nuestro primero programa](nuestro-primero-programa)
+  * [Nuestro primero programa](#nuestro-primero-programa)
   * [Un programa contador](#un-programa-contador)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
