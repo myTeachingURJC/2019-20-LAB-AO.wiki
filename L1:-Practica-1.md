@@ -486,6 +486,9 @@ fin:
 7. El siguiente código **NO** se ensambla correctamente porque tiene **errores**. Introdúcelo en el simulador y soluciona los programas para que ensamble correctamente y se pueda ejecutar paso a paso. ¿Qué hace?
 
 ```asm
+
+        .text
+
 	addi x17, x0, 10
 	addi x12, x0, 8
 	addii x7, x0, 0
