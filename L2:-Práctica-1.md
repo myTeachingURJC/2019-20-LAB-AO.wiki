@@ -92,13 +92,15 @@ Las instrucciones en su **formato numérico**, las que realmente entiende el pro
 
 ## El lenguaje ensamblador
 
-Entender los programas directamente en **código máquina** es **muy complicado** para los humanos. Así, por ejemplo, al editar el programa del contador anterior, tendría esta pinta:
+Entender los programas directamente en **código máquina** es **muy complicado** para los humanos. Así, por ejemplo, al **editar el programa** del contador anterior, tendría esta pinta:
 
 ```
 00000293
 00128293
 ffdff06f
 ```
+Por ello usamos el **lenguaje ensamblador**. A cada instrucción del procesador le **asignamos** un nombre que tenga sentido, que denominamos **nemónico**. A cada instrucción "humana" en ensamblador, le corresponde una instrucción en **código máquina**
+
 
 
 
