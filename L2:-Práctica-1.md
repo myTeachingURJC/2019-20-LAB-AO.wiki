@@ -38,7 +38,13 @@ Los construimos con una **función específica**: sumar números (calculadora), 
 
 Si queremos **modificar** uno de estos circuitos para que haga otra cosa, no hay más remedio que **rediseñarlo**. Las conexiones que tiene ya NO valen. Hay que unir los componentes lógicos de otra forma, añadir nuevos componentes, y eliminar los no usados
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/electronica-02.png)
+
 Se dice que estos circuitos tienen la **lógica cableada**. Ya está unida. No podemos modificarla sin romper el circuito. Son por tanto unas **máquinas** que tienen **un único propósito**: aquel para el que fueron construidas
+
+Este es un ejemplo de un **circuito digital**, hecho con **puertas lógicas** y **registros**, cuyas uniones están en la placa (PCB). Es un transmisor-receptor digital. Si lo queremos modificar para añadir alguna funcionalidad, hay que rediseñar el circuito, y montar uno nuevo
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/electronica-03.jpg)
 
 ### Máquina universal: el procesador
 
