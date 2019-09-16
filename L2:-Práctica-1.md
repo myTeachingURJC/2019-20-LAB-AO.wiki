@@ -34,11 +34,17 @@ En la asignatura de **electrónica digital** aprendiste a **diseñar** y **const
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/electronica-01.png)
 
-Los construimos con una **función específica**: sumar números (calculadora), contador, controlador de un robot, apertura de una cerradura mediante un código...
+Los construimos con una **función específica**: sumar números (calculadora), contador, controlador de un robot, apertura de una cerradura mediante un código, alarma despertador...
 
 Si queremos **modificar** uno de estos circuitos para que haga otra cosa, no hay más remedio que **rediseñarlo**. Las conexiones que tiene ya NO valen. Hay que unir los componentes lógicos de otra forma, añadir nuevos componentes, y eliminar los no usados
 
 Se dice que estos circuitos tienen la **lógica cableada**. Ya está unida. No podemos modificarla sin romper el circuito. Son por tanto unas **máquinas** que tienen **un único propósito**: aquel para el que fueron construidas
+
+### Máquina universal: el procesador
+
+Sim embargo, con estos circuitos lógicos podemos construir una **máquina más general**. Una máquina cuya función no esté determinada a priori por sus componentes internos, sino por las instrucciones que **ejecute**. Así, la misma máquina física funcionará de una forma u otra según el **programa** que ejecute. Es el mismo hardware, pero cambiando el programa, hacemos que realice **funciones diferentes**. Bienvenidos al mundo del **software**
+
+[Alan Turing](https://es.wikipedia.org/wiki/Alan_Turing) bautizó a esta máquina como [La máquina universal](https://es.wikipedia.org/wiki/M%C3%A1quina_de_Turing_universal), ya que se puede **programar** para comportarse como se quiera 
 
 
 
