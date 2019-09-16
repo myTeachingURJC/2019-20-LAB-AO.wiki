@@ -92,7 +92,7 @@ Las instrucciones en su **formato numérico**, las que realmente entiende el pro
 
 ## El lenguaje ensamblador
 
-Entender los programas directamente en **código máquina** es **muy complicado** para los humanos. El programa del contador anterior, al editarlo tendría esta pinta:
+Entender los programas directamente en **código máquina** es **muy complicado** para los humanos. Así, por ejemplo, al editar el programa del contador anterior, tendría esta pinta:
 
 ```
 00000293
