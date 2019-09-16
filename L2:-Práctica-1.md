@@ -83,6 +83,12 @@ Hay instrucciones que **cambian** el valor del contador de programa, que veremos
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/cpu-04.png)
 
+En el **RISC-V** que usamos las instrucciones son de **32-bits**, por lo que cada una ocupa **4 bytes**. Por eso la segunda instrucción está en la dirección 0x00400000 + 4 = **0x00400004** y la tercera en la **0x00400008**
+
+Este programa de ejemplo lo forman las siguientes instrucciones: 0x00000293, 0x00128293, 0xffdff06f, y ocupa en total **12 bytes**
+
+Las instrucciones en su **formato numérico**, las que realmente entiende el procesador, se denominan **código máquina**
+
 TODO
 
 ## Actividades guiadas
