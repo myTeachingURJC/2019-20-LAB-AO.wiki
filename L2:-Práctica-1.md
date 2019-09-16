@@ -130,7 +130,12 @@ bucle:
 
 Lo **ensamblamos**. En la pestaña que aparece de **Execute**, podemos ver en las dos columnas de la izquierda la **dirección** de cada una de las instrucciones y el **código máquina** correspondiente
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/contador-01.png)
+
+Viendo esta **información** podemos responder a preguntas de este tipo:
+
+* ¿Cuántas instrucciones en código máquina tiene este programa?. Respueta: 3
+* ¿Cuanto espacio ocupa este programa en memoria?. Respuesta: Tiene 3 instrucciones. Cada una ocupa 4 bytes, por tanto en total ocupa: 4*3 = 12 bytes
 
 
 TODO
