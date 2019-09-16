@@ -108,7 +108,11 @@ El **proceso inverso** también es posible: se denomina **desensamblado**. A par
 
 ## Actividades guiadas
 
-Vamos a **revisar** todos estos conceptos usando el simulador RARs. Utilizaremos el ejemplo del **programa contador**, que se reproduce aquí:
+Vamos a **revisar** todos estos conceptos usando el simulador RARs
+
+### Estudiando el programa contador
+
+ Utilizaremos el ejemplo del **programa contador**, que se reproduce aquí:
 
 ```asm
 #-- Programa contador
@@ -136,6 +140,7 @@ Viendo esta **información** podemos responder a preguntas de este tipo:
 * ¿Cuántas instrucciones en código máquina tiene este programa?. Respueta: 3
 * ¿Cuanto espacio ocupa este programa en memoria?. Respuesta: Tiene 3 instrucciones. Cada una ocupa 4 bytes, por tanto en total ocupa: 4*3 = 12 bytes
 
+### Obteniendo el código máquina en un fichero
 
 TODO
 
