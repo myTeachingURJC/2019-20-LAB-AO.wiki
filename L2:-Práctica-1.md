@@ -30,9 +30,15 @@ En esta asignatura estamos aprendiendo a **programar un procesador** en **lengua
 
 ### Electrónica digital. Circuitos cableados
 
-En la asignatura de **electrónica digital** aprendisteis a **diseñar** y **construir** circuitos digitales a partir de **puertas lógicas** y **biestables**. Estos circuitos tienen **existencia física**. Para construirlos hay que colocar los **chips** y unirlos mediante cables
+En la asignatura de **electrónica digital** aprendiste a **diseñar** y **construir** circuitos digitales a partir de **puertas lógicas** y **biestables**. Estos circuitos tienen **existencia física**. Para construirlos hay que colocar los **chips** y unirlos mediante cables
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/electronica-01.png)
+
+Los construimos con una **función específica**: sumar números (calculadora), contador, controlador de un robot, apertura de una cerradura mediante un código...
+
+Si queremos **modificar** uno de estos circuitos para que haga otra cosa, no hay más remedio que **rediseñarlo**. Las conexiones que tiene ya NO valen. Hay que unir los componentes lógicos de otra forma, añadir nuevos componentes, y eliminar los no usados
+
+Se dice que estos circuitos tienen la **lógica cableada**. Ya está unida. No podemos modificarla sin romper el circuito. Son por tanto unas **máquinas** que tienen **un único propósito**: aquel para el que fueron construidas
 
 
 
