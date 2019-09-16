@@ -16,6 +16,7 @@
   * [Electrónica digital. Circuitos cableados](#electr%C3%B3nica-digital-circuitos-cableados)
   * [Máquina universal: el procesador](#m%C3%A1quina-universal-el-procesador)
   * [Contador de programa](#contador-de-programa)
+  * [Instrucciones. Código máquina](#instrucciones-c%C3%B3digo-m%C3%A1quina)
 * [Actividades guiadas](#actividades-guiadas)
  TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
