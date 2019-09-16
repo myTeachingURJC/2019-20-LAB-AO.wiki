@@ -65,6 +65,9 @@ En esta **animación** se muestra el funcionamiento. En la **memoria** hay **4 i
 
 Sólo se muestran 4 instrucciones, pero el procesador continua ejecutando instrucciones **indefinidamente**. Una vez que está alimentado, nunca para. Es un circuito que está cableado para tener ese **comportamiento**: Ejecutar instrucciones una detrás de otra **sin parar**
 
+### Instrucciones. Código máquina
+
+TODO
 
 ## Actividades guiadas
 
