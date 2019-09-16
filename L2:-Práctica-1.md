@@ -24,6 +24,18 @@
 
 TODO
 
+## Funcionamiento de un procesador
+
+En esta asignatura estamos aprendiendo a **programar un procesador** en **lenguaje ensamblador**, para conocer bien sus tripas. ¿Cómo funciona un procesador?
+
+### Electrónica digital. Circuitos cableados
+
+En la asignatura de **electrónica digital** aprendisteis a **diseñar** y **construir** circuitos digitales a partir de **puertas lógicas** y **biestables**. Estos circuitos tienen **existencia física**. Para construirlos hay que colocar los **chips** y unirlos mediante cables
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/electronica-01.png)
+
+
+
 ## Actividades guiadas
 
 TODO
