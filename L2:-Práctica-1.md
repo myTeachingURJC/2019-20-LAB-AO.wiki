@@ -13,6 +13,7 @@
 
 * [Introducción](#introducci%C3%B3n)
 * [Funcionamiento de un procesador](#funcionamiento-de-un-procesador)
+  * [Electrónica digital. Circuitos cableados](#electr%C3%B3nica-digital-circuitos-cableados)
 * [Actividades guiadas](#actividades-guiadas)
  TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
