@@ -19,7 +19,6 @@
   * [Instrucciones. Código máquina](#instrucciones-c%C3%B3digo-m%C3%A1quina)
   * [El lenguaje ensamblador](#el-lenguaje-ensamblador)
 * [Actividades guiadas](#actividades-guiadas)
- TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
