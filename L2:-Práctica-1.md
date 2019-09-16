@@ -15,6 +15,7 @@
 * [Funcionamiento de un procesador](#funcionamiento-de-un-procesador)
   * [Electrónica digital. Circuitos cableados](#electr%C3%B3nica-digital-circuitos-cableados)
   * [Máquina universal: el procesador](#m%C3%A1quina-universal-el-procesador)
+  * [Contador de programa](#contador-de-programa)
 * [Actividades guiadas](#actividades-guiadas)
  TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
