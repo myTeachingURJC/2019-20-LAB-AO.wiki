@@ -17,7 +17,7 @@
   * [Máquina universal: el procesador](#m%C3%A1quina-universal-el-procesador)
   * [Contador de programa](#contador-de-programa)
   * [Instrucciones. Código máquina](#instrucciones-c%C3%B3digo-m%C3%A1quina)
-* [El lenguaje ensamblador](#el-lenguaje-ensamblador)
+  * [El lenguaje ensamblador](#el-lenguaje-ensamblador)
 * [Actividades guiadas](#actividades-guiadas)
  TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
@@ -90,7 +90,7 @@ Este programa de ejemplo lo forman las siguientes instrucciones: 0x00000293, 0x0
 
 Las instrucciones en su **formato numérico**, las que realmente entiende el procesador, se denominan **código máquina**
 
-## El lenguaje ensamblador
+### El lenguaje ensamblador
 
 Entender los programas directamente en **código máquina** es **muy complicado** para los humanos. Así, por ejemplo, al **editar el programa** del contador anterior, directamente en código máquina, tendría esta pinta:
 
@@ -107,10 +107,31 @@ La **traducción** de **lenguaje ensamblador** a **código máquina** se denomin
 
 El **proceso inverso** también es posible: se denomina **desensamblado**. A partir del código máquina se obtiene el programa en lenguaje ensamblador
 
-
-TODO
-
 ## Actividades guiadas
+
+Vamos a revisar todos estos conceptos usando el simulador RARs. Utilizaremos el ejemplo del programa contador, que se reproduce aquí:
+
+```asm
+#-- Programa contador
+#-- El registro x5 se incremeta indefinidamente
+
+	.text
+	
+	#-- Inicializar el registro x5 a 0
+	addi x5, x0, 0
+	
+bucle:
+	#-- Incrementar el registro x5 en una unidad
+	addi x5, x5, 1  #-- x5 = x5 + 1
+	
+	#-- Repetir indefinidamente		
+	b bucle
+``` 
+
+Lo **ensamblamos**. En la pestaña que aparece de **Execute**, podemos ver en las dos columnas de la izquierda la **dirección** de cada una de las instrucciones y el **código máquina** correspondiente
+
+(Dibujo)
+
 
 TODO
 
