@@ -51,6 +51,8 @@ Este es un ejemplo de un **circuito digital**, hecho con **puertas lógicas** y 
 
 Sim embargo, con estos circuitos lógicos podemos construir una **máquina más general**. Una máquina cuya función no esté determinada a priori por sus componentes internos, sino por las **instrucciones** que **ejecute**. Así, la misma máquina física funcionará de una forma u otra según el **programa** que ejecute. Es el mismo hardware, pero cambiando el programa, hacemos que realice **funciones diferentes**. ¡Bienvenidos al mundo del **software**!
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/cpu-01.png)
+
 [Alan Turing](https://es.wikipedia.org/wiki/Alan_Turing) bautizó a esta máquina como [La máquina universal](https://es.wikipedia.org/wiki/M%C3%A1quina_de_Turing_universal), ya que se puede **programar** para comportarse como se quiera 
 
 
