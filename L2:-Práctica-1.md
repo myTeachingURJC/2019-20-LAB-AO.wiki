@@ -1,0 +1,59 @@
+![]()
+
+# Sesión Laboratorio 2: Práctica 1-2
+
+* **Tiempo**: 2h
+* **Fechas**: 
+  * SAM: Miércoles, 18-Septiembre-2019
+  * Teleco: Viernes,20-Septiembre-2019  
+* **Objetivos de la sesión**:
+  TODO
+
+## Contenido
+
+* [Introducción](#introducci%C3%B3n)
+* [Actividades guiadas](#actividades-guiadas)
+ TODO
+* [Actividades NO guiadas](#actividades-no-guiadas)
+* [Autores](#autores)
+* [Licencia](#licencia)
+* [Enlaces](#enlaces)
+
+
+## Introducción
+
+TODO
+
+## Actividades guiadas
+
+TODO
+
+## Actividades NO guiadas
+
+TODO
+
+1. 
+
+2. 
+
+6. 
+
+7. 
+
+
+# Autores
+
+* [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Enlaces
+
+* [Simulador RARS, en github](https://github.com/TheThirdOne/rars)
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
