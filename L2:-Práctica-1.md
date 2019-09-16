@@ -89,6 +89,8 @@ Este programa de ejemplo lo forman las siguientes instrucciones: 0x00000293, 0x0
 
 Las instrucciones en su **formato numérico**, las que realmente entiende el procesador, se denominan **código máquina**
 
+## El lenguaje ensamblador
+
 TODO
 
 ## Actividades guiadas
