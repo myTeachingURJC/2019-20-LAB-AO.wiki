@@ -101,7 +101,11 @@ ffdff06f
 ```
 Por ello usamos el **lenguaje ensamblador**. A cada instrucción del procesador le **asignamos** un nombre que tenga sentido, que denominamos **nemónico**. A cada instrucción "humana" en ensamblador, le corresponde una instrucción en **código máquina**
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/asm-01.png)
 
+La **traducción** de **lenguaje ensamblador** a **código máquina** se denomina **ensamblado**. Y la realiza un programa denominado **ensamblador**. 
+
+El **proceso inverso** también es posible: se denomina **desensamblado**. A partir del código máquina se obtiene el programa en lenguaje ensamblador
 
 
 TODO
