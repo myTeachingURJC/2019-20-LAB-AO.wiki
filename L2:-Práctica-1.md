@@ -154,7 +154,22 @@ TODO
 
 TODO
 
+### Otros
+
+* Etiquetas?
+* Instruccion de suma add
+* Instrucción de resta
+* Implementando operaciones: Ej. (a+b)-c + d + 50
+
+
 ## Actividades NO guiadas
+
+
+* Fibonacci
+* Expresiones
+* expresiones inversas: ensamblador a la expresión
+* Obtener código máquina
+
 
 TODO
 
