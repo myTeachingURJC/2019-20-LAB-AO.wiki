@@ -59,8 +59,11 @@ Sim embargo, con estos circuitos lógicos podemos construir una **máquina más 
 
 El funcionamiento del procesador es muy sencillo. Las **instrucciones** son **números** que se encuentran almacenados en una **memoria**, en direcciones consecutivas. El procesador **lee** de esta memoria una instrucción, **la ejecuta** y **pasa a la siguiente**. El proceso se repite **indefinidamente**: Leer instrucción, ejecutar instrucción, leer instrucción, ejecutar instrucción, leer instrucción, ejecutar instrucción...
 
-(Animación)
+En esta **animación** se muestra el funcionamiento. En la **memoria** hay **4 instrucciones**, en posiciones consecutivas. El procesador accede a cada una de ellas secuencialmente, una detrás de otra, ejecutándolas
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/cpu-02.gif)
+
+Sólo se muestran 4 instrucciones, pero el procesador continua ejecutando instrucciones **indefinidamente**. Una vez que está alimentado, nunca para. Es un circuito que está cableado para tener ese **comportamiento**: Ejecutar instrucciones una detrás de otra sin parar
 
 
 ## Actividades guiadas
