@@ -55,7 +55,11 @@ Sim embargo, con estos circuitos lógicos podemos construir una **máquina más 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/cpu-01.png)
 
-[Alan Turing](https://es.wikipedia.org/wiki/Alan_Turing) bautizó a esta máquina como [La máquina universal](https://es.wikipedia.org/wiki/M%C3%A1quina_de_Turing_universal), ya que se puede **programar** para comportarse como se quiera 
+[Alan Turing](https://es.wikipedia.org/wiki/Alan_Turing) bautizó a esta máquina como [La máquina universal](https://es.wikipedia.org/wiki/M%C3%A1quina_de_Turing_universal), ya que se puede **programar** para comportarse como se quiera
+
+El funcionamiento del procesador es muy sencillo. Las **instrucciones** son **números** que se encuentran almacenados en una **memoria**, en direcciones consecutivas. El procesador **lee** de esta memoria una instrucción, **la ejecuta** y **pasa a la siguiente**. El proceso se repite **indefinidamente**: Leer instrucción, ejecutar instrucción, leer instrucción, ejecutar instrucción, leer instrucción, ejecutar instrucción...
+
+(Animación)
 
 
 
