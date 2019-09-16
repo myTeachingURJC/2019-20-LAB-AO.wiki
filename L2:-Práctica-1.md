@@ -108,7 +108,7 @@ El **proceso inverso** también es posible: se denomina **desensamblado**. A par
 
 ## Actividades guiadas
 
-Vamos a revisar todos estos conceptos usando el simulador RARs. Utilizaremos el ejemplo del programa contador, que se reproduce aquí:
+Vamos a **revisar** todos estos conceptos usando el simulador RARs. Utilizaremos el ejemplo del **programa contador**, que se reproduce aquí:
 
 ```asm
 #-- Programa contador
