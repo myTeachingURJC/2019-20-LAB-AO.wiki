@@ -69,9 +69,9 @@ Sólo se muestran 4 instrucciones, pero el procesador continua ejecutando instru
 
 En el procesador hay un **registro interno**, llamado **contador de programa** (PC) que contiene la **dirección de memoria** de la **instrucción a ejecutar**. En el ejemplo anterior la primera instrucción estaba en la dirección 20. Por eso el contador de programa contiene inicialmente este valor: 20. El procesador accede a la dirección de memoria indicada por el PC, la ejecuta y luego incrementa el PC para que apunte a la siguiente instrucción. El proceso se repite indefinidamente mientras el procesador esté encendido
 
-(Animación)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/cpu-03.gif)
 
-TODO
+Hay instrucciones que **cambian** el valor del contador de programa, que veremos más adelante. Al cambiar este valor, el procesador ejecutará instrucciones situadas en otras posiciones de memoria
 
 ### Instrucciones. Código máquina
 
