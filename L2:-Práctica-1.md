@@ -63,7 +63,7 @@ En esta **animación** se muestra el funcionamiento. En la **memoria** hay **4 i
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/cpu-02.gif)
 
-Sólo se muestran 4 instrucciones, pero el procesador continua ejecutando instrucciones **indefinidamente**. Una vez que está alimentado, nunca para. Es un circuito que está cableado para tener ese **comportamiento**: Ejecutar instrucciones una detrás de otra sin parar
+Sólo se muestran 4 instrucciones, pero el procesador continua ejecutando instrucciones **indefinidamente**. Una vez que está alimentado, nunca para. Es un circuito que está cableado para tener ese **comportamiento**: Ejecutar instrucciones una detrás de otra **sin parar**
 
 
 ## Actividades guiadas
