@@ -142,9 +142,13 @@ Viendo esta **información** podemos responder a preguntas de este tipo:
 * ¿Cuanto espacio ocupa este programa en memoria?. Respuesta: Tiene 3 instrucciones. Cada una ocupa 4 bytes, por tanto en total ocupa: 4*3 = 12 bytes
 * ¿Cuál es la dirección de la primera instrucciónn?. Respuesta: 0x00400000
 
+### El mapa de memoria
+
+TODO
+
 ### El segmento de código (text)
 
-
+TODO
 
 ### Obteniendo el código máquina en un fichero
 
