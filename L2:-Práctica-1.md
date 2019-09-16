@@ -81,6 +81,8 @@ Hay instrucciones que **cambian** el valor del contador de programa, que veremos
 
 ¿Y qué son las instrucciones? Son **números** almacenados en la memoria, que **representan acciones** a realizar por el procesador. Así, por ejemplo, el [programa contador](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1#un-programa-contador) que hicimos en la **sesión 1 del laboratorio** está formado por las **siguientes instrucciones** situadas a partir de la **dirección** de memoria **0x00400000**
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/cpu-04.png)
+
 TODO
 
 ## Actividades guiadas
