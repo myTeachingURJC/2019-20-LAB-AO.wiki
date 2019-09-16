@@ -12,6 +12,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)
+* [Funcionamiento de un proesador](#funcionamiento-de-un-procesador)
 * [Actividades guiadas](#actividades-guiadas)
  TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
