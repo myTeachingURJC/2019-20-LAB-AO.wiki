@@ -561,7 +561,17 @@ TODO:
 
 ### Calculando expresiones con sumas y restas
 
+Con las tres instrucciones que ya conocemos: addi, add y sub, ya podemos implementar **programas en ensamblador** que calculen el valor de **expresiones genéricas** con **sumas** y **restas**, como por ejemplo esta:
 
+```
+f = (a + b) - c + d + 50
+```
+
+donde las letras a,b,c y d representan variables, y f es la variable con el resultado 
+
+Lo primero que hacemos es elegir qué **registros** van a representar a **cada variable**, incluida la del resultado final f:
+
+(Dibujo)
 
 TODO
 * Implementando operaciones: Ej. (a+b)-c + d + 50
