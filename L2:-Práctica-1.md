@@ -368,7 +368,7 @@ En nuestros **programas en ensamblador** podemos definir **tantas etiquetas como
 
 Vamos a **editar** el programa del contador **añadiendo** varias **etiquetas**:
 
-```
+```asm
 #-- Programa contador
 #-- El registro x5 se incremeta indefinidamente
 
