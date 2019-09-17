@@ -30,6 +30,7 @@
     * [Tabla de símbolos: Direcciones de las etiquetas](#tabla-de-s%C3%ADmbolos-direcciones-de-las-etiquetas)
   * [Sumando registros: Instrucción add](#sumando-registros-instrucci%C3%B3n-add)
     * [Ejemplo: Calcular la suma de los números enteros: 1+2+3+4+...](#ejemplo-calcular-la-suma-de-los-n%C3%BAmeros-enteros-1234) 
+  * [Restando registros. Instrucción sub](#restando-registros-instrucci%C3%B3n-sub)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
