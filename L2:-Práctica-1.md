@@ -251,6 +251,15 @@ Ahora lo ensamblamos...
 
 ### Obteniendo el código máquina en un fichero
 
+El **codigo máquina** de nuestros programas lo podemos **exportar** a un **fichero**. Esto es muy útil al trabajar con **sistemas reales**, a los que hay que cargarles el código máquina (el programa ejecutable) para que lo ejecuten
+
+Si tenemos **una placa con un procesador RISC-V** podremos ejecutar nuestros programas en ella. Primero **simulamos** con el RARs para comprobar que todo funciona bien, luego **exportamos** el código máquina y lo **cargamos** en la placa
+
+Para **exportar el código máquina** primero es necesario **ensamblar** el programa y luego pinchar en el botón **Dump machine code** en la barra superior
+
+
+
+
 TODO
 
 ### Almacenamiento de las instrucciones en memoria: little endian
