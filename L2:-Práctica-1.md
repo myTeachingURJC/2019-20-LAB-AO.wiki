@@ -290,6 +290,9 @@ Esto es una cuestión de **convenio**. Cualquier orden sería válido. El **crit
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/little-endian-02.png)
 
+### Exportando el código máquina como fichero binario
+
+TODO
 
 ### Otros
 
