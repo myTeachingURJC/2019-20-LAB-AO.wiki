@@ -31,6 +31,7 @@
   * [Sumando registros: Instrucción add](#sumando-registros-instrucci%C3%B3n-add)
     * [Ejemplo: Calcular la suma de los números enteros: 1+2+3+4+...](#ejemplo-calcular-la-suma-de-los-n%C3%BAmeros-enteros-1234) 
   * [Restando registros. Instrucción sub](#restando-registros-instrucci%C3%B3n-sub)
+    * [Ejemplo: Calcular la serie de los números enteros con signos alternados: 1-2+3-4+5-...](#ejemplo-calcular-la-serie-de-los-n%C3%BAmeros-enteros-con-signos-alternados-1-23-45-)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
