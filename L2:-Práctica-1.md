@@ -348,7 +348,61 @@ Ahora **analizamos** los bytes. Buscamos las instrucciones, para ver cómo se ha
 
 Al programar el procesador RISC-V, utilizamos instrucciones en **lenguaje ensamblador**, en vez de usar el **código máquina**. Somos humanos, qué le vamos a hacer :blush: 
 
-Con las **direcciones de memoria** ocurre lo mismo. El procesador usa **direcciones numéricas**, pero son muy complicadas para los humanos. Por ello, cuando nos referimos a d**irecciones de memoria** en nuestros programas en ensamblador utilizaremos **etiquetas**, en vez de utilizar los números
+Con las **direcciones de memoria** ocurre lo mismo. El procesador usa **direcciones numéricas**, pero son muy complicadas para los humanos. Por ello, cuando nos referimos a **direcciones de memoria** en nuestros programas en ensamblador utilizaremos **etiquetas**, en vez de números
+
+En el** programa de ejemplo** del **contador** hemos usado nuestra **primera etiqueta**, aunque no lo sabíamos:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-01.png)
+
+Las **etiquetas** se **definen** poniendo un **nombre** en la parte izquierda terminado en **dos puntos** (:). Cuando el ensamblador encuentra la definición de una **etiqueta nueva**, calcula la **dirección de memoria** de la instrucción a continuacíon de la etiqueta y se la asigna
+
+En el **ejemplo** de contador, la etiqueta **bucle** está haciendo referencia a la **dirección de memoria** donde se encuentra la instrucción **addi x5, x5, 1**. Vamos a **ensamblar el programa** y **obtener** empíricamente cuál es esta dirección:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-02.png)
+
+Se encuentra en la dirección **0x00400008**. Por tanto, la **etiqueta bucle** representa esta dirección
+
+Si ahora necesitamos **referirnos** a esta dirección en alguna parte de nuestro programa en ensamblador, sólo hay que colocar la etiqueta sin los dos puntos al final. El ensamblador la sustituirá por la dirección correcta. Esto es lo que sucede con la última instrucción: **b bucle**. Ya veremos más adelante los detalles, pero esta instrucción le indica al procesador que **salte** (branch) a la **dirección** indicada por la etiqueta **bucle**. Es decir, que salte a ejecutar la instrucción situada en la dirección 0x00400008, que es addi x5,x5,1
+
+En nuestros **programas en ensamblador** podemos definir **tantas etiquetas como queramos**, incluso aunque luego no las usemos. No pasa nada. Son sólo eso: etiquetas. Sustitutos humanos para las direcciones numéricas
+
+Vamos a **editar** el programa del contador **añadiendo** varias **etiquetas**:
+
+```
+#-- Programa contador
+#-- El registro x5 se incremeta indefinidamente
+
+	.text
+
+inicio:  #-- Esta etiqueta tiene la direccion de la primera instrucccion
+         #-- (que ya sabemos que es 0x00400000)
+		
+	#-- Inicializar el registro x5 a 0
+	addi x5, x0, 0
+	
+	
+etiqueta1:  #-- Etiqueta de prueba
+
+	#-- x6 = 0
+	addi x6, x0, 0
+	
+bucle:
+	#-- Incrementar el registro x5 en una unidad
+	addi x5, x5, 1  #-- x5 = x5 + 1
+	
+	#-- x6 = x6 + 2
+	addi x6, x6, 2
+	
+etiqueta2: #-- Otra prueba	
+	
+	#-- Repetir indefinidamente		
+	b bucle
+
+fin:  #-- Esta etiqueta contiene la direccion de la posicion de memoria
+      #-- siguiente a la instrucción b bucle
+```
+
+El programa en el **simulador** queda así:
 
 
 
