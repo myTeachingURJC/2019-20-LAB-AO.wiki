@@ -23,6 +23,7 @@
   * [El mapa de memoria](#el-mapa-de-memoria)
   * [El segmento de código (Text)](#el-segmento-de-c%C3%B3digo-text)
   * [La directiva .text](#la-directiva-text)
+  * [Obteniendo el código máquina en un fichero](#obteniendo-el-c%C3%B3digo-m%C3%A1quina-en-un-fichero)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
