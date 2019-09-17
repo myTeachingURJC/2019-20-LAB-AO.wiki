@@ -155,6 +155,12 @@ Hay una zona especial, denominada **segmento de código** o **segmento de texto*
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/mapa-memoria.png)
 
+El **mapa de memoria** que usaremos en el RARs lo podemos ver desde en menú **Settings/Memory Configuration**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/mapa-memoria3.png)
+
+
+
 TODO
 (mostrar como ver el mapa de memoria)
 
