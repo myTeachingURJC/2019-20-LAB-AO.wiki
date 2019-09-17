@@ -487,9 +487,13 @@ bucle:
 	b bucle
 ```
 
+TODO:
+
+* Simulación con breakpoint
+
+### Restando registros. Instrucción sub
 
 
-TODO
 
 
 
