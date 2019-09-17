@@ -490,6 +490,10 @@ bucle:
 	b bucle
 ```
 
+Lo **ensamblamos**. Vamos a probarlo para comprobar que funciona. **Ejecutamos paso a paso** las 4 primeras instrucciones, y nos detenemos al alcanzar la instrucción **b bucle**
+
+(Pantallazo)
+
 TODO:
 
 * Simulación con breakpoint
