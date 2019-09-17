@@ -366,6 +366,8 @@ Si ahora necesitamos **referirnos** a esta dirección en alguna parte de nuestro
 
 En nuestros **programas en ensamblador** podemos definir **tantas etiquetas como queramos**, incluso aunque luego no las usemos. No pasa nada. Son sólo eso: etiquetas. Sustitutos humanos para las direcciones numéricas
 
+#### Tabla de símbolos: Direcciones de las etiquetas
+
 Vamos a **editar** el programa del contador **añadiendo** varias **etiquetas**:
 
 ```asm
