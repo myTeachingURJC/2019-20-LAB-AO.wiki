@@ -159,10 +159,11 @@ El **mapa de memoria** que usaremos en el RARs lo podemos ver desde en menú **S
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/mapa-memoria3.png)
 
+Se nos abre una ventana nueva con toda la información. El mapa de memoria que tenemos es el que viene por defecto (Default). En la parte inferior comprobamos que la **dirección de comienzo** del **segmento de código** (.text base address) es la **0x00400000**. Además vemos las direcciones del resto de zonas, que estudiaremos más adelante
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/mapa-memoria4.png)
 
-TODO
-(mostrar como ver el mapa de memoria)
+Aunque siempre utilizaremos el **mapa de memoria** que viene por **defecto**, es interesante ver que hay otras disposiciones. Esto depende del **diseñador del sistema**. El **arquitecto software/hardware** que diseña el sistema digital con microprocesador es el que establece la disposición de los elementos de la memoria. En el RARs disponemos de 3 configuraciones diferentes, aunque en este laboratorio sólo usaremos la primera
 
 ### El segmento de código (text)
 
