@@ -293,6 +293,43 @@ Esto es una cuestión de **convenio**. Cualquier orden sería válido. El **crit
 
 ### Exportando el código máquina como fichero binario
 
+Antes hemos obtenido el fichero **contador.hex** con las instrucciones en código máquina. Vamos a volver a exportarlo, pero un **formato binario**: se almacenan todos los bytes, uno detrás de otro
+
+En el **desplegable** seleccionamos le formato **Binary**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-06.png)
+
+Le indicamos que lo queremos **grabar** en el fichero [contador.bin](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/download/contador.bin)
+
+Se trata de un **fichero binario*. Ya **NO** lo podemos editar con un **editor de textos** normal. Tendremos que usar una herramientas que nos permite ver el contenido de archivos binarios. En linux tenemos muchas, por ejemplo el [GHex](https://wiki.gnome.org/Apps/Ghex), o el **hd** en la consola
+
+Recordamos las **instrucciones** que hay en el fichero **contador.hex**:
+
+```
+00000293
+00000313
+00128293
+00230313
+ff9ff06f
+```
+
+Ahora vemos el fichero **contador.bin** desde la **consola de Linux**, mediante el comando:
+
+```
+hd contador.bin
+```
+
+Nos saldrá esto:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-08.png)
+
+
+
+
+
+
+
+
 TODO
 
 ### Otros
