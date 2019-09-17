@@ -514,16 +514,29 @@ El **resultado** calculado por nuestro programa es de **55**, que es correcto. U
 ipython3
 ```
 
+Hacemos el **cálculo de los 10 primeros números enteros** y comprobamos que es **55**
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-05.png)
 
-TODO:
+De forma más genérica, podemos calcular el **término n-simo**, cuya fórmula es: **n * (n + 1) / 2** (La buscamos en [wikipedia](https://es.wikipedia.org/wiki/1_%2B_2_%2B_3_%2B_4_%2B_%E2%8B%AF))
 
-* Simulación con breakpoint
-* Comprobar resultado (usando fórmula y python)
+Por ejemplo, calculamos el valor para n = 20:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-06.png)
+
+El resultado es **210**. Ejecutamos nuestro programa hasta que **x5** valga **20** y comprobamos si el resultado es el correcto
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-07.png)
+
+**¡Funciona!** Siempre que hagamos un **programa en ensamblador** para realizar **cálculos**, es muy importante asegurarnos que los cálculos están bien hechos, comparándolo los resultados con una fuente fiable
+
+En esta **animación** vemos el proceso completo de prueba de nuestro programa
+
+(animación)
 
 ### Restando registros. Instrucción sub
 
-La instrucción para **restar registros** tiene la misma sintáxis que la instrucción add:
+La instrucción para **restar registros** tiene la **misma sintáxis** que la instrucción add:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/sub-01.png)
 
