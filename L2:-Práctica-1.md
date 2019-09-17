@@ -197,6 +197,27 @@ bucle:
 	b bucle
 ```
 
+Lo **ensamblamos** y echamos un primer vistazo al resultado obtenido:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/seg-text-01.png)
+
+Nos fijamos en el **título de la ventana** debajo de la pestaña **Execute**: Dice **Text Segment**. Efectivamente, ahí encontraremos **información** sobre el **segmento de código**: Direcciones, código máquina, Instrucciones en ensamblador, etc...
+
+**Responde** a las siguientes preguntas:
+
+* ¿Cuántas instrucciones tiene ahora nuestro programa?
+* ¿Cual el programa en código máquina?
+* ¿Cuantos bytes de memoria ocupa nuestro programa?
+* ¿Cual es la dirección de la primera instrucción?
+* ¿Cuál es la dirección de la última instrucción?
+* ¿Cual es el último dígito hexadecimal de la dirección de cada instrucción?
+
+Esta última pregunta es muy interesante... Vamos a fijarnos en el **último dígito** de la **dirección** de cada **instrucción**:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/seg-text-02.png)
+
+Son **0**, **4**, **8**, **C**, y **0**... **¡Todos múltiplos de 4!** (Recordemos que la C en hexadecimal es el número 12). Esto es así, porque las instrucciones del segmento de código DEBEN estar **alineadas**. Si alguna no estuviese en una dirección múltiplo de 4, se produciría una **error de ejecución** (excepción)
+
 
 ### La directiva .text
 
