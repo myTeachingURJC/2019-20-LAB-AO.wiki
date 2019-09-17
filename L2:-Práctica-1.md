@@ -408,6 +408,10 @@ El programa en el **simulador** queda así:
 
 TODO
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-04.png)
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-05.png)
+
 ### Otros
 
 * Instruccion de suma add
