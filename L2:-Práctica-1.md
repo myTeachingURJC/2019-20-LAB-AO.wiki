@@ -571,11 +571,75 @@ donde las letras a,b,c y d representan variables, y f es la variable con el resu
 
 Lo primero que hacemos es elegir qué **registros** van a representar a **cada variable**, incluida la del resultado final f:
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/expresiones-01.png)
 
-TODO
-* Implementando operaciones: Ej. (a+b)-c + d + 50
+Suponemos que esos registros ya tiene los valores de las variables (los que sean) y ahora realizamos el **cálculo**. La parte del código que hace este calculo podría ser (hay muchas formas de hacerlo):
 
+```asm
+#----- Codigo para calcular la expresion generica
+	#----  x10 = (x5 + x6) - x7 + x8 + 50
+	
+	#-- Calculamos f = (a + b)
+	add x10, x5, x6
+	
+	#-- Calculamos (-c + d). Lo almacenamos por ejemplo en x9
+	sub x9, x8, x7   #  x9 = d - c
+	
+	#-- Calculamos (-c + d + 50)
+	addi x9, x9, 50
+	
+	#-- Calculamos la expresion final: (a + b) + (-c + d + 50)
+	add x10, x10, x9
+
+	#-- Terminar
+	li a7, 10
+	ecall
+```
+
+Para probarlo le damos valores conocidos a los registros x5,x6,x7,x8. Por ejemplo **1**,**2**,**3** y **4** respectivamente. Luego realizamos el cálculo y observamos el **resultado final** en el registro x10, que debe ser **54**
+
+El **programa completo** es el siguiente:
+
+```asm
+#-- Programa para calcular la expresion:
+#-- f = (a + b) - c + d + 50
+#-- Suponemos lo siguiente:
+#-- x5 = a,  x6 = b, x7 = c, x8 = d
+#-- El resultado final se guarda en x10
+
+	.text
+	
+	
+	#--- Dar un valor a las variables (puede ser cualquiera)
+	#-- para comprobar que el cálculo funciona
+	addi x5, x0, 1
+	addi x6, x0, 2
+	addi x7, x0, 3
+	addi x8, x0, 4
+	
+	
+	#----- Codigo para calcular la expresion generica
+	#----  x10 = (x5 + x6) - x7 + x8 + 50
+	
+	#-- Calculamos f = (a + b)
+	add x10, x5, x6
+	
+	#-- Calculamos (-c + d). Lo almacenamos por ejemplo en x9
+	sub x9, x8, x7   #  x9 = d - c
+	
+	#-- Calculamos (-c + d + 50)
+	addi x9, x9, 50
+	
+	#-- Calculamos la expresion final: (a + b) + (-c + d + 50)
+	add x10, x10, x9
+
+	#-- Terminar
+	li a7, 10
+	ecall
+```
+
+TODO:
+* Pruebas del programa
 
 ## Actividades NO guiadas
 
