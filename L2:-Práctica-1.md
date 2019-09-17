@@ -350,7 +350,7 @@ Al programar el procesador RISC-V, utilizamos instrucciones en **lenguaje ensamb
 
 Con las **direcciones de memoria** ocurre lo mismo. El procesador usa **direcciones numéricas**, pero son muy complicadas para los humanos. Por ello, cuando nos referimos a **direcciones de memoria** en nuestros programas en ensamblador utilizaremos **etiquetas**, en vez de números
 
-En el** programa de ejemplo** del **contador** hemos usado nuestra **primera etiqueta**, aunque no lo sabíamos:
+En el **programa de ejemplo** del **contador** hemos usado nuestra **primera etiqueta**, aunque no lo sabíamos:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-01.png)
 
