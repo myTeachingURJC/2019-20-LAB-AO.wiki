@@ -459,6 +459,8 @@ add x9,x9,x9  #-- x9 = x9 + x9 = 2 * x9
 ```
 #### Ejemplo: Calcular la suma de los números enteros: 1+2+3+4+...
 
+Vamos a hacer un programa para calcular la [suma de los números enteros](https://es.wikipedia.org/wiki/1_%2B_2_%2B_3_%2B_4_%2B_%E2%8B%AF): 1+2+3+4+....  Usaremos un bucle infinito como el del contador. En cada vuelta del bucle se calcula un nuevo término de la serie
+
 
 
 TODO
