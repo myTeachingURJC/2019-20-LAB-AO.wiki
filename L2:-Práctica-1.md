@@ -494,11 +494,21 @@ Lo **ensamblamos**. Vamos a probarlo para comprobar que funciona. **Ejecutamos p
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-01.png)
 
-Hemos completado el cálculo del primer término de la serie. El contador (x5) vale 1, y la serie (x6) vale también 1. Hasta aquí todo correcto
+Hemos completado el cálculo del primer término de la serie. El contador (x5) vale 1, y la serie (x6) vale también 1. Hasta aquí todo correcto. Activamos la visualización de los números en **decimal**
 
 Para facilitar la **depuración del código**, vamos establecer un **punto de rupturo** (Breakpoint) en el lugar en el que estamos parados ahora (la instrucción b bucle). De esta forma podemos ejecutar el programa, y cada vez que llegue a ese punto la ejecución se detiene, permitiéndonos analizar la situación. Para **activar el Breakpoin**t hay que pulsar sobre la **casilla de verificación** de la izquierda de la **instrucción b bucle**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-02.png)
+
+Ahora pulsamos el **botón de play** para ejecutar el programa. Se ejecuta la siguiente pasada del bucle y se vuelve a **detener** en el punto en el que estábamos. En la **consola** aparece el mensaje *execution paused at breakpoint: suma-enteros.s* para indicarnos que ha alcanzado el punto de parada, y que se **ha detenido**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-03.png)
+
+**Analizamos** los valores de los registros. El **contador** vale 2 (es el segundo término), y la **suma acumulada** es 3 (1 + 2 = 3). **Repetimos** el proceso varias veces, pulsando el **botón de play** hasta detenermos en un valor cualquiera, por ejemplo cuando el contador vale **10**:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-04.png)
+
+El **resultado** calculado por nuestro programa es de **55**, que es correcto. Una **forma rápida** de hacer los **cálculos** para saber que es correcto es abrir un **terminal de python**:
 
 TODO:
 
