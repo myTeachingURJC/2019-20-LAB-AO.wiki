@@ -343,9 +343,12 @@ Ahora **analizamos** los bytes. Buscamos las instrucciones, para ver cómo se ha
 
 **¡Encontramos las instrucciones!** Pero vemos que están al **revés**. Eso es por el **convenio** usado: **little endian**. **Primero** está el **byte de menor peso**, y a continuación los siguientes. El último es el de mayor peso. Al leer el fichero binario lo estamos viendo con los pesos cambiados. Cuando lo escribimos como números empezamos escribiendo el byte de mayor peso. Pero con el convenio little endian es al revés
 
+### Etiquetas
+
+TODO
+
 ### Otros
 
-* Etiquetas?
 * Instruccion de suma add
 * Instrucción de resta
 * Implementando operaciones: Ej. (a+b)-c + d + 50
