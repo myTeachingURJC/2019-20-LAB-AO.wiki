@@ -404,7 +404,7 @@ fin:  #-- Esta etiqueta contiene la direccion de la posicion de memoria
 
 El programa en el **simulador** queda así:
 
-
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-03.png)
 
 TODO
 
