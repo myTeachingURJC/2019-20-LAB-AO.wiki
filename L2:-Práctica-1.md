@@ -20,6 +20,7 @@
   * [El lenguaje ensamblador](#el-lenguaje-ensamblador)
 * [Actividades guiadas](#actividades-guiadas)
   * [Estudiando el programa contador](#estudiando-el-programa-contador)
+  * [El mapa de memoria](#el-mapa-de-memoria)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
