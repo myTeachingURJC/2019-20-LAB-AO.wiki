@@ -409,17 +409,21 @@ El programa en el **simulador** queda así:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-03.png)
 
-TODO:
+En total se han definido **5 etiquetas**: inicio, etiqueta1, bucle, etiqueta2 y fin. La única que se está usando es bucle. Las otras se han definido, pero no se usan en ninguna parte del código. Esto NO es un problema
 
-* Tabla de las etiquetas definidas
-* Enseñar la tabla de símbolos
-* Conclusiones: primera instrucció, última, etc....
+La etiqueta *inicio* contiene la dirección de la **primera instrucción**, que sabemos que es 0x0040000. Ahora lo comprobaremos. La etiqueta *etiqueta1* debe contener la de la segunda instrucción, *etiqueta2* la de la última, y la etiqueta *fin* la siguiente dirección a la última instrucción
 
-TODO
+Para **ver** los **valores** de cada etiqueta, **ensamblamos** el programa y le damos a la opción S**ettings/Show Labels Windows**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-04.png)
 
+En la derecha de la ventana del segmento de código nos aparece una nueva, llamada **Labels**, que contiene las etiquetas que hemos definido, junto a sus **direcciones equivalente**
+
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-05.png)
+
+Comprobamos que efectivamente la etiqueta *inicio** contiene la dirección de la primera instrucción, como esperábamos. Viendo *etiqueta2*, sabemos que la dirección de la última instrucción es la 0x00400010
+
+A partir de ahora, si desde el código necesitamos acceder a alguna dirección de memoria, SIEMPRE usaremos las etiquetas. Somos humanos. Tenemos que usar las herramientas para humanos :blush:
 
 ### Otros
 
