@@ -491,6 +491,7 @@ bucle:
 TODO:
 
 * Simulación con breakpoint
+* Comprobar resultado (usando fórmula y python)
 
 ### Restando registros. Instrucción sub
 
@@ -499,7 +500,6 @@ TODO:
 
 
 TODO
-* Instrucción de resta
 * Implementando operaciones: Ej. (a+b)-c + d + 50
 
 
