@@ -427,6 +427,36 @@ A partir de ahora, si desde el código necesitamos acceder a alguna dirección d
 
 ### Sumando registros. Instrucción add
 
+Vamos a **aprender** nuestra segunda instrucción: **add**. Con ella podemos realizar **sumas entre registros**. La **sintáxis** es:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/add-01.png)
+
+Se asigna la suma de los **dos registros fuentes** al **registro destino**. Algunos **ejemplos** de uso son:
+
+* **Almacenar** en el registro **x5** la suma de los registros **x3** y **x4**:
+
+```asm
+add x5, x4, x3  #-- x5 = x4 + x3
+```
+
+* **Asignar** al registro **x7** el valor del registro **x6**
+
+```asm
+add x6, x5, x0  #-- x6 = x5
+```
+
+* **Incrementar** el registro **x8** en las unidades que indica **x3**
+```asm
+add x8, x8, x3  #-- x8 = x8 + x3
+```
+
+* **Multiplicar** por dos el registro x9
+
+```asm
+add x9,x9,x9  #-- x9 = x9 + x9 = 2 * x9
+```
+
+
 TODO
 
 
