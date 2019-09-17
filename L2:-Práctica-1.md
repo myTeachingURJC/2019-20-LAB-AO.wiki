@@ -369,7 +369,7 @@ En nuestros **programas en ensamblador** podemos definir **tantas etiquetas como
 
 #### Tabla de símbolos: Direcciones de las etiquetas
 
-Vamos a **editar** el programa del contador **añadiendo** varias **etiquetas**:
+Vamos a **editar** el programa del contador **añadiendo** varias **etiquetas** para saber cuáles son sus direcciones:
 
 ```asm
 #-- Programa contador
