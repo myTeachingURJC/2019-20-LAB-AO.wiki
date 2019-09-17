@@ -257,6 +257,7 @@ Si tenemos **una placa con un procesador RISC-V** podremos ejecutar nuestros pro
 
 Para **exportar el código máquina** primero es necesario **ensamblar** el programa y luego pinchar en el botón **Dump machine code** en la barra superior
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-01.png)
 
 
 
