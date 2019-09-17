@@ -323,13 +323,23 @@ Nos saldrá esto:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-08.png)
 
-Vamos a analizarlo. Nuestro programa tenía **5 instrucciones**, y como cada una es de **4 bytes**, en total ocupará **20 bytes**. En la parte central vemos efectivamente los 20 bytes de mi fichero: 
+Vamos a analizarlo. Nuestro programa tenía **5 instrucciones**, y como cada una es de **4 bytes**, en total ocupará **20 bytes**. En la parte central vemos efectivamente los **20 bytes** del fichero: 
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-09.png)
 
+El **tamaño** del fichero binario también lo podemos comprobar ejecutando el **comando**:
 
+```
+ls -l contador.bin
+```
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-10.png)
 
+Efectivamente es un archivo que contiene 20 bytes, con el **código máquina** de mi programa
 
+Ahora **analizamos** los bytes. Buscamos las instrucciones, para ver cómo se han guardado. Nos ponemos en modo matrix. Somos Neo :sunglasses:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-11.png)
 
 
 TODO
