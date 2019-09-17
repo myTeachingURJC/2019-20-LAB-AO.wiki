@@ -28,6 +28,7 @@
   * [Exportando el código máquina como fichero binario](#exportando-el-c%C3%B3digo-m%C3%A1quina-como-fichero-binario)
   * [Etiquetas](#etiquetas)
     * [Tabla de símbolos: Direcciones de las etiquetas](#tabla-de-s%C3%ADmbolos-direcciones-de-las-etiquetas)
+  * [Sumando registros: Instrucción add](#sumando-registros-instrucci%C3%B3n-add)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
