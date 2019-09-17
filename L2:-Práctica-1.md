@@ -259,9 +259,21 @@ Para **exportar el código máquina** primero es necesario **ensamblar** el prog
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-01.png)
 
+Nos aparecerá una ventana donde elegimos el formato para el fichero ejecutable. Vamos a seleccionar en el desplegable de la derecha el formato **Hexadecimal Text**. Son las instrucciones en código máquina en caracteres ASCII para poder abrirlos con un **editor de textos** cualquiera
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-02.png)
 
-TODO
+Pinchamos en el botón **Dump to file**. Nos pedirá el nombre (y directorio) del fichero. Escribirmos **contador.hex** y pinchamos en **SAVE**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-03.png)
+
+Se nos genera el fichero [contador.hex](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/download/contador.hex), en el directorio indicado. Lo podemos abrir con cualquier **editor de textos**. En linux podemos usar, por ejemplo, Gedit:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-04.png)
+
+En esta **animación** se muestra el **proceso completo**:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-05.gif)
 
 ### Almacenamiento de las instrucciones en memoria: little endian
 
