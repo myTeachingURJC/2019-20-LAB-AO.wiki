@@ -148,10 +148,14 @@ El RISC-V es de **32 bits**. Eso significa que podemos **acceder** hasta 2 eleva
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/mapa-memoria2.png)
 
+(descripción mapa memoria)
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/mapa-memoria.png)
+
 Es importante recalcar que las instrucciones del RISCV ocupan 4 bytes (32 bits) por lo que cada instrucción ocupa **4 direcciones de memoria consecutivas**. Su primer byte SIEMPRE se encuentra en una posición de memoria **múltiplo de 4**. Esto se denomina **estar alineada**. Así, el **último dígito hexadecimal** de las direcciones donde están las instrucciones siempre acabarán en **0**, **4**, **8**, ó **C**
 
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/mapa-memoria.png)
+
 
 ### El segmento de código (text)
 
