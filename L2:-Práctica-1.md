@@ -155,12 +155,15 @@ Hay una zona especial, denominada **segmento de código** o **segmento de texto*
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/mapa-memoria.png)
 
-Es importante recalcar que las instrucciones del RISCV ocupan 4 bytes (32 bits) por lo que cada instrucción ocupa **4 direcciones de memoria consecutivas**. Su primer byte SIEMPRE se encuentra en una posición de memoria **múltiplo de 4**. Esto se denomina **estar alineada**. Así, el **último dígito hexadecimal** de las direcciones donde están las instrucciones siempre acabarán en **0**, **4**, **8**, ó **C**
-
-
-
+TODO
+(mostrar como ver el mapa de memoria)
 
 ### El segmento de código (text)
+
+TODO
+
+Es importante recalcar que las instrucciones del RISCV ocupan 4 bytes (32 bits) por lo que cada instrucción ocupa **4 direcciones de memoria consecutivas**. Su primer byte SIEMPRE se encuentra en una posición de memoria **múltiplo de 4**. Esto se denomina **estar alineada**. Así, el **último dígito hexadecimal** de las direcciones donde están las instrucciones siempre acabarán en **0**, **4**, **8**, ó **C**
+
 
 TODO
 
