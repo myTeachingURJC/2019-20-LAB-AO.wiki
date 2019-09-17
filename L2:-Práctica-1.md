@@ -490,7 +490,7 @@ bucle:
 	b bucle
 ```
 
-Lo **ensamblamos**. Vamos a probarlo para comprobar que funciona. **Ejecutamos paso a paso** las 4 primeras instrucciones, y nos detenemos al alcanzar la instrucción **b bucle**
+Lo **ensamblamos**. Vamos a probarlo para comprobar que funciona. **Ejecutamos paso a paso** las 4 primeras instrucciones, pulsando cuatro veces seguidas el **botón de paso** y nos detenemos al alcanzar la instrucción **b bucle**
 
 (Pantallazo)
 
@@ -622,7 +622,7 @@ El **programa completo** es el siguiente:
 	addi x8, x0, 4
 	
 	
-	#----- Codigo para calcular la expresion generica
+	#----- Codigo para calcular la expresion genérica
 	#----  x10 = (x5 + x6) - x7 + x8 + 50
 	
 	#-- Calculamos f = (a + b)
