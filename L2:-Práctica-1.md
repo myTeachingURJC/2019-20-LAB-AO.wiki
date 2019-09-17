@@ -346,6 +346,12 @@ Ahora **analizamos** los bytes. Buscamos las instrucciones, para ver cómo se ha
 
 ### Etiquetas
 
+Al programar el procesador RISC-V, utilizamos instrucciones en **lenguaje ensamblador**, en vez de usar el **código máquina**. Somos humanos, qué le vamos a hacer :blush: 
+
+Con las **direcciones de memoria** ocurre lo mismo. El procesador usa **direcciones numéricas**, pero son muy complicadas para los humanos. Por ello, cuando nos referimos a d**irecciones de memoria** en nuestros programas en ensamblador utilizaremos **etiquetas**, en vez de utilizar los números
+
+
+
 TODO
 
 ### Otros
