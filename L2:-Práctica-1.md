@@ -425,9 +425,13 @@ Comprobamos que efectivamente la etiqueta *inicio* contiene la dirección de la 
 
 A partir de ahora, si desde el código necesitamos acceder a alguna dirección de memoria, SIEMPRE usaremos las etiquetas. Somos humanos. Tenemos que usar las herramientas para humanos :blush:
 
-### Otros
+### Sumando registros. Instrucción add
 
-* Instruccion de suma add
+TODO
+
+
+
+TODO
 * Instrucción de resta
 * Implementando operaciones: Ej. (a+b)-c + d + 50
 
