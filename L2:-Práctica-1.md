@@ -22,6 +22,7 @@
   * [Estudiando el programa contador](#estudiando-el-programa-contador)
   * [El mapa de memoria](#el-mapa-de-memoria)
   * [El segmento de código (Text)](#el-segmento-de-c%C3%B3digo-text)
+  * [La directiva .text](#la-directiva-text)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
