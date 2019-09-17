@@ -219,14 +219,44 @@ Esta última pregunta es muy interesante... Vamos a fijarnos en el **último dí
 
 Son **0**, **4**, **8**, **C**, y **0**... **¡Todos múltiplos de 4!** (Recordemos que la C en hexadecimal es el número 12). Esto es así, porque las instrucciones del segmento de código DEBEN estar **alineadas**. Si alguna no estuviese en una dirección múltiplo de 4, se produciría una **error de ejecución** (excepción)
 
-
 ### La directiva .text
+
+En los programas que hemos probado hasta ahora, además de los **comentarios** y las **instrucciones**, aparecen unas palabras de color fuxia:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/seg-text-03.png)
+
+Se denominan **directivas**. **NO son instrucciones** para el procesador. Es decir, no generan código máquina. Son **comandos** para dar **información** al programa **ensamblador**
+
+La **directiva .text** sirve para indicar al ensamblador que todo lo que venga a continución se deberá **situar en el segmento de código**. Vamos a probar este programa, que NO tiene instrucciones, sólo comentarios y la directiva .text
+
+```
+#-- Probando la directiva .text
+
+	#-- Ensamblador: A partir de aquí deberás situar todo
+	#-- en el segmentos de código
+	.text
+	
+	#-- Todo lo que coloquemos aquí se insertará en el 
+	#-- segmento de código
+```
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/seg-text-04.png)
+
+Ahora lo ensamblamos...
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/seg-text-05.png)
+
+¡¡El segmento de código está vacio!!! Claro, no hay instrucciones. La directiva .text NO es una instrucción del procesador. No genera código máquina
 
 TODO
 
 ### Obteniendo el código máquina en un fichero
 
 TODO
+
+### Almacenamiento de las instrucciones en memoria: little endian
+
+https://es.wikipedia.org/wiki/Endianness
 
 ### Otros
 
