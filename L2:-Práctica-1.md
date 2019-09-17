@@ -508,7 +508,13 @@ Ahora pulsamos el **botón de play** para ejecutar el programa. Se ejecuta la si
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-04.png)
 
-El **resultado** calculado por nuestro programa es de **55**, que es correcto. Una **forma rápida** de hacer los **cálculos** para saber que es correcto es abrir un **terminal de python**:
+El **resultado** calculado por nuestro programa es de **55**, que es correcto. Una **forma rápida** de hacer los **cálculos** para saber que es correcto es abrir un **terminal de python**. Yo en linux uso **ipython3**, que se invoca con la siguiente línea
+
+```
+ipython3
+```
+
+
 
 TODO:
 
