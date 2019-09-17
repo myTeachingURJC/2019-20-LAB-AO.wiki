@@ -24,6 +24,7 @@
   * [El segmento de código (Text)](#el-segmento-de-c%C3%B3digo-text)
   * [La directiva .text](#la-directiva-text)
   * [Obteniendo el código máquina en un fichero](#obteniendo-el-c%C3%B3digo-m%C3%A1quina-en-un-fichero)
+  * [Almacenamiento de las instrucciones en memoria: Little endian](#almacenamiento-de-las-instrucciones-en-memoria-little-endian)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
