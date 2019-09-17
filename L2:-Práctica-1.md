@@ -532,7 +532,7 @@ El resultado es **210**. Ejecutamos nuestro programa hasta que **x5** valga **20
 
 En esta **animación** vemos el proceso completo de prueba de nuestro programa
 
-(animación)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-08.gif)
 
 ### Restando registros. Instrucción sub
 
