@@ -445,7 +445,7 @@ add x5, x4, x3  #-- x5 = x4 + x3
 * **Asignar** al registro **x7** el valor del registro **x6**
 
 ```asm
-add x6, x5, x0  #-- x6 = x5
+add x7, x6, x0  #-- x6 = x5 + 0 = x5
 ```
 
 * **Incrementar** el registro **x8** en las unidades que indica **x3**
@@ -495,7 +495,69 @@ TODO:
 
 ### Restando registros. Instrucción sub
 
+La instrucción para **restar registros** tiene la misma sintáxis que la instrucción add:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/sub-01.png)
+
+Se asigna la resta de los **dos registros fuentes** al **registro destino**. Algunos **ejemplos** de uso son:
+
+* **Almacenar** en el registro **x5** la resta de los registros **x3** y **x4**:
+
+```asm
+sub x5, x4, x3  #-- x5 = x4 - x3
+```
+
+* **Asignar** al registro **x7** el valor del registro **x6**
+
+```asm
+sub x7, x6, x0  #-- x6 = x6 - 0 = x6
+```
+
+* **Decrementar** el registro **x8** en las unidades que indica **x3**
+```asm
+sub x8, x8, x3  #-- x8 = x8 - x3
+```
+
+#### Ejemplo: Calcular la serie de los números enteros con signos alternados: 1-2+3-4+5-...
+
+Calcularemos la [serie de los enteros con signos alternnados](https://es.wikipedia.org/wiki/1_%E2%88%92_2_%2B_3_%E2%88%92_4_%2B_%C2%B7_%C2%B7_%C2%B7): 1-2+3-4+5-....  Usaremos el mismo enfoque que en el ejemplo anterior: un bucle infinito. En cada vuelta incrementamos el contador, hacemos la suma, volvemos a incrementar el contador y lo restamos. Usaremos el **registro x5** como contador y el **registro x6** es el resultado parcial de la serie
+
+```asm
+#-- Programa para calcular la serie infinita de los enteros con signos
+#-- alternados: 1 - 2 + 3 - 4 + 5 -...
+#-- El resultado se deja en el registros 6
+#-- Usamos el registro x5 como contador: 1,2,3,4,5,6...
+#-- En cada vuelta sumamos el valor de x5 y restamos x5+1 a la cuenta acumulada en x6
+
+	.text
+
+	#-- Inicializamos los registros x5,x6 a 0
+	addi x5, x0, 0
+	addi x6, x0, 0
+	
+	#-- Bucle principal
+bucle:
+	#-- Incrementar contador principal
+	addi x5, x5, 1   #-- x5 = x5 + 1
+	
+	#-- Sumar resultado acumulado
+	add x6, x6, x5  #-- x6 = x6 + x5
+	
+	#-- Incrementar x5 de nuevo
+	addi x5, x5, 1  #-- x5 = x5 + 1
+	
+	#-- Restar al resultado acumulado
+	sub x6, x6, x5
+	
+	#-- Repetir el bucle
+	b bucle
+```
+TODO:
+
+* Simulación con breakpoint
+* Comprobar resultado (usando fórmula y python)
+
+### Calculando expresiones con sumas y restas
 
 
 
