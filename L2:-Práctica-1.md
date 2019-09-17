@@ -323,6 +323,8 @@ Nos saldrá esto:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-08.png)
 
+Vamos a analizarlo. Nuestro programa tenía **5 instrucciones**, y como cada una es de **4 bytes**, en total ocupará **20 bytes**. En la parte central vemos efectivamente los 20 bytes de mi fichero: 
+
 
 
 
