@@ -631,7 +631,7 @@ f = (a + b) - c + d + 50
 
 donde las letras *a*, *b*, *c* y *d* representan **variables**, y *f* es el **resultado** 
 
-Lo primero que hacemos es elegir qué **registros** van a representar a **cada variable**, incluida la del resultado final f:
+Lo primero que hacemos es elegir qué **registros** van a representar a **cada variable**, incluida la del resultado final *f*:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/expresiones-01.png)
 
