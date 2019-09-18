@@ -32,9 +32,9 @@
 
 TODO
 
+## Actividades guiadas
 
-
-
+TODO
 
 ## Actividades NO guiadas
 
