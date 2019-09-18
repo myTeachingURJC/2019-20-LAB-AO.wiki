@@ -936,6 +936,8 @@ last:
 Sabiendo que el **PC** tiene el valor **0x0040000C**. ¿Qué instrucción de este program es la siguiente que se va a ejecutar?
 
 ```asm
+
+        .text
 ini:
 a:	
 	addi x5, x5, 3  
@@ -964,6 +966,8 @@ last:
 Sabiendo que la **etiqueta b** tiene el valor **0x00502020**. ¿Cual es el valor del resto de etiquetas de este fragmento de programa?. Commpleta la tabla
 
 ```asm
+
+#----- Fragmento de codigo (No es el principio)
 b:
 	addi x8, x8, 9  
 		
