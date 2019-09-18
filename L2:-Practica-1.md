@@ -7,12 +7,12 @@
   * SAM: Miércoles, 18-Septiembre-2019
   * Teleco: Viernes,20-Septiembre-2019  
 * **Objetivos de la sesión**:
-  * Aprender cómo funciona el procesador, a nivel general
-  * Entender la idea de código máquina
-  * Comprender cómo se almacenan los programas en la memoria
-  * Aprender a simular programas usando puntos de ruptura
-  * Aprender nuevas instrucciones: add y sub
-  * Saber cómo programas expresiones con sumas y restas en ensamblador
+  * Aprender cómo funciona el **procesador**, a nivel general
+  * Entender la idea de **código máquina**
+  * Comprender cómo se **almacenan** los programas en la **memoria**
+  * Aprender a simular programas usando **puntos de ruptura**
+  * Aprender nuevas instrucciones: **add** y **sub**
+  * Saber cómo programar **expresiones** con sumas y restas en ensamblador
 
 ## Contenido
 
