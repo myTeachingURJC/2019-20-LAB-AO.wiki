@@ -601,12 +601,15 @@ Realizamos **10 iteraciones**, por ejemplo (hasta que x5 valga 20,porque se incr
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-resta-02.png)
 
-Comprobamos con el ipython3 que el resultado es correcto:
+Comprobamos con el **ipython3** que el resultado es correcto, evaluando esta expresión:
 
 ```
 1-2+3-4+5-6+7-8+9-10+11-12+13-14+15-16+17-18+19-20
 ```
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-resta-03.png)
+
+El **resultado** es el esperado: -10
 
 
 ### Calculando expresiones con sumas y restas
