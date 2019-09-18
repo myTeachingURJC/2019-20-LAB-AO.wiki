@@ -684,7 +684,7 @@ TODO:
 
 Es el momento de que **practiques** los conceptos. Resuleve los siguientes ejercicios **utilizando sólo** las instrucciones en ensamblador que conocemos: **add**, **sub**, **addi** y **b**. Como ocurre siempre en programación, la solución de muchos ejercicios no es única. Se puede implementar de múltiples formas
 
-1. Abre en el simulador el programa de la suma de los números enteros: [suma-enteros.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/download/suma-enteros.s). Responde a las siguientes preguntas:
+1. Abre en el simulador **el programa de la suma de los números enteros**: [suma-enteros.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/download/suma-enteros.s). Responde a las siguientes preguntas:
   * ¿Cuantas instrucciones en código máquina tiene?
 
 
