@@ -593,10 +593,21 @@ bucle:
 	#-- Repetir el bucle
 	b bucle
 ```
-TODO:
+Igual que con el ejemplo anterior, **ensamblamos** y ponemos un **punto de ruptura** en la última instrucción (b bucle). Le damos al **play**. Observamos que el en la **primera pasada** del bucle, donde se realiza el cálculo x6 = 1 - 2, el resultado es efectivamente **-1**
 
-* Simulación con breakpoint
-* Comprobar resultado (usando fórmula y python)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-resta-01.png)
+
+Realizamos **10 iteraciones**, por ejemplo (hasta que x5 valga 20,porque se incrementa de 2 en dos en cada pasada). Obtenemos el resultado **-10**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-resta-02.png)
+
+Comprobamos con el ipython3 que el resultado es correcto:
+
+```
+1-2+3-4+5-6+7-8+9-10+11-12+13-14+15-16+17-18+19-20
+```
+
+
 
 ### Calculando expresiones con sumas y restas
 
