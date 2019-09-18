@@ -684,13 +684,16 @@ TODO:
 
 Es el momento de que **practiques** los conceptos. Resuleve los siguientes ejercicios **utilizando sólo** las instrucciones en ensamblador que conocemos: **add**, **sub**, **addi** y **b**. Como ocurre siempre en programación, la solución de muchos ejercicios no es única. Se puede implementar de múltiples formas
 
-1. Abre en el simulador **el programa de la suma de los números enteros**: [suma-enteros.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/download/suma-enteros.s) Responde a las siguientes preguntas:
-  * ¿Cuantas instrucciones en código máquina tiene?
-  * ¿Cuantos bytes de memoria ocupa el programa?
-  * Completa esta tabla, indicando la instrucción en código máquina y su dirección (alineada)
+### Ejercicio 1
 
-|  Direccion (alineada) | Instrucción en código máq. |
+Abre en el simulador **el programa de la suma de los números enteros**: [suma-enteros.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/download/suma-enteros.s) Responde a las siguientes preguntas:
+* ¿Cuantas instrucciones en código máquina tiene?
+* ¿Cuantos bytes de memoria ocupa el programa?
+* **Completa esta tabla**, indicando la instrucción en código máquina y su dirección (alineada)
+
+|  Dirección (alineada) | Instrucción en código máq. |
 |-----------------------|----------------------------|
+| 0x0040000  |    |
 | 0x  |    |
 | 0x  |    |
 | 0x  |    |
@@ -698,7 +701,35 @@ Es el momento de que **practiques** los conceptos. Resuleve los siguientes ejerc
 | 0x  |    |
 | 0x  |    |
 | 0x  |    |
-| 0x  |    |
+
+* **Completa la tabla** indicando qué **byte** del programa está almacenado en qué dirección
+
+|  Dirección |  Byte  |
+|------------|--------|
+| 0x0040000  |  |
+| 0x0040001  |  |
+| 0x         |  |
+| 0x         |  |
+| 0x         |  |
+| 0x         |  |
+| 0x         |  |
+| 0x         |  |
+| 0x         |  |
+| 0x         |  |
+| 0x         |  |
+| 0x         |  |
+| 0x         |  |
+| 0x         |  |
+| 0x         |  |
+| 0x         |  |
+| 0x         |  |
+| 0x         |  |
+| 0x         |  |
+| 0x         |  |
+| 0x         |  |
+| 0x         |  |
+
+
 
 * Fibonacci
 * Expresiones
