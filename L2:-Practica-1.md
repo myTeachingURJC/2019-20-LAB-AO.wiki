@@ -997,7 +997,7 @@ fin:	ecall
 **Escribe** un **programa en ensamblador** que calcule esta expresión:
 
 ```
-f = (d - a) + 15 - (a + b)
+f = (d - c) + 15 - (a + b)
 ```
 para los siguientes valores de las **variables**:
 
