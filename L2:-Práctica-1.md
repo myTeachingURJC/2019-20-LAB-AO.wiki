@@ -686,7 +686,19 @@ Es el momento de que **practiques** los conceptos. Resuleve los siguientes ejerc
 
 1. Abre en el simulador **el programa de la suma de los números enteros**: [suma-enteros.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/download/suma-enteros.s) Responde a las siguientes preguntas:
   * ¿Cuantas instrucciones en código máquina tiene?
+  * ¿Cuantos bytes de memoria ocupa el programa?
+  * Completa esta tabla, indicando la instrucción en código máquina y su dirección (alineada)
 
+|  Direccion (alineada) | Instrucción en código máq. |
+|-----------------------|----------------------------|
+|   |    |
+|   |    |
+|   |    |
+|   |    |
+|   |    |
+|   |    |
+|   |    |
+|   |    |
 
 * Fibonacci
 * Expresiones
