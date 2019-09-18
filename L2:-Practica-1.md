@@ -629,7 +629,7 @@ Con las tres instrucciones que ya conocemos: **addi**, **add** y **sub**, podemo
 f = (a + b) - c + d + 50
 ```
 
-donde las letras a,b,c y d representan variables, y f es la variable con el resultado 
+donde las letras *a*, *b*, *c* y *d* representan **variables**, y *f* es el **resultado** 
 
 Lo primero que hacemos es elegir qué **registros** van a representar a **cada variable**, incluida la del resultado final f:
 
