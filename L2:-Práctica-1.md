@@ -857,6 +857,50 @@ addi x0, x0, 0
 addi x31, x0, 0
 ```
 
+### Ejercicio 7
+
+¿Qué dirección le corresponde a cada etiqueta en este programa?. Completa la tabla
+
+```asm
+	.text 
+	
+ini:
+a:	
+	addi x5, x5, 3  
+	addi x6, x6, 5  
+	addi x7, x7, 7 
+b:
+	addi x8, x8, 9  
+		
+	sub x9, x7, x8   
+	add x6, x6, x6  
+	add x6, x6, x6
+c:   
+	sub x9, x6, x9  
+	add x5, x5, x5  
+	add x5, x5, x9
+d:   
+	addi x10, x5, 15 
+	
+	li a7, 10
+fin:	ecall
+last:
+```
+
+| Etiqueta | Dirección |
+|----------|-----------|
+|  ini     |  0x       |
+|  a       |  0x       |
+|  b       |  0x       |
+|  c       |  0x       |
+|  d       |  0x       |
+|  fin     |  0x       |
+|  last    |  0x       |
+
+
+### Ejercicio 8
+
+
 
 ### TODO
 
