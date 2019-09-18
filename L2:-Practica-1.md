@@ -602,7 +602,7 @@ bucle:
 	#-- Repetir el bucle
 	b bucle
 ```
-Igual que con el ejemplo anterior, **ensamblamos** y ponemos un **punto de ruptura** en la última instrucción (b bucle). Le damos al **play**. Observamos que el en la **primera pasada** del bucle, donde se realiza el cálculo x6 = 1 - 2, el resultado es efectivamente **-1**
+Igual que con el ejemplo anterior, **ensamblamos** y ponemos un **punto de ruptura** en la última instrucción (b bucle). Le damos al **play**. Observamos que en la **primera pasada** del bucle, donde se realiza el cálculo x6 = 1 - 2, el resultado es efectivamente **-1**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-resta-01.png)
 
