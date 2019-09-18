@@ -729,6 +729,12 @@ Abre en el simulador **el programa de la suma de los números enteros**: [suma-e
 | 0x         |  |
 | 0x         |  |
 
+* **Simula** el programa y obtén el valor de la **suma de los 25 primeros números enteros**. Coloca un **Breakpoint** en la instrucción de salto b para que pare en cada iteración. Dale al botón de play hasta llegar al valor pedido
+
+### Ejercicio 2
+
+**Modifica** el programa de la suma de los números enteros ([suma-enteros.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/download/suma-enteros.s)) para realizar la suma de los números pares: 2 + 4 + 6 + 8 + 10 + ....
+
 
 
 * Fibonacci
