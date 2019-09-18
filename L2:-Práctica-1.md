@@ -16,7 +16,6 @@
 
 ## Contenido
 
-* [Introducción](#introducci%C3%B3n)
 * [Funcionamiento de un procesador](#funcionamiento-de-un-procesador)
   * [Electrónica digital. Circuitos cableados](#electr%C3%B3nica-digital-circuitos-cableados)
   * [Máquina universal: el procesador](#m%C3%A1quina-universal-el-procesador)
@@ -52,11 +51,6 @@
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
-
-
-## Introducción
-
-TODO
 
 ## Funcionamiento de un procesador
 
