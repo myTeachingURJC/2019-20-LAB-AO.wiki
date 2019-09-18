@@ -801,7 +801,39 @@ Comprueba el resultado para los valores de las variables: a=2, b=4, c=6, d=8, e=
 
 ### Ejercicio 5
 
-Obtén la expresión general que calcula el siguiente programa en ensamblador
+1. **Obtén** la **expresión general** que calcula el siguiente **programa en ensamblador**
+
+```asm
+	.text
+	
+	addi x5, x5, 3  
+	addi x6, x6, 5  
+	addi x7, x7, 7  
+	addi x8, x8, 9  
+	
+	
+	sub x9, x7, x8   
+	add x6, x6, x6  
+	add x6, x6, x6   
+	sub x9, x6, x9   
+	add x5, x5, x5   
+	add x5, x5, x9   
+	addi x10, x5, 15 
+	
+	#-- Terminar
+	li a7, 10
+	ecall 
+```
+
+2. ¿Para qué valores se prueba?
+
+3. ¿Cuanto vale el resultado
+
+4. ¿Cuál es el valor del byte de la posición de memoria 0x00400015
+
+5. ¿Cuantos bytes de memoria ocupa este programa?
+
+### Ejercicio 6
 
 
 
