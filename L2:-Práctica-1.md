@@ -900,15 +900,78 @@ last:
 
 ### Ejercicio 8
 
+Sabiendo que el **PC** tiene el valor **0x0040000C**. ¿Qué instrucción de este program es la siguiente que se va a ejecutar?
 
+```asm
+ini:
+a:	
+	addi x5, x5, 3  
+	addi x6, x6, 5  
+	addi x7, x7, 7 
+b:
+	addi x8, x8, 9  
+		
+	sub x9, x7, x8   
+	add x6, x6, x6  
+	add x6, x6, x6
+c:   
+	sub x9, x6, x9  
+	add x5, x5, x5  
+	add x5, x5, x9
+d:   
+	addi x10, x5, 15 
+	
+	li a7, 10
+fin:	ecall
+last:
+```
 
-### TODO
+### Ejercicio 9 
 
-* Expresiones
-* expresiones inversas: ensamblador a la expresión
+Sabiendo que la **etiqueta b** tiene el valor **0x00502020**. ¿Cual es el valor del resto de etiquetas de este fragmento de programa?. Commpleta la tabla
 
+```asm
+b:
+	addi x8, x8, 9  
+		
+	sub x9, x7, x8   
+	add x6, x6, x6  
+	add x6, x6, x6
+c:   
+	sub x9, x6, x9  
+	add x5, x5, x5  
+	add x5, x5, x9
+d:   
+	addi x10, x5, 15 
+	
+	li a7, 10
+fin:	ecall
+```
 
-TODO
+| Etiqueta | Dirección |
+|----------|-----------|
+|  b       |  0x       |
+|  c       |  0x       |
+|  d       |  0x       |
+|  fin     |  0x       |
+
+### Ejercicio 10
+
+**Escribe** un **programa en ensamblador** que calcule esta expresión:
+
+```
+f = (d - a) + 15 - (a + b)
+```
+para los siguientes valores de las **variables**:
+
+* a = 1, 2, 3, 4, 5....
+* b = 2, 3, 4, 5, 6 ....
+* c = 3, 4, 5, 6, 7 ....
+* d = 4, 5, 6, 7, 8 ....
+ 
+Así, en la primera iteración se calcula f para los valores: a=1, b=2, c=3, d=4. En la siguiente para a=2, b=3, c=4, d=5...
+
+* ¿Cuánto vale la expresión en la iteración 10?. Simúlalo con breakpoints para comprobarlo
 
 
 # Autores
