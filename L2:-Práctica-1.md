@@ -835,6 +835,27 @@ Comprueba el resultado para los valores de las variables: a=2, b=4, c=6, d=8, e=
 
 ### Ejercicio 6
 
+1. ¿Cuál es el código de máquina de estas dos instrucciones?
+
+```asm
+  addi x0, x0, 0
+  addi x0, x0, 0xFA
+```
+2. Analiza la diferencia entre ellos. A partir de esos código máquina, ¿Cuál crees que sería el código máquina de la instrucción addi x0, x0, 0xBB? Intenta obtener el código máquina por deducción, y luego compruébalo con el ensamblador
+
+3. Obtén el código máquina de estas instrucciones. Escríbelas en binario y marca los bits que sean diferentes en ambas
+
+```asm
+addi x0, x1, 0
+addi x0, x2, 0
+```
+
+4. Repite el punto anterior pero con estas dos instrucciones. ¿Qué bits son diferentes?. ¿Podrías deducir en qué bits de la instrucción en código máquina se codifica el número de registro?
+
+```asm
+addi x0, x0, 0
+addi x31, x0, 0
+```
 
 
 ### TODO
