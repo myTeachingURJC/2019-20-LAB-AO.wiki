@@ -236,7 +236,7 @@ Esta última pregunta es muy interesante... Vamos a fijarnos en el **último dí
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/seg-text-02.png)
 
-Son **0**, **4**, **8**, **C**, y **0**... **¡Todos múltiplos de 4!** (Recordemos que la C en hexadecimal es el número 12). Esto es así, porque las instrucciones del segmento de código DEBEN estar **alineadas**. Si alguna no estuviese en una dirección múltiplo de 4, se produciría una **error de ejecución** (excepción)
+Son **0**, **4**, **8**, **C**, y **0**... **¡Todos múltiplos de 4!** (Recordemos que la C en hexadecimal es el número 12). Esto es así porque las instrucciones del segmento de código **DEBEN** estar **alineadas**. Si alguna no estuviese en una dirección múltiplo de 4, se produciría una **error de ejecución** (excepción)
 
 ### La directiva .text
 
