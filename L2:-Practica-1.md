@@ -265,7 +265,7 @@ Ahora lo ensamblamos...
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/seg-text-05.png)
 
-**¡¡El segmento de código está vacio!!!** Claro, no hay instrucciones. La directiva .text NO es una instrucción del procesador. No genera código máquina
+**¡¡El segmento de código está vacio!!!** Claro, no hay instrucciones. La directiva .text **NO es una instrucción** del procesador. **NO** genera código máquina
 
 ### Obteniendo el código máquina en un fichero
 
