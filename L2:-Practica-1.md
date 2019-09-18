@@ -293,7 +293,7 @@ En esta **animación** se muestra el **proceso completo**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-05.gif)
 
-¡Ya sabemos generar ficheros ejecutbles, con el código máquina! :smiley::smiley:
+¡Ya sabemos generar ficheros ejecutables, con el código máquina! :smiley::smiley:
 
 ### Almacenamiento de las instrucciones en memoria: little endian
 
