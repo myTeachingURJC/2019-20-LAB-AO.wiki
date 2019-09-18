@@ -760,10 +760,14 @@ Abre en el simulador **el programa de la suma de los números enteros**: [suma-e
 
 6. **Simula** el programa y obtén el valor de la **suma de los 25 primeros números pares**. Coloca un **Breakpoint** en la instrucción de salto b para que pare en cada iteración. Dale al botón de play hasta llegar al valor pedido
 
-* Fibonacci
+### Ejercicio 3
+
+1. Escribe un programa para calcular la [sucesión de fibonacci](https://es.wikipedia.org/wiki/Sucesi%C3%B3n_de_Fibonacci): 0,1,1,2,3,5,8,13,21,34,55...
+
+### TODO
+
 * Expresiones
 * expresiones inversas: ensamblador a la expresión
-* Obtener código máquina
 
 
 TODO
