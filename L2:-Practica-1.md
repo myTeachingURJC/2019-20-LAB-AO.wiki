@@ -431,7 +431,7 @@ Para **ver** los **valores** de cada etiqueta, **ensamblamos** el programa y le 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-04.png)
 
-En la derecha de la ventana del segmento de código nos aparece una nueva, llamada **Labels**, que contiene las etiquetas que hemos definido, junto a sus **direcciones equivalente**
+En la derecha de la ventana del segmento de código nos aparece una nueva, llamada **Labels**, que contiene las **etiquetas** que hemos definido, junto a sus **direcciones equivalente**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-05.png)
 
