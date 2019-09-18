@@ -437,7 +437,7 @@ En la derecha de la ventana del segmento de código nos aparece una nueva, llama
 
 Comprobamos que efectivamente la etiqueta *inicio* contiene la dirección de la **primera instrucción**, como esperábamos. Viendo *etiqueta2*, sabemos que la dirección de la **última instrucción** es la 0x00400010
 
-A partir de ahora, si desde el código necesitamos acceder a alguna dirección de memoria, SIEMPRE usaremos las etiquetas. Somos humanos. Tenemos que usar las herramientas para humanos :blush:
+A partir de ahora, si desde el código necesitamos acceder a alguna dirección de memoria, **SIEMPRE** usaremos las etiquetas. Somos humanos. Tenemos que usar las herramientas para humanos :blush:
 
 ### Sumando registros. Instrucción add
 
