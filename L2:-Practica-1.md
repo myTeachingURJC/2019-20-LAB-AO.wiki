@@ -371,7 +371,7 @@ En el **programa de ejemplo** del **contador** hemos usado nuestra **primera eti
 
 Las **etiquetas** se **definen** poniendo un **nombre** en la parte izquierda terminado en **dos puntos** (:). Cuando el ensamblador encuentra la definición de una **etiqueta nueva**, calcula la **dirección de memoria** de la instrucción a continuacíon de la etiqueta y se la asigna
 
-En el **ejemplo** de contador, la etiqueta **bucle** está haciendo referencia a la **dirección de memoria** donde se encuentra la instrucción **addi x5, x5, 1**. Vamos a **ensamblar el programa** y **obtener** empíricamente cuál es esta dirección:
+En el **ejemplo** del contador, la etiqueta **bucle** está haciendo referencia a la **dirección de memoria** donde se encuentra la instrucción **addi x5, x5, 1**. Vamos a **ensamblar el programa** y **obtener** empíricamente cuál es esta dirección:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-02.png)
 
