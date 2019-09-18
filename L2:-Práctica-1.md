@@ -691,8 +691,18 @@ El **programa completo** es el siguiente:
 	ecall
 ```
 
-TODO:
-* Pruebas del programa
+Como este programa no tiene bucles infinitos, lo podemos **ejecutar directamente**. El resultado que nos calcula es 54
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/expresion-02.png)
+
+Con el **ipython3** comprobamos si este resultado es correcto. Lo hacemos con estos comandos:
+
+```
+a,b,c,d = 1,2,3,4
+f = (a + b) - c + d + 50
+```
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/expresion-03.png)
 
 ## Actividades NO guiadas
 
