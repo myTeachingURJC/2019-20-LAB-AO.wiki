@@ -154,7 +154,7 @@ bucle:
 	b bucle
 ``` 
 
-Lo **ensamblamos**. En la pestaña que aparece de **Execute**, podemos ver en las dos columnas de la izquierda la **dirección** de cada una de las instrucciones y el **código máquina** correspondiente
+Lo **ensamblamos**. En la pestaña **Execute**, vemos en las dos columnas de la izquierda la **dirección** de cada una de las instrucciones y el **código máquina** correspondiente
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/contador-01.png)
 
