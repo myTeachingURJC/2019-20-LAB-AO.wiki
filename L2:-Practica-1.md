@@ -427,7 +427,7 @@ En total se han definido **5 etiquetas**: *inicio*, *etiqueta1*, *bucle*, *etiqu
 
 La etiqueta *inicio* contiene la dirección de la **primera instrucción**, que sabemos que es 0x0040000. Ahora lo comprobaremos. La etiqueta *etiqueta1* debe contener la de la segunda instrucción, *etiqueta2* la de la última, y la etiqueta *fin* la siguiente dirección a la última instrucción
 
-Para **ver** los **valores** de cada etiqueta, **ensamblamos** el programa y le damos a la opción S**ettings/Show Labels Windows**
+Para **ver** los **valores** de cada etiqueta, **ensamblamos** el programa y le damos a la opción **Settings/Show Labels Windows**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-04.png)
 
