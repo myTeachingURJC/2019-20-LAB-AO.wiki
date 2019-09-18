@@ -623,7 +623,7 @@ El **resultado** es el esperado: -10
 
 ### Calculando expresiones con sumas y restas
 
-Con las tres instrucciones que ya conocemos: addi, add y sub, ya podemos implementar **programas en ensamblador** que calculen el valor de **expresiones genéricas** con **sumas** y **restas**, como por ejemplo esta:
+Con las tres instrucciones que ya conocemos: **addi**, **add** y **sub**, podemos implementar **programas en ensamblador** que calculen el valor de **expresiones genéricas** con **sumas** y **restas**, como por ejemplo esta:
 
 ```
 f = (a + b) - c + d + 50
