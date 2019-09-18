@@ -687,9 +687,9 @@ Es el momento de que **practiques** los conceptos. Resuleve los siguientes ejerc
 ### Ejercicio 1
 
 Abre en el simulador **el programa de la suma de los números enteros**: [suma-enteros.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/download/suma-enteros.s) Responde a las siguientes preguntas:
-* ¿Cuantas instrucciones en código máquina tiene?
-* ¿Cuantos bytes de memoria ocupa el programa?
-* **Completa esta tabla**, indicando la instrucción en código máquina y su dirección (alineada)
+1. ¿Cuantas instrucciones en código máquina tiene?
+2. ¿Cuantos bytes de memoria ocupa el programa?
+3. **Completa esta tabla**, indicando la instrucción en código máquina y su dirección (alineada)
 
 |  Dirección (alineada) | Instrucción en código máq. |
 |-----------------------|----------------------------|
@@ -702,7 +702,7 @@ Abre en el simulador **el programa de la suma de los números enteros**: [suma-e
 | 0x  |    |
 | 0x  |    |
 
-* **Completa la tabla** indicando qué **byte** del programa está almacenado en qué dirección
+4. **Completa la tabla** indicando qué **byte** del programa está almacenado en qué dirección
 
 |  Dirección |  Byte  |
 |------------|--------|
@@ -729,13 +729,36 @@ Abre en el simulador **el programa de la suma de los números enteros**: [suma-e
 | 0x         |  |
 | 0x         |  |
 
-* **Simula** el programa y obtén el valor de la **suma de los 25 primeros números enteros**. Coloca un **Breakpoint** en la instrucción de salto b para que pare en cada iteración. Dale al botón de play hasta llegar al valor pedido
+5. **Simula** el programa y obtén el valor de la **suma de los 25 primeros números enteros**. Coloca un **Breakpoint** en la instrucción de salto b para que pare en cada iteración. Dale al botón de play hasta llegar al valor pedido
 
 ### Ejercicio 2
 
-**Modifica** el programa de la suma de los números enteros ([suma-enteros.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/download/suma-enteros.s)) para realizar la suma de los números pares: 2 + 4 + 6 + 8 + 10 + ....
+1. **Modifica** el programa de la suma de los números enteros ([suma-enteros.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/download/suma-enteros.s)) para realizar la suma de los números pares: 2 + 4 + 6 + 8 + 10 + ....
+
+2. ¿Cuantas instrucciones en código máquina tiene?
+
+3. ¿Cuantos bytes de memoria ocupa el programa?
+
+4. **Completa esta tabla**, indicando la instrucción en código máquina y su dirección (alineada)
+
+|  Dirección (alineada) | Instrucción en código máq. |
+|-----------------------|----------------------------|
+| 0x0040000  |    |
+| 0x  |    |
+| ....|    |
 
 
+5. **Completa la tabla** indicando qué **byte** del programa está almacenado en qué dirección
+
+|  Dirección |  Byte  |
+|------------|--------|
+| 0x0040000  |  |
+| 0x0040001  |  |
+| 0x         |  |
+| 0x         |  |
+| ....       |  |
+
+6. **Simula** el programa y obtén el valor de la **suma de los 25 primeros números pares**. Coloca un **Breakpoint** en la instrucción de salto b para que pare en cada iteración. Dale al botón de play hasta llegar al valor pedido
 
 * Fibonacci
 * Expresiones
@@ -744,14 +767,6 @@ Abre en el simulador **el programa de la suma de los números enteros**: [suma-e
 
 
 TODO
-
-1. 
-
-2. 
-
-6. 
-
-7. 
 
 
 # Autores
