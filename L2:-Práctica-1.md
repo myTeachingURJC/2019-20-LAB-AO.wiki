@@ -691,14 +691,14 @@ Es el momento de que **practiques** los conceptos. Resuleve los siguientes ejerc
 
 |  Direccion (alineada) | Instrucción en código máq. |
 |-----------------------|----------------------------|
-|   |    |
-|   |    |
-|   |    |
-|   |    |
-|   |    |
-|   |    |
-|   |    |
-|   |    |
+| 0x  |    |
+| 0x  |    |
+| 0x  |    |
+| 0x  |    |
+| 0x  |    |
+| 0x  |    |
+| 0x  |    |
+| 0x  |    |
 
 * Fibonacci
 * Expresiones
