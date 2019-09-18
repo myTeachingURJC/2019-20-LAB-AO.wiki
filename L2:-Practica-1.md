@@ -658,7 +658,7 @@ Suponemos que esos registros ya tiene los valores de las variables (los que sean
 	ecall
 ```
 
-Para probarlo le damos valores conocidos a los registros x5,x6,x7,x8. Por ejemplo **1**,**2**,**3** y **4** respectivamente. Luego realizamos el cálculo y observamos el **resultado final** en el registro x10, que debe ser **54**
+Para probarlo le damos valores conocidos a los registros *x5*, *x6*, *x7*, *x8*. Por ejemplo **1**,**2**,**3** y **4** respectivamente. Luego realizamos el cálculo y observamos el **resultado final** en el registro *x10*, que debe ser **54**
 
 El **programa completo** es el siguiente:
 
