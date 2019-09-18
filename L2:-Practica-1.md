@@ -423,7 +423,7 @@ El programa en el **simulador** queda así:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-03.png)
 
-En total se han definido **5 etiquetas**: inicio, etiqueta1, bucle, etiqueta2 y fin. La única que se está usando es bucle. Las otras se han definido, pero no se usan en ninguna parte del código. Esto NO es un problema
+En total se han definido **5 etiquetas**: *inicio*, *etiqueta1*, *bucle*, *etiqueta2* y *fin*. La única que se está usando es *bucle*. Las otras se han definido, pero no se usan en ninguna parte del código. Esto NO es un problema
 
 La etiqueta *inicio* contiene la dirección de la **primera instrucción**, que sabemos que es 0x0040000. Ahora lo comprobaremos. La etiqueta *etiqueta1* debe contener la de la segunda instrucción, *etiqueta2* la de la última, y la etiqueta *fin* la siguiente dirección a la última instrucción
 
