@@ -311,7 +311,7 @@ Esto es una cuestión de **convenio**. Cualquier orden sería válido. El **crit
 
 Antes hemos obtenido el fichero **contador.hex** con las instrucciones en código máquina. Vamos a volver a exportarlo, pero un **formato binario**: se almacenan todos los bytes, uno detrás de otro
 
-En el **desplegable** seleccionamos le formato **Binary**
+En el **desplegable** seleccionamos el formato **Binary**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-06.png)
 
