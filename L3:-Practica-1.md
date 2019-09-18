@@ -36,6 +36,12 @@ TODO
 
 TODO
 
+* Segmento de datos
+* Instrucciones ld y st
+* Instrucción la
+* Ejemplo: Contador en la memoria
+* Escritura de bytes, medias palabras y palabras en la memoria
+
 ## Actividades NO guiadas
 
 TODO
