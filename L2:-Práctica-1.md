@@ -762,7 +762,48 @@ Abre en el simulador **el programa de la suma de los números enteros**: [suma-e
 
 ### Ejercicio 3
 
-1. Escribe un programa para calcular la [sucesión de fibonacci](https://es.wikipedia.org/wiki/Sucesi%C3%B3n_de_Fibonacci): 0,1,1,2,3,5,8,13,21,34,55...
+1. **Escribe** un programa para calcular la [sucesión de fibonacci](https://es.wikipedia.org/wiki/Sucesi%C3%B3n_de_Fibonacci): 0,1,1,2,3,5,8,13,21,34,55... El programa es similar al de la suma de los números enteros: un **bucle infinito**. Dejar el resultado de cada iteración en el **registro x7**
+
+2. **Simula** el programa poniendo un **Breakpoint** para que se pare en cada iteración del bucle. Obten el valor del término f(10) de fibonacci
+
+3. ¿Cuántas instrucciones en código máquina tiene?
+
+4. ¿Cuantos bytes de memoria ocupa el programa?
+
+5. **Completa esta tabla**, indicando la instrucción en código máquina y su dirección (alineada)
+
+|  Dirección (alineada) | Instrucción en código máq. |
+|-----------------------|----------------------------|
+| 0x0040000  |    |
+| 0x  |    |
+| ....|    |
+
+6. **Completa la tabla** indicando qué **byte** del programa está almacenado en qué dirección
+
+|  Dirección |  Byte  |
+|------------|--------|
+| 0x0040000  |  |
+| 0x0040001  |  |
+| 0x         |  |
+| 0x         |  |
+| ....       |  |
+
+### Ejercicio 4
+
+**Escribe** un programa en **ensamblado**r para calcular la **expresión**:
+
+```
+f = (a + b + c) - [(d - a) + (e + 3) - 30]
+```
+Implementa la expresión tal cual, sin aplicar simplificaciones ni cálculos previos
+
+Comprueba el resultado para los valores de las variables: a=2, b=4, c=6, d=8, e=10
+
+### Ejercicio 5
+
+Obtén la expresión general que calcula el siguiente programa en ensamblador
+
+
 
 ### TODO
 
