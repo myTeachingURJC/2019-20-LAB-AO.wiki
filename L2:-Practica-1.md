@@ -635,7 +635,7 @@ Lo primero que hacemos es elegir qué **registros** van a representar a **cada v
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/expresiones-01.png)
 
-Suponemos que esos registros ya tiene los valores de las variables (los que sean) y ahora realizamos el **cálculo**. La parte del código que hace este calculo podría ser (hay muchas formas de hacerlo):
+Suponemos que esos registros ya tiene los valores de las variables (los que sean) y ahora realizamos el **cálculo**. Un trozo de código que realiza este cálculo es el siguiente: (¡aunque hay muchas formas diferentes de hacerlo!):
 
 ```asm
 #----- Codigo para calcular la expresion generica
