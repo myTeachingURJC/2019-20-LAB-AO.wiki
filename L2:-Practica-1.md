@@ -727,7 +727,7 @@ Abre en el simulador **el programa de la suma de los números enteros**: [suma-e
 |  Dirección (alineada) | Instrucción en código máq. |
 |-----------------------|----------------------------|
 | 0x0040000  |    |
-| 0x  |    |
+| 0x0040004  |    |
 | 0x  |    |
 | 0x  |    |
 | 0x  |    |
