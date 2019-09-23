@@ -32,6 +32,52 @@
 
 TODO
 
+## Pseudoinstrucciones li y mv
+
+Para **facilitar** la labor del programador, además de las **instruccions básicas**, se definen **pseudoinstrucciones**. Se trata de instrucciones que el **programa ensamblador** convierte a instrucciones reales del RISC-V. Hay dos que utilizaremos mucho: li y mv
+
+### Carga de un dato inmediato (li)
+
+La operación de **carga** la realizamos con la instrucción básica **addi**, haciendo que el registro fuente sea el **registro 0**. Así, para meter el valor 5 en el registro a7 haríamos lo siguiente
+
+```asm
+addi a7, x0, 5  # a7 = 5
+```
+Esta operación calcula lo siguiente: **a7 = x0 + 5**.  Pero como **x0** siempre vale **cero**, es equivalente a la operación **a7 = 5**
+
+* **Actividad 1**: Comprobarlo en el simulador. Introducir la instrucción anterior y comprobar que el registro a7 toma el valor 5
+
+Esto mismo lo hacemos con la **pseudoinstrucción li** (load inmediate). Así, el ejemplo anterior quedaría:
+
+```asm
+li a7,5  # a7 = 5
+```  
+
+El programa **ensamblador** sabe que se trata de una pseudoinstrucción y la traduce a la **instrucción real**: **addi a7, x0, 5**
+
+* **Actividad 2**: Introducir la instrucción anterior y ensamblar el programa. En la pestaña de ejecución se muestra la pseudoinstrucción en la derecha, y la instrucción básica a la que se traduce
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L04/image-01.png) 
+
+A partir de ahora usaremos siempre **li** para cargar valores inmediatos en registros
+
+### Mover valores entre registros (mv)
+
+La operación de mover de un registro a otro la realizamos con la instrucción básica **add**, haciendo que uno de los registros fuente sea el **x0**. Así, para mover el contenido del registro **a1** al registro **a0** haríamos:
+
+```asm
+add a0, x0, a1
+```
+
+Esta misma operación la conseguimos con la **pseudoinstrucción mv**
+
+```asm
+mv a0, a1
+```
+* **Actividad 3**: En ensamblar la instrucción anterior y comprobar cómo mv se transforma en add
+
+A partir de ahora, para mover contenido entre los registros, usaremos la **pseudoinstrucción mv**
+
 ## Actividades guiadas
 
 TODO
