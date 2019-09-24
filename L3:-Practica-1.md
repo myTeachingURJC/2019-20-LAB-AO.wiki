@@ -96,7 +96,11 @@ La operación de **transferir** un datos de un registro a otro la realizamos con
 ```asm
 add x10, x0, x5
 ```
-Esta operación es tan **frecuente**, que se ha creado la **pseudoinstrucción mv** con ese mismo fin. La operación anterior se realiza así:
+Esta operación es tan **frecuente**, que se ha creado la **pseudoinstrucción mv** con ese mismo fin. Tiene este **formato**:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/mv-01.png)
+
+La operación anterior se realiza así:
 
 ```asm
 mv x10, x5
