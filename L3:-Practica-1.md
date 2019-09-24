@@ -586,7 +586,7 @@ En esta **animación** lo vemos en funcionamiento:
 
 ## Usando el monitor de memoria
 
-TODO
+El **monitor de memoria** es una herramienta que se encuentra en el menú **Tools/Memory Reference visualization**
 
 ## Actividades NO guiadas
 
