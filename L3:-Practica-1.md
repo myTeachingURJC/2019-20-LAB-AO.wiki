@@ -581,6 +581,10 @@ Pasamos otra vez a la vista decimal, para ver mejor los valores. Al **ejecutarlo
 
 En esta **animación** lo vemos en funcionamiento:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/fill-04.gif)
+
+## Usando el monitor de memoria
+
 TODO
 
 ## Actividades NO guiadas
