@@ -17,6 +17,7 @@
 * [El segmento de datos (data)](#el-segmento-de-datos-data)
   * [Inicializando el segmento de datos con palabras](#inicializando-el-segmento-de-datos-con-palabras)
   * [Usando etiquetas con los datos](#usando-etiquetas-con-los-datos)
+  * [Volcado del segmento de datos a fichero](#volcado-del-segmento-de-datos-a-fichero)
 * [Actividades guiadas](#actividades-guiadas)
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
