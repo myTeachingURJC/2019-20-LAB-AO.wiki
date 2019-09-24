@@ -177,6 +177,12 @@ En realidad la memoria se direcciona mediante **bytes**. ¿Qué hay almacenado e
 
 ### Usando etiquetas con los datos
 
+Para **acceder a los datos** necesitamos conocer la **dirección** en la que se encuentran. Pero en vez de utilizar números, usamos **etiquetas**. El ensamblador se encarga de **asignar** a cada etiqueta su dirección correspondiente
+
+En el siguiente programa se declaran **5 variables**, inicializadas con los valores 1,2,3,4 y 5. Para referirnos a ellas usaremos las etiquetas *a*, *b*, *c*, *d* y *e* respectivamente. Activando la **tabla de símbolos**, comprobamos qué direcciones le corresponde a cada una
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/data-05.png)
+
 TODO
 
 ### Volcado del segmento de datos a fichero
