@@ -569,8 +569,15 @@ Lo **ensamblamos**. Nos fijamos que inicialmente en el **segmento de datos** est
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/fill-01.png)
 
-Situamos un **punto de ruptura** en la última instrucción (b bucle) y lo **ejecutamos**
+Situamos un **punto de ruptura** en la última instrucción (b bucle) y lo **ejecutamos**. Pasamos a **vista hexadecimal**
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/fill-02.png)
+
+El registro **x5** contiene la dirección **0x10010004**, porque se ha incrementado en **4 unidades**. En la dirección 0x10010000 se ha escrito un 0 (igual a lo que había inicialmente). El contador (x6) contiene el **valor 1**
+
+Pasamos otra vez a la vista decimal, para ver mejor los valores. Al **ejecutarlo** las siguientes veces veremos cómo van apareciendo los números 1,2,3... en las sucesivas palabras del segmento de datos
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/fill-03.png)
 
 TODO
 
