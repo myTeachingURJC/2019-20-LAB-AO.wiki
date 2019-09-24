@@ -414,6 +414,48 @@ Lo **ensamblamos** y lo **ejecutamos**. Vemos que en el registro x12 tenemos la 
 * ¿Cuantos bytes ocupa el código en memoria?
 * ¿Cuántos bytes ocupan las variables?
 
+### Suma de dos variables (Versión 2)
+
+Este programa de la suma lo podemos **simplificar**. Una vez que tenemos en el **registro x5** la dirección de la variable a, para acceder a la variable b basta con **sumar 4** a x5. Y esto se hace directamente con la instrucción **lw x11, 4(x5)**. El programa quedaría así:
+
+```asm
+#-- Ejemplo de suma de las variables a y b, 
+#-- situadas en memoria. Version 2
+
+	.data
+
+	#-- Variables	
+a:	.word 20
+b:      .word 30
+	
+	.text
+
+	#-- Leer la direccion de acceso a las variables
+	#-- la variable a estará en 0(x5) y la b en 4(x5)
+	la x5, a  
+	
+	#-- Leer la variable a
+	lw x10, 0(x5)  #-- x10 = a
+	
+	#-- Leer la variable b
+	lw x11, 4(x5)  #-- x11 = b
+	
+	#-- Ahora ya podemos hacer la suma. La depositamos en x12
+	add x12, x10, x11  #-- x12 = a + b
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
+
+**RESPONDE A ESTAS PREGUNTAS**:
+
+* ¿Cuantas instrucciones tiene este programa?
+* ¿Cuantos bytes ocupa el código en memoria?
+* ¿Cuántos bytes hemos ahorrado con respecto a la versión anterior?
+
+
+
 TODO
 
 ## Actividades guiadas
