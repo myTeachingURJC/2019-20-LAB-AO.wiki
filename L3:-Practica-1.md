@@ -257,6 +257,14 @@ Nuestros programas usan el **segmento de datos** para **leer datos** y **almacen
   * **sh** (store half-world): Almacenar una media palabra
   * **sb** (store byte): Almacenar un byte
 
+La **dirección a la que se accede** tiene que estar **situada en un registro**, al que se le **suma** un **desplazamiento** (offset), que puede ser 0. Sólo se puede acceder a la memoria de esta forma (no hay más modos de direccionamiento)
+
+### Cargando la dirección en un registro: la
+
+Tanto para **leer** datos de memoria (laod) como para **escribirlos** (store) necesitamos tener la **dirección de memoria** a la que queremos acceder **en un registro**. Por ello, la primera acción será siempre **cargar** esta **dirección** en un registro. Esto lo hacemos con la **pseudo-instrucción la** (load address)
+
+
+
 TODO
 
 
