@@ -28,6 +28,7 @@
   * [La instrucción sw](#la-instrucci%C3%B3n-sw)
   * [Almacenando la suma de dos variables en otra variable](#almacenando-la-suma-de-dos-variables-en-otra-variable)
 * [Ejemplo: rellenando la memoria con valores](#ejemplo-rellenando-la-memoria-con-valores)
+* [Usando el monitor de memoria](#usando-el-monitor-de-memoria)
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
