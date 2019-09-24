@@ -565,7 +565,11 @@ bucle:
 	b bucle
 ```
 
+Lo **ensamblamos**. Nos fijamos que inicialmente en el **segmento de datos** está todo a **0**, así como los registros **x5** y **x6**
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/fill-01.png)
+
+Situamos un **punto de ruptura** en la última instrucción (b bucle) y lo **ejecutamos**
 
 
 TODO
