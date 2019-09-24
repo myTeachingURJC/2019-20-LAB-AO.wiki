@@ -25,6 +25,7 @@
   * [Lectura de una variable](#lectura-de-una-variable)
   * [Suma de dos variables](#suma-de-dos-variables)
   * [Suma de dos variables. Versión 2](#suma-de-dos-variables-versi%C3%B3n-2)
+  * [La instrucción sw](#la-instrucci%C3%B3n-sw)
 * [Actividades guiadas](#actividades-guiadas)
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
