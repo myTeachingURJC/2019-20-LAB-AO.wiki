@@ -303,6 +303,10 @@ Vamos a fijarnos con más detenimiento en el programa anterior. Vemos que la **p
 
 Así, si bien en el programa fuente tenemos **3 instrucciones en ensamblador**, en realidad hay **4 instrucciones en código máquina**. Y nuestro programa por tanto ocupa 16 bytes (el código)
 
+### Lectura de una variable
+
+TODO
+
 ## Actividades guiadas
 
 TODO
