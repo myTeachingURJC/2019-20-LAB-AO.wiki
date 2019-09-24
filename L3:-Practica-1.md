@@ -120,7 +120,12 @@ Los programas, además del código, tienen **datos**. Se almacenan en una regió
 
 Fíjate que los datos se almacenan de forma **separa al código**, en zonas diferentes de la memoria. El espacio asignado para el código es de aproximadamente 252MB
 
+### Inicializando el segmento de datos con valores
+
 TODO
+
+Directiva .data
+Palabras: .word
 
 ## Actividades guiadas
 
