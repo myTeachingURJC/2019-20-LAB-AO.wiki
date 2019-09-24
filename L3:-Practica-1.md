@@ -168,7 +168,7 @@ Lo **ensamblamos** y nos fijamos en la ventana del **segmento de datos**
 
 Vemos que las palabras introducidas están **situadas una a continuación de otra**. Como son palabras, están en direcciones de **memoria alinedas**: siempre comienzan en **direcciones múltiplo de 4**:
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/data-03.png)
 
 TODO
 Almacenamiento de los bytes (little endian)
