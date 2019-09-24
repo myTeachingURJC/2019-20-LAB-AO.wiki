@@ -20,6 +20,7 @@
   * [Volcado del segmento de datos a fichero](#volcado-del-segmento-de-datos-a-fichero)
 * [Instrucciones de acceso a memoria: load y store](#instrucciones-de-acceso-a-memoria-load-y-store)
   * [cargando la dirección de un registro: la](#cargando-la-direcci%C3%B3n-en-un-registro-la)
+  * [¡la es una pseudo-instrucción!](#la-es-una-pseudo-instrucci%C3%B3n)
 * [Actividades guiadas](#actividades-guiadas)
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
