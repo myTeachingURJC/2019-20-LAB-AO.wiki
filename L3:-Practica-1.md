@@ -18,7 +18,7 @@
   * [Inicializando el segmento de datos con palabras](#inicializando-el-segmento-de-datos-con-palabras)
   * [Usando etiquetas con los datos](#usando-etiquetas-con-los-datos)
   * [Volcado del segmento de datos a fichero](#volcado-del-segmento-de-datos-a-fichero)
-* [Instrucciones de acceso a memoria: lw y sw](#instrucciones-de-acceso-a-memoria-lw-y-sw)
+* [Instrucciones de acceso a memoria: load y store](#instrucciones-de-acceso-a-memoria-load-y-store)
 * [Actividades guiadas](#actividades-guiadas)
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
