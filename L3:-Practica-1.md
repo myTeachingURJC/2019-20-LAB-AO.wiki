@@ -122,6 +122,25 @@ Fíjate que los datos se almacenan de forma **separa al código**, en zonas dife
 
 ### Inicializando el segmento de datos con valores
 
+Para **colocar dato**s en el segmento de datos, de forma que estén almacenados para usarlos después desde nuestros programas, usamos primero la **directiva .data**. Con esto le decimos al **ensamblador** que lo que viene a continuación son **datos**, y que por tanto se deben almacenar en el **segmento de datos**
+
+Usando la directiva **.word** indicamos el **dato** (una palabra de 32 bits) que se almacenará en esa posición
+
+En este **programa de ejemplo** se inicializa la **primera posición** del **segmento de datos** con el valor hexadecimal **0xBEBECAFE**
+
+```asm
+#-- Programa de ejemplo que inicializa la primera palabra del 
+#-- semgneto de datos a un valor
+
+	#-- Indicar al ensamblador que lo que viene a 
+	#-- continuacion esta en el segmento de datos
+	.data
+	
+	#-- Dato a colocar en el segmento de datos
+	#-- (en la primera posicion)
+	.word 0xBEBECAFE
+```
+
 TODO
 
 Directiva .data
