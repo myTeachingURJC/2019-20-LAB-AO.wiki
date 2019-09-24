@@ -306,7 +306,7 @@ Así, si bien en el programa fuente tenemos **3 instrucciones en ensamblador**, 
 
 ### Lectura de una variable
 
-En este ejemplo leemos la variable **var1** de la memoria y la situamos en el **registro x6**. Previamente cargamos su **dirección** en **x5** para poder leerla
+En este ejemplo leemos la variable **var1** de la memoria y la situamos en el **registro x6**. Previamente cargamos su **dirección** en **x5** para poder leerla. Siempre que no nos indiquen lo contrario, supondremos que las variables son siempre palabras (32 bits)
 
 ```asm
 #-- Ejemplo de lectura de una variable
