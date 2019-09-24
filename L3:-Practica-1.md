@@ -107,7 +107,7 @@ Este programa es la continuación del anterior. Se carga el valor 30 en el regis
 	ecall
 ```
 
-(Pantallazo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/pseudo-02.png)
 
 A partir de ahora, para mover contenido entre los registros, usaremos sempre la **pseudoinstrucción mv**
 
