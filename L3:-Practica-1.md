@@ -474,6 +474,7 @@ Se accede a la dirección de memoria indicada en el **registro fuente** (RS2) al
   sw x4, 4(x2)
 ```
 
+### Almacenando la suma de dos variables en otra variable
 
 
 
