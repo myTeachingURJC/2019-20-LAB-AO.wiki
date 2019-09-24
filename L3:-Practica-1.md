@@ -600,6 +600,12 @@ Lo **probamos** con el programa anterior del rellenado de la memoria: ensamblamo
 
 Ahora le damos a **ejecutar**, varias veces. Veremos cómo se van poniendo **azules** los cuadrados del monitor. El de la **esquina superior izquierda** se corresponde con la **primera palabra** del segmento de datos (dirección 0x10010000)
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/monitor-04.png)
+
+Cuando hemos **terminado** pinchamos en el botón de **Close**
+
+En esta **animación** se muestra el funcionamiento:
+
 
 ## Actividades NO guiadas
 
