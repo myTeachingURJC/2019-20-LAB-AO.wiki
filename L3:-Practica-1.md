@@ -477,8 +477,47 @@ Se accede a la dirección de memoria indicada en el **registro fuente** (RS2) al
 
 ### Almacenando la suma de dos variables en otra variable
 
+Completaremos el ejemplo de la suma anterior, pero almacenando el resultado en la **variable suma**. Así, estamos calculando la expresión: **suma = a + b**, donde *a*, *b* y *suma* son **variables** que están situadas en memoria
 
+```asm
+#-- Ejemplo de suma de las variables a y b, 
+#-- situadas en memoria. El resultado se 
+#-- deposita también en memoria
 
+	.data
+
+	#-- Variables	
+a:	.word 20
+b:      .word 30
+suma:   .word 0   
+	
+	.text
+
+	#-- Leer la direccion de acceso a las variables
+	#-- la variable a estará en 0(x5), la b en 4(x5)
+	#-- y suma en 8(x5)
+	la x5, a  
+	
+	#-- Leer la variable a
+	lw x10, 0(x5)  #-- x10 = a
+	
+	#-- Leer la variable b
+	lw x11, 4(x5)  #-- x11 = b
+	
+	#-- Hacer la suma y dejar el resutlado en x12
+	add x12, x10, x11  #-- x12 = a + b
+	
+	#-- llevar el resultado a la variable suma
+	sw x12, 8(x5)
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
+
+Lo **ensamblamos**. Inicialmente vemos que el registro **X12** está a 0, y que en la memoria están las variables *a* y *b* con los valores de 20 y 30 respectivamente. La variable *suma* está también a 0
+
+(Pantallazo)
 
 TODO
 
