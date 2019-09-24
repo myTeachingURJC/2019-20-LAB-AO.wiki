@@ -54,7 +54,11 @@ Hemos aprendido que para **cargar un dato** en cualquier registro lo hacemos con
 ```asm
 addi x5, x0, 30   #-- x5 = 30
 ```
-Esta operación de cargar datos en un registro es **MUY HABITUAL**. Por eso se ha creado una **pseudoinstrucción** para ello: **li** (load inmediate). La asignación anterior se haría así:
+Esta operación de cargar datos en un registro es **MUY HABITUAL**. Por eso se ha creado una **pseudoinstrucción** para ello: **li** (load inmediate). Tiene el siguiente formato:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/li-01.png)
+
+El **ejemplo** de la asignación anterior se haría así:
 
 ```asm
 li x5, 30   #-- x5 = 30
