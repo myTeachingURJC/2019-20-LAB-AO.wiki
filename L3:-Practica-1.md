@@ -263,10 +263,37 @@ La **dirección a la que se accede** tiene que estar **situada en un registro**,
 
 Tanto para **leer** datos de memoria (laod) como para **escribirlos** (store) necesitamos tener la **dirección de memoria** a la que queremos acceder **en un registro**. Por ello, la primera acción será siempre **cargar** esta **dirección** en un registro. Esto lo hacemos con la **pseudo-instrucción la** (load address)
 
+En este **programa de ejemplo** hay un **dato** situado en la memoria, en la dirección definida por la etiqueta *dato*. Esta dirección se carga en el **registro x5** y se termina
 
+```asm
+#-- Ejemplo de uso de la pseudo-instruccion la
+#-- Se usa para cargar una direccion en un registros
+	
+	#-- Segmento de datos
+	.data
+
+	#-- Dato almacenado		
+dato:	.word 0xCAFEBACA
+	
+	#-- Segmento de Codigo
+	.text
+
+	#-- Leer la direccion del dato en el registro x5
+	#-- Esta direccion está en la etiqueta dato
+	la x5, dato
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
+
+Al **ensamblarlo** y **ejecutarlo** obtenemos lo siguiente
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/la-01.png)
+
+Efectivamente en el **registro x5** tenemos la dirección de la memoria donde se encuentra el dato: **0x10010000**, que es además la dirección de comienzo del segmento de datos
 
 TODO
-
 
 ## Actividades guiadas
 
