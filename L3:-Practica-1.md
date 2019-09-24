@@ -377,6 +377,43 @@ Efectivamente en el **registro x6** tenemos el valor de la **variable var1**: 0x
 
 ### Suma de dos variables
 
+En el RISC-V todas las **operaciones aritméticas** se realizan **entre los registros**. Por tanto, para **sumar dos variables** situadas en memoria primero hay que **cargarlas** en dos registros, y luego se suman usando la instrucción **add**. El resultado estará en otro registro
+
+En este ejemplo se suman las **variables** *a* y *b*, inicializadas a 20 y 30. El resultado se almacena en el **registro x12**
+
+```asm
+	#-- Variables	
+a:	.word 20
+b:      .word 30
+	
+	.text
+
+	#-- Leer la variable a en el registro x10
+	la x5, a  #-- Para acceder a la variable necesitamos su direccion
+	lw x10, 0(x5)  #-- x10 = a
+	
+	#-- Leer la variable b en el registro x11
+	la x5, b #-- Necesitamos la direccion de b
+	lw x11, 0(x5) #-- x11 = b
+	
+	#-- Ahora ya podemos hacer la suma. La depositamos en x12
+	add x12, x10, x11  #-- x12 = a + b
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
+
+Lo **ensamblamos** y lo **ejecutamos**. Vemos que en el registro x12 tenemos la suma: **50**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/lw-04.png)
+
+**RESPONDE A ESTAS PREGUNTAS**:
+
+* ¿Cuantas instrucciones tiene este programa?
+* ¿Cuantos bytes ocupa el código en memoria?
+* ¿Cuántos bytes ocupan las variables?
+
 TODO
 
 ## Actividades guiadas
