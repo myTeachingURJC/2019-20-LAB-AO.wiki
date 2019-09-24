@@ -364,6 +364,10 @@ Ahora **ejecutamos** el programa, bien a paso a paso o bien del tirón (porque n
 
 Efectivamente en el **registro x6** tenemos el valor de la **variable var1**: 0xCAFEBACA. Y el registro x5 tiene su dirección. **¡Ya hemos leido nuestra primera variable!** :smiley:
 
+### Suma de dos variables
+
+TODO
+
 ## Actividades guiadas
 
 TODO
