@@ -71,11 +71,11 @@ Lo **ensamblamos** y nos fijamos en la **primera instrucción**. En la derecha s
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/pseudo-01.png)
 
-La instrucción que se convierte a código máquina son las que se encuentran en la columna Basic, ya que son las instrucciones reales que el RISC-V entiende
+La instrucción que se convierte a código máquina son las que se encuentran en la **columna Basic**: son las instrucciones reales que el RISC-V entiende
 
 A partir de ahora usaremos siempre **li** para **cargar valores** inmediatos en los **registros**, pero debemos tener claro que en realidad **NO** es una instrucción del RISC-V, es una **pseudoinstrucción**
 
-### Mover valores entre registros (mv)
+### mv: Mover valores entre registros
 
 La operación de mover de un registro a otro la realizamos con la instrucción básica **add**, haciendo que uno de los registros fuente sea el **x0**. Así, para mover el contenido del registro **a1** al registro **a0** haríamos:
 
