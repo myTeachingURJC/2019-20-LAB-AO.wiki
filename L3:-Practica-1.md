@@ -517,9 +517,13 @@ suma:   .word 0
 
 Lo **ensamblamos**. Inicialmente vemos que el registro **X12** está a 0, y que en la memoria están las variables *a* y *b* con los valores de 20 y 30 respectivamente. La variable *suma* está también a 0
 
-(Pantallazo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/sw-02.png)
 
-TODO
+Ahora lo **ejecutamos** (bien paso a paso o del tirón). Comprobamos que el **resultado de la suma** que se ha calculado en el **registro x12** se ha depositado en la variable *suma* en memoria
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/sw-03.png)
+
+¡Ya sabemos cómo hacer cálculos con variables! :smiley:
 
 ## Actividades guiadas
 
