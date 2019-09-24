@@ -315,7 +315,7 @@ Se accede a la dirección de memoria indicada en el **registro fuente** (RS) a l
 
 **Ejemplos** de uso:
 
-```
+```asm
   ##-- Cargar en el registro x3 la palabra situada en la dirección x2 + 0
   lw x3, 0(x2)
 
