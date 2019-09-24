@@ -34,32 +34,26 @@ TODO
 
 ## Pseudoinstrucciones li y mv
 
-Para **facilitar** la labor del programador, además de las **instruccions básicas**, se definen **pseudoinstrucciones**. Se trata de instrucciones que el **programa ensamblador** convierte a instrucciones reales del RISC-V. Hay dos que utilizaremos mucho: li y mv
+Para **facilitar** la labor del programador, además de las **instruccions básicas**, se definen **pseudoinstrucciones**. Se trata de instrucciones que el **programa ensamblador** convierte a instrucciones reales del RISC-V. Hay dos que utilizaremos mucho: **li** y **mv**
 
-### Carga de un dato inmediato (li)
+### li: Carga de un dato inmediato
 
-La operación de **carga** la realizamos con la instrucción básica **addi**, haciendo que el registro fuente sea el **registro 0**. Así, para meter el valor 5 en el registro a7 haríamos lo siguiente
+Hemos aprendido que para **cargar un dato** en cualquier registro lo hacemos con la instrucción **addi**. Asi por ejemplo, si queremos inicializar el registro **x5** con el valor **10**, hacemos:
 
 ```asm
-addi a7, x0, 5  # a7 = 5
+addi x5, x0, 10   #-- x5 = 10
 ```
-Esta operación calcula lo siguiente: **a7 = x0 + 5**.  Pero como **x0** siempre vale **cero**, es equivalente a la operación **a7 = 5**
-
-* **Actividad 1**: Comprobarlo en el simulador. Introducir la instrucción anterior y comprobar que el registro a7 toma el valor 5
-
-Esto mismo lo hacemos con la **pseudoinstrucción li** (load inmediate). Así, el ejemplo anterior quedaría:
+Esta operación de cargar datos en un registro es **MUY HABITUAL**. Por eso se ha creado una pseudoinstrucción propia: **li** (load inmediate). La asignación anterior se haría así:
 
 ```asm
-li a7,5  # a7 = 5
-```  
+li x5, 10   #-- x5 = 10
+```
 
-El programa **ensamblador** sabe que se trata de una pseudoinstrucción y la traduce a la **instrucción real**: **addi a7, x0, 5**
+El programa **ensamblador** detecta que se trata de una pseudoinstrucción y la traduce a la **instrucción real**: **addi x5, x0, 10**
 
-* **Actividad 2**: Introducir la instrucción anterior y ensamblar el programa. En la pestaña de ejecución se muestra la pseudoinstrucción en la derecha, y la instrucción básica a la que se traduce
+(Pantallazo)
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L04/image-01.png) 
-
-A partir de ahora usaremos siempre **li** para cargar valores inmediatos en registros
+A partir de ahora usaremos siempre **li** para **cargar valores** inmediatos en los **registros**
 
 ### Mover valores entre registros (mv)
 
