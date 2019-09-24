@@ -202,8 +202,29 @@ Activando la **tabla de símbolos**, comprobamos qué direcciones le corresponde
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/data-05.png)
 
-TODO
-Programa de las etiquetas (codigo y datos)
+Dependiendo del segmento en el que se encuentren las etiquetas, el **ensamblador** les **asigna una dirección u otra**. En este programa tenemos definidas dos etiquetas, una al comienzo del **segmento de datos** y otra al comienzo del **segmento de código**
+
+```asm
+#-- Mezclando etiquetas del segmento de datos
+#-- y del segmento de codigo
+#-- El ensamblador asigna las direcciones a las etiquetas
+#-- en función del segmento en el que están
+	
+	#-- Segmento de datos
+	.data
+	
+datos:
+	.word 0xCAFEBACA
+	.word 0xFACEB00C
+	
+	#-- Segmento de Codigo
+	.text
+codigo:
+```
+
+Al ensamblar el programa vemos en la **tabla de símbolo**s que efectivamente la **etiqueta datos** contiene la dirección del **segmento de datos** y la **etiqueta código** la del **segmento de código**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/segmentos.png)
 
 ### Volcado del segmento de datos a fichero
 
