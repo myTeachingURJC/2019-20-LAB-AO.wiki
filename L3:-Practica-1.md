@@ -306,7 +306,42 @@ Así, si bien en el programa fuente tenemos **3 instrucciones en ensamblador**, 
 
 ### Lectura de una variable
 
-TODO
+En este ejemplo leemos la variable **var1** de la memoria y la situamos en el **registro x6**. Previamente cargamos su **dirección** en **x5** para poder leerla
+
+```asm
+#-- Ejemplo de lectura de una variable
+#-- almacenada en memoria
+#-- Por defecto, si no nos dicen lo contrario, siempre
+#-- usaremos variables de 32 bits (palabras)
+
+	.data
+
+	#-- Variable, inicializada a un valor		
+var1:	.word 0xCAFEBACA
+	
+	.text
+
+	#-- Leer la direccion de la variable en x5
+	#-- x5 = Direccion de var1
+	la x5, var1
+	
+	#-- Leer la variable en el registro x6
+	lw x6, 0(x5)   #-- Accede a la direccion x5 + 0
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
+
+Lo **ensamblamos**. Nos fijamos en los **valores iniciales** de los registros **x5** y **x6**: ambos están a **0**. También vemos que la variable **var1 está en memoria** y tiene el valor **0xCAFEBACA**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/lw-01.png)
+
+Ahora **ejecutamos** el programa, bien a paso a paso o bien del tirón (porque no hay bucle infinito). Y nos volvemos a fijar en los registros x5 y x6
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/lw-02.png)
+
+Efectivamente en el **registro x6** tenemos el valor de la **variable var1**: 0xCAFEBACA. Y el registro x5 tiene su dirección. ¡Ya hemos leido nuestra primera variable! :smiley:
 
 ## Actividades guiadas
 
