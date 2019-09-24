@@ -67,13 +67,13 @@ Introducimos el siguiente programa en el **simulador**. Simplemente asigna el va
 	ecall
 ```
 
-Lo **ensamblamos** y nos fijamos en la primera instrucción
+Lo **ensamblamos** y nos fijamos en la **primera instrucción**. En la derecha se muestra la instrucción tal cual la hemos introducido en el editor: li x5, 30. A su **izquierda** tenemos la **instrucción real**: la que ha generado el ensamblador a partir de la pseudoinstrucción
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/pseudo-01.png)
 
-(Pantallazo)
+La instrucción que se convierte a código máquina son las que se encuentran en la columna Basic, ya que son las instrucciones reales que el RISC-V entiende
 
-A partir de ahora usaremos siempre **li** para **cargar valores** inmediatos en los **registros**
+A partir de ahora usaremos siempre **li** para **cargar valores** inmediatos en los **registros**, pero debemos tener claro que en realidad **NO** es una instrucción del RISC-V, es una **pseudoinstrucción**
 
 ### Mover valores entre registros (mv)
 
