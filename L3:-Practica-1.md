@@ -275,6 +275,8 @@ La **dirección a la que se accede** tiene que estar **situada en un registro**,
 
 Tanto para **leer** datos de memoria (*load*) como para **escribirlos** (*store*) necesitamos tener en **un registro** la **dirección de memoria** a la que queremos acceder. Por ello, la primera acción será siempre **cargar** esta **dirección** en un registro. Esto lo hacemos con la **pseudo-instrucción la** (load address)
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/la-03.png)
+
 En este **programa de ejemplo** hay un **dato** situado en la memoria, en la dirección definida por la etiqueta *dato*. Esta dirección se carga en el **registro x5** y se termina
 
 ```asm
