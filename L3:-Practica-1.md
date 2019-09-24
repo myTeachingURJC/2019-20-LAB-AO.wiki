@@ -588,6 +588,19 @@ En esta **animación** lo vemos en funcionamiento:
 
 El **monitor de memoria** es una herramienta que se encuentra en el menú **Tools/Memory Reference visualization**
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/monitor-01.png)
+
+Nos permite ver los **accesos** que se realizan a la **memoria** (lecturas y escrituras). Es muy útil para comprobar si estamos accediendo bien a la memoria, o si hay regiones de la memoria a las que no se accede. Al arrancarlo aparece esta **pantalla**:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/monitor-02.png)
+
+Lo **probamos** con el programa anterior del rellenado de la memoria: ensamblamos y situamos el breakpoint en la última instrucción. Pinchamos en el botón connect to Program del monitor
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/monitor-03.png)
+
+Ahora le damos a **ejecutar**, varias veces. Veremos cómo se van poniendo **azules** los cuadrados del monitor. El de la **esquina superior izquierda** se corresponde con la **primera palabra** del segmento de datos (dirección 0x10010000)
+
+
 ## Actividades NO guiadas
 
 TODO
