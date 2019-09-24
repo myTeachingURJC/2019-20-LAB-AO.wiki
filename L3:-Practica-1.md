@@ -579,6 +579,8 @@ Pasamos otra vez a la vista decimal, para ver mejor los valores. Al **ejecutarlo
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/fill-03.png)
 
+En esta **animación** lo vemos en funcionamiento:
+
 TODO
 
 ## Actividades NO guiadas
