@@ -142,6 +142,10 @@ En este **programa de ejemplo** se inicializa la **primera posición** del **seg
 	.word 0xBEBECAFE
 ```
 
+Este programa **NO** tiene código, por lo que **NO** se generará ningún código máquina. Pero **SI** tiene datos, que deberán estar en el segmento de datos. Cargamos el programa en el **simulador** y le damos a **ensamblar**
+
+(Dibujo)
+
 TODO
 
 Directiva .data
