@@ -257,9 +257,6 @@ Nuestros programas usan el **segmento de datos** para **leer datos** y **almacen
   * **sh** (store half-world): Almacenar una media palabra
   * **sb** (store byte): Almacenar un byte
 
-Según el dato con el que estemos trabajando (palabra, media palabra o byte) tenemos las instrucciones:
-
-
 TODO
 
 
