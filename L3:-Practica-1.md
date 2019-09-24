@@ -229,7 +229,19 @@ Al ensamblar el programa vemos en la **tabla de símbolo**s que efectivamente la
 
 ### Volcado del segmento de datos a fichero
 
+El segmento de datos también se puede volcar en un fichero, de la firma forma en la que obteníamos el código máquina. Sólo hay que seleccionar en el menú desplegable que se quiere volcar el segmento de datos. Por defecto se vuelcan La diferencia es que hay que indicar que se quiere vocar el segmento de datos. Por defecto se vuelcan los primeros 4KB
 
+Usando el ejemplo anterior vamos a **generar dos ficheros**, uno en formato **hexadecimal**, y otro en **binario**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/dump-01.png)
+
+Si editamos el **fichero hexadecimal**, nos aparecerán las dos primeras palabras: **cafebaca** y **faceb00c**, y el resto todo ceros. Por defecto todas las palabras del segmento de datos están a **0**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/dump-02.png)
+
+Si observamos el fichero **binario**, desde el terminal con la utilidad **hd**, veremos la información **byte** a **byte**. El programa hd muestra sólo unos pocos bytes a 0, colocando un asterisco (*) para indicar que el resto son ceros
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/dump-03.png)
 
 ## Instrucciones de acceso a memoria: lw y sw
 
