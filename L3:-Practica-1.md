@@ -298,9 +298,9 @@ Efectivamente en el **registro x5** tenemos la dirección de la memoria donde se
 
 Vamos a fijarnos con más detenimiento en el programa anterior. Vemos que la **pseudo-instrucción la** se ha traducido a **¡dos instrucciones básicas del RISC-V!**
 
-TODO
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/la-02.png)
 
-(Comentar que la es una pseudoinstruccion que en realidad son 2 instrucciones del risc-v)
+Así, si bien en el programa fuente tenemos **3 instrucciones en ensamblador**, en realidad hay **4 instrucciones en código máquina**. Y nuestro programa por tanto ocupa 16 bytes (el código)
 
 ## Actividades guiadas
 
