@@ -50,9 +50,9 @@ Esta operación de cargar datos en un registro es **MUY HABITUAL**. Por eso se h
 li x5, 30   #-- x5 = 30
 ```
 
-El programa **ensamblador** detecta que se trata de una pseudoinstrucción y la traduce a la **instrucción real**: **addi x5, x0, 30**
+El programa **ensamblador** detecta que se trata de una pseudoinstrucción y la traduce a la **instrucción real**: addi x5, x0, 30
 
-Introducimos el siguiente programa en el **simulador**. Simplemente asigna el valor 30 al registro x5 y termina
+Introducimos el siguiente programa en el **simulador**. Simplemente se asigna el valor 30 al registro x5 y termina
 
 ```asm
 #-- Probando la pseudoinstrucciónn li
