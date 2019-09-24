@@ -457,6 +457,26 @@ b:      .word 30
 
 ### La instrucción sw
 
+Con la instrucción *sw* **almacenamos** un **registro** en la dirección de **memoria** indicada. El **formato** es el siguiente:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/sw-01.png)
+
+Se accede a la dirección de memoria indicada en el **registro fuente** (RS2) al que se le suma el desplazamiento (offset)
+
+**Ejemplos** de uso:
+
+```asm
+  ##-- Almacenar el registro x3 en la dirección x2 + 0
+  sw x3, 0(x2)
+
+  ##-- Almacenar el registro x4 en la direcciónn x4 + 4
+  sw x4, 4(x2)
+```
+
+
+
+
+
 TODO
 
 ## Actividades guiadas
