@@ -527,19 +527,16 @@ Ahora lo **ejecutamos** (bien paso a paso o del tirón). Comprobamos que el **re
 
 ¡Ya sabemos cómo hacer cálculos con variables! :smiley:
 
-## Actividades guiadas
+## Ejemplo: Rellenando la memoria con valores
 
 TODO
-
-* Ejemplo: Contador en la memoria
-* Escritura de bytes, medias palabras y palabras en la memoria
-* La sesión 5 es sobre datos: https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L5:-Pr%C3%A1ctica-2-2
-* Ejecicios de almacenamiento en determinadas direcciones
-* Manipulacion de cadenas
 
 ## Actividades NO guiadas
 
 TODO
+
+* Ejemplo: Contador en la memoria
+* Ejecicios de almacenamiento en determinadas direcciones
 
 ### Ejercicio 1
 
