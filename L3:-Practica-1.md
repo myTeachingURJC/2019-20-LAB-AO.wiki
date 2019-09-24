@@ -111,6 +111,8 @@ Este programa es la continuación del anterior. Se carga el valor 30 en el regis
 
 A partir de ahora, para mover contenido entre los registros, usaremos sempre la **pseudoinstrucción mv**
 
+## El segmento de datos (data)
+
 ## Actividades guiadas
 
 TODO
