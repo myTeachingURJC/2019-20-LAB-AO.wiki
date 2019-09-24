@@ -55,7 +55,7 @@ El programa **ensamblador** detecta que se trata de una pseudoinstrucción y la 
 Introducimos el siguiente programa en el **simulador**. Simplemente se asigna el valor 30 al registro x5 y termina
 
 ```asm
-#-- Probando la pseudoinstrucciónn li
+#-- Probando la pseudoinstrucción li
 
 	.text
 	
