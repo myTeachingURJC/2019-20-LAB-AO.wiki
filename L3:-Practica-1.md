@@ -174,6 +174,12 @@ En realidad la memoria se direcciona mediante **bytes**. ¿Qué hay almacenado e
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/data-04.png)
 
+### Usando etiquetas con los datos
+
+TODO
+
+### Volcado del segmento de datos a fichero
+
 TODO
 Programa de las etiquetas (codigo y datos)
 
