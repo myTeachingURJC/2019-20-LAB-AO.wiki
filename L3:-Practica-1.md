@@ -304,15 +304,29 @@ Vamos a fijarnos con más detenimiento en el programa anterior. Vemos que la **p
 
 Así, si bien en el programa fuente tenemos **3 instrucciones en ensamblador**, en realidad hay **4 instrucciones en código máquina**. Y nuestro programa por tanto ocupa 16 bytes (el código)
 
+### La instrucción lw
+
+Con esta intrucción **leemos** una palabra de la **memoria** y se almacena en el registro destino indicado. El **formato** es el siguiente:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/lw-03.png)
+
+Se accede a la dirección de memoria indicada en el **registro fuente** (RS) a la que se le suma un **número con signo**, denominado **desplazamiento** (offset)
+
+**Ejemplos** de uso:
+
+```
+  ##-- Cargar en el registro x3 la palabra situada en la dirección x2 + 0
+  lw x3, 0(x2)
+
+  ##-- Cargar en el registro x4 la palabra situada en la dirección x2 + 4
+  lw x4, 4(x2)
+```
+
 ### Lectura de una variable
 
-Mientras no nos indiquen lo contrario, siempre supondremos que las **variables numéricas** son **palabras** (32 bits). Como nuestro RISC-V es de 32-bits, este es el tamñao natural de los datos. Por tanto, para **leer una variable** usaremos la instrucción **lw**
+Mientras no nos indiquen lo contrario, siempre supondremos que las **variables numéricas** son **palabras** (32 bits). Como nuestro RISC-V es de 32-bits, este es el tamaño natural de los datos. Por tanto, para **leer una variable** usaremos la instrucción **lw**
 
-El **formato** de esta instrucción es el siguiente:
-
-(Dibujo)
-
-En este ejemplo leemos la variable **var1** de la memoria y la situamos en el **registro x6**. Previamente cargamos su **dirección** en **x5** para poder leerla. Siempre que no nos indiquen lo contrario, supondremos que las variables son siempre palabras (32 bits)
+En este ejemplo leemos la variable **var1** de la memoria y la situamos en el **registro x6**. Previamente cargamos su **dirección** en **x5** para poder leerla
 
 ```asm
 #-- Ejemplo de lectura de una variable
