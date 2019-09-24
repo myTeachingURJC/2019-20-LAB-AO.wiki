@@ -78,20 +78,38 @@ A partir de ahora usaremos siempre **li** para **cargar valores** inmediatos en 
 
 ### mv: Mover valores entre registros
 
-La operación de mover de un registro a otro la realizamos con la instrucción básica **add**, haciendo que uno de los registros fuente sea el **x0**. Así, para mover el contenido del registro **a1** al registro **a0** haríamos:
+La operación de **transferir** un datos de un registro a otro la realizamos con la instrucción básica **add**, haciendo que uno de los registros fuente sea el **x0**. Así, para mover el contenido del registro **x5** al registro **x10** haríamos:
 
 ```asm
-add a0, x0, a1
+add x10, x0, x5
 ```
-
-Esta misma operación la conseguimos con la **pseudoinstrucción mv**
+Esta operación es tan **frecuente**, que se ha creado la **pseudoinstrucción mv** con ese mismo fin. La operación anterior se realiza así:
 
 ```asm
-mv a0, a1
+mv x10, x5
 ```
-* **Actividad 3**: En ensamblar la instrucción anterior y comprobar cómo mv se transforma en add
 
-A partir de ahora, para mover contenido entre los registros, usaremos la **pseudoinstrucción mv**
+Este programa es la continuación del anterior. Se carga el valor 30 en el registro x5, usando li, y se lleva al registro **x10** usando **mv**:
+
+```asm
+#-- Probando la pseudoinstrucción mv
+
+	.text
+	
+	#-- Cargar el valor 30 en x5
+	li x5, 30
+	
+	#-- Llevar el valor del registro x5 al x10
+	mv x10, x5
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
+
+(Pantallazo)
+
+A partir de ahora, para mover contenido entre los registros, usaremos sempre la **pseudoinstrucción mv**
 
 ## Actividades guiadas
 
