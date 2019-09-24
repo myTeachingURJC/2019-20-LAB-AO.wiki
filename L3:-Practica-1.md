@@ -179,16 +179,35 @@ En realidad la memoria se direcciona mediante **bytes**. ¿Qué hay almacenado e
 
 Para **acceder a los datos** necesitamos conocer la **dirección** en la que se encuentran. Pero en vez de utilizar números, usamos **etiquetas**. El ensamblador se encarga de **asignar** a cada etiqueta su dirección correspondiente
 
-En el siguiente programa se declaran **5 variables**, inicializadas con los valores 1,2,3,4 y 5. Para referirnos a ellas usaremos las etiquetas *a*, *b*, *c*, *d* y *e* respectivamente. Activando la **tabla de símbolos**, comprobamos qué direcciones le corresponde a cada una
+En el siguiente programa se declaran **5 variables**, inicializadas con los valores 1,2,3,4 y 5. Para referirnos a ellas usaremos las etiquetas *a*, *b*, *c*, *d* y *e* respectivamente
+
+```asm
+#-- Ejemplo de uso de etiquetas en el
+#-- segmento de datos
+
+	.data
+	
+	#-- Almacenamos 5 variables en memoria
+	#-- inicializadas con los valores 1,2,3,4 y 5
+	#-- Cada variable es una palabra, almacenada en una 
+	#-- direccion de memoria (alineada)
+a:	.word 1
+b:	.word 2
+c:	.word 3
+d:	.word 4
+e:	.word 5
+```
+
+Activando la **tabla de símbolos**, comprobamos qué direcciones le corresponde a cada una
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/data-05.png)
 
 TODO
+Programa de las etiquetas (codigo y datos)
 
 ### Volcado del segmento de datos a fichero
 
-TODO
-Programa de las etiquetas (codigo y datos)
+
 
 ## Instrucciones de acceso a memoria: lw y sw
 
