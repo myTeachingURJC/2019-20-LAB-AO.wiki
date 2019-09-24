@@ -114,6 +114,8 @@ A partir de ahora, para mover contenido entre los registros, usaremos sempre la 
 
 ## El segmento de datos (data)
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/segmento-datos-01.png)
+
 ## Actividades guiadas
 
 TODO
