@@ -39,18 +39,37 @@ Para **facilitar** la labor del programador, además de las **instruccions bási
 
 ### li: Carga de un dato inmediato
 
-Hemos aprendido que para **cargar un dato** en cualquier registro lo hacemos con la instrucción **addi**. Asi por ejemplo, si queremos inicializar el registro **x5** con el valor **10**, hacemos:
+Hemos aprendido que para **cargar un dato** en cualquier registro lo hacemos con la instrucción **addi**. Asi por ejemplo, si queremos inicializar el registro **x5** con el valor **30**, hacemos:
 
 ```asm
-addi x5, x0, 10   #-- x5 = 10
+addi x5, x0, 30   #-- x5 = 30
 ```
-Esta operación de cargar datos en un registro es **MUY HABITUAL**. Por eso se ha creado una pseudoinstrucción propia: **li** (load inmediate). La asignación anterior se haría así:
+Esta operación de cargar datos en un registro es **MUY HABITUAL**. Por eso se ha creado una **pseudoinstrucción** para ello: **li** (load inmediate). La asignación anterior se haría así:
 
 ```asm
-li x5, 10   #-- x5 = 10
+li x5, 30   #-- x5 = 30
 ```
 
-El programa **ensamblador** detecta que se trata de una pseudoinstrucción y la traduce a la **instrucción real**: **addi x5, x0, 10**
+El programa **ensamblador** detecta que se trata de una pseudoinstrucción y la traduce a la **instrucción real**: **addi x5, x0, 30**
+
+Introducimos el siguiente programa en el **simulador**. Simplemente asigna el valor 30 al registro x5 y termina
+
+```asm
+#-- Probando la pseudoinstrucciónn li
+
+	.text
+	
+	#-- Cargar el valor 30 en x5
+	li x5, 30
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
+
+Lo **ensamblamos** y nos fijamos en la primera instrucción
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/pseudo-01.png)
 
 (Pantallazo)
 
