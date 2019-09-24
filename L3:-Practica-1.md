@@ -244,7 +244,21 @@ Si observamos el fichero **binario**, desde el terminal con la utilidad **hd**, 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/dump-03.png)
 
-## Instrucciones de acceso a memoria: lw y sw
+## Instrucciones de acceso a memoria: load y store
+
+Nuestros programas usan el segmento de datos para leer datos y almacenar resultados. Sólo se puede acceder a memoria usando dos tipos de instrucciones, denominadas load y store. Los **valores transferidos** pueden ser **palabras** (32 bits), **medias palabras** (16 bits) o **bytes**
+
+* **Instrucciones de load**: Se usan para leer de la memoria un valor y guardarlo en un registroes
+  * **lw** (load word): Leer una palabra
+  * **lh** (load half-word): Leer una media palabra
+  * **lb** (load byte): Leer un byte
+* **Instrucciones store**: Almacenar un registro en una posición de memoria
+  * **sw** (store word): Almacenar una palabra
+  * **sh** (store half-world): Almacenar una media palabra
+  * **sb** (store byte): Almacenar un byte
+
+Según el dato con el que estemos trabajando (palabra, media palabra o byte) tenemos las instrucciones:
+
 
 TODO
 
