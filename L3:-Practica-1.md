@@ -306,7 +306,7 @@ Así, si bien en el programa fuente tenemos **3 instrucciones en ensamblador**, 
 
 ### Lectura de una variable
 
-Mientras no nos indiquen lo contrario, siempre supondremos que las variables numéricas son palabras (32 bits). Por tanto, para leer una variable usaremos la instrucción **lw**
+Mientras no nos indiquen lo contrario, siempre supondremos que las **variables numéricas** son **palabras** (32 bits). Como nuestro RISC-V es de 32-bits, este es el tamñao natural de los datos. Por tanto, para **leer una variable** usaremos la instrucción **lw**
 
 El **formato** de esta instrucción es el siguiente:
 
