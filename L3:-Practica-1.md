@@ -184,11 +184,15 @@ TODO
 TODO
 Programa de las etiquetas (codigo y datos)
 
+## Instrucciones de acceso a memoria: lw y sw
+
+TODO
+
+
 ## Actividades guiadas
 
 TODO
 
-* Instrucciones ld y st
 * Instrucción la
 * Ejemplo: Contador en la memoria
 * Escritura de bytes, medias palabras y palabras en la memoria
