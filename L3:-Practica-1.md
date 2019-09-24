@@ -144,12 +144,14 @@ En este **programa de ejemplo** se inicializa la **primera posición** del **seg
 
 Este programa **NO** tiene código, por lo que **NO** se generará ningún código máquina. Pero **SI** tiene datos, que deberán estar en el segmento de datos. Cargamos el programa en el **simulador** y le damos a **ensamblar**
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/data-01.png)
+
+En la ventana con la información del **segmento de código** vemos que efectivamente **NO hay nada**. Está vacio. Nos fijamos en la ventana que está debajo: es la **ventana del segmento de datos**. La identificamos porque tiene el título **Data segment**
+
+En la **izquierda** están las **direcciones**, empezando en la **0x1001000**, que ya sabemos que es la **dirección inicial** del **segmento de datos**. En la derecha se encuentran las palabras (de 32 bits) almacenadas en esas posiciones de memoria. Identificamos la que hemos colocado: **0xBEBECAFE**
 
 TODO
 
-Directiva .data
-Palabras: .word
 
 ## Actividades guiadas
 
