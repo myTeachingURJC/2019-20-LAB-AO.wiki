@@ -341,7 +341,7 @@ Ahora **ejecutamos** el programa, bien a paso a paso o bien del tirón (porque n
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/lw-02.png)
 
-Efectivamente en el **registro x6** tenemos el valor de la **variable var1**: 0xCAFEBACA. Y el registro x5 tiene su dirección. ¡Ya hemos leido nuestra primera variable! :smiley:
+Efectivamente en el **registro x6** tenemos el valor de la **variable var1**: 0xCAFEBACA. Y el registro x5 tiene su dirección. **¡Ya hemos leido nuestra primera variable!** :smiley:
 
 ## Actividades guiadas
 
