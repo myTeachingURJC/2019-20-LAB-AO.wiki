@@ -612,9 +612,6 @@ En esta **animación** se muestra en funcionamiento:
 
 TODO
 
-* Ejemplo: Contador en la memoria
-* Ejecicios de almacenamiento en determinadas direcciones
-
 ### Ejercicio 1
 
 ### Ejercicio 2
