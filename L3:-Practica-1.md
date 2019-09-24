@@ -170,8 +170,11 @@ Vemos que las palabras introducidas están **situadas una a continuación de otr
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/data-03.png)
 
+En realidad la memoria se direcciona mediante **bytes**. ¿Qué hay almacenado en las direcciones que NO están alineadas? Se usa el mismo criterio que ya conocemos para el almacenamiento del código máquina: **Little Endian**: los bytes de menor peso siempre en la dirección menor (la alineada). Así, las **dos primeras palabras** del segmento de datos del ejemplo anterior están almacenadas de la siguiente forma:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/data-04.png)
+
 TODO
-Almacenamiento de los bytes (little endian)
 Programa de las etiquetas (codigo y datos)
 
 ## Actividades guiadas
