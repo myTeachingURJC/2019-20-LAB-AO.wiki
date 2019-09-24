@@ -479,6 +479,8 @@ Se accede a la dirección de memoria indicada en el **registro fuente** (RS2) al
 
 Completaremos el ejemplo de la suma anterior, pero almacenando el resultado en la **variable suma**. Así, estamos calculando la expresión: **suma = a + b**, donde *a*, *b* y *suma* son **variables** que están situadas en memoria
 
+Para **guardar el resultado** accedemos a la posición de memoria **8(x5)**, ya que sabemos que ahí es donde está la variable *suma*. Haciéndolo de esta manera **ahorramos instrucciones**
+
 ```asm
 #-- Ejemplo de suma de las variables a y b, 
 #-- situadas en memoria. El resultado se 
