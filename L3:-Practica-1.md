@@ -114,7 +114,13 @@ A partir de ahora, para mover contenido entre los registros, usaremos sempre la 
 
 ## El segmento de datos (data)
 
+Los programas, además del código, tienen **datos**. Se almacenan en una región de la memoria que se llama **segmento de datos** (data) que comienza a partir de la dirección **0x1001000**, justo después del segmento de código. El **mapa de memoria** es así:
+
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/segmento-datos-01.png)
+
+Fíjate que los datos se almacenan de forma **separa al código**, en zonas diferentes de la memoria. El espacio asignado para el código es de aproximadamente 252MB
+
+TODO
 
 ## Actividades guiadas
 
