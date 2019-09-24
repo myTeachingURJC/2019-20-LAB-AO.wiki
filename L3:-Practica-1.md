@@ -150,8 +150,27 @@ En la ventana con la información del **segmento de código** vemos que efectiva
 
 En la **izquierda** están las **direcciones**, empezando en la **0x1001000**, que ya sabemos que es la **dirección inicial** del **segmento de datos**. En la derecha se encuentran las palabras (de 32 bits) almacenadas en esas posiciones de memoria. Identificamos la que hemos colocado: **0xBEBECAFE**
 
+Para introducir **más palabras** se pueden añadir en la misma directiva .word separas con comas o bien colocar nuevas directivas .word. Utilizaremos ambos métodos  para situar **cinco palabras** en el segmento de datos
+
+```asm
+#-- Programa para situar 5 palabras en el segmento de datos
+
+	.data
+	
+	#-- DatoS a colocar en el segmento de datos
+	.word 0xBEBECAFE, 1, 2
+	.word 0xFACEB00C, 0xABCDEF01
+```
+
+Lo **ensamblamos** y nos fijamos en la ventana del **segmento de datos**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/data-02.png)
+
+Vemos que las palabras introducidas están **situadas una a continuación de otra**. Como son palabras, están en direcciones de **memoria alinedas**: siempre comienzan en **direcciones múltiplo de 4**:
+
+(Dibujo)
+
 TODO
-Ej. Metiendo más palabras
 Almacenamiento de los bytes (little endian)
 Programa de las etiquetas (codigo y datos)
 
