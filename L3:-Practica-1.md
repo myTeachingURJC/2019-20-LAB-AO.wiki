@@ -604,8 +604,9 @@ Ahora le damos a **ejecutar**, varias veces. Veremos cómo se van poniendo **azu
 
 Cuando hemos **terminado** pinchamos en el botón de **Close**
 
-En esta **animación** se muestra el funcionamiento:
+En esta **animación** se muestra en funcionamiento:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/monitor-05.gif)
 
 ## Actividades NO guiadas
 
