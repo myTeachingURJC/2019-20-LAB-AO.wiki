@@ -294,6 +294,10 @@ Al **ensamblarlo** y **ejecutarlo** obtenemos lo siguiente
 
 Efectivamente en el **registro x5** tenemos la dirección de la memoria donde se encuentra el dato: **0x10010000**, que es además la dirección de comienzo del segmento de datos
 
+### ¡la es una pseudo-instrucción!
+
+Vamos a fijarnos con más detenimiento en el programa anterior. Vemos que la **pseudo-instrucción la** se ha traducido a **¡dos instrucciones básicas del RISC-V!**
+
 TODO
 
 (Comentar que la es una pseudoinstruccion que en realidad son 2 instrucciones del risc-v)
