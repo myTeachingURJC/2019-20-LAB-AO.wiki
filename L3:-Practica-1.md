@@ -246,7 +246,7 @@ Si observamos el fichero **binario**, desde el terminal con la utilidad **hd**, 
 
 ## Instrucciones de acceso a memoria: load y store
 
-Nuestros programas usan el segmento de datos para leer datos y almacenar resultados. Sólo se puede acceder a memoria usando dos tipos de instrucciones, denominadas load y store. Los **valores transferidos** pueden ser **palabras** (32 bits), **medias palabras** (16 bits) o **bytes**
+Nuestros programas usan el **segmento de datos** para **leer datos** y **almacenar resultados**. Sólo se puede acceder a memoria usando dos tipos de instrucciones, denominadas **load** y **store**. Los **valores transferidos** pueden ser **palabras** (32 bits), **medias palabras** (16 bits) o **bytes**
 
 * **Instrucciones de load**: Se usan para leer de la memoria un valor y guardarlo en un registroes
   * **lw** (load word): Leer una palabra
