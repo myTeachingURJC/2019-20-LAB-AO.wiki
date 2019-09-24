@@ -455,7 +455,7 @@ b:      .word 30
 * ¿Cuantos bytes ocupa el código en memoria?
 * ¿Cuántos bytes hemos ahorrado con respecto a la versión anterior?
 
-
+### La instrucción sw
 
 TODO
 
