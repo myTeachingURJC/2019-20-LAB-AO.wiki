@@ -121,9 +121,9 @@ Los programas, además del código, tienen **datos**. Se almacenan en una regió
 
 Fíjate que los datos se almacenan de forma **separa al código**, en zonas diferentes de la memoria. El espacio asignado para el código es de aproximadamente 252MB
 
-### Inicializando el segmento de datos con valores
+### Inicializando el segmento de datos con palabras
 
-Para **colocar dato**s en el segmento de datos, de forma que estén almacenados para usarlos después desde nuestros programas, usamos primero la **directiva .data**. Con esto le decimos al **ensamblador** que lo que viene a continuación son **datos**, y que por tanto se deben almacenar en el **segmento de datos**
+Para **colocar datos** en el segmento de datos, de forma que estén almacenados para usarlos después desde nuestros programas, usamos primero la **directiva .data**. Con esto le decimos al **ensamblador** que lo que viene a continuación son **datos**, y que por tanto se deben almacenar en el **segmento de datos**
 
 Usando la directiva **.word** indicamos el **dato** (una palabra de 32 bits) que se almacenará en esa posición
 
