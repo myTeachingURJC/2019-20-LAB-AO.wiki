@@ -27,7 +27,7 @@
   * [Suma de dos variables. Versión 2](#suma-de-dos-variables-versi%C3%B3n-2)
   * [La instrucción sw](#la-instrucci%C3%B3n-sw)
   * [Almacenando la suma de dos variables en otra variable](#almacenando-la-suma-de-dos-variables-en-otra-variable)
-* [Actividades guiadas](#actividades-guiadas)
+* [Ejemplo: rellenando la memoria con valores](#ejemplo-rellenando-la-memoria-con-valores)
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
