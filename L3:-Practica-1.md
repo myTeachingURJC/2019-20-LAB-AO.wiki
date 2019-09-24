@@ -151,19 +151,19 @@ En la ventana con la información del **segmento de código** vemos que efectiva
 En la **izquierda** están las **direcciones**, empezando en la **0x1001000**, que ya sabemos que es la **dirección inicial** del **segmento de datos**. En la derecha se encuentran las palabras (de 32 bits) almacenadas en esas posiciones de memoria. Identificamos la que hemos colocado: **0xBEBECAFE**
 
 TODO
-
+Ej. Metiendo más palabras
+Almacenamiento de los bytes (little endian)
+Programa de las etiquetas (codigo y datos)
 
 ## Actividades guiadas
 
 TODO
 
-* Segmento de datos
 * Instrucciones ld y st
 * Instrucción la
 * Ejemplo: Contador en la memoria
 * Escritura de bytes, medias palabras y palabras en la memoria
 * La sesión 5 es sobre datos: https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L5:-Pr%C3%A1ctica-2-2
-* pseudo-instrucciones??
 * Ejecicios de almacenamiento en determinadas direcciones
 * Manipulacion de cadenas
 
