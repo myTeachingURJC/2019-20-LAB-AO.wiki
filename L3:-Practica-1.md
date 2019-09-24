@@ -306,6 +306,12 @@ Así, si bien en el programa fuente tenemos **3 instrucciones en ensamblador**, 
 
 ### Lectura de una variable
 
+Mientras no nos indiquen lo contrario, siempre supondremos que las variables numéricas son palabras (32 bits). Por tanto, para leer una variable usaremos la instrucción **lw**
+
+El **formato** de esta instrucción es el siguiente:
+
+(Dibujo)
+
 En este ejemplo leemos la variable **var1** de la memoria y la situamos en el **registro x6**. Previamente cargamos su **dirección** en **x5** para poder leerla. Siempre que no nos indiquen lo contrario, supondremos que las variables son siempre palabras (32 bits)
 
 ```asm
