@@ -52,7 +52,7 @@
 
 ## Introducción
 
-TODO
+En el RISC-V todos los cálculos se hacen usando sus **32 registros internos**. Sin embargo, en los programas reales tenemos muchos más datos que deben estar **almacenados** en la memoria. Son nuestras **variables**. Aprenderemos a definirlas, inicializarlas y utilizarlas
 
 ## Pseudoinstrucciones li y mv
 
