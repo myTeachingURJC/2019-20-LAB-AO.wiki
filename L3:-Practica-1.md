@@ -635,6 +635,60 @@ Cuando se pide calcular el **tamaño de un programa** en memoria, siempre nos re
  
 ### Ejercicio 2
 
+**Analiza** el siguiente programa
+
+```asm
+	.data
+	
+a:
+b:
+	.word 1,2,3,4
+c:
+	.word 10
+	.word 20
+d:	.word 30
+e:
+
+	.text
+	
+	li a7, 10
+	ecall 
+```
+1. ¿Cuántas palabras hay almacenadas en el segmento de datos?
+2. ¿Cuántos bytes ocupa el segmento de datos?
+3. ¿Cuántos bytes ocupa el programa?
+4. Escribe en una tabla las direcciones de las etiquetas:
+
+| Etiqueta | Dirección |
+|----------|-----------|
+|  a       |           |
+|  b       |           |
+|  c       |           |
+|  d       |           |
+|  e       |           |
+
+5. ¿Qué palabra hay almacenada en la dirección 0x10010014?
+6. Rellena esta tabla, indicando qué bytes están almacenados en cada dirección
+
+|  Dirección |  Byte  |
+|------------|--------|
+| **0x10010000** |        |
+| 0x10010001 |        |
+| 0x10010002 |        |
+| 0x10010003 |        |
+| **0x10010004** |        |
+| 0x10010005 |        |
+| 0x10010006 |        |
+| 0x10010007 |        |
+| ---------  | -----  |
+| **0x10010018** |        |
+| 0x10010019 |        |
+| 0x1001001A |        |
+| 0x1001001B |        |
+
+7. Vuelca el segmento de datos a un fichero en formato hexadecimal
+
+
 ### Ejercicio 3
 
 ### Ejercicio 4
