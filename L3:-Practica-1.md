@@ -733,9 +733,19 @@ Las variables *a*,*b*,*c*,*d* y *f* están en la memoria, inicializadas con los 
 
 ### Ejercicio 8
 
+1. **Escribe** un programa que calcule la [sucesión de Fibonacci](https://es.wikipedia.org/wiki/Sucesi%C3%B3n_de_Fibonacci). En las variables **f0** y **f1** se deben almacenar los valores iniciales: **0** y **1** y a partir de ellos se calculan el resto de los términos de la sucesión, que se irán almacenando en **palabras consecutivas** de la memoria
+
+El cálculo se realiza **indefinidamente**, usando un **bucle infinito**. Para probarlo coloca un **Breakpoint** y ejecuta el programa manualmente para comprobar que en la memoria aparecen los términos de la sucesión
+
+2. Quita el breakpoint y dale a **ejecutar**... Espera unos segundos. ¿Qué sucede? ¿Sabrías explicar qué ha pasado?
+
 ### Ejercicio 9 
 
+Utiliza el **monitor de memoria** con el programa anterior de Fibonacci. Pon un breakpoint y comprueba si se accede a todas las posiciones de memoria secuencialmente
+
 ### Ejercicio 10
+
+En un sistema con RISC-V...
 
 # Autores
 
