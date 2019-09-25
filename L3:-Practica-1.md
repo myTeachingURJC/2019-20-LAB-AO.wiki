@@ -721,7 +721,7 @@ e:
 
 ### Ejercicio 7
 
-1. **Escribe** un programa que **calcule** la siguiente **expresión**: *f = (a + b + c) - (d - 3)*. Implementa la expresión tal cual, sin hacer simplificaciones y respetando la prioridad de los paréntesis
+1. **Escribe** un programa (expresion.s) que **calcule** la siguiente **expresión**: *f = (a + b + c) - (d - 3)*. Implementa la expresión tal cual, sin hacer simplificaciones y respetando la prioridad de los paréntesis
 
 Las variables *a*,*b*,*c*,*d* y *f* están en la memoria, inicializadas con los valores *-5*, *2*, *30*, *5* y *0* respectivamente. El resultado final se debe depositar en la variable *f*
 
