@@ -698,6 +698,12 @@ e:
 
 ### Ejercicio 4
 
+1. **Escribe** un programa en ensamblador (vardir.s) que defina **4 variables**: *a*,*b*,*c* y *d* inicializadas a *0*. Debe cargar en los registros *x5*,*x6*,*x7* y *x8* las **direcciones** de cada una de ellas usando 4 pseudoinstrucciones **la**
+
+2. Ensambla el programa. Abre la tabla de símbolos y comprueba que en los registros x5-x8 se han cargado las direcciones de las variables a-d respectivamente
+
+3. ¿Cuántos bytes ocupa el programa?
+
 ### Ejercicio 5
 
 ### Ejercicio 6
