@@ -31,7 +31,14 @@ TODO
 
 TODO
 
-
+* Llamadas al sistema
+* Uso de los registros
+* Llamada al sistema: exit
+* Llamada al sistema: read int
+* Llamada al sistema: pritn int
+* Suma de dos numeros: almacenamiento en memoria, suma, y guardado en memoria
+* Cadenas de caracteres
+* Servicio: print string
 
 
 
