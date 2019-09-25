@@ -688,8 +688,13 @@ e:
 
 7. Vuelca el **segmento de datos** a un fichero en **formato hexadecimal**
 
-
 ### Ejercicio 3
+
+**Escribe** un programa (variables4.s) que tenga un **segmento de datos** con **4 variables**: *v1*, *v2*, *v3* y *v4*, inicializadas con los valores *0x12345678*, *0x11223344*, *0xCACABACA*, *0x00FABADA* respectivamente. En el segmento de código sólo deben estar las instrucciones para terminar
+
+1. Ensambla el programa y comprueba que las palabras se encuetran en el segmento de datos
+2. Exporta el segmento de datos a un fichero hexadecimal (variables4.hex) y comprueba que esté los valores de las 4 variables
+3. Exporta el segmento de datos a un fichero binario (variables4.bin) y examina los bytes con el comando hd (o cualquier visor hexadecimal que tengas instalado en tu sistema). ¿Qué byte está almacenado en la quinta posición? ¿A qué dirección corresponde?
 
 ### Ejercicio 4
 
