@@ -7,8 +7,13 @@
   * SAM: Miércoles, 25-Septiembre-2019
   * Teleco: Viernes,27-Septiembre-2019  
 * **Objetivos de la sesión**:
-  TODO
-
+  * Aprender a manejar variables
+  * Entender el segmento de datos
+  * Entender las pseudoinstrucciones
+  * Saber cómo leer palabras de la memoria, y almacenarlas
+  * Instrucciones lw, sw
+  * Pseudoinstrucciones li, mv, la
+  
 ## Contenido
 
 * [Pseudoinstrucciones li y mv](#pseudoinstrucciones-li-y-mv)
