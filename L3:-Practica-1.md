@@ -627,11 +627,11 @@ Cuando se pide calcular el **tamaño de un programa** en memoria, siempre nos re
 
 1. **Escribe** un programa en ensamblador (**init.s**) para inicializar los registros *x5*, *x6*, *x7* y *x8* con los valores *5*, *6*, *7* y *8* respectivamente. Utiliza **li**. Además, estos valores se deben **transferir** a los registros *x15*, *x16*, *x17* y *x18* respectivamente: x15 = x5, x16 = x6, x17 = x7 y x18 = x8. Usa **mv**. Por último el programa termina
 
-2. ¿Cuántas instrucciones tiene el programa?
+2. ¿Cuántas **instrucciones** tiene el programa?
 
-3. ¿Cuántos bytes ocupa el programa?
+3. ¿Cuántos **bytes** ocupa el programa?
 
-4. Obtén el código máquina exportando a un fichero en formato hexadecimal (init.hex)
+4. Obtén el **código máquina** exportando a un fichero en **formato hexadecimal** (init.hex)
  
 ### Ejercicio 2
 
