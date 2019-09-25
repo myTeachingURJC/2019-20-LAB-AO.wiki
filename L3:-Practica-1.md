@@ -694,7 +694,7 @@ e:
 
 1. **Ensambla** el programa y comprueba que las palabras se encuentran en el **segmento de datos**
 2. **Exporta** el **segmento de datos** a un fichero **hexadecimal** (variables4.hex) y comprueba que estén los valores de las 4 variables
-3. **Exporta** el **segmento de datos** a un fichero **binario** (variables4.bin) y examina los bytes con el comando hd (o cualquier visor hexadecimal que tengas instalado en tu sistema). ¿Qué byte está almacenado en la **quinta** posición? ¿A qué dirección corresponde?
+3. **Exporta** el **segmento de datos** a un fichero **binario** (variables4.bin) y examina los bytes con el comando hd (o cualquier visor hexadecimal que tengas instalado en tu sistema). ¿Qué byte está almacenado en la **quinta** posición? ¿A qué **dirección** corresponde?
 
 ### Ejercicio 4
 
