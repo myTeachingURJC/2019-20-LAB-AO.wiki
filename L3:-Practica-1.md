@@ -706,6 +706,11 @@ e:
 
 ### Ejercicio 5
 
+1. **Modifica** el programa anterior para que cargue los valores de las variables *a*,*b*,*c* y *d* en los registros *x10*, *x11*, *x12* y *x13*. En el **segmento de datos** las variables deben estar inicializadas a *1*,*2*,*3* y *4* respectivamente. Ensambla el programa y **comprueba** que los registros **x10-x13** tiene los valores 1,2,3 y 4 respectivamente
+
+2. ¿Cuántos bytes ocupa el programa?
+
+
 ### Ejercicio 6
 
 ### Ejercicio 7
