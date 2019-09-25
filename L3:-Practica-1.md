@@ -686,7 +686,7 @@ e:
 | 0x1001001A |        |
 | 0x1001001B |        |
 
-7. Vuelca el segmento de datos a un fichero en formato hexadecimal
+7. Vuelca el **segmento de datos** a un fichero en **formato hexadecimal**
 
 
 ### Ejercicio 3
