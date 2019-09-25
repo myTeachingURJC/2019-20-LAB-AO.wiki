@@ -619,7 +619,7 @@ li a7, 10
 ecall
 ```
 
-Todavía no hemos visto qué significa esto (aunque lo podemos intuir), pero hay que usarlar
+Ten en cuenta que estas instrucciones **modifican** el contenido del **registro x17** (ya veremos por qué). Si usas el registro x17 comprueba su valor antes de llamar a estas instrucciones. Todavía no hemos visto qué significa esto (aunque lo podemos intuir), pero hay que usarlar siempre para terminar nuestros programas
 
 Cuando se pide calcular el **tamaño de un programa** en memoria, siempre nos referimos al **código** y No a los datos. Cuando se quiera saber el **tamaño de los datos** se mencionará explícitamente
 
