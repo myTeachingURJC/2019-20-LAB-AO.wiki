@@ -753,7 +753,10 @@ Las direcciones a comprobar son  4, correspondientes a las palabras 1, 4,5 y 8 d
 
 ### Ejercicio 11
 
-TODO
+**Escribe** un programa que genere este patrón de acceso a memoria en el visualizar de memoria :-)
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/Ejercicio-11.png)
+
 
 # Autores
 
