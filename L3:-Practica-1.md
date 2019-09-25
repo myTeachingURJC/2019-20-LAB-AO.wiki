@@ -713,6 +713,10 @@ e:
 
 ### Ejercicio 6
 
+Haz una **nueva versión** del programa anterior (vardir3.s) que haga lo mismo PERO usando sólo el **registro x5** con la **dirección de la variable a**. Este registro NO se puede modificar, siempre debe contener la dirección de a, y es el **único** que se puede usar para acceder al **resto de variables**. En los registros x10-x13 se deben cargar los valores de las variables a,b,c y d (que valen 1,2,3 y 4) (Igual que en la versión anterior)
+
+Tienes que conseguir que el programa ocupe menos de xx bytes
+
 ### Ejercicio 7
 
 ### Ejercicio 8
