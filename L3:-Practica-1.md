@@ -610,10 +610,29 @@ En esta **animación** se muestra en funcionamiento:
 
 ## Actividades NO guiadas
 
-TODO
+Para aprender es necesario **practicar**. Es necesario **pensar**. Y cuando una cosa no te salga a la primera, es el momento de volver a pensar. Y volver a intentarlo. Estos ejericios son **muy fáciles**. Están pensados para que organices las ideas. Pero es necesario que los hagas. Tienes que asimilar los conceptos
+
+En los ejercicios en los que haya que hacer un programa que **termine**, se deben utilizar las instrucciones:
+
+```asm
+li a7, 10
+ecall
+```
+
+Todavía no hemos visto qué significa esto (aunque lo podemos intuir), pero hay que usarlar
+
+Cuando se pide calcular el **tamaño de un programa** en memoria, siempre nos referimos al **código** y No a los datos. Cuando se quiera saber el **tamaño de los datos** se mencionará explícitamente
 
 ### Ejercicio 1
 
+1. **Escribe** un programa en ensamblador (**init.s**) para inicializar los registros *x5*, *x6*, *x7* y *x8* con los valores *5*, *6*, *7* y *8* respectivamente. Utiliza **li**. Además, estos valores se deben **transferir** a los registros *x15*, *x16*, *x17* y *x18* respectivamente: x15 = x5, x16 = x6, x17 = x7 y x18 = x8. Usa **mv**. Por último el programa termina
+
+2. ¿Cuántas instrucciones tiene el programa?
+
+3. ¿Cuántos bytes ocupa el programa?
+
+4. Obtén el código máquina exportando a un fichero en formato hexadecimal (init.hex)
+ 
 ### Ejercicio 2
 
 ### Ejercicio 3
