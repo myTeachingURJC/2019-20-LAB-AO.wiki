@@ -745,7 +745,15 @@ Utiliza el **monitor de memoria** con el programa anterior de Fibonacci. Pon un 
 
 ### Ejercicio 10
 
-En un sistema con RISC-V...
+En un sistema con RISC-V que está funcionando en la estación espacial internacional se ha detectado la llegada de unos rayos gamas que podrían haber **destruido** ciertas direcciones de memoria. Necesitamos crear un programa que acceda a esas posiciones, y sólo ha esas, escribiendo el valor **0xAA5555AA** en ellas
+
+Las direcciones a comprobar son  4, correspondientes a las palabras 1, 4,5 y 8 del segmento de datos. Al ejecutar el programa, se debe generar el siguiente patrón en el **Monitor de memoria**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/Ejercicio-10.png)
+
+### Ejercicio 11
+
+TODO
 
 # Autores
 
