@@ -737,7 +737,7 @@ Las variables *a*,*b*,*c*,*d* y *f* están en la memoria, inicializadas con los 
 
 El cálculo se realiza **indefinidamente**, usando un **bucle infinito**. Para probarlo coloca un **Breakpoint** y ejecuta el programa manualmente para comprobar que en la memoria aparecen los términos de la sucesión
 
-2. Quita el breakpoint y dale a **ejecutar**... Espera unos segundos. ¿Qué sucede? ¿Sabrías explicar qué ha pasado?
+2. Quita el breakpoint y dale a **ejecutar**... (Deja configurada el simulador para funcionar a la máxima velocidad). Espera unos 10 segundos. ¿Qué sucede? ¿Sabrías explicar qué ha pasado?
 
 ### Ejercicio 9 
 
