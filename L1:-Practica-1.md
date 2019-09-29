@@ -15,13 +15,13 @@
 
 * **Fecha**: 2019/Sep/29
 
-# Vídeo 1/2
+### Vídeo 1/2
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/GYvBAHdkRwk/0.jpg)](https://www.youtube.com/watch?v=GYvBAHdkRwk&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx)
 
-# Vídeo 2/2
+### Vídeo 2/2
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
