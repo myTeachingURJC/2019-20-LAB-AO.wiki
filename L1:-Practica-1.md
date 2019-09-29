@@ -11,6 +11,14 @@
   * Ejecutar y depurar los programas "hola mundo"
   * Instrucción de suma: addi
 
+## Vídeo 1/2
+
+* **Fecha**: 2019/Sep/29
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/GYvBAHdkRwk/0.jpg)](https://www.youtube.com/watch?v=GYvBAHdkRwk&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx)
+
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)
