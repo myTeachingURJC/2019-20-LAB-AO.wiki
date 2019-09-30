@@ -90,9 +90,13 @@ La **zona** del mapa de memoria situada en la parte superior se denomina **MMIO*
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/es-01.png)
 
-El **acceso** a estas posiciones de memoria es igual que al resto de la memoria: necesitamos colocar en un registro la **dirección**
+El **acceso** a estas posiciones de memoria es igual que al resto de la memoria: necesitamos colocar en un registro la **dirección** en donde se encuentra el periférico. Usaremos las instrucciones de **load** y **store** para leer o escribir en el periférico respectivamente
 
 ### Puerto de salida de 8 bits
+
+Una manera muy utilizada para **enviar información** hacia el **exterior** es mediante los **puertos de salida** de 8 bits (aunque pueden ser de mayor cantidad de bits). Lo que se encuentra **mapeado** es un **registro**. Al hacer un **store** se escribe el valor en este registro, y sus **bits** salen al **exterio**r a través de los pines
+
+(Dibujo Alhambra con los LEDs)
 
 TODO
 
