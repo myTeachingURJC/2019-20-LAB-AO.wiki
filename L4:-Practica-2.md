@@ -80,11 +80,12 @@ bucle:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/constante-01.png)
 
-En el editor habíamos especificado **li x5, INICIAL**, pero el ensamblador ha sustituido el identificador INICIAL por su valor 20
+En el editor habíamos especificado **li x5, INICIAL**, pero el ensamblador ha sustituido el identificador INICIAL por su **valor 20**. Es el mismo comportamiento que ocurre con el **#define** del **lenguaje C**
+
+## Periféricos mapeados en memoria (MMIO)
 
 TODO
 
-* Acceso a periféricos mapeados en memoria
 * Puerto de salida (Hardware real)
 * Display de 7 segmentos
 
