@@ -85,6 +85,8 @@ En el editor habíamos especificado **li x5, INICIAL**, pero el ensamblador ha s
 
 ## Periféricos mapeados en memoria (MMIO)
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/es-01.png)
+
 TODO
 
 * Puerto de salida (Hardware real)
