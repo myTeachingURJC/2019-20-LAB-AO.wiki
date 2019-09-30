@@ -68,6 +68,28 @@ En ambos casos comprobamos que el programa funciona correctamente **simulándolo
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-01-1.png)
 
+#### Ejercicio 2
+
+Basta con **sustituir** la instrucción *addi x5, x5, 1* por **addi x5, x5, 2**. De esta forma en cada vuelta del bucle se realizará la operación x5 = x5 + 2, en vez de x5 = x5 + 1
+
+```asm
+# Solucion a la actividad no guiada 2
+#-- Programa contador que se incremete de dos en dos
+
+	.text
+	
+	#-- Inicializar el regitro x5 a 0
+	addi x5, x0, 0
+	
+bucle:
+	#-- Incrementar x5 en dos unidades
+        #-- x5 = x5 + 2
+	addi x5, x5, 2
+	
+	#-- Repetir indefinidamente
+	b bucle
+```
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
