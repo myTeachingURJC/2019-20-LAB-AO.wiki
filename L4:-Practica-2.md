@@ -76,11 +76,14 @@ bucle:
 	
 ```
 
+**Ensamblamos** el programa, y nos fijamos en la ventana del segmeno de código. Vemos que la instrucción de inicilización que aparece es **li x5, 20**
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/constante-01.png)
+
+En el editor habíamos especificado **li x5, INICIAL**, pero el ensamblador ha sustituido el identificador INICIAL por su valor 20
 
 TODO
 
-* Definiendo constantes
 * Acceso a periféricos mapeados en memoria
 * Puerto de salida (Hardware real)
 * Display de 7 segmentos
