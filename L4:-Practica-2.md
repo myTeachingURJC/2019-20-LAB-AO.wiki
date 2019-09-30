@@ -36,7 +36,7 @@ TODO
 * Puerto de salida (Hardware real)
 * Display de 7 segmentos
 
-
+### TODO
 * Llamadas al sistema
 * Uso de los registros
 * Llamada al sistema: exit
