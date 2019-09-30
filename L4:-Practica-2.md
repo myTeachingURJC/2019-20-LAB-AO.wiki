@@ -94,9 +94,9 @@ El **acceso** a estas posiciones de memoria es igual que al resto de la memoria:
 
 ### Puerto de salida de 8 bits
 
-Una manera muy utilizada para **enviar información** hacia el **exterior** es mediante los **puertos de salida** de 8 bits (aunque pueden ser de mayor cantidad de bits). Lo que se encuentra **mapeado** es un **registro**. Al hacer un **store** se escribe el valor en este registro, y sus **bits** salen al **exterio**r a través de los pines
+Una manera muy utilizada para **enviar información** hacia el **exterior** es mediante los **puertos de salida** de 8 bits (aunque pueden ser de mayor cantidad de bits). Lo que se encuentra **mapeado** es un **registro**. Al hacer un **store** se escribe el valor en este registro, y sus **bits** salen al **exterior** a través de los pines
 
-(Dibujo Alhambra con los LEDs)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/es-02.png)
 
 TODO
 
