@@ -184,7 +184,9 @@ Es debido a una **errata** en los **comentarios**. En vez del símbolo **#**, se
 ```asm
 beq x17,x0,fin  #-- Comprueba terminacion
 ```
+Lo mismo ha ocurrido en el otro **comentario**. En los ensambladores de otros microprocesadores, el símbolo ; se utiliza para introducir comentarios, pero en el RISC-V se usa #
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-2.png)
 
 
 # Autores
