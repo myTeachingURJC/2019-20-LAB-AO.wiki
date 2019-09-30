@@ -6,8 +6,8 @@
   
 ## Contenido
 
-* [Práctica 1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/SOLUCIONES-a-los-ejercicios#pr%C3%A1ctica-1)
-  * 
+* [Práctica 1](#pr%C3%A1ctica-1)
+  * [Sesión 1-1](#sesi%C3%B3n-1-1)
 * TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
