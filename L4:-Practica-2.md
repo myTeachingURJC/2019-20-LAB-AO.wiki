@@ -85,6 +85,8 @@ En el editor habíamos especificado **li x5, INICIAL**, pero el ensamblador ha s
 
 ## Periféricos mapeados en memoria (MMIO)
 
+La **zona** del mapa de memoria situada en la parte superior se denomina **MMIO** (Memory mapped I/O): **Entrada/salida mapeada en memoria**. En esas direcciones se encuentran todos los **periféricos** de nuestro sistema. La **comunicación** con ellos se realiza igual que un **acceso a memoria**: Con la instrucción **store** se envía información a los periféricos y con la instrucción **load** se lee de ellos.  Pero para el RISC-V es **exactamente igual que cualquier otro acceso a memoria**
+
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/es-01.png)
 
 TODO
