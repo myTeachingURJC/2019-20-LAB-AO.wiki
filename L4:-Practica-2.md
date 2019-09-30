@@ -29,6 +29,8 @@ TODO
 
 ## Introducción
 
+**Nuestros programas** se deviden en **código** y **datos**, ambos almacenados en la **memoria**. Cada uno en su segmento: de código o de datos. Las **instrucciones** del programa se almacenan en el **segmento de código**, y las **variables** en el **segmento de datos**. Nos falta una parte muy importe. ¿Cómo se comunica el procesador con el exterior?. Necesitamos una forma de realizar la **Entrada/Salida** de datos (E/S)
+
 TODO
 
 * Definiendo constantes
