@@ -96,6 +96,39 @@ Lo simulamos para comprobar que funciona correctamente. Nos fijamos en el regist
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-02-1.gif)
 
 
+#### Ejercicio 3
+
+Partimos del ejemplo del contador. Es la misma estructura. Sólo hay que inicializar los tres regisros a cero y añadir los incrementos en el bucle
+
+```asm
+# Solucion a la actividad no guiada 3
+# El registro x3 toma los valores 0,1,2,3,4,5...
+# El x4: 0,3,6,9,12,15...
+# El x5 0,5,10,15,20,25.... 
+#-- Se repite indefinidamente
+
+	.text
+	
+	#-- Inicializar los registros a 0
+	addi x3, x0, 0
+	addi x4, x0, 0
+	addi x5, x0, 0 
+	
+bucle:
+	#-- Incrementar x3 en una unidad: x3 = x3 + 1
+	addi x3, x3, 1
+	
+	#-- Incrementar x4 en 3 unidades: x4 = x4 + 3
+	addi x4, x4, 3
+	
+	#-- Incrementar x5 en 5 unidades: x5 = x5 + 5
+	addi x5, x5, 5
+	
+	#-- Repetir indefinidamente
+	b bucle
+```
+
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
