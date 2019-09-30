@@ -31,6 +31,12 @@ TODO
 
 TODO
 
+* Definiendo constantes
+* Acceso a periféricos mapeados en memoria
+* Puerto de salida (Hardware real)
+* Display de 7 segmentos
+
+
 * Llamadas al sistema
 * Uso de los registros
 * Llamada al sistema: exit
