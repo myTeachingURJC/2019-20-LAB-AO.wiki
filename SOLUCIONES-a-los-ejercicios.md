@@ -166,6 +166,9 @@ Para entender mejor el valor de x6 al restar 1, activamos la opción de ver los 
 
 Se trata de una **cuenta atrás**. El registro x3 comienza en **10**, se va decrementando hasta llegar a **0**, y termina
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-05.gif)
+
+#### Ejercicio 6
 
 # Autores
 
