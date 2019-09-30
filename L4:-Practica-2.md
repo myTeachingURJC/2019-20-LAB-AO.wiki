@@ -89,6 +89,10 @@ La **zona** del mapa de memoria situada en la parte superior se denomina **MMIO*
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/es-01.png)
 
+El **acceso** a estas posiciones de memoria es igual que al resto de la memoria: necesitamos colocar en un registro la **dirección**
+
+### Puerto de salida de 8 bits
+
 TODO
 
 * Puerto de salida (Hardware real)
