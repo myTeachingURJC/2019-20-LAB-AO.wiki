@@ -13,6 +13,7 @@
 * [Introducción](#introducci%C3%B3n)
 * [Definiendo constantes: Directiva .eqv](#definiendo-constantes-directiva-eqv)
   * [Ejemplo contador con valor inicial](#ejemplo-contador-con-valor-inicial)  
+* [Periféricos mapeados en memoria](#perif%C3%A9ricos-mapeados-en-memoria-mmio)
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
