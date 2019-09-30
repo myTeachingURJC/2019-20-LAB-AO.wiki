@@ -133,6 +133,34 @@ Al **simularlo** comprobamos que efectivamente está funcionando correctamente. 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-03-1.gif)
 
+#### Ejercicio 4
+
+Las dos acciones que nos piden, inicializar y restar 1, las realizamos con la operacion de suma addi
+
+```asm
+# Solucion a la actividad no guiada 4
+#  programa que ejecute las siguientes acciones:
+#   * Inicializar el registro 6 a 0
+#   * Restarle 1
+#   * Terminar 
+
+	.text
+	
+	#-- Inicializar registro 6 a 0
+	addi x6, x0, 0
+	
+	#-- Restar 1
+	addi x6, x6, -1
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
+Para entender mejor el valor de x6 al restar 1, activamos la opción de ver los registros en **hexadecimal** y observamos que vale 0xFFFFFFFF (todos los bits a 1).  Este es el valor de -1 en complemento a dos
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-04.png)
+
+
 
 # Autores
 
