@@ -455,19 +455,29 @@ Estas actividades están pensadas para que las **hagas por tu cuenta**, sin guí
 
 **Recuerda**: El objetivo es que aprendas. No tienes que entregar nada
 
-1. **Escribe** un programa para RISC-V que asigne los siguientes valores a los registros indicados: x3=3, x4=4, x5=5, x6=6, x7=7 y x8=8. **Ejecútalo paso a paso** y comprueba que funciona correctamente
+### Ejercicio 1
 
-2. **Modifica** el [programa del contador](#un-programa-contador) de las actividades guiadas para que se incremente el registro x5 de dos en dos. Ejecútalo paso a paso para comprobar que funciona bien. ¿Cuál es la dirección de la primera instrucción?
+**Escribe** un programa para RISC-V que asigne los siguientes valores a los registros indicados: x3=3, x4=4, x5=5, x6=6, x7=7 y x8=8. **Ejecútalo paso a paso** y comprueba que funciona correctamente
 
-3. **Escribe** un programa para el RISC-V para que el registro x3 tome los valores 0,1,2,3,4,5..., el x4 0,3,6,9,12,15... y el x5 0,5,10,15,20,25.... indefinidamente. Ejecútalo paso a paso para comprobarlo
+### Ejercicio 2
 
-4. **Escribe** un programa que ejecute las siguientes acciones:
+**Modifica** el [programa del contador](#un-programa-contador) de las actividades guiadas para que se incremente el registro x5 de dos en dos. Ejecútalo paso a paso para comprobar que funciona bien. ¿Cuál es la dirección de la primera instrucción?
+
+### Ejercicio 3
+
+**Escribe** un programa para el RISC-V para que el registro x3 tome los valores 0,1,2,3,4,5..., el x4 0,3,6,9,12,15... y el x5 0,5,10,15,20,25.... indefinidamente. Ejecútalo paso a paso para comprobarlo
+
+### Ejercicio 4
+
+**Escribe** un programa que ejecute las siguientes acciones:
   * Inicializar el registro 6 a 0
   * Restarle 1
   * Terminar
   ¿Cual es el valor hexadecimal del registro 6 al terminar el programa?
 
-5. **Ejecuta** este código paso a paso. ¿Qué es lo que hace?
+### Ejercicio 5
+
+**Ejecuta** este código paso a paso. ¿Qué es lo que hace?
 
 ```asm
 	.text
@@ -481,7 +491,9 @@ a:
 	ecall
 ```
 
-6. **Ejecuta** este código paso a paso. ¿Qué es lo que hace?
+### Ejercicio 6
+
+**Ejecuta** este código paso a paso. ¿Qué es lo que hace?
 
 ```asm
 	.text
@@ -499,7 +511,9 @@ fin:
 	ecall
 ```
 
-7. El siguiente código **NO** se ensambla correctamente porque tiene **errores**. Introdúcelo en el simulador y soluciona los programas para que ensamble correctamente y se pueda ejecutar paso a paso. ¿Qué hace?
+### Ejercicio 7
+
+El siguiente código **NO** se ensambla correctamente porque tiene **errores**. Introdúcelo en el simulador y soluciona los programas para que ensamble correctamente y se pueda ejecutar paso a paso. ¿Qué hace?
 
 ```asm
 
