@@ -22,8 +22,6 @@ Solución a los ejercicios de la [Sesión de laboratorio 1-1](https://github.com
 
 #### Ejercicio 1
  
-**Escribe** un programa para RISC-V que asigne los siguientes **valores** a los registros indicados: x3=3, x4=4, x5=5, x6=6, x7=7 y x8=8. **Ejecútalo paso a paso** y comprueba que funciona correctamente
-
 La instrucción para hacer una asignación a un registro es **addi**, usando como registro fuente el **x0**
 
 ```asm
@@ -45,6 +43,15 @@ La instrucción para hacer una asignación a un registro es **addi**, usando com
   ecall
 ```
 
+**Nota avanzada**: En la **sesión 3** vimos que estas mismas asignaciones las podemos hacer con la **pseudo-instrucción li**. Es el programa ensamblador el que la convierte en la instrucciónn addi equivalente. El programa sería:
+
+```asm
+
+```
+
+En ambos casos comprobamos que el programa funciona correctamente **simulándolo** y viendo el **valor de sus registros** en la parte derecha:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-01-1.png)
 
 # Autores
 
