@@ -9,6 +9,7 @@
 * [Práctica 1](#pr%C3%A1ctica-1)
   * [Sesión 1-1](#sesi%C3%B3n-1-1)
     * [Ejercicio 1](#ejercicio-1)
+    * [Ejercicio 2](#ejercicio-2)
 * TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
