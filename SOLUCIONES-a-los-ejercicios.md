@@ -46,7 +46,22 @@ La instrucción para hacer una asignación a un registro es **addi**, usando com
 **Nota avanzada**: En la **sesión 3** vimos que estas mismas asignaciones las podemos hacer con la **pseudo-instrucción li**. Es el programa ensamblador el que la convierte en la instrucciónn addi equivalente. El programa sería:
 
 ```asm
+# Solucion a la actividad no guiada 1
+#-- También se puede usar la pseudo-instruccion li
+#-- El programa queda más sencillo:
 
+  .text
+	
+  li x3, 3   # x3 = 3
+  li x4, 4   # x4 = 4
+  li x5, 5   # x5 = 5
+  li x6, 6   # x6 = 6
+  li x7, 7   # x7 = 7
+  li x8, 8   # x8 = 8
+	
+  #-- Terminar
+  li a7, 10
+  ecall
 ```
 
 En ambos casos comprobamos que el programa funciona correctamente **simulándolo** y viendo el **valor de sus registros** en la parte derecha:
