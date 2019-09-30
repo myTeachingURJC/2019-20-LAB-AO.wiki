@@ -12,7 +12,7 @@
 
 * [Introducción](#introducci%C3%B3n)
 * [Definiendo constantes: Directiva .eqv](#definiendo-constantes-directiva-eqv)
-  * [Ejemplo contador con valor inicial](#ejemplo-contador-con-valor-inicial)
+  * [Ejemplo contador con valor inicial](#ejemplo-contador-con-valor-inicial)  
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
