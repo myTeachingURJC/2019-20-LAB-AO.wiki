@@ -14,4 +14,5 @@
 ### P3: Bucles. Saltos condicionales  
 ### P4: Subrutinas  
 ### P5: Memoria Dinámica  
-### SOLUCIONES
+### SOLUCIONES  
+[Solución a las actividades NO guiadas](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/SOLUCIONES-a-los-ejercicios)  
