@@ -10,6 +10,7 @@
   * [Sesión 1-1](#sesi%C3%B3n-1-1)
     * [Ejercicio 1](#ejercicio-1)
     * [Ejercicio 2](#ejercicio-2)
+    * [Ejercicio 3](#ejercicio-3)
 * TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
