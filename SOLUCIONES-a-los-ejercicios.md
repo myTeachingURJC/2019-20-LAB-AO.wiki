@@ -215,6 +215,16 @@ Ahora lo podemos **simular** y comprobar qué es lo que hace: calcula los **múl
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-6.gif)
 
+### Sesión 1-2
+
+#### Ejercicio 1
+
+TODO
+
+### Sesión 1-3
+
+#### Ejercicio 1
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
