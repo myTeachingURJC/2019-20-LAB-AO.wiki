@@ -102,10 +102,32 @@ El **puerto de salida** del [RISC-V que tenemos en la FPGA](https://github.com/O
 
 (Dibujo)
 
-TODO
+### Escribiendo un valor en el puerto de salida
 
-* Puerto de salida (Hardware real)
-* Display de 7 segmentos
+* Ejemplo de programa que envía 0xAA a la dirección 0xFFFF0000
+
+### Probando el programa en el sistema real
+
+* Exportar el fichero .bin... Vídeo de grabación en la flash....
+
+### Display de 7 segmentos
+
+* Mostrar cómo funciona. ¡Son leds!
+
+### Activando todos los segmentos del 7 segmentos
+
+* Ejemplo en simulación
+
+* Ejemplo en real!!
+
+* Ejemplo de sacar números
+
+* Ejemplo de secuencia
+
+* Explorar el puerto de entrada
+
+* Ejemplo: Sacar por display el valor del puerto de entrada
+TODO
 
 ### TODO
 * Llamadas al sistema
