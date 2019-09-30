@@ -221,9 +221,19 @@ Ahora lo podemos **simular** y comprobar qué es lo que hace: calcula los **múl
 
 TODO
 
+#### Ejercicio 2
+
+TODO
+
+#### Ejercicio 3
+
+TODO
+
 ### Sesión 1-3
 
 #### Ejercicio 1
+
+TODO
 
 # Autores
 
