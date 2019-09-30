@@ -128,6 +128,10 @@ bucle:
 	b bucle
 ```
 
+Al **simularlo** comprobamos que efectivamente está funcionando correctamente. El registro x3 se incrementa de uno en uno, empezando en 0. El x4 de 3 en 3, también empezando desde cero. Y el x5 de 5 en 5, comenzando por 0
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-03-1.gif)
+
 
 # Autores
 
