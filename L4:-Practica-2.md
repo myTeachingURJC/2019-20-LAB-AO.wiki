@@ -32,6 +32,24 @@ TODO
 
 **Nuestros programas** se deviden en **código** y **datos**, ambos almacenados en la **memoria**. Cada uno en su segmento: de código o de datos. Las **instrucciones** del programa se almacenan en el **segmento de código**, y las **variables** en el **segmento de datos**. Nos falta una parte muy importe. ¿Cómo se comunica el procesador con el exterior?. Necesitamos una forma de realizar la **Entrada/Salida** de datos (E/S)
 
+## Definiendo constantes: Directiva .eqv
+
+En nuestros programas tendremos que usar **constantes** numéricas. Por ejemplo para establecer el valor inicial de un contador, o el de determinadas variables. Estas constantes siempre tienen el **mismo valor** durante toda la ejecución del programa
+
+Es una **buena práctica** de programación el **definir** las constantes al **principio** del programa, de forma que se puedan cambiar fácilmente, sin tener que navegar por el código
+
+Para definir constantes usaremos la **directiva .eqv**. Este es un **ejemplo** de uso
+
+```asm
+   .eqv INICIAL 5
+```
+
+Se trata de una **directiva**, por lo que **NO** genera código máquina. Le dice al ensamblador que cada vez que vea el identificador INICIAL lo sustituya por el valor 5, en este caso
+
+### Ejemplo: Contador con valor inicial
+
+
+
 TODO
 
 * Definiendo constantes
