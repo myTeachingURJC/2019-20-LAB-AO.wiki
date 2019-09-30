@@ -192,6 +192,11 @@ El siguiente error es una **errata** al escribir la instrucción **addi**. La ú
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-3.png)
 
+En la línea 8 hay otra errata. La **x** del registro **x7** se ha duplicado
+
+https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-4.png
+
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
