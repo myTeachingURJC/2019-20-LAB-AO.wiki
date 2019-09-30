@@ -11,6 +11,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)
+* [Definiendo constantes: Directiva .eqv](#definiendo-constantes-directiva-eqv)
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
