@@ -171,6 +171,16 @@ Se trata de una **cuenta atrás**. El registro x3 comienza en **10**, se va decr
 
 #### Ejercicio 6
 
+Este programa implementa la **multiplicación de dos registros**, utilizando **sumas**. En los registros x5 y x6 se introducen los dos números a multiplicar. El resultado se devuelve en **x7**
+
+```asm
+# Es un programa que implementa la multiplicacion
+# de dos registros, usando sumas
+# En los registros x5 y x6 se introducen los dos numeros 
+# a multiplicar. El resultado se devuelve en x7
+# Asi, el resultado de este programa es x7 = 5 * 6 = 30
+```
+
 #### Ejercicio 7
 
 El objetivo de este ejercicio es familiarizarnos con los **mensajes de error** del ensamblador. Muchas veces al producirse un error es difícil encontrar a qué es debido
