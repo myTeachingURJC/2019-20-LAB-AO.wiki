@@ -38,7 +38,7 @@ En nuestros programas tendremos que usar **constantes** numéricas. Por ejemplo 
 
 Es una **buena práctica** de programación el **definir** las constantes al **principio** del programa, de forma que se puedan cambiar fácilmente, sin tener que navegar por el código
 
-Para definir constantes usaremos la **directiva .eqv**. Este es un **ejemplo** de uso
+Para **definir constantes** usaremos la **directiva .eqv**. Este es un **ejemplo** de uso
 
 ```asm
    .eqv INICIAL 5
