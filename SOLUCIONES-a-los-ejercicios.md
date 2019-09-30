@@ -136,7 +136,7 @@ Al **simularlo** comprobamos que efectivamente está funcionando correctamente. 
 
 #### Ejercicio 4
 
-Las dos acciones que nos piden, inicializar y restar 1, las realizamos con la operacion de suma addi
+Las dos acciones que nos piden, inicializar y restar 1, las realizamos con la operacion de suma **addi**
 
 ```asm
 # Solucion a la actividad no guiada 4
