@@ -196,6 +196,13 @@ En la línea 8 hay otra errata. La **x** del registro **x7** se ha duplicado
 
 https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-4.png
 
+El último error es por la utilización de una **etiqueta NO definida**: hola. Debería ser a
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-5.png)
+
+Ahora lo podemos **simular** y comprobar qué es lo que hace: calcula los **múltiplos de 8**, en el registro **x7**. Saca 10 múltiplos, por lo que en realidad es **la tabla de multiplicar del 8**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-6.gif)
 
 # Autores
 
