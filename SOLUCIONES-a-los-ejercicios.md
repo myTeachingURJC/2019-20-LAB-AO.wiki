@@ -218,6 +218,8 @@ Ahora lo podemos **simular** y comprobar qué es lo que hace: calcula los **múl
 
 ### Sesión 1-2
 
+Solución a los ejercicios de la [Sesión de laboratorio 1-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-Practica-1#actividades-no-guiadas)
+
 #### Ejercicio 1
 
 TODO
