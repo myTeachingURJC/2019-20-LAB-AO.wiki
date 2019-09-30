@@ -188,6 +188,9 @@ Lo mismo ha ocurrido en el otro **comentario**. En los ensambladores de otros mi
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-2.png)
 
+El siguiente error es una **errata** al escribir la instrucción **addi**. La última i se ha duplicado
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-3.png)
 
 # Autores
 
