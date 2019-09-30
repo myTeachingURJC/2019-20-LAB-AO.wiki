@@ -171,6 +171,22 @@ Se trata de una **cuenta atrás**. El registro x3 comienza en **10**, se va decr
 
 #### Ejercicio 6
 
+#### Ejercicio 7
+
+El objetivo de este ejercicio es familiarizarnos con los **mensajes de error** del ensamblador. Muchas veces al producirse un error es difícil encontrar a qué es debido
+
+Al introducir el programa en el simulador y **ensamblarlo**, obtenemos este **error**:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-1.png)
+
+Es debido a una **errata** en los **comentarios**. En vez del símbolo **#**, se ha introducido **;**. La línea correcta sería esta:
+
+```asm
+beq x17,x0,fin  #-- Comprueba terminacion
+```
+
+
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
