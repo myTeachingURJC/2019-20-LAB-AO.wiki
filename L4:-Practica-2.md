@@ -98,7 +98,7 @@ Una manera muy utilizada para **enviar información** hacia el **exterior** es m
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/es-02.png)
 
-El **puerto de salida** del [RISC-V que tenemos en la FPGA](https://github.com/Obijuan/RISC-V-FPGA) está en la dirección 0xFFFF0000, y los 8 LEDs están conectados a este puerta. De esta forma, al escribir un valor de 8 bits en esa dirección, aparece en binario en los LEDs
+El **puerto de salida** del [RISC-V que tenemos en la FPGA](https://github.com/Obijuan/RISC-V-FPGA) está en la dirección **0xFFFF0000**, y los **8 LEDs** están conectados a este puerto. De esta forma, al escribir un valor de 8 bits en esa dirección, aparece en binario en los LEDs. Cada **bit a 1** se correponde con un **LED encendido**, y cada **bit a 0** con un **LED apagado**
 
 (Dibujo)
 
