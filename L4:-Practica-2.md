@@ -16,7 +16,7 @@
 * [Periféricos mapeados en memoria](#perif%C3%A9ricos-mapeados-en-memoria-mmio)  
   * [Puerto de salida de 8 bits](#puerto-de-salida-de-8-bits)  
   * [Escribiendo un valor en el puerto de salida](#escribiendo-un-valor-en-el-puerto-de-salida)  
-  * [Encendiendo LEDs en un sistema real](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L4:-Practica-2#probando-el-programa-en-el-sistema-real)
+  * [Encendiendo LEDs en un sistema real](#encendiendo-leds-en-un-sistema-real)
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
