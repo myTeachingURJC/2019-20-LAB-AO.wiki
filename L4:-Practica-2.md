@@ -302,12 +302,9 @@ Veremos cómo se han encendido todos los segmentos de nuestro display real, incl
 
 (Foto)
 
-En este **vídeo de youtube** vemos el proceso completo:
+En este [vídeo de youtube](https://www.youtube.com/watch?v=ZaRbTqGJs4A) vemos el proceso completo:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
-
-(TODO)
-
+[![Click to see the youtube video](http://img.youtube.com/vi/ZaRbTqGJs4A/0.jpg)](https://www.youtube.com/watch?v=ZaRbTqGJs4A)
 
 ## Actividades NO guiadas
 
