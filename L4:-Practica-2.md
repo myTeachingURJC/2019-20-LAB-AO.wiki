@@ -293,7 +293,18 @@ Según el **valor** que escribamos en **puerto del display**, se encenderán uno
 
 ### Probando el display de 7 segmentos real
 
-El programa anterior lo vamos a probar en la placa real. 
+El programa anterior lo vamos a probar en la **placa real**, donde hay tenemos conectado un display de 7 segmentos. **Ensamblamos** el programa y lo exportamos en **formato binario**. Lo grabamos en la flash con este comando:
+
+```
+iceprog -o 1M Disp-7seg-all.bin
+```
+Veremos cómo se han encendido todos los segmentos de nuestro display real, incluido el punto. Igual que en el simulador :smile:
+
+(Foto)
+
+En este **vídeo de youtube** vemos el proceso completo:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 (TODO)
 
