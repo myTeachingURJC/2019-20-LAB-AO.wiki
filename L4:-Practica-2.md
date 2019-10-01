@@ -16,6 +16,7 @@
 * [Periféricos mapeados en memoria](#perif%C3%A9ricos-mapeados-en-memoria-mmio)  
   * [Puerto de salida de 8 bits](#puerto-de-salida-de-8-bits)  
   * [Escribiendo un valor en el puerto de salida](#escribiendo-un-valor-en-el-puerto-de-salida)  
+  * [Encendiendo LEDs en un sistema real](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L4:-Practica-2#probando-el-programa-en-el-sistema-real)
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
@@ -163,7 +164,7 @@ En esta **animación** se muestra en funcionamiento
 
 **¡Hemos enviado nuestro primer dato hacia el exterior!** En el simulador no es muy impactante... tan solo un valor escrito en la memoria. Vamos a **probarlo en un sistema real** :smiley:
 
-### Probando el programa en el sistema real
+### Encendiendo LEDs en un sistema real
 
 * Exportar el fichero .bin... Vídeo de grabación en la flash....
 
