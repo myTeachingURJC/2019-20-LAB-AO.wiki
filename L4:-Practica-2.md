@@ -180,9 +180,9 @@ iceprog -o 1M leds-on.bin
 
 Se carga el programa en la **flash**... ¡y se ejecuta! **¡Nuestro primer programa que funciona en un RISC-V real!**. Veremos cómo **los LEDs se encienden**, con el patrón indicado por el valor 0xAA
 
-En **este vídeo de youtube** puedes ver la demo en acción. Pincha sobre la imagen:
+En **este vídeo de youtube** puedes ver la demo en acción. **Pincha sobre la imagen**:
 
-
+[![Click to see the youtube video](http://img.youtube.com/vi/UZmUT49Lqq0/0.jpg)](https://www.youtube.com/watch?v=UZmUT49Lqq0)
 
 ### Display de 7 segmentos
 
