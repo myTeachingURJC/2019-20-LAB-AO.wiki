@@ -271,6 +271,7 @@ El programa es exactamente igual que el que hemos usado para sacar un valor por 
 	#-- no hay un Sistema operativo)	
 stop:   b stop
 ```
+Para probarlo **ensamblamos** el programa y arrancamos la herramienta de los displays. Apretamos el botón que pone **connect to program**
 
 (Pantallazos de las pruebas)
 
