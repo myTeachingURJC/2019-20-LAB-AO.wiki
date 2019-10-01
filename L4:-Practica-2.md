@@ -18,7 +18,8 @@
   * [Escribiendo un valor en el puerto de salida](#escribiendo-un-valor-en-el-puerto-de-salida)  
   * [Encendiendo LEDs en un sistema real](#encendiendo-leds-en-un-sistema-real)
 * [Display de 7 segmentos](#display-de-7-segmentos)  
-  * [Segmentos](#segmentos)  
+  * [Segmentos](#segmentos)
+  * [Nomenclatura](#nomenclatura)  
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
