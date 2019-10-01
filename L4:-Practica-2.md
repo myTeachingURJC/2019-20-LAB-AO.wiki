@@ -6,14 +6,20 @@
 * **Fechas**: 
   * SAM: Miércoles, 02-Octubre-2019
   * Teleco: Viernes,04-Octubre-2019  
-* **Objetivos de la sesión**: TODO
+* **Objetivos de la sesión**: 
+  * Hacer los tests de teoría y práctica (1h)
+  * Aprender a utilizar constantes definidas mediante identificadores (Directiva .eqv)
+  * Aprender cómo funciona el sistema de Entrada/Salida mapeado en memoria
+  * Practicar con un display de 7 segmentos 
 
-## Parte 1: Test
+# Parte 1: Test
 
 En la primera parte del laboratorio llegó el momento de hacer un **test** (Tanto de la parte de teoría como del propio laboratorio). Dedicaremos la primera hora a ello. **¡Mucha suerte!**  Si has hecho los ejercicios propuestos te resultará muy muy muy sencillo :wink:
 
 Luego seguiremos con la sesión 4: empezamos la práctica 2
-  
+ 
+# Parte 2: Comenzamos la Práctica 2
+ 
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)
