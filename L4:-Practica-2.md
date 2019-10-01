@@ -223,6 +223,10 @@ Cada dígito lo controlaremos con un **bit independiente**. El **bit 0** se corr
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/display-04.png)
 
+### Displays de 7 segmentos en el Simulador
+
+TODO
+
 ### Activando todos los segmentos del 7 segmentos
 
 * Ejemplo en simulación
