@@ -107,6 +107,50 @@ Así, si **escribimos** el valor **0xAA** (que en binario es 10101010) en la dir
 
 ### Escribiendo un valor en el puerto de salida
 
+Vamos a hacer un programa para **escribir** nuestro primer dato en el puerto de salida. El valor que **típicamente** se utiliza es **0xAA** por tener los bits a 1 y 0 alternados. En el **simulador** simplemente veremos este valor **almacenado** en "la memoria", pero en el **sistema real** comprobaremos que se **encienden los LEDs**
+
+Para **escribir** en este **puerto de salida** necesitamos almacenar en un registro **0xFFFF0000**, que es la **dirección** del puerto de salida. Luego cargamos 0xAA en otro registro y hacemos el **store**
+
+```asm
+#-- Ejemplo de escritura en un puerto de salida
+#-- Sacar un valor binario por los LEDs
+
+	#--- Direccion donde está mapeado el Puerto de salida
+	#--- conectado a los LEDs
+	.eqv LEDS 0xFFFF0000
+	
+	#-- Valor a sacar por el puerto de salida
+	#-- Se corresponde con el valor binario 10101010
+	.eqv VALOR 0xAA
+	
+	.text
+	
+	#-- Usamos el regitro x5 como puntero de acceso al puerto
+	#-- Cargamos en x5 la direccion de memoria del puerto de salida
+	li x5, LEDS
+	
+	#-- Cargar el valor a sacar por los LEDs en el registro x6
+	li x6, VALOR
+	
+	#-- Sacar el valor por el puerto, para que se iluminen los LEDs
+	sw x6, 0(x5)
+	
+	#-- Ya no hacemos nada mas
+	#-- Terminamos con un bucle infinito (porque en el RISC-V de la FPGA
+	#-- no hay un Sistema operativo)	
+stop:   b stop
+```
+
+Para acceder al puerto de salida definimos el **identificador LEDS**, asociado a la **dirección**. Somos humanos, trabajamos mejor con letras que con números. También definimos otro identificador para el valor a enviar: **VALOR**
+
+El programa funcionaría igual sin estos identifadores, sin embargo es una **buena práctica de programación**: hacen el programa **más legible** y **más fácil** de modificar
+
+Fíjate en el **final del programa**. En vez de terminar como normalmente hacemos, invocando a las instrucciones "mágicas" de terminación, que veremos más adelante, usamos un **bucle infinito** que **no hace nada**. Está hecho así para que el **mismo código** nos sirva tanto para probarlo en el **simulador**, como para probarlo en el **sistema real**. En este último **NO** tenemos un **sistema operativo**, y las instrucciones de terminación no tienen efecto. Por ello, para "detener" el procesador y que no siga ejecutando instrucciones lo metemos en este bucle infinito
+
+Lo **ensamblamos**  Colocamos un **Breakpoint** en el bucle infinito y le damos al **Play**
+
+
+
 * Ejemplo de programa que envía 0xAA a la dirección 0xFFFF0000
 
 ### Probando el programa en el sistema real
