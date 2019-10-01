@@ -21,6 +21,7 @@
   * [Segmentos](#segmentos)
   * [Nomenclatura](#nomenclatura)  
   * [Displays de 7 segmentos en el simulador](#displays-de-7-segmentos-en-el-simulador)  
+  * [Encendiendo todos los segmentos de un display](#encendiendo-todos-los-segmentos-de-un-display)
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
