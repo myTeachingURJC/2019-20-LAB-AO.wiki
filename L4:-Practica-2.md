@@ -374,7 +374,7 @@ Todavía no sabemos hacer bucles así que hazlo igual que en el ejercicio anteri
 
 ### Ejercicio 10
 
-¿Sabrías hacer un programa que muestre una **animación** en el **display de 7 segmentos** en la que sólo hay un único segmento encendido cada vez, que va recorriendo el perímetro en sentido horario? Primero se enciende el segmento a, luego el b, luego el c... y finalmente el f (el g no se enciende nunca). Se repite en un bucle infinito. Usa sólo las instrucciones que conocemos hasta el momento
+¿Sabrías hacer un programa que muestre una **animación** en el **display de 7 segmentos** en la que sólo hay un **único segmento encendido** cada vez, que va **recorriendo el perímetro** en **sentido horario**? Primero se enciende el segmento a, luego el b, luego el c... y finalmente el f (el g no se enciende nunca). Se repite en un bucle infinito. Usa sólo las instrucciones que conocemos hasta el momento
 
 
 # Autores
