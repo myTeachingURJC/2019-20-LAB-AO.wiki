@@ -201,6 +201,25 @@ Pero sin duda, una de las aplicaciones más **épicas** de los 7-segmentos es en
 
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/Tutorial-24/display-03.jpg)
 
+### Segmentos
+
+Los **displays de 7 segmentos** están compuestos por **8 LEDs independientes**, 7 de ellos tienen una forma **alargada** para representar las **líneas de los dígitos**, y uno para representar el **punto**
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/Tutorial-24/display-04.png)
+
+Según los **segmentos** que se **enciendan**, se representa un dígito u otro
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/Tutorial-24/display-05.png)
+
+Pero al tratarse de **segmentos individuales** podemos representar otras cosas, aunque no sean los dígitos del 0 al 9, como por ejemplo la letra H, E... En total hay un total de 128 combinaciones (2 elevado a 7)
+
+### Nomenclatura
+
+Para dibujar los dígitos necesitamos **nombrar** los diferentes **segmentos**, igual que hemos hecho en los ejemplos anteriores. La nomenclatura estándar es usar las letras **a**, **b**, **c**, **d**, **e**, **f** y **g** para los segmentos. El **punto** lo llamaremos **p**
+
+Cada dígito lo controlaremos con un bit independiente. El bit 0 se corresponde con el segmento a, el bit 1 con el b,..., el bit 6 con el f y finalmente el bit 7 (de mayor peso) con el punto
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/Tutorial-24/display-06.png)
 
 ### Activando todos los segmentos del 7 segmentos
 
