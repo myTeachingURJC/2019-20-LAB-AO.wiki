@@ -191,7 +191,15 @@ A través del **puerto de salida** hemos controlado **8 LEDs** que estaban coloc
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/display-01.jpg)
 
+Se inventaron en la **década de los 60s** para mostrar números en las primeras calculadoras electrónicas. Con ellos "dibujamos" los dígitos del **0** al **9**, usando luz. Según qué segmentos se iluminen (1) ó cuales estén apagados (0), se muestran unos dígitos u otros
 
+Aunque actualmente tenemos modos más sofisticados de mostrar la información, los **displays de 7 segmentos** se siguen **usando muchísimo** en aparatos electrónicos, como electrodomésticos, despertadores, etc.
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/Tutorial-24/display-02.jpg)
+
+Pero sin duda, una de las aplicaciones más **épicas** de los 7-segmentos es en la **interfaz** de la [computadora de guiado del Apolo 11](https://es.wikipedia.org/wiki/Apollo_Guidance_Computer), la nave que llevó al **primer hombre que pisó la Luna**
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/Tutorial-24/display-03.jpg)
 
 
 ### Activando todos los segmentos del 7 segmentos
