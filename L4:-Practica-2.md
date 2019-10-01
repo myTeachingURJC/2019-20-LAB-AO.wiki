@@ -237,7 +237,7 @@ Al abrirlo nos aparecen en la izquierda los **dos displays** de 7 segmentos y en
 
 ### Encendiendo todos los segmentos de un display
 
-Los **dos diplays**, el derecho y el izquierdo, están **mapeados** en las direcciones **0xFFFF0010** y **0xFFFF0011** respectivamente. Para practicar, utilizaremos el display derecho. Vamos a **encender todos sus segmentos**. Para ello tenemos que poner a 1 todos sus bits. Basta con **escribir** el valor **0xFF** en la dirección **0xFFFF0010**
+Los **dos diplays**, el derecho y el izquierdo, están **mapeados** en las direcciones **0xFFFF0010** y **0xFFFF0011** respectivamente. Para practicar, utilizaremos el display derecho. Vamos a **encender todos sus segmentos**. Para ello tenemos que **poner a 1** todos sus bits. Basta con **escribir** el valor **0xFF** en la dirección **0xFFFF0010**
 
 (Ejemplo de programa)
 
