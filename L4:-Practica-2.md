@@ -219,9 +219,9 @@ Pero al tratarse de **segmentos individuales** podemos representar otras cosas, 
 
 Para dibujar los dígitos necesitamos **nombrar** los diferentes **segmentos**, igual que hemos hecho en los ejemplos anteriores. La nomenclatura estándar es usar las letras **a**, **b**, **c**, **d**, **e**, **f** y **g** para los segmentos. El **punto** lo llamaremos **p**
 
-Cada dígito lo controlaremos con un bit independiente. El bit 0 se corresponde con el segmento a, el bit 1 con el b,..., el bit 6 con el f y finalmente el bit 7 (de mayor peso) con el punto
+Cada dígito lo controlaremos con un **bit independiente**. El **bit 0** se corresponde con el **segmento a**, el **bit 1** con el **b**,..., el **bit 6** con el **f** y finalmente el **bit 7** (de mayor peso) con el **punto**
 
-![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/Tutorial-24/display-06.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/display-04.png)
 
 ### Activando todos los segmentos del 7 segmentos
 
