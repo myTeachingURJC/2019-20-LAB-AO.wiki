@@ -15,6 +15,7 @@
   * [Ejemplo contador con valor inicial](#ejemplo-contador-con-valor-inicial)  
 * [Periféricos mapeados en memoria](#perif%C3%A9ricos-mapeados-en-memoria-mmio)  
   * [Puerto de salida de 8 bits](#puerto-de-salida-de-8-bits)  
+  * [Escribiendo un valor en el puerto de salida](#escribiendo-un-valor-en-el-puerto-de-salida)
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
