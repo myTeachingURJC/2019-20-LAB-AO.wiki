@@ -341,25 +341,41 @@ tabla:	.word 0xBEBECAFE, 0xFACEB00C, 0x00FABADA, 0xCACABACA
 
 ### Ejercicio 3
 
-**Modifica** el programa anterior para que **cada elemento** de la tabla se incremente en **INC** unidades, donde INC es un **identificador** (prueba el programa con INC=1). El programa leerá cada elemento, lo incrementará en INC unidades y lo almacenará en su sitio. Simula el programa y comprueba que tras su ejecución, efectivamente todos los elementos de la tabla se han modificado
+**Modifica** el programa anterior para que **cada elemento** de la tabla se incremente en **INC** unidades, donde INC es un **identificador** (prueba el programa con INC=1). El programa leerá cada elemento, lo incrementará en INC unidades y lo almacenará en su sitio. **Simula** el programa y comprueba que tras su ejecución, efectivamente todos los elementos de la tabla se **han modificado**
 
 ### Ejercicio 4
 
+**Modifica** el programa del contador del ejercicio 1 para que en vez de almacenar la cuenta en la variale contador, se **envíe** por el **puerto de salida** de la dirección **0xFFFF0000**. Símulalo, coloca un Breakpoint en el bucle principal, y comprueba que en esa dirección se van almacenando los valores de contador
 
+Si este programa se ejecutase en el **RISC-V real** se vería la cuenta en binario en los LEDs (Bueno, en realidad habría que añadir una pausa para ralentizar el micro, pero ya veremos cómo se hace)
 
 ### Ejercicio 5
 
+**Modifica** el programa del ejercicio 4 para que el valor del contador se envíe a la dirección 0xFFFF0010 donde se encuentra el Display de 7 segmentos. **Lanza el display** en el simulador y conéctalo. **Simula** el programa (no olvides el Breakpoint o bien bajar la velocidad de la ejecución). Observa lo que aparece en el display. ¿Qué valores del contador hace que aparezcan dígitos o letras reconocibles en el display? (hay 128 combinaciones posibles, 2 elevado a 7, sin tener en cuenta el punto)
+
 ### Ejercicio 6
+
+**Escribe** un programa que muestre por el display de 7-segmentos derecho el dígito 3. Utiliza un identificador para este valor que hace aparecer un 3. Obtén los valores para que aparezca uno 1, 2 y 4
 
 ### Ejercicio 7
 
+**Escribe** un programa, similar al del ejercicio 2, donde se defina una tabla con 4 palabras, accesible mediante los identificadores *D1*, *D2*, *D3* y *D4*.  Esta tabla deberá estar inicializada con los valores que hacen aparecer los dígitos 1,2,3 y 4 en el display de 7 segmentos (calculados en el ejericico anterior)
+
+El programa leerá cada uno de estos valores de la tabla y los **enviará al display**, uno detrás de otro, de forma que al **simularlo paso a paso** veremos los dígitos 1,2,3 y 4
+
 ### Ejercicio 8
+
+**Amplía** la tabla para contener 10 valores, que hagan aparecer los dígitos del 0 al 9 en el display. El programa deberá leer los valores, uno a uno y mandarlos al display, para ver los dígitos del 0 al 9 en el display. Luego termina
+
+Todavía no sabemos hacer bucles así que hazlo igual que en el ejercicio anterior, con instrucciones lw y sw para cada dígito
 
 ### Ejercicio 9 
 
+**Escribe** un programa que saque por el display de 7 segmentos derecho una cuenta atrás: 9, 8, 7....0  al llegar a 0 volverá otra vez mostrar el 9 y repetir la cuenta atrás indefinidamente (bucle infinito). Simula tu programa sin poner breakpoints, pero a baja velocidad, para que puedas ver la cuenta en acción
+
 ### Ejercicio 10
 
-### Ejercicio 11
+¿Sabrías hacer un programa que muestre una **animación** en el **display de 7 segmentos** en la que sólo hay un único segmento encendido cada vez, que va recorriendo el perímetro en sentido horario? Primero se enciende el segmento a, luego el b, luego el c... y finalmente el f (el g no se enciende nunca). Se repite en un bucle infinito. Usa sólo las instrucciones que conocemos hasta el momento
 
 
 # Autores
