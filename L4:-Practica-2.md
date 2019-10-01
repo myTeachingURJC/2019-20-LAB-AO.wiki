@@ -22,8 +22,6 @@
   * [Nomenclatura](#nomenclatura)  
   * [Displays de 7 segmentos en el simulador](#displays-de-7-segmentos-en-el-simulador)  
   * [Encendiendo todos los segmentos de un display](#encendiendo-todos-los-segmentos-de-un-display) 
-* [Teclado hexaecimal](#teclado-hexadecimal)   
-TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
@@ -282,8 +280,6 @@ Los **displays están apagados**, porque todavía NO hemos ejecutado el programa
 
 Según el **valor** que escribamos en **puerto del display**, se encenderán unos segmentos u otros y aparecen los diferentes **dígitos** o **caracteres**
 
-## Teclado hexadecimal
-
 
 
 TODO
@@ -294,10 +290,7 @@ TODO
 
 * Ejemplo de secuencia
 
-* Explorar el puerto de entrada
 
-* Ejemplo: Sacar por display el valor del puerto de entrada
-TODO
 
 ### TODO
 * Llamadas al sistema
@@ -309,19 +302,50 @@ TODO
 * Cadenas de caracteres
 * Servicio: print string
 
-
-
 ## Actividades NO guiadas
 
-TODO
+La práctica hace al ingeniero. Para dominar algo, hay que practicarlo. Mucho. Y hay que pensar. Muchas veces se nos piden cosas que no entendemos a la primera. Hay que pensar. Hay que probar. Hay que equivocarse... hasta que se obtenga la solución
 
 ### Ejercicio 1
+
+**Escribe** un programa que defina la variable *contador* cuyo **valor inicial** esté dado por el **identificador INICIO**. Dentro de un **bucle infinito** se incrementará esta varible en la cantidad indicada por el **identificador INC**. Para comprobar su funcionamiento usa los valores de **INICIO = 100** e **INC=10**. No olvides colocar un **Breakpoint** en el bucle infinito, o bien ejecutarlo paso a paso
  
 ### Ejercicio 2
 
+Los identificadores **definidos** mediante la directiva **.eqv** son muy útiles. Nos permite por ejemplo assignar un **identificador** a un **desplazamiento** de una tabla, para acceder de una forma sencilla a sus elementos. En este programa se define una **tabla de 4 palabra**, con unos valores iniciales
+
+```asm
+	.eqv E1 0
+	.eqv E2 4
+	.eqv E3 8
+	.eqv E4 0xC
+	
+	.data
+tabla:	.word 0xBEBECAFE, 0xFACEB00C, 0x00FABADA, 0xCACABACA
+	
+	.text
+	
+	la x5, tabla
+	
+	lw x10, E1(x5)
+	lw x11, E2(x5)
+	lw x12, E3(x5)
+	lw x13, E4(x5)
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
+
+**Ejecuta** el programa e indica los valores que se **almacenan** en los registros x10, x11, x12 y x13. Fíjate en cómo se están usando los identificadores *E1*, *E2*, *E3* y *E4*
+
 ### Ejercicio 3
 
+**Modifica** el programa anterior para que **cada elemento** de la tabla se incremente en **INC** unidades, donde INC es un **identificador** (prueba el programa con INC=1). El programa leerá cada elemento, lo incrementará en INC unidades y lo almacenará en su sitio. Simula el programa y comprueba que tras su ejecución, efectivamente todos los elementos de la tabla se han modificado
+
 ### Ejercicio 4
+
+
 
 ### Ejercicio 5
 
