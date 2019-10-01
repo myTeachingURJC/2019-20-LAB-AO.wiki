@@ -226,6 +226,16 @@ Cada dígito lo controlaremos con un **bit independiente**. El **bit 0** se corr
 
 ### Displays de 7 segmentos en el Simulador
 
+En el **simulador RARs** tenemos acceso a **dos displays de 7 segmentos**, además de un **teclado**. Están accesibles desde la opción **Tools/Digital Lab Sim**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/display-05.png)
+
+Al abrirlo nos aparecen en la izquierda los **dos displays** de 7 segmentos y en la derecha un **teclado** de 16 teclas
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/display-06.png)
+
+
+
 TODO
 
 ### Activando todos los segmentos del 7 segmentos
