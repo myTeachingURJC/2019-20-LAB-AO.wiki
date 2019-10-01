@@ -275,9 +275,11 @@ Para probarlo **ensamblamos** el programa y arrancamos la herramienta de los dis
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/display-07.png)
 
-Los **displays están apagados**, porque todavía NO hemos ejecutado el programa. Ponemos un **Breakpoint** en la última instrucción y le damos al **play** para **ejecutar** el programa
+Los **displays están apagados**, porque todavía NO hemos ejecutado el programa. Ponemos un **Breakpoint** en la última instrucción y le damos al **play** para **ejecutar** el programa. Todos los segmentos del display derecho se ponen en rojo (y también el punto) para indicar que están encendidos
 
-(Pantallazos de las pruebas)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/display-08.png)
+
+Según el **valor** que escribamos en **puerto del display**, se encenderán unos segmentos u otros y aparecen los diferentes **dígitos** o **caracteres**
 
 ### Accediendo al teclado de 16 teclas
 
