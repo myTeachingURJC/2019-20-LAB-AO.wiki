@@ -17,8 +17,8 @@ La asignatura de **arquitectura de computadores** se imparte en diferentes grado
 
 # Contenidos
 
-* **Práctica 1**: El simulador RARS. Ensamblador. Formato de instrucciones
-* **Práctica 2**: Llamadas al sistema. Segmento de código. Segmento de datos
+* **Práctica 1**: El simulador RARS. Ensamblador. Segmento de código. Segmento de dato. Variables
+* **Práctica 2**: Entrada/Salida. Llamadas al sistema.
 * **Práctica 3**: Bucles. Saltos condicionales
 * **Práctica 4**: Llamada a subrutinas. Pila. Recursividad
 * **Práctica 5**: Memoria dinámica. Listas
