@@ -239,7 +239,38 @@ Al abrirlo nos aparecen en la izquierda los **dos displays** de 7 segmentos y en
 
 Los **dos diplays**, el derecho y el izquierdo, están **mapeados** en las direcciones **0xFFFF0010** y **0xFFFF0011** respectivamente. Para practicar, utilizaremos el display derecho. Vamos a **encender todos sus segmentos**. Para ello tenemos que **poner a 1** todos sus bits. Basta con **escribir** el valor **0xFF** en la dirección **0xFFFF0010**
 
-(Ejemplo de programa)
+El programa es exactamente igual que el que hemos usado para sacar un valor por los LEDs. Pero ahora cambiamos la **dirección** del puerto de salida, y el **valor** a enviar
+
+```asm
+#-- Encender todos los segmentos del display de 7 segmentos
+#-- (incluido el punto)
+#-- Bastante con escribir el valor 0xFF en la dirección 0xFFFF0010 
+
+	#--- Direccion donde está mapeado el display derecho
+	.eqv DISP_R 0xFFFF0010
+	
+	#-- Valor a sacar por el puerto del display
+	#-- Para encender todos los segmentos debe ser 0xFF
+	.eqv VALOR 0xFF
+	
+	.text
+	
+	#-- Usamos el regitro x5 como puntero de acceso al puerto
+	#-- Cargamos en x5 la direccion de memoria del puerto
+	li x5, DISP_R
+	
+	#-- Cargar el valor a sacar por el Display
+	li x6, VALOR
+	
+	#-- Sacar el valor por el puerto, para que se iluminen
+	#-- los segmentos del display
+	sw x6, 0(x5)
+	
+	#-- Ya no hacemos nada mas
+	#-- Terminamos con un bucle infinito (porque en el RISC-V de la FPGA
+	#-- no hay un Sistema operativo)	
+stop:   b stop
+```
 
 (Pantallazos de las pruebas)
 
