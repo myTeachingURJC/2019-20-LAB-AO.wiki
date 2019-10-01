@@ -271,7 +271,9 @@ El programa es exactamente igual que el que hemos usado para sacar un valor por 
 	#-- no hay un Sistema operativo)	
 stop:   b stop
 ```
-Para probarlo **ensamblamos** el programa y arrancamos la herramienta de los displays. Apretamos el botón que pone **connect to program**
+Para probarlo **ensamblamos** el programa y arrancamos la herramienta de los displays. Apretamos el **botón** que pone **connect to program**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/leds-01.png)
 
 (Pantallazos de las pruebas)
 
