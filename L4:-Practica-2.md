@@ -166,6 +166,8 @@ En esta **animación** se muestra en funcionamiento
 
 ### Encendiendo LEDs en un sistema real
 
+Vamos a probar el programa anterior en nuestro **sistema real**. Una vez ensamblado **exportamos el código máquina** a un **fichero binario**: leds-on.bin
+
 * Exportar el fichero .bin... Vídeo de grabación en la flash....
 
 ### Display de 7 segmentos
