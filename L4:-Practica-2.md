@@ -275,6 +275,8 @@ Para probarlo **ensamblamos** el programa y arrancamos la herramienta de los dis
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/display-07.png)
 
+Los **displays están apagados**, porque todavía NO hemos ejecutado el programa. Ponemos un **Breakpoint** en la última instrucción y le damos al **play** para **ejecutar** el programa
+
 (Pantallazos de las pruebas)
 
 ### Accediendo al teclado de 16 teclas
