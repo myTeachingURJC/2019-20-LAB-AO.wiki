@@ -168,6 +168,8 @@ En esta **animación** se muestra en funcionamiento
 
 Vamos a probar el programa anterior en nuestro **sistema real**. Una vez ensamblado **exportamos el código máquina** a un **fichero binario**: leds-on.bin
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/leds-01.png)
+
 * Exportar el fichero .bin... Vídeo de grabación en la flash....
 
 ### Display de 7 segmentos
