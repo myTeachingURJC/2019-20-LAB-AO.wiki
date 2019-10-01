@@ -228,7 +228,7 @@ Cada dígito lo controlaremos con un **bit independiente**. El **bit 0** se corr
 
 ### Displays de 7 segmentos en el Simulador
 
-En el **simulador RARs** tenemos acceso a **dos displays de 7 segmentos**, además de un **teclado**. Están accesibles desde la opción **Tools/Digital Lab Sim**
+En el **simulador RARs** tenemos acceso a **dos displays de 7 segmentos**, además de un **teclado hexadecimal**. Están accesibles desde la opción **Tools/Digital Lab Sim**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/display-05.png)
 
@@ -282,7 +282,7 @@ Los **displays están apagados**, porque todavía NO hemos ejecutado el programa
 
 Según el **valor** que escribamos en **puerto del display**, se encenderán unos segmentos u otros y aparecen los diferentes **dígitos** o **caracteres**
 
-### Accediendo al teclado de 16 teclas
+### Teclado hexadecimal
 
 
 
