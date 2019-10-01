@@ -7,6 +7,12 @@
   * SAM: Miércoles, 02-Octubre-2019
   * Teleco: Viernes,04-Octubre-2019  
 * **Objetivos de la sesión**: TODO
+
+## Parte 1: Test
+
+En la primera parte del laboratorio llegó el momento de hacer un **test** (Tanto de la parte de teoría como del propio laboratorio). Dedicaremos la primera hora a ello. **¡Mucha suerte!**  Si has hecho los ejercicios propuestos te resultará muy muy muy sencillo :wink:
+
+Luego seguiremos con la sesión 4: empezamos la práctica 2
   
 ## Contenido
 
