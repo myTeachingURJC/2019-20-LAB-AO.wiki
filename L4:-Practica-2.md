@@ -21,7 +21,8 @@
   * [Segmentos](#segmentos)
   * [Nomenclatura](#nomenclatura)  
   * [Displays de 7 segmentos en el simulador](#displays-de-7-segmentos-en-el-simulador)  
-  * [Encendiendo todos los segmentos de un display](#encendiendo-todos-los-segmentos-de-un-display)  
+  * [Encendiendo todos los segmentos de un display](#encendiendo-todos-los-segmentos-de-un-display) 
+  * [Accediendo al teclado de 16 teclas](#accediendo-al-teclado-de-16-teclas) 
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
@@ -282,6 +283,8 @@ Los **displays están apagados**, porque todavía NO hemos ejecutado el programa
 Según el **valor** que escribamos en **puerto del display**, se encenderán unos segmentos u otros y aparecen los diferentes **dígitos** o **caracteres**
 
 ### Accediendo al teclado de 16 teclas
+
+
 
 TODO
 
