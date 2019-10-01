@@ -159,7 +159,9 @@ Lo **ensamblamos** y lo **simulamos paso a paso**. Al **ejecutar el store** vemo
 
 En esta **animación** se muestra en funcionamiento
 
-TODO
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/es-05.gif)
+
+**¡Hemos enviado nuestro primer dato hacia el exterior!** En el simulador no es muy impactante... tan solo un valor escrito en la memoria. Vamos a **probarlo en un sistema real** :smiley:
 
 ### Probando el programa en el sistema real
 
