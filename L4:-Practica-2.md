@@ -243,11 +243,9 @@ Los **dos diplays**, el derecho y el izquierdo, están **mapeados** en las direc
 
 (Pantallazos de las pruebas)
 
+### Accediendo al teclado de 16 teclas
+
 TODO
-
-### Activando todos los segmentos del 7 segmentos
-
-* Ejemplo en simulación
 
 * Ejemplo en real!!
 
