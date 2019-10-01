@@ -10,7 +10,10 @@
 [L2: Práctica 1-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-Practica-1). Ensamblador  
 [L3: Práctica 1-3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L3:-Practica-1). Variables  
 
-### P2: E/S. Llamadas al sistema  
+### P2: E/S mapeada. Llamadas al sistema  
+
+[L4: Práctica 2-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L4:-Practica-2). E/S mapeada
+
 ### P3: Bucles. Saltos condicionales  
 ### P4: Subrutinas  
 ### P5: Memoria Dinámica  
