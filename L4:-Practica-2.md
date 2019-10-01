@@ -273,7 +273,7 @@ stop:   b stop
 ```
 Para probarlo **ensamblamos** el programa y arrancamos la herramienta de los displays. Apretamos el **botón** que pone **connect to program**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/leds-01.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/display-07.png)
 
 (Pantallazos de las pruebas)
 
