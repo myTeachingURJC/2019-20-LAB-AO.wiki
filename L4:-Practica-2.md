@@ -187,7 +187,12 @@ En **este vídeo de youtube** puedes ver la demo en acción. **Pincha sobre la i
 
 ## Display de 7 segmentos
 
-* Mostrar cómo funciona. ¡Son leds!
+A través del **puerto de salida** hemos controlado **8 LEDs** que estaban colocados en **línea recta**, uno detrás de otro. Un **display de 7 segmentos** está formado por **8 LEDs colocados en forma de dígito**. 7 de los leds se corresponden con los **segmentos** verticales y horizontales y el octavo es el **punto**. Esta es la pinta que tiene el componente
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/display-01.jpg)
+
+
+
 
 ### Activando todos los segmentos del 7 segmentos
 
