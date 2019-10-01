@@ -170,7 +170,19 @@ Vamos a probar el programa anterior en nuestro **sistema real**. Una vez ensambl
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/leds-01.png)
 
-* Exportar el fichero .bin... Vídeo de grabación en la flash....
+Nuestro programa tiene **5 instrucciones**, por lo que ocupa **20 bytes**. Es el tamaño de nuestro fichero **leds-on.bin**
+
+Ahora lo **grabamos** en la **memoria flash** de la placa con el RISC-V. Usamos la herramienta **iceprog**, que NO está instalada en el laboratorio. Lo dejo documentado aquí para que se vea el proceso. Desde un terminal ejecutamos este comando:
+
+```
+iceprog -o 1M leds-on.bin
+```
+
+Se carga el programa en la **flash**... ¡y se ejecuta! **¡Nuestro primer programa que funciona en un RISC-V real!**. Veremos cómo **los LEDs se encienden**, con el patrón indicado por el valor 0xAA
+
+En **este vídeo de youtube** puedes ver la demo en acción. Pincha sobre la imagen:
+
+
 
 ### Display de 7 segmentos
 
