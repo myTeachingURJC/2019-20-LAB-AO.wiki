@@ -147,11 +147,11 @@ El programa funcionaría igual sin estos identifadores, sin embargo es una **bue
 
 Fíjate en el **final del programa**. En vez de terminar como normalmente hacemos, invocando a las instrucciones "mágicas" de terminación, que veremos más adelante, usamos un **bucle infinito** que **no hace nada**. Está hecho así para que el **mismo código** nos sirva tanto para probarlo en el **simulador**, como para probarlo en el **sistema real**. En este último **NO** tenemos un **sistema operativo**, y las instrucciones de terminación no tienen efecto. Por ello, para "detener" el procesador y que no siga ejecutando instrucciones lo metemos en este bucle infinito
 
-Lo **ensamblamos**  Colocamos un **Breakpoint** en el bucle infinito y le damos al **Play**
+Lo **ensamblamos** y lo **simulamos paso a paso**. Al **ejecutar el stor**e vemos que la ventana del segmento de datos cambia y aparece la zona de entrada/salida: **MMIO**. Comprobamos que efectivamente en la **dirección 0xFFFF0000** se ha guardado el **valor 0xAA**. También comprobamos que el **registro x5** contiene la **dirección del puerto**
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/es-04.png)
 
-
-* Ejemplo de programa que envía 0xAA a la dirección 0xFFFF0000
+TODO
 
 ### Probando el programa en el sistema real
 
