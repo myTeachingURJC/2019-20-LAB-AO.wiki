@@ -145,7 +145,13 @@ Para acceder al puerto de salida definimos el **identificador LEDS**, asociado a
 
 El programa funcionaría igual sin estos identifadores, sin embargo es una **buena práctica de programación**: hacen el programa **más legible** y **más fácil** de modificar
 
-Fíjate en el **final del programa**. En vez de terminar como normalmente hacemos, invocando a las instrucciones "mágicas" de terminación, que veremos más adelante, usamos un **bucle infinito** que **no hace nada**. Está hecho así para que el **mismo código** nos sirva tanto para probarlo en el **simulador**, como para probarlo en el **sistema real**. En este último **NO** tenemos un **sistema operativo**, y las instrucciones de terminación no tienen efecto. Por ello, para "detener" el procesador y que no siga ejecutando instrucciones lo metemos en este bucle infinito
+Fíjate en el **final del programa**. En vez de terminar como normalmente hacemos, invocando a las instrucciones "mágicas" de terminación, que veremos más adelante, usamos un **bucle infinito** que **no hace nada**
+
+```asm
+stop:   b stop
+``` 
+
+Está hecho así para que el **mismo código** nos sirva tanto para probarlo en el **simulador**, como para probarlo en el **sistema real**. En este último **NO** tenemos un **sistema operativo**, y las instrucciones de terminación no tienen efecto. Por ello, para "detener" el procesador y que no siga ejecutando instrucciones lo metemos en este bucle infinito
 
 Lo **ensamblamos** y lo **simulamos paso a paso**. Al **ejecutar el stor**e vemos que la ventana del segmento de datos cambia y aparece la zona de entrada/salida: **MMIO**. Comprobamos que efectivamente en la **dirección 0xFFFF0000** se ha guardado el **valor 0xAA**. También comprobamos que el **registro x5** contiene la **dirección del puerto**
 
