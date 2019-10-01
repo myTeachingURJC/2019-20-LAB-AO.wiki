@@ -299,9 +299,9 @@ El programa anterior lo vamos a probar en la **placa real**, donde hay tenemos c
 ```
 iceprog -o 1M Disp-7seg-all.bin
 ```
-Veremos cómo se han encendido todos los segmentos de nuestro display real, incluido el punto. Igual que en el simulador :smile:
+Veremos cómo se han **encendido todos los segmentos** de nuestro **display real**, incluido el punto. Igual que en el simulador :smile:
 
-(Foto)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/display-09.jpg)
 
 En este [vídeo de youtube](https://www.youtube.com/watch?v=ZaRbTqGJs4A) vemos el proceso completo:
 
