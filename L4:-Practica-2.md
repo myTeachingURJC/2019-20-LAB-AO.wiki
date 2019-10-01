@@ -291,27 +291,12 @@ Los **displays están apagados**, porque todavía NO hemos ejecutado el programa
 
 Según el **valor** que escribamos en **puerto del display**, se encenderán unos segmentos u otros y aparecen los diferentes **dígitos** o **caracteres**
 
+### Probando el display de 7 segmentos real
 
+El programa anterior lo vamos a probar en la placa real. 
 
-TODO
+(TODO)
 
-* Ejemplo en real!!
-
-* Ejemplo de sacar números
-
-* Ejemplo de secuencia
-
-
-
-### TODO
-* Llamadas al sistema
-* Uso de los registros
-* Llamada al sistema: exit
-* Llamada al sistema: read int
-* Llamada al sistema: pritn int
-* Suma de dos numeros: almacenamiento en memoria, suma, y guardado en memoria
-* Cadenas de caracteres
-* Servicio: print string
 
 ## Actividades NO guiadas
 
