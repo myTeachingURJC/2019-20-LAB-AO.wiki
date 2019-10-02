@@ -307,6 +307,50 @@ En este [vídeo de youtube](https://www.youtube.com/watch?v=ZaRbTqGJs4A) vemos e
 
 [![Click to see the youtube video](http://img.youtube.com/vi/ZaRbTqGJs4A/0.jpg)](https://www.youtube.com/watch?v=ZaRbTqGJs4A)
 
+## Nota sobre acceso de E/S en lenguaje C
+
+Para aquellos que sabéis **lenguaje C**, o estáis estudiándolo, os puede interesar esta nota.
+
+Para enviar un **valor** a un **puerto de salida**, para por ejemplo sacarlo por los LEDs, y suponiendo que está mapeado en la dirección 0xFFFF0000, ya hemos visto que usaríamos las siguientes instrucciones en ensamblador:
+
+```
+  li x5, 0xFFFF0000  #-- Meter la direccion del puerto en x5
+  li x6, 0xAA   #-- Valor a enviar a los LEDs
+  sw x6, 0(x5)  #-- Sacar el valor por los LEDs
+```
+
+¿Cómo lo podríamos hacer desde un programa en C?
+
+Una manera directa sería esta:
+
+```c
+void main()
+{
+  //-- Sacar un valor por los LEDs
+  *(volatile uint32_t*)0xFFFF0000 = 0xAA;
+
+  //-- Bucle infinito
+  while (1);
+}
+```
+
+También se puede definir una variable puntero inicializada con la dirección de los LEDs y acceder a su contenido:
+
+```c
+volatile uint32_t* leds  = (uint32_t*) 0xFFFF0000;
+
+void main()
+{
+  //-- Sacar valor por los leds
+  *leds = 0xAA;
+
+  //-- Bucle infinito
+  while (1);
+
+}
+```
+
+
 ## Actividades NO guiadas
 
 La **práctica** hace al ingeniero. Para **dominar** algo, hay que practicarlo. Mucho. Y hay que **pensar**. Muchas veces se nos piden cosas que no entendemos a la primera. Hay que pensar. Hay que probar. Hay que equivocarse... hasta que se obtenga la solución
