@@ -312,10 +312,10 @@ En este [vídeo de youtube](https://www.youtube.com/watch?v=ZaRbTqGJs4A) vemos e
 
 Para aquellos que sabéis **lenguaje C**, o estáis estudiándolo, os puede interesar esta nota.
 
-Para enviar un **valor** a un **puerto de salida**, para sacar por los LEDs, por ejemplo, y suponiendo que están mapeado en la dirección 0xFFFF0000, ya hemos visto que usaríamos las siguientes instrucciones en ensamblador:
+Para enviar un **valor** a un **puerto de salida**, donde hay por ejemplo unos LEDs, y suponiendo que están mapeado en la dirección 0xFFFF0000, ya hemos visto que usaríamos las siguientes instrucciones en **ensamblador**:
 
 ```
-  li x5, 0xFFFF0000  #-- Meter la direccion del puerto en x5
+  li x5, 0xFFFF0000  #-- Meter la direccion de mapeo de los leds en x5
   li x6, 0xAA   #-- Valor a enviar a los LEDs
   sw x6, 0(x5)  #-- Sacar el valor por los LEDs
 ```
