@@ -584,6 +584,8 @@ El valor calculado es **-5**, que es correcto
 
 ### Sesión 3
 
+Solución a los ejercicios de la [Sesión de laboratorio 1-3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L3:-Practica-1)
+
 #### Ejercicio 1
 
 TODO
