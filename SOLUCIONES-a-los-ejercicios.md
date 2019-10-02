@@ -424,13 +424,13 @@ Para el valor de las variables a=2, b=4, c=6, d=8, e=10, se obtiene que **f = 23
 
 El término 2*x5 se obtiene porque se suma x5 con x5:
 
-```
+```asm
 add x5, x5, x5   #-- x5 = X5 + X5 = 2*x5
 ```
 
 El término 4*x6 se obtiene por estas dos instrucciones:
 
-```
+```asm
 add x6, x6, x6  #-- x6 = 2*x6
 add x6, x6, x6  #-- x6 = 2* (2*x6)
 ```
@@ -444,9 +444,7 @@ Si asignamos las variables a los registros de esta forma:  x10 = f, x5=a, x6=b, 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-2/ej-05-1.png)
 
-5. El programa tiene **13 instruccione**s. Cada instrucción es de **4 bytes**. Por tanto ocupa 13 * 4 = **52 bytes**
-
-TODO
+5. El programa tiene **13 instrucciones**. Cada instrucción es de **4 bytes**. Por tanto ocupa 13 * 4 = **52 bytes**
 
 #### Ejercicio 6
 
