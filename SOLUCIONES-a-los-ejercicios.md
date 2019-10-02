@@ -268,7 +268,47 @@ Solución a los ejercicios de la [Sesión de laboratorio 1-2](https://github.com
 
 #### Ejercicio 2
 
-TODO
+1. Este es el **programa** que calcula la suma de los enteros pares
+
+```asm
+#-- Solucion al ejercicio 2
+#-- Calcular la suma de los numeros pares
+#-- 2 + 4 + 6 + 8 + 10 + ....
+
+	.text
+
+	#-- Inicializamos los registros x5,x6 a 0
+	addi x5, x0, 0
+	addi x6, x0, 0
+	
+	#-- Bucle principal
+bucle:
+	#-- Incrementar contador principal en dos unidades
+	addi x5, x5, 2   #-- x5 = x5 + 2
+	
+	#-- Obtener termino i-esimo
+	add x6, x6, x5  #-- x6 = x6 + x5
+	
+	#-- Repetir el bucle
+	b bucle
+```
+
+2. El número de instrucciones varía de una implementación a otra (Tu programa puede tener un número diferente). Este tiene **5 instrucciones**
+
+3. Tiene 5 instrucciones. Cada instrucción ocupa 4 bytes. El tamaño que ocupa es de 5 * 4 = **20 bytes**
+
+4. La tabla con las instrucciones en código máquina, y en qué dirección se encuentra cada una se muestra en esta tabla. Esta es la tabla del programa implementado en el punto 1 (tu programa puede tener otras instrucciones diferentes)
+
+|  Direccion (alineada) | Instrucción en código máq. |
+|-----------------------|----------------------------|
+|   0x00400000          |  00000293                  |
+|   0x00400004          |  00000313                  |
+|   0x00400008          |  00228293                  |
+|   0x0040000c          |  00530333                  |
+|   0x00400010          |  ff9ff06f                  |
+
+5. El valor obtenido es: **650**
+
 
 #### Ejercicio 3
 
