@@ -15,7 +15,7 @@
     * [Ejercicio 5](#ejercicio-5)
     * [Ejercicio 6](#ejercicio-6)
     * [Ejercicio 7](#ejercicio-7)
-  * [Sesión 2](#sesi%C3%B3n-1-2)
+  * [Sesión 2](#sesi%C3%B3n-2)
     * [Ejercicio 1](#ejercicio-1-1)
     * [Ejercicio 2](#ejercicio-2-1)
     * [Ejercicio 3](#ejercicio-3-1)
