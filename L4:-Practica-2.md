@@ -311,7 +311,7 @@ En este [vídeo de youtube](https://www.youtube.com/watch?v=ZaRbTqGJs4A) vemos e
 
 Para aquellos que sabéis **lenguaje C**, o estáis estudiándolo, os puede interesar esta nota.
 
-Para enviar un **valor** a un **puerto de salida**, para por ejemplo sacarlo por los LEDs, y suponiendo que está mapeado en la dirección 0xFFFF0000, ya hemos visto que usaríamos las siguientes instrucciones en ensamblador:
+Para enviar un **valor** a un **puerto de salida**, para sacar por los LEDs, por ejemplo, y suponiendo que están mapeado en la dirección 0xFFFF0000, ya hemos visto que usaríamos las siguientes instrucciones en ensamblador:
 
 ```
   li x5, 0xFFFF0000  #-- Meter la direccion del puerto en x5
@@ -334,13 +334,17 @@ void main()
 }
 ```
 
-También se puede definir una variable puntero inicializada con la dirección de los LEDs y acceder a su contenido:
+También se puede definir un **puntero** inicializado con la dirección de los LEDs y acceder a su contenido:
 
 ```c
-volatile uint32_t* leds  = (uint32_t*) 0xFFFF0000;
+volatile uint32_t* leds;  //-- Puntero
 
 void main()
 {
+
+  //-- Inicializar puntero con la direccion de los LEDs
+  leds = (uint32_t*) 0xFFFF0000;
+
   //-- Sacar valor por los leds
   *leds = 0xAA;
 
