@@ -419,6 +419,30 @@ Para el valor de las variables a=2, b=4, c=6, d=8, e=10, se obtiene que **f = 23
 
 #### Ejercicio 5
 
+1. La expresión que se calcula es: **x10 = 2*x5 + 4*x6 - (x7 - x8) + 15**
+
+El término 2*x5 se obtiene porque se suma x5 con x5:
+
+```
+add x5, x5, x5   #-- x5 = X5 + X5 = 2*x5
+```
+
+El término 4*x6 se obtiene por estas dos instrucciones:
+
+```
+add x6, x6, x6  #-- x6 = 2*x6
+add x6, x6, x6  #-- x6 = 2* (2*x6)
+```
+Si asignamos las variables a los registros de esta forma:  x10 = f, x5=a, x6=b, x7=c, x8=d, tenemos que la expreión es:  **f = 2a + 4b - (c - d) + 15**
+
+2. Se prueba con los valores a=3, b=5, c=7, d=9, que son los que se utilizan al comienzo para inicializar los registros x5,x6,x7 y x8 
+
+3. El resultado es 43
+
+4. El valor de la posición de memoria 0x00400015 es 03. Lo comprobamos muy fácilmente buscando la palabra alineada inferior (Dirección 0x00400014) y aplicando el criterio Little endian sacamos el valor
+
+
+
 TODO
 
 #### Ejercicio 6
