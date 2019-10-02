@@ -364,7 +364,7 @@ Si este programa se ejecutase en el **RISC-V real** se vería la cuenta en binar
 
 ### Ejercicio 7
 
-**Escribe** un programa, similar al del ejercicio 2, donde se defina una tabla con 4 palabras, accesible mediante los identificadores *D1*, *D2*, *D3* y *D4*.  Esta tabla deberá estar inicializada con los valores que hacen aparecer los dígitos 1,2,3 y 4 en el display de 7 segmentos (calculados en el ejericico anterior)
+**Escribe** un programa, similar al del ejercicio 2, donde se defina una tabla con 4 palabras, accesible mediante los identificadores *E1*, *E2*, *E3* y *E4*.  Esta tabla deberá estar inicializada con los valores que hacen aparecer los dígitos 1,2,3 y 4 en el display de 7 segmentos (calculados en el ejericico anterior). El valor de estos dígitos estará definido también con identificadores: DIG1, DIG2, DIG3 y DIG4
 
 El programa leerá cada uno de estos valores de la tabla y los **enviará al display**, uno detrás de otro, de forma que al **simularlo paso a paso** veremos los dígitos 1,2,3 y 4
 
