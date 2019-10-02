@@ -318,7 +318,7 @@ Para enviar un **valor** a un **puerto de salida**, donde hay por ejemplo unos L
       li x5, 0xFFFF0000  #-- Meter la direccion de mapeo de los leds en x5
       li x6, 0xAA   #-- Valor a enviar a los LEDs
       sw x6, 0(x5)  #-- Sacar el valor por los LEDs
-stop: b stop
+stop: b stop #-- Bucle infinito
 ```
 
 ¿Cómo lo podríamos hacer desde un programa en C?
