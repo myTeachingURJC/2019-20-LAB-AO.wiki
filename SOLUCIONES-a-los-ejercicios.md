@@ -495,6 +495,19 @@ El registro 31 tiene esos 5 bits a 1: 11111
 
 #### Ejercicio 7
 
+Por definición, la **etiqueta** es un **símbolo** que se corresponde con una **dirección de memoria**. Los humanos, en vez de trabajar con direcciones numéricas, que nos resultan complejas, trabajamos con etiquetas. Es el ensamblador el que tiene una **tabla de símbolos** en la que hace la **conversion de humano a máquina**
+
+| Etiqueta | Dirección |
+|----------|-----------|
+|  ini     |  0x00400000  |
+|  a       |  0x00400000  |
+|  b       |  0x0040000C  |
+|  c       |  0x0040001C  |
+|  d       |  0x00400028  |
+|  fin     |  0x00400030  |
+|  last    |  0x00400034  |
+
+
 TODO
 
 #### Ejercicio 8
