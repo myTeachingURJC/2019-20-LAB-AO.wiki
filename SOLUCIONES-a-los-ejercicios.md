@@ -382,6 +382,33 @@ bucle:
 | 0x004016   | 5f |
 | 0x004017   | ff |
 
+#### Ejercicio 4
+
+TODO
+
+#### Ejercicio 5
+
+TODO
+
+#### Ejercicio 6
+
+TODO
+
+#### Ejercicio 7
+
+TODO
+
+#### Ejercicio 8
+
+TODO
+
+#### Ejercicio 9
+
+TODO
+
+#### Ejercicio 10
+
+TODO
 
 ### Sesión 1-3
 
