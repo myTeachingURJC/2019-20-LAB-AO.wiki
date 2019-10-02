@@ -25,6 +25,7 @@
     * [Ejercicio 7](#ejercicio-7-1)
     * [Ejercicio 8](#ejercicio-8)
     * [Ejercicio 9](#ejercicio-9)
+    * [Ejercicio 10](#ejercicio-10)
 * TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
