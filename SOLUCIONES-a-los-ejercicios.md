@@ -453,11 +453,14 @@ Si asignamos las variables a los registros de esta forma:  x10 = f, x5=a, x6=b, 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-2/ej-06-1.png)
 
+Estas son las **dos instrucciones** en código máquina
+
 ```asm
 addi x0, x0, 0  -----> 0x00000013
 addi x0, x0, 0xFA ---> 0x0FA00013
 ```
 
+2. 
 TODO
 
 #### Ejercicio 7
