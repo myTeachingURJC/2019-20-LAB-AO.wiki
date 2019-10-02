@@ -35,6 +35,7 @@ Luego seguiremos con la sesión 4: empezamos la práctica 2
   * [Displays de 7 segmentos en el simulador](#displays-de-7-segmentos-en-el-simulador)  
   * [Encendiendo todos los segmentos de un display](#encendiendo-todos-los-segmentos-de-un-display) 
   * [Probando el display de 7 segmentos real](#probando-el-display-de-7-segmentos-real)
+  * [Nota sobre acceso de E/S en Lenguaje C](#nota-sobre-acceso-de-es-en-lenguaje-c)
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
