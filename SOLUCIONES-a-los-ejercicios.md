@@ -460,8 +460,16 @@ addi x0, x0, 0  -----> 0x00000013
 addi x0, x0, 0xFA ---> 0x0FA00013
 ```
 
-2. 
-TODO
+2. Solo se diferencian en los caracteres hexadecimales FA. Parece  
+que esos bits codifican el valor inmediato de la instrucción addi
+
+Si eso es cierto, el código máquina de la instruccio **addi x0,x0,0xBB** seria **0x0BB00013**. Vamos a comprobarlo con el simulador:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-2/ej-06-2.png)
+
+¡Exacto! ¡es esa misma! :smile: 
+
+3. 
 
 #### Ejercicio 7
 
