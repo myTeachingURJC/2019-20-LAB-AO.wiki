@@ -7,7 +7,7 @@
 ## Contenido
 
 * [Práctica 1](#pr%C3%A1ctica-1)
-  * [Sesión 1-1](#sesi%C3%B3n-1-1)
+  * [Sesión 1](#sesi%C3%B3n-1-1)
     * [Ejercicio 1](#ejercicio-1)
     * [Ejercicio 2](#ejercicio-2)
     * [Ejercicio 3](#ejercicio-3)
@@ -15,7 +15,7 @@
     * [Ejercicio 5](#ejercicio-5)
     * [Ejercicio 6](#ejercicio-6)
     * [Ejercicio 7](#ejercicio-7)
-  * [Sesión 1-2](#sesi%C3%B3n-1-2)
+  * [Sesión 2](#sesi%C3%B3n-1-2)
     * [Ejercicio 1](#ejercicio-1-1)
     * [Ejercicio 2](#ejercicio-2-1)
     * [Ejercicio 3](#ejercicio-3-1)
@@ -33,7 +33,7 @@
 
 ## Práctica 1
 
-### Sesión 1-1
+### Sesión 1
 
 Solución a los ejercicios de la [Sesión de laboratorio 1-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1)
 
@@ -226,7 +226,7 @@ Ahora lo podemos **simular** y comprobar qué es lo que hace: calcula los **múl
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-6.gif)
 
-### Sesión 1-2
+### Sesión 2
 
 Solución a los ejercicios de la [Sesión de laboratorio 1-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-Practica-1#actividades-no-guiadas)
 
