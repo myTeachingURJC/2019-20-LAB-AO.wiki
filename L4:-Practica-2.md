@@ -314,10 +314,11 @@ Para aquellos que sabéis **lenguaje C**, o estáis estudiándolo, os puede inte
 
 Para enviar un **valor** a un **puerto de salida**, donde hay por ejemplo unos LEDs, y suponiendo que están mapeado en la dirección 0xFFFF0000, ya hemos visto que usaríamos las siguientes instrucciones en **ensamblador**:
 
-```
-  li x5, 0xFFFF0000  #-- Meter la direccion de mapeo de los leds en x5
-  li x6, 0xAA   #-- Valor a enviar a los LEDs
-  sw x6, 0(x5)  #-- Sacar el valor por los LEDs
+```asm
+      li x5, 0xFFFF0000  #-- Meter la direccion de mapeo de los leds en x5
+      li x6, 0xAA   #-- Valor a enviar a los LEDs
+      sw x6, 0(x5)  #-- Sacar el valor por los LEDs
+stop: b stop
 ```
 
 ¿Cómo lo podríamos hacer desde un programa en C?
