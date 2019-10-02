@@ -510,7 +510,14 @@ Por definición, la **etiqueta** es un **símbolo** que se corresponde con una *
 
 #### Ejercicio 8
 
-TODO
+El **PC** vale **0x0040000C**. Esto significa que la siguiente instrucción que  
+se ejecutará será la que esté en esa dirección... que es:  addi x8, x8, 9
+
+Podemos ver rápidamente qué instrucción está en cada dirección **ensamblando** el programa y viendo la **instrucción** de la **dirección 0x0040000C**
+
+(Dibujo)
+
+
 
 #### Ejercicio 9
 
