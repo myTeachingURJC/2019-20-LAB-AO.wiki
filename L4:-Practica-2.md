@@ -309,7 +309,7 @@ En este [vídeo de youtube](https://www.youtube.com/watch?v=ZaRbTqGJs4A) vemos e
 
 ## Actividades NO guiadas
 
-La práctica hace al ingeniero. Para dominar algo, hay que practicarlo. Mucho. Y hay que pensar. Muchas veces se nos piden cosas que no entendemos a la primera. Hay que pensar. Hay que probar. Hay que equivocarse... hasta que se obtenga la solución
+La **práctica** hace al ingeniero. Para **dominar** algo, hay que practicarlo. Mucho. Y hay que **pensar**. Muchas veces se nos piden cosas que no entendemos a la primera. Hay que pensar. Hay que probar. Hay que equivocarse... hasta que se obtenga la solución
 
 ### Ejercicio 1
 
