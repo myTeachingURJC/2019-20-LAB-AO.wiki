@@ -311,10 +311,77 @@ bucle:
 
 5. El valor obtenido es: **650**
 
-
 #### Ejercicio 3
 
-TODO
+1. Programa que calcula la **sucesión de Fibonacci**:
+
+```asm
+#-- Calculo de la serie de fibonacci: 0, 1, 1, 2, 3, 5, 8, 21...
+#-- La serie se puede ver en el registro x7
+#-- x5 y x6 se utilizan para los calculos intermedios
+	.text
+	
+	#-- Valores iniciales, 1, 1
+	addi x5, x0, 0
+	addi x6, x0, 1
+
+bucle:		
+	#-- Calcular siguiente término en t2
+	add x7, x5, x6   # x7 = x5 + x6
+	
+	#-- Actualizar registros
+	add x5, x6, x0  #-- x5 = x6
+	add x6, x7, zero  #-- x6 = x7
+	
+	b bucle
+```
+
+2. El valor del **término 10 de fibonacci es 55** (Se obtiene cuando el bucle ha dado 8 vueltas porque en la primera se tiene el término 3. Los términos 1 y 2 son 0 y 1 respectivamente, que son los valores iniciales)
+
+3. Esta implementación del programa tiene **6 instrucciones**. La tuya puede tener un número diferente
+
+4. Como tiene ***6 instrucciones**, y cada instrucción ocupa **4 bytes**, el **tamaño del programa** es de 6 * 4 = **24 Bytes**
+
+5. **Tabla** con el código máquina:
+
+|  Direccion (alineada) | Instrucción en código máq. |
+|-----------------------|----------------------------|
+|   0x00400000          |  0x00000293                  |
+|   0x00400004          |  0x00100313                  |
+|   0x00400008          |  0x006283b3                  |
+|   0x0040000c          |  0x000302b3                  |
+|   0x00400010          |  0x00038333                  |
+|   0x00400014          |  9xff5ff06f                  |
+
+6. **Tabla** con los **bytes del programa**
+
+|  Dirección |  Byte  |
+|------------|--------|
+| 0x004000   | 93 |
+| 0x004001   | 02 |
+| 0x004002   | 00 |
+| 0x004003   | 00 |
+| 0x004004   | 13 |
+| 0x004005   | 03 |
+| 0x004006   | 10 |
+| 0x004007   | 00 |
+| 0x004008   | b3 |
+| 0x004009   | 83 |
+| 0x00400a   | 62 |
+| 0x00400b   | 00 |
+| 0x00400c   | b3 |
+| 0x00400d   | 02 |
+| 0x00400e   | 03 |
+| 0x00400f   | 00 |
+| 0x004010   | 33 |
+| 0x004011   | 83 |
+| 0x004012   | 03 |
+| 0x004013   | 00 |
+| 0x004014   | 6f |
+| 0x004015   | f0 |
+| 0x004016   | 5f |
+| 0x004017   | ff |
+
 
 ### Sesión 1-3
 
