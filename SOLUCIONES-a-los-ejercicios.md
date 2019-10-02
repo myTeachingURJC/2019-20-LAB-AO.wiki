@@ -507,9 +507,6 @@ Por definición, la **etiqueta** es un **símbolo** que se corresponde con una *
 |  fin     |  0x00400030  |
 |  last    |  0x00400034  |
 
-
-TODO
-
 #### Ejercicio 8
 
 TODO
