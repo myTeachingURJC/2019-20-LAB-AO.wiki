@@ -868,7 +868,7 @@ Comprueba el resultado para los valores de las variables: a=2, b=4, c=6, d=8, e=
 
 ### Ejercicio 6
 
-1. ¿Cuál es el código de máquina de estas dos instrucciones?
+1. ¿Cuál es el **código máquina** de estas dos instrucciones?
 
 ```asm
   addi x0, x0, 0
