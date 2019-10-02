@@ -449,7 +449,7 @@ Si asignamos las variables a los registros de esta forma:  x10 = f, x5=a, x6=b, 
 
 #### Ejercicio 6
 
-1. Obtener el código máquina de las instrucciones es muy sencillo, si usamos directamente el ensamblador. Las copiamos al RARs, las ensamblamos y obtenemos el código máquina:
+1. Obtener el **código máquina** de las instrucciones es muy sencillo usando directamente el **ensamblador**. Las copiamos al RARs, las **ensamblamos** y obtenemos el código máquina:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-2/ej-06-1.png)
 
