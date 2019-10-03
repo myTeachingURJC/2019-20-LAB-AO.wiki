@@ -25,7 +25,13 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/UrEDtPgc9IQ/0.jpg)](https://www.youtube.com/watch?v=UrEDtPgc9IQ&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=3)
 
-### Vídeo 2/3: TODO
+### Vídeo 2/3: Mapa de memoria. Segmento de código
+
+[![Click to see the youtube video](http://img.youtube.com/vi/afZiZNOeblg/0.jpg)](https://www.youtube.com/watch?v=afZiZNOeblg&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=4)
+
+### Vídeo 3/3: TODO
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 TODO
 
