@@ -19,19 +19,19 @@
 
 * **Fecha**: 2019/Oct/03
 
-### Vídeo 1/3: Funcionamiento del procesador. Código máquina. Lenguaje ensamblador
+### Vídeo 1/4: Funcionamiento del procesador. Código máquina. Lenguaje ensamblador
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/UrEDtPgc9IQ/0.jpg)](https://www.youtube.com/watch?v=UrEDtPgc9IQ&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=3)
 
-### Vídeo 2/3: Mapa de memoria. Segmento de código
+### Vídeo 2/4: Mapa de memoria. Segmento de código
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/afZiZNOeblg/0.jpg)](https://www.youtube.com/watch?v=afZiZNOeblg&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=4)
 
-### Vídeo 3/3: Etiquetas. Instrucción add
+### Vídeo 3/4: Etiquetas. Instrucción add
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
