@@ -15,6 +15,18 @@
   * Aprender nuevas instrucciones: **add** y **sub**
   * Saber cómo programar **expresiones** con sumas y restas en ensamblador
 
+## Vídeos
+
+* **Fecha**: 2019/Sep/29
+
+### Vídeo 1/3: Funcionamiento del procesador. Código máquina. Lenguaje ensamblador
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/UrEDtPgc9IQ/0.jpg)](https://www.youtube.com/watch?v=UrEDtPgc9IQ&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=3)
+
+
+
 ## Contenido
 
 * [Funcionamiento de un procesador](#funcionamiento-de-un-procesador)
