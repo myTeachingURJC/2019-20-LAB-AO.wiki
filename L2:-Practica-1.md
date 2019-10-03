@@ -41,7 +41,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/w4NZ_917M7g/0.jpg)](https://www.youtube.com/watch?v=w4NZ_917M7g&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=6)
 
 ## Contenido
 
