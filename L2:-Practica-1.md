@@ -17,7 +17,7 @@
 
 ## Vídeos
 
-* **Fecha**: 2019/Sep/29
+* **Fecha**: 2019/Oct/03
 
 ### Vídeo 1/3: Funcionamiento del procesador. Código máquina. Lenguaje ensamblador
 
