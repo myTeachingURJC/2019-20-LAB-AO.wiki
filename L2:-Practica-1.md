@@ -11,6 +11,7 @@
   * Entender la idea de **código máquina**
   * Comprender cómo se **almacenan** los programas en la **memoria**
   * Aprender a simular programas usando **puntos de ruptura**
+  * Entender las etiquetas
   * Aprender nuevas instrucciones: **add** y **sub**
   * Saber cómo programar **expresiones** con sumas y restas en ensamblador
 
