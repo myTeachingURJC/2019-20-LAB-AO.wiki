@@ -590,7 +590,7 @@ Solución a los ejercicios de la [Sesión de laboratorio 1-3](https://github.com
 
 #### Ejercicio 1
 
-El objetivo de este ejercicio es familiarizarse con las *pseudo-instrucciones* **li** y **mv**. Si se ejecuta el programa completamente, veremos que todos los resultados son correctos, salvo el del **registro x17**, que contedrá el valor 10 en vez de 7. En la práctica 2 veremos la causa
+1. El objetivo de este ejercicio es familiarizarse con las *pseudo-instrucciones* **li** y **mv**. Si se ejecuta el programa completamente, veremos que todos los resultados son correctos, salvo el del **registro x17**, que contedrá el valor 10 en vez de 7. En la práctica 2 veremos la causa
 
 ```asm
 #-- Ejercicio 1
@@ -628,6 +628,25 @@ El objetivo de este ejercicio es familiarizarse con las *pseudo-instrucciones* *
 ```	
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-01-1.png)
+
+2. El programa contiene **10 instrucciones** en total
+
+3. Ocupa 10 * 4 = 40 bytes
+
+4. Al exportarlo a un fichero de **hexadecimal** de texto, obtenemos esto:
+
+```
+00500293  
+00600313  
+00700393
+00800413
+005007b3
+00600833
+007008b3
+00800933
+00a00893
+00000073
+```
 
 #### Ejercicio 2
 
