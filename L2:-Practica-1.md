@@ -195,7 +195,7 @@ Viendo esta **información** podemos responder a preguntas de este tipo:
 
 ### El mapa de memoria
 
-El RISC-V es de **32 bits**. Eso significa que podemos **acceder** hasta 2 elevado a 32 direcciones, lo que nos da un total de **4GBytes** de almacenamiento. En cada **dirección** de memoria se **almacena 1 byte**
+El RISC-V es de **32 bits**. Eso significa que podemos **acceder** hasta 2 elevado a 32 direcciones, lo que nos da un total de **4GiB** de almacenamiento. En cada **dirección** de memoria se **almacena 1 byte**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/mapa-memoria2.png)
 
