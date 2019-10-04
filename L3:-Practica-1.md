@@ -13,6 +13,23 @@
   * Saber cómo leer palabras de la memoria, y almacenarlas
   * Instrucciones lw, sw
   * Pseudoinstrucciones li, mv, la
+
+## Vídeos
+
+* **Fecha**: 2019/Oct/xx
+
+### Vídeo 1/x: TODO
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 2/x: TODO
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+  
   
 ## Contenido
 
