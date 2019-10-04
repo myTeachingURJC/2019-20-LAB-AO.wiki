@@ -14,7 +14,7 @@
 
 # Parte 1: Test
 
-En la primera parte del laboratorio llegó el momento de hacer un **test** (Tanto de la parte de teoría como del propio laboratorio). Dedicaremos la primera hora a ello. **¡Mucha suerte!**  Si has hecho los ejercicios propuestos te resultará muy muy muy sencillo :wink:
+En la primera parte del laboratorio llegó el momento de hacer un **test** (Tanto de la parte de teoría como del propio laboratorio). Dedicaremos la primera hora a ello. **¡Mucha suerte!**  Si has hecho los ejercicios propuestos te resultará muy muy muy sencillo :wink: (Aunque tienes que responder a las preguntas muy rápido. Hay poco tiempo. Deja preparado el RARs. Haz copy&paste del código de las preguntas al simulador, ensambla y busca lo que se pide)
 
 Luego seguiremos con la sesión 4: empezamos la práctica 2
  
