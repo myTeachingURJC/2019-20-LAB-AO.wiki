@@ -656,6 +656,14 @@ En este **pantallazo** se marcan **todas las palabras** definidas en el segmento
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-02-1.png)
 
+2. Puesto que hay **7 palabras**, y cada palabra ocupa **4 bytes**, en segmento de datos ocupa un **total** de 7 * 4 = **28 bytes**
+
+3. Cuando nos piden el **tamaño del programa**, se refieren siempre a la parte del **segmento de código**. En este caso hay **2 instrucciones**, por lo que el programa ocupa **8 bytes**
+
+4. Las direcciones de las etiquetas las obtenemos directamente de la tabla de símbolos del simulador:
+
+TODO
+
 TODO
 
 # Autores
