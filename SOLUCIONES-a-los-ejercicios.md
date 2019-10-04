@@ -650,6 +650,12 @@ Solución a los ejercicios de la [Sesión de laboratorio 1-3](https://github.com
 
 #### Ejercicio 2
 
+1. Para saber las **palabras almacenadas** sólo hay que buscar las directivas **.word** del segmento de datos y contar el número total de palabras que hay. En este ejemplo hay en total **7 palabras**, inicializadas con los valores 1,2,3,4,10,20 y 30.  Las etiquetas NO definen palabras. Son simples alias para las direcciones de memoria
+
+En este **pantallazo** se marcan **todas las palabras** definidas en el segmento de datos
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-02-1.png)
+
 TODO
 
 # Autores
