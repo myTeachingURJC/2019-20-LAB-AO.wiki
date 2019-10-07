@@ -44,7 +44,7 @@ Para que dos programas (módulos) puedan interactuar entre sí, se definen una [
 
 Una de las cosas que se especifica en la ABI es el **nombre del registros**, y el **uso** que se le da. En el RISC-V tenemos **32 registros**, denotados como **x0-x31**. A **nivel de procesador**, todos los registros (salvo el x0), **son iguales**: los podemos utilizar en cualquier instrucción. No hay diferencia a nivel hardware entre ellos
 
-Sin embargo, a **nivel de programación**, a cada **registro** se le assigna un **uso diferente**, y por tanto, un nombre distinto. Esta nueva denominación la llamamos **nombres ABI**. En esta **tabla* se resumen los nombres ABI asignados a los registros
+Sin embargo, a **nivel de programación**, a cada **registro** se le assigna un **uso diferente**, y por tanto, un nombre distinto. Esta nueva denominación la llamamos **nombres ABI**. En esta **tabla** se resumen los nombres ABI asignados a los registros
 
 Nombre  | Nombre ABI | Uso       | Descripción |
 --------|------------|-----------|-------------|
