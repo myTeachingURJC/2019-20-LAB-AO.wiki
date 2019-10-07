@@ -31,6 +31,10 @@ TODO
 ## Introducción
 
 TODO
+
+## Uso de los registros
+
+TODO
 * Uso de registros
 * Llamadas al sistema
 * Programa principal: punto entrada y punto de salida
