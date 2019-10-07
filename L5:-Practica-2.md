@@ -187,8 +187,13 @@ Lo siguiente es una **regla de buenas prácticas de programación**:
 
 ### Terminando un programa: llamada al sistema EXIT
 
+Vamos a probar **nuestra primera llamada al sistema**, que será el **servicio de EXIT**. Todos nuestros programas, a partir de ahora, acabarán invocando este servicio. La única es excepción será en el **sistema RISC-V real en la FPGA**, ya que en él no tenemos sistema operativo. Por lo que terminaremos con un **bucle infinito** (aunque en el laboratorio sólo trabajaremos con el simulador)
+
+Si miramos el **servicio de EXIT** en la **ayuda**, vemos que tiene el **código 10**:
+
+(pantallazo)
+
 TODO
-* Llamada al sistema: exit
 * Llamada al sistema: read int
 * Llamada al sistema: pritn int
 * Suma de dos numeros: almacenamiento en memoria, suma, y guardado en memoria
