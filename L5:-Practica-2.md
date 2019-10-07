@@ -165,6 +165,20 @@ Así, por ejemplo, el primer servicio mostrado en la ayuda es la llamada al sist
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/ecall-04.png)
 
+### Puntos de entrada y salida del programa principal
+
+Vamos a entender qué es lo que ocurre en un **sistema RISC-V** desde que lo **encendemos**. Al darle alimentación, el **contador de programa** se inicializa con la dirección de la **primera instrucción** del **sistema operativo**. Es decir, que es el sistema operativo el que **toma el control**
+
+Típicamente realiza la **inicialización** y se queda **esperando**. En un momento determinado, le decimos que **arranque** nuestro **programa**, por lo que le pasa el **control**, y comienza su ejecución. Nuestro programa tiene una dirección, llamada **punto de entrada**, que es donde se encuentra **la primera instrucción**. De forma **genérica**, lo esquematizamos así:
+
+(Dibujo)
+
+Sabemos que en el RARs el **punto de entrada** está en la dirección **0x00400000**. Una vez que el sistema operativo nos pasa el control,  nuestro programa realiza los cálculos que sean y **termina**. Esta operación de "terminación" significa que hay que **devolver el control** otra vez al **sistema operativo**. Para ello hay que **invocar** la llamada al sistema **EXIT**. En esta figura se muestra el mismo esquema anerior, pero particularizado para el **mapa de memoria del RARS**
+
+(Dibujo)
+
+
+
 ### Terminando un programa: llamada al sistema EXIT
 
 TODO
