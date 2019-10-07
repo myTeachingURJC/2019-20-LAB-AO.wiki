@@ -32,9 +32,22 @@ TODO
 
 TODO
 
-## ABI: Nombre de los registros
+## La Interfaz binaria de aplicaciones (ABI) de RISC-V
 
+Nuestros programas no se ejecutan de forma aislada, sino que **interactúan** con el **sistema operativo** y las **bibliotecas del sistema**, que son programas diseñados por otras personas. Para que dos programas (módulos) puedan interactuar entre sí, se definen una [ABI](https://es.wikipedia.org/wiki/Interfaz_binaria_de_aplicaciones): **Interfaz binaria de aplicaciones**. En esta interfaz se determina cómo deben intercambiar información estas aplicaciones para que sean compatibles
 
+Name    | ABI Mnemonic | Meaning                | Preserved across calls?
+--------|--------------|------------------------|------------------------
+x0      | zero         | Zero                   | -- (Immutable)
+x1      | ra           | Return address         | No
+x2      | sp           | Stack pointer          | Yes
+x3      | gp           | Global pointer         | -- (Unallocatable)
+x4      | tp           | Thread pointer         | -- (Unallocatable)
+x5-x7   | t0-t2        | Temporary registers    | No
+x8-x9   | s0-s1        | Callee-saved registers | Yes
+x10-x17 | a0-a7        | Argument registers     | No
+x18-x27 | s2-s11       | Callee-saved registers | Yes
+x28-x31 | t3-t6        | Temporary registers    | No
 
 TODO
 * Uso de registros
