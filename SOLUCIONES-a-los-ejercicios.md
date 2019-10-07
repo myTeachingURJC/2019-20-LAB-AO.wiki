@@ -742,11 +742,12 @@ v4:	.word 0x00FABADA
 
 1. **Ensamblamos** el programa y comprobamos que efectivamente las primeras **4 palabras** tienen los valores que nos han indicado:
 
-(Pantallazo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-02-3.png)
 
 
     Exporta el segmento de datos a un fichero hexadecimal (variables4.hex) y comprueba que estén los valores de las 4 variables
     Exporta el segmento de datos a un fichero binario (variables4.bin) y examina los bytes con el comando hd (o cualquier visor hexadecimal que tengas instalado en tu sistema). ¿Qué byte está almacenado en la quinta posición? ¿A qué dirección corresponde?
+
 
 
 TODO
