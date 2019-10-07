@@ -660,9 +660,62 @@ En este **pantallazo** se marcan **todas las palabras** definidas en el segmento
 
 3. Cuando nos piden el **tamaño del programa**, se refieren siempre a la parte del **segmento de código**. En este caso hay **2 instrucciones**, por lo que el programa ocupa **8 bytes**
 
-4. Las direcciones de las etiquetas las obtenemos directamente de la tabla de símbolos del simulador:
+4. Las **direcciones** de las etiquetas las obtenemos directamente de la **tabla de símbolos** del simulador:
 
-TODO
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-02-2.png)
+
+Por tanto la **solución** es esta:
+
+| Etiqueta | Dirección  |
+|----------|------------|
+|  a       | 0x10010000 |
+|  b       | 0x10010000 |
+|  c       | 0x10010010 |
+|  d       | 0x10010018 |
+|  e       | 0x1001001c |
+
+5. **Ensamblamos** el programa y miramos en la ventana del **segmento de datos**, en la dirección **0x10010014**:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-02-3.png)
+
+El valor almacenado es 20 (en decimal) ó 0x14 en hexadecimal
+
+6. Teniendo en cuenta que se usa el convenio **Little-endian** (los bytes de menor peso se almacenan en las direcciones más bajas), los **bytes** que se encuentran en las direcciones pedidas son:
+
+|  Dirección |  Byte  |
+|------------|--------|
+| **0x10010000** |  01      |
+| 0x10010001 |  00      |
+| 0x10010002 |  00    |
+| 0x10010003 |  00    |
+| **0x10010004** |  02        |
+| 0x10010005 |   00   |
+| 0x10010006 |   00   |
+| 0x10010007 |   00   |
+| ---------  | -----  |
+| **0x10010018** | 30     |
+| 0x10010019 |    00    |
+| 0x1001001A |    00  |
+| 0x1001001B |    00  |
+
+7. Si **volcamos** el segmento de datos a un **fichero hexadecimal**, obtenemos:
+
+```
+00000001
+00000002
+00000003
+00000004
+0000000a
+00000014
+0000001e
+00000000
+00000000
+00000000
+00000000
+...
+00000000
+```
+Se vuelcan las primeras 4KiB. Las 7 primeras palabras son las que hay en el programa. El resto de posiciones de memoria están a cero
 
 TODO
 
