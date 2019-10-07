@@ -240,7 +240,8 @@ En este **programa** estamos invocando el **servicio Exit**. Es un programa que 
 TODO
 * Llamada al sistema: read int
 * Suma de dos numeros: almacenamiento en memoria, suma, y guardado en memoria
-
+* Usando el RARs en línea de comando
+* programa que saque por el display de 7 segmentos el numero introducido por teclado
 
 ## Actividades NO guiadas
 
