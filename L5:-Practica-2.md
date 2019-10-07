@@ -307,9 +307,9 @@ Para **probarlo** vamos a hacer un programa que almacene en el **registro t0** e
 	ecall
 ```
 
-Lo **ensamblamos** y lo **ejecutamos**. Al arrancar el programa se queda **esperando** a que introduzcamos un número en la **consola**. Vemos que en la consola aparece un cursor:
+Lo **ensamblamos** y lo **ejecutamos**. Al arrancar el programa se queda **esperando** a que introduzcamos un número en la **consola**. Vemos que en la consola aparece el **cursor**:
 
-(Pantallazo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/read_int-02.png)
 
 Introducimos el **número 200** (por ejemplo) y apretamos **ENTER**. El programa termina. En la derecha vemos que el **registro t0** tiene el valor que hemos introducido
 
