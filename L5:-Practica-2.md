@@ -317,10 +317,11 @@ Introducimos el **número 200** (por ejemplo) y apretamos **ENTER**. El programa
 
 En esta **animación** se muestra el programa completo en **funcionamiento**:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/read_int-04.gif)
 
+#### Activando el diálogo de entrada
 
 TODO
-* Activar diálogo entrada
 
 TODO
 * Usando el RARs en línea de comando
