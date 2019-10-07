@@ -337,6 +337,10 @@ Ahora, al **ejecutar** el programa nos aparecerá la **ventana de diálogo** pid
 
 El programa funciona exactmente igual, simplemente que la entrada de datos es más visual. En esta **animación** se muestra en **funcionamiento**
 
+## PrintChar: Imprimiendo caracteres
+
+TODO
+
 ## Usando el RARs en línea de comandos
 
 El **simulador RARs** también lo podemos usar para **ejecutar nuestros programas** RISC-V desde la **consola**. En el laboratorio siempre lo utilizaremos con la interfaz gráfica, pero es interesante saber que también funciona en la consola
