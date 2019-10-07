@@ -67,7 +67,7 @@ A lo largo del curso iremos viendo para qué sirve cada registro. Empezaremos us
 
 A partir de ahora, **SIEMPRE USAREMOS LOS NOMBRES ABI**
 
-### Registros en simulador RARs
+### Registros en el simulador RARs
 
 (Pantallazo del nombre de los registros)
 
