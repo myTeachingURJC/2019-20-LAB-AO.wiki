@@ -9,8 +9,8 @@
 * **Objetivos de la sesión**:
   * Aprender cómo realizar **llamadas al sistema**
   * Conocer los **nombres ABI** de los **registros**
-  * Saber usar los **registros temporales** tx y los de **argumento** ax
-  * Manejo de las llamadas al sistema **PrintInt** y **ReadInt**
+  * Saber usar los **registros temporales** *tx* y los de **argumento** *ax*
+  * Manejo de las llamadas al sistema **PrintInt**, **ReadInt** y **PrintChar**
   
 ## Contenido
 
