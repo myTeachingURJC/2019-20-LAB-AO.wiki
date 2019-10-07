@@ -241,6 +241,36 @@ Para **practicar** con las **llamadas al sistema**, vamos a invocar el servicio 
 
 Primero miramos los **parámetros** que tiene el **servicio PrintInt**, así como su **código de servicio**:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/ecall-04.png)
+
+El código es el **1** (registro a7), y como **entrada** hay que pasarle le valor a imprimir en el **registro a0**. Este es el programa que muestra el número 200 en la consola. Utilizamos **constantes** para los dos servicios utilizados: **PRINT_INT** y **EXIT**
+
+```asm
+#-- Ejemplo de uso del servicio PrintINT para
+#-- sacar un entero por la consola
+
+	#-- Servicio Print_Int
+	.eqv PRINT_INT 01
+	
+	#-- Servicio Exit
+	.eqv EXIT 10
+
+	.text
+	
+	#-- Imprimir un numero
+	li a0, 200
+	
+	#-- Invocar el servicio print_int
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+Lo **ensamblamos** y lo **ejecutamos**. Vemos que aparece el numero **200** en la **consola**
+
 (Pantallazo)
 
 TODO
