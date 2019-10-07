@@ -344,9 +344,9 @@ Podemos **imprimir** cualquier **carácter ASCII** mediante el **servicio PrintC
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/print_char-01.png)
 
-El código de servicio es el 11. En el registro a0 se introduce el valor ascii del carácter a imprimir. Las constantes ASCII se pueden introducir bien con su número, decimal o hexadecima, o bien directamete como el carácter entre comillas simples: 'a', \n', 'Z', etc...
+El **código** de servicio es el **11**. En el **registro a0** se introduce el **valor ascii** del carácter a imprimir. Las **constantes ASCII** se pueden introducir bien con su número, decimal o hexadecimal, o bien directamete como el carácter entre **comillas simples**: *'a'*, *'\n'*, *'Z'*, etc...
 
-En este **ejemplo** se imprime el **carácter 'A'**, pasándole su código ASCII hexadecimal (0x41) y luego un **salto de línea** usando su como notación el '\n'. Como son dos caracteres, se invoca dos veces seguidas al **servicio PrintChar**
+En este **ejemplo** se imprime el **carácter 'A'**, pasándole su código ASCII hexadecimal (0x41) y luego un **salto de línea** usando como notación las comillas simples: '\n'. Como son dos caracteres, se invoca dos veces seguidas al **servicio PrintChar**
 
 ```asm
 ```
