@@ -375,7 +375,7 @@ En este **ejemplo** se imprime el **carácter 'A'**, pasándole su código ASCII
 
 Lo **ensamblamos** y lo **ejecutamos**. En la consola veremos que aparece la A, y dos líneas más abajo la de finalización del programa (porque hay un salto de línea)
 
-(Pantallazo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/print_char-02.png)
 
 ## Usando el RARs en línea de comandos
 
