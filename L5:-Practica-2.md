@@ -132,6 +132,7 @@ addi x5, x0, 1
 
 También observamos que en los registro **t0**, **t1** y **t2** contienen los valores iniciales: **1**, **2** y **3**. Y que efectivamente en **t6** se encuentra el resultado final: **t6 = 7**
 
+## Llamadas al sistema
 
 TODO
 * Llamadas al sistema
