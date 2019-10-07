@@ -156,7 +156,7 @@ El **sistema operativo**, en nuestro simulador, se encuentra en las **direccione
 
 Para realizar una **llamada al sistema** utilizamos la instrucción **ecall**. Desde el **menú de ayuda** (Tecla F1) tenemos acceso a todas las llamadas al sistema disponibles en el simulador RARs. Están en la pestaña **syscalls**
 
-(Pantallazo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/ecall-03.png)
 
 
 TODO
