@@ -16,6 +16,7 @@
   * [Registros en el simulador RARs](#registros-en-el-simulador-rars)
   * [Ejemplo: cálculo de una expresión](#ejemplo-c%C3%A1lculo-de-una-expresi%C3%B3n)
 * [Llamadas al sistema](#llamadas-al-sistema)  
+  * [Llamando al sistema: ecall](#llamando-al-sistema-ecall)  
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
