@@ -28,6 +28,12 @@ La asignatura de **arquitectura de computadores** se imparte en diferentes grado
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan)
 
+# Bibliografía
+
+* "Computer organization and design. The hardware/software Interface. RISC-V Edition". David A. Patteron, John L. Hennessy. Ed. Morgan Kaufmann. 2018
+
+* "The RISC-V Reader: An Open Architecture Atlas", David Patterson and Andrew Waterman. 2017. Disponible para descarga on-line: [Descarga libro](http://riscvbook.com/)
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
