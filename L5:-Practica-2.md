@@ -237,6 +237,12 @@ En este **programa** estamos invocando el **servicio Exit**. Es un programa que 
 ```
 ### PrintInt: Imprimiendo un número entero en la consola
 
+Para **practicar** con las **llamadas al sistema**, vamos a invocar el servicio de impresión de un número decimal en la consola: **PrintInt**. Sacaremos un número constante, por ejemplo el **200**
+
+Primero miramos los **parámetros** que tiene el **servicio PrintInt**, así como su **código de servicio**:
+
+(Pantallazo)
+
 TODO
 * Llamada al sistema: read int
 * Suma de dos numeros: almacenamiento en memoria, suma, y guardado en memoria
