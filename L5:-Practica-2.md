@@ -48,11 +48,11 @@ Sin embargo, a **nivel de programación**, a cada **registro** se le assigna un 
 
 Nombre  | Nombre ABI | Uso       | Descripción |
 --------|------------|-----------|-------------|
-x0      | zero       | Zero      | (Inmutable). Siempre está a 0  |
+x0      | **zero**       | Zero      | (**Inmutable)**. Siempre está a 0  |
 x1      | ra         | Dirección de retorno   | 
 x2      | sp         | Puntero de Pila (stack pointer)  | Los accesos a la pila se hacen a través de este registro |
-x3      | gp         | Puntero global (Global pointer)  | NO USAR. Se reserva para la gestión de excepciones |
-x4      | tp         | Puntero de hilo (Thread pointer) | NO USAR. Se reserva para la gestión de excepciones |
+x3      | **gp**         | Puntero global (Global pointer)  | **NO USAR**. Se reserva para la gestión de excepciones |
+x4      | **tp**         | Puntero de hilo (Thread pointer) | **NO USAR**. Se reserva para la gestión de excepciones |
 x5-x7   | t0-t2      | Registros temporales   | Se usan en cualquier momento, por cualquiera, para cualquier uso |
 x8-x9   | s0-s1      | Registro estáticos     | Se garantiza que mantienen su valor al llamar a cualquier módulo | 
 x10-x17 | a0-a7      | Registro de argumentos | Son registros también temporales, usados para pasar datos entre módulos | 
