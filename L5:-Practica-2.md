@@ -13,7 +13,7 @@
 * [Introducción](#introducci%C3%B3n)  
 * [La interfaz binario de aplicaciones (ABI) de RISC-V](#la-interfaz-binaria-de-aplicaciones-abi-de-risc-v)  
   * [nombre ABI de los registros](#nombre-abi-de-los-registros)  
-  * [Ejemplo: cálculo de una expresión](#ejemplo-c%C3%A1lculo-de-la-expresi%C3%B3n-a--b---c--5)
+  * [Ejemplo: cálculo de una expresión](#ejemplo-c%C3%A1lculo-de-una-expresi%C3%B3n)
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
