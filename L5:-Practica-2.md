@@ -271,12 +271,16 @@ El código es el **1** (registro a7), y como **entrada** hay que pasarle le valo
 
 Lo **ensamblamos** y lo **ejecutamos**. Vemos que aparece el numero **200** en la **consola**
 
-(Pantallazo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/print_int-01.png)
+
+### ReadInt: Leyendo un número entero de la consola
+
+
 
 TODO
-* Llamada al sistema: read int
-* Suma de dos numeros: almacenamiento en memoria, suma, y guardado en memoria
 * Usando el RARs en línea de comando
+* Suma de dos numeros: almacenamiento en memoria, suma, y guardado en memoria
+
 * programa que saque por el display de 7 segmentos el numero introducido por teclado
 
 ## Actividades NO guiadas
