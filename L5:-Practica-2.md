@@ -67,9 +67,9 @@ A lo largo del curso iremos viendo para qué sirve cada registro. Empezaremos us
 
 A partir de ahora, **SIEMPRE USAREMOS LOS NOMBRES ABI**
 
-### Ejemplo: Cálculo de la expresión a + b - c + 5
+### Ejemplo: Cálculo de una expresión
 
-Como ejemplo vamos a **calcular** la expresión *a - b + c + 5* para los valores iniciales de *a=1*, *b=2* y *c=3*, pero usando los registros con sus nombres ABI
+Como ejemplo vamos a **calcular** la expresión *(a - b) + (c + 5)* para los valores iniciales de *a=1*, *b=2* y *c=3*, pero usando los registros con sus nombres ABI
 
 Usamos los **registros temporales**: t0 - t6. Por ejemplo usamos esta asignación: *t0=a*, *t1=b* y *t2=c*. El resultado final lo almacenamos en **t6**
 
