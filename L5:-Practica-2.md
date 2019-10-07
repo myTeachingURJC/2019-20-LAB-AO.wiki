@@ -139,6 +139,17 @@ He visto cómo **nuestros programas** se comunican con los **periféricos** medi
 
 El **mecanismo** que tienen nuestros programas para utilizar **servicios** proporcionados por el **sistema opeativo** se denomina **llamadas al sistema**
 
+Esta idea está esquematizada en esta **figura**. Una vez que nuestro programa se **empieza a ejecutar**, en cualquier momento se puede realizar una **llamada al sistema** para **acceder **a uno de los servicios que ofrece, como por ejemplo imprimir un número en la consola, o leerlo de ella
+
+(Dibujo)
+
+En ese momento, el **control** lo toma el **sistema operativo**, que realiza la acción pedida. Una vez finalizada, **devuelve el contro**l a nuestro **programa**, que se sigue ejecutando hasta que se **termina**
+
+El **sistema operativo**, en nuestro simulador, se encuentra en las **direcciones bajas**, mientras que nuestro **programa** está en el **segmento de código**. El esquema anterior lo podemos representar también de esta forma:
+
+(Dibujo)
+
+### Llamando al sistem: ecall
 
 TODO
 * Llamadas al sistema
