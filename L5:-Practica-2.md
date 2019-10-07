@@ -141,7 +141,7 @@ El **mecanismo** que tienen nuestros programas para utilizar **servicios** propo
 
 Esta idea está esquematizada en esta **figura**. Una vez que nuestro programa se **empieza a ejecutar**, en cualquier momento se puede realizar una **llamada al sistema** para **acceder** a uno de los servicios que ofrece, como por ejemplo imprimir un número en la consola, o leerlo de ella
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/ecall-01.png)
 
 En ese momento, el **control** lo toma el **sistema operativo**, que realiza la acción pedida. Una vez finalizada, **devuelve el contro**l a nuestro **programa**, que se sigue ejecutando hasta que se **termina**
 
