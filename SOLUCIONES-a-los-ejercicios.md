@@ -744,11 +744,26 @@ v4:	.word 0x00FABADA
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-03-1.png)
 
+2. Exportamos el segmento de datos a un fichero hexadecimal de texto. Las cuatro primeras posiciones contienen:
 
-    Exporta el segmento de datos a un fichero hexadecimal (variables4.hex) y comprueba que estén los valores de las 4 variables
-    Exporta el segmento de datos a un fichero binario (variables4.bin) y examina los bytes con el comando hd (o cualquier visor hexadecimal que tengas instalado en tu sistema). ¿Qué byte está almacenado en la quinta posición? ¿A qué dirección corresponde?
+```
+12345678
+11223344
+cacabaca
+00fabada
+```
 
+3. Con el comando **hd** vemos:
 
+```
+00000000  78 56 34 12 44 33 22 11  ca ba ca ca da ba fa 00  |xV4.D3".........|
+00000010  00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |................|
+*
+00001000
+
+```
+
+El **byte** que se encuentra en la **quinta posición** es: **0x44**. Está en la **dirección** de memomria: **0x10010004**
 
 TODO
 
