@@ -158,9 +158,15 @@ Para realizar una **llamada al sistema** utilizamos la instrucción **ecall**. D
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/ecall-03.png)
 
+Cada **servicio** proporcionado por el sistema operativo tiene asignado **un número**, que debemos introducir en el **registro a7**. Además, si el servicio necesita de unos parámetros de entrada, se los pasaremos a través de los registros a0, a1 y a2. Los valores devueltos por el servicio estarán en a0 y a1. Todo esta información está disponible en la ayuda. La primera columna indica el **Nombre del servicio** y la segunda su **código**
+
+Así, por ejemplo, el primer servicio mostrado en la ayuda es la llamada al sistema **prinInt**, cuyo código es **1**. Nos permite **imprimir un número entero en la consola**. Como **parámetro de entrada** hay que introducir el **número a imprimir** en el **registro a0**. El servicio no devuelve ningún valor. En las siguientes secciones veremos **ejemplos** de uso
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/ecall-04.png)
+
+
 
 TODO
-* Llamadas al sistema
 * Programa principal: punto entrada y punto de salida
 * Llamada al sistema: exit
 * Llamada al sistema: read int
