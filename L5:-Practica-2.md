@@ -276,7 +276,8 @@ Lo **ensamblamos** y lo **ejecutamos**. Vemos que aparece el numero **200** en l
 
 ### ReadInt: Leyendo un número entero de la consola
 
-
+TODO
+* Activar diálogo entrada
 
 TODO
 * Usando el RARs en línea de comando
