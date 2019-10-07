@@ -322,6 +322,16 @@ En esta **animación** se muestra el programa completo en **funcionamiento**:
 
 #### Activando el diálogo de entrada
 
+Para hacer **más sencilla** la **entrada de datos**, se pueden activar las **ventanas de diálogo** para nos aparezca una **ventana nueva** cada vez que necesitemos que el **usuario** introduzca datos de entrada, en vez de hacerlo por la consola
+
+Esta opción se activa en el menú **Settings/Pop up dialog for input syscalls (5,6,7,8,12)** 
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/read_int-05.png)
+
+Ahora, al **ejecutar** el programa nos aparecerá la **ventana de diálogo** pidiéndolos el número decimal:
+
+
+
 TODO
 
 TODO
