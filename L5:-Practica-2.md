@@ -52,7 +52,7 @@ TODO
 
 Nuestros programas no se ejecutan de forma aislada, sino que **interactúan** con el **sistema operativo** y las **bibliotecas del sistema**, que son programas diseñados por otras personas
 
-Para que dos programas (módulos) puedan interactuar entre sí, se definen una [ABI](https://es.wikipedia.org/wiki/Interfaz_binaria_de_aplicaciones): **Interfaz binaria de aplicaciones**. En esta interfaz se determina cómo deben intercambiar información estas aplicaciones para que sean compatibles
+Para que dos programas (módulos) puedan interactuar entre sí, se definen una [ABI](https://es.wikipedia.org/wiki/Interfaz_binaria_de_aplicaciones): **Interfaz binaria de aplicaciones**. En esta interfaz se determina cómo deben **intercambiar información** estas aplicaciones para que sean compatibles
 
 ### Nombre ABI de los registros
 
