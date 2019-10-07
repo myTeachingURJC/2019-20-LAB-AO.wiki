@@ -179,7 +179,7 @@ Sabemos que en el RARs el **punto de entrada** está en la dirección **0x004000
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/ecall-06.png)
 
-El lugar donde se invoca el servicio exit se denomina **punto de salida**
+El lugar donde se invoca el **servicio exit** se denomina **punto de salida**
 
 Lo siguiente es una **regla de buenas prácticas de programación**:
 
