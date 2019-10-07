@@ -164,7 +164,7 @@ Así, por ejemplo, el primer servicio mostrado en la ayuda es la llamada al sist
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/ecall-04.png)
 
-
+### Terminando un programa: llamada al sistema EXIT
 
 TODO
 * Programa principal: punto entrada y punto de salida
