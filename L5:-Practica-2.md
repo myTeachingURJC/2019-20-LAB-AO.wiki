@@ -154,6 +154,11 @@ El **sistema operativo**, en nuestro simulador, se encuentra en las **direccione
 
 ### Llamando al sistema: ecall
 
+Para realizar una **llamada al sistema** utilizamos la instrucción **ecall**. Desde el **menú de ayuda** (Tecla F1) tenemos acceso a todas las llamadas al sistema disponibles en el simulador RARs. Están en la pestaña **syscalls**
+
+(Pantallazo)
+
+
 TODO
 * Llamadas al sistema
 * Programa principal: punto entrada y punto de salida
