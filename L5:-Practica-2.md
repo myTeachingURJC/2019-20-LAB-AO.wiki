@@ -337,7 +337,7 @@ Ahora, al **ejecutar** el programa nos aparecerá la **ventana de diálogo** pid
 
 El programa funciona exactmente igual, simplemente que la entrada de datos es más visual. En esta **animación** se muestra en **funcionamiento**
 
-## PrintChar: Imprimiendo caracteres
+## PrintChar: Imprimiendo un caracter
 
 TODO
 
