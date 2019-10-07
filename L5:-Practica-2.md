@@ -30,9 +30,9 @@ TODO
 ## Introducción
 
 TODO
-
+* Uso de registros
 * Llamadas al sistema
-* Uso de los registros
+* Programa principal: punto entrada y punto de salida
 * Llamada al sistema: exit
 * Llamada al sistema: read int
 * Llamada al sistema: pritn int
