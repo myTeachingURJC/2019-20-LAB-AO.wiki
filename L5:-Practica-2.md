@@ -122,7 +122,7 @@ Lo **ensamblamos** y lo **ejecutamos**. Nos fijamos en la primera instrucción
 li t0, 1
 ```
 
-Sabemos que li es una pseudo-instrucción, y que el ensambaldor la transforma en addi. Pero además, el registro t0 se convierte a su equivalente x5, por lo que la instrucción real en ensamblador es:
+Sabemos que *li* es una **pseudo-instrucción**, y que el ensambaldor la transforma en *addi*. Pero además, el registro *t0* se convierte a su equivalente *x5*, por lo que la instrucción real en ensamblador es:
 
 ```asm
 addi x5, x0, 1
