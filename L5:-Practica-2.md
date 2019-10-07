@@ -70,13 +70,16 @@ A partir de ahora, **SIEMPRE USAREMOS LOS NOMBRES ABI**
 
 ### Registros en el simulador RARs
 
-(Pantallazo del nombre de los registros)
+En la **columna de la izquierda**, dentro de la ventana de **registros** del simulador RARs, están puestos los **nombres ABI** de los registros. En la columna central se encuentra el número de registro real: x0,x2,x3... omitiendo la x. 
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/regs-01.png)
 
 ### Ejemplo: Cálculo de una expresión
 
 Como ejemplo vamos a **calcular** la expresión *(a - b) + (c + 5)* para los valores iniciales de *a=1*, *b=2* y *c=3*, pero usando los registros con sus nombres ABI
 
 Usamos los **registros temporales**: t0 - t6. Por ejemplo usamos esta asignación: *t0=a*, *t1=b* y *t2=c*. El resultado final lo almacenamos en **t6**
+
 
 
 TODO
