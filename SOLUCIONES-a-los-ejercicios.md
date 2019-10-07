@@ -768,6 +768,54 @@ El **byte** que se encuentra en la **quinta posición** es: **0x44**. Está en l
 
 #### Ejercicio 4
 
+1.  El **programa** es:
+
+```asm
+#-- Cargar las direcciones de las
+#-- variables en los registros x5-x8
+
+	#-- Variables en el seg. de datos
+	.data
+a:	.word 0
+b:	.word 0
+c:	.word 0
+d:	.word 0
+
+	#-- Segmento de código
+	.text
+	
+	#-- Obtener las direcciones
+	la x5, a
+	la x6, b
+	la x7, c
+	la x8, d
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
+
+2. **Ensamblamos** y abrimos la **tabla de símbolos**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-03-2.png)
+
+Las **direcciones** son:
+
+```
+0x10010000
+0x10010004
+0x10010008
+0x1001000C
+```
+
+3. **Ensamblamos** el programa. Hay **10 instrucciones** en código máquina:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-04-1.png)
+
+Por tanto el **programa ocupa** 10 * 4 = **40 bytes**
+
+#### Ejercicio 5
+
 TODO
 
 # Autores
