@@ -276,6 +276,45 @@ Lo **ensamblamos** y lo **ejecutamos**. Vemos que aparece el numero **200** en l
 
 ### ReadInt: Leyendo un número entero de la consola
 
+Vamos a probar ahora el servicio ReadInt, que nos permite leer un número entero desde la consola. Primero miramos la documentación, para ver el código y los argumentos
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/read_int-01.png)
+
+Su **código** es **5**. No hay que pasarle **ninún argumento de entrada**. El número introducido por el usuario se devuelve en el **registro a0**
+
+Para **probarlo** vamos a hacer un programa que almacene en el **registro t0** el valor introducido por el usuario. Igual que antes, definimos la constante READ_INT con el valor del código:
+
+```asm
+#-- Ejemplo de uso del servicio ReadInt,
+#-- para leer un número entero de la consola
+#-- El dato leido se deposita en el registro t0
+
+	.eqv READ_INT 5
+	.eqv EXIT 10
+	
+	.text
+	
+	#-- Invocar ReadInt
+	li a7, READ_INT
+	ecall
+	
+	#-- El número leido se devuelve por a0
+	#-- Lo pasamos a t0
+	mv t0, a0
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+Lo **ensamblamos** y lo **ejecutamos**. Al arrancar el programa se queda **esperando** a que introduzcamos un número en la **consola**. Vemos que en la consola aparece un cursor:
+
+(Pantallazo)
+
+Introducimos el **número 200** (por ejemplo) y apretamos **ENTER**. El programa termina. En la derecha vemos que el **registro t0** tiene el valor que hemos introducido
+
+(Pantallazo)
+
 TODO
 * Activar diálogo entrada
 
