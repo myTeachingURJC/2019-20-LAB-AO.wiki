@@ -135,7 +135,7 @@ También observamos que en los registro **t0**, **t1** y **t2** contienen los va
 
 ## Llamadas al sistema
 
-He visto cómo **nuestros programas** se comunican con los **periféricos** mediante **entrada/salida mapeada**. Esto es típico de los sistema empotrados. Sin embargo, la mayoría de las veces existe un **sistema operativo** debajo que se encarga de la **gestión** de toda la **entrada/salida**, no teniendo que implementarla nosotros
+Hemos visto cómo **nuestros programas** se comunican con los **periféricos** mediante **entrada/salida mapeada**. Esto es típico de los sistema empotrados. Sin embargo, la mayoría de las veces existe un **sistema operativo** debajo que se encarga de la **gestión** de toda la **entrada/salida**, no teniendo que implementarla nosotros
 
 El **mecanismo** que tienen nuestros programas para utilizar **servicios** proporcionados por el **sistema opeativo** se denomina **llamadas al sistema**
 
