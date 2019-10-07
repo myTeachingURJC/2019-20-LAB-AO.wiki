@@ -195,7 +195,24 @@ Si miramos el **servicio de EXIT** en la **ayuda**, vemos que tiene el **código
 
 En este **programa** estamos invocando el **servicio Exit**. Es un programa que no hace nada: en cuanto recibe el control del sistema operativo, lo devuelve otra vez (termina)
 
+```asm
+#-- Probando el servicio EXIT
 
+	.text
+	
+#-- Este es el PUNTO DE ENTRADA del programa principal
+
+	#-- No se hace nada
+	
+	#-- Este es el punto de salida del programa principal
+	#-- se invoca al servicio exit
+	
+	#-- Primero cargamos en el registro a7 el codigo de servicio
+	li a7, 10
+	
+	#-- y ahora realizamos la llamada al sistema
+	ecall
+```
 
 TODO
 * Llamada al sistema: read int
