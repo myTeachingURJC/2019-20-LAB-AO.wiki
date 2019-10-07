@@ -21,7 +21,8 @@
   * [Puntos de entrada y salida del programa principal](#puntos-de-entrada-y-salida-del-programa-principal)
   * [Terminando un programa: Llamada al sistema EXIT](#terminando-un-programa-llamada-al-sistema-exit)  
   * [PrintInt: Imprimiento un número entero en la consola](#printint-imprimiendo-un-n%C3%BAmero-entero-en-la-consola)  
-  * [ReadInt: Leyendo un número entero de la consola](#readint-leyendo-un-n%C3%BAmero-entero-de-la-consola)  
+  * [ReadInt: Leyendo un número entero de la consola](#readint-leyendo-un-n%C3%BAmero-entero-de-la-consola) 
+    * [Activando el diálogo de entrada](#activando-el-di%C3%A1logo-de-entrada) 
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
