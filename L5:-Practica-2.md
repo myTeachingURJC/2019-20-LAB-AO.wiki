@@ -189,9 +189,13 @@ Lo siguiente es una **regla de buenas prácticas de programación**:
 
 Vamos a probar **nuestra primera llamada al sistema**, que será el **servicio de EXIT**. Todos nuestros programas, a partir de ahora, acabarán invocando este servicio. La única es excepción será en el **sistema RISC-V real en la FPGA**, ya que en él no tenemos sistema operativo. Por lo que terminaremos con un **bucle infinito** (aunque en el laboratorio sólo trabajaremos con el simulador)
 
-Si miramos el **servicio de EXIT** en la **ayuda**, vemos que tiene el **código 10**:
+Si miramos el **servicio de EXIT** en la **ayuda**, vemos que tiene el **código 10**, y que no hay que pasarle ningún argumento (ni de entrada ni de salida):
 
-(pantallazo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/exit-01.png)
+
+En este **programa** estamos invocando el **servicio Exit**. Es un programa que no hace nada: en cuanto recibe el control del sistema operativo, lo devuelve otra vez (termina)
+
+
 
 TODO
 * Llamada al sistema: read int
