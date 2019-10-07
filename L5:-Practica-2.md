@@ -32,7 +32,9 @@ TODO
 
 TODO
 
-## Uso de los registros
+## ABI: Nombre de los registros
+
+
 
 TODO
 * Uso de registros
