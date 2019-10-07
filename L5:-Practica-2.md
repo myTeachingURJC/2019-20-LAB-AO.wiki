@@ -313,7 +313,11 @@ Lo **ensamblamos** y lo **ejecutamos**. Al arrancar el programa se queda **esper
 
 Introducimos el **número 200** (por ejemplo) y apretamos **ENTER**. El programa termina. En la derecha vemos que el **registro t0** tiene el valor que hemos introducido
 
-(Pantallazo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/read_int-03.png)
+
+En esta **animación** se muestra el programa completo en **funcionamiento**:
+
+
 
 TODO
 * Activar diálogo entrada
