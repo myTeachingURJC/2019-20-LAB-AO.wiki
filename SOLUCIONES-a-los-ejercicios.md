@@ -720,6 +720,35 @@ Se vuelcan las primeras 4KiB. Las 7 primeras palabras son las que hay en el prog
 
 #### Ejercicio 3
 
+El **programa** que nos piden es el siguiente. Nos dan los **nombres** de las variables: *v1*, *v2*, *v3* y *v4*: son las **etiquetas** que utilicemos para acceder a sus **valores**
+
+```asm
+#-- Programa para crear 4 variables
+#-- inicializadas a unos valores
+
+	#-- Segmento de datos
+	.data
+v1:	.word 0x12345678
+v2:	.word 0x11223344
+v3:	.word 0xCACABACA
+v4:	.word 0x00FABADA
+
+	#-- Segmento de código
+	.text
+	
+	li a7, 10
+	ecall
+```
+
+1. **Ensamblamos** el programa y comprobamos que efectivamente las primeras **4 palabras** tienen los valores que nos han indicado:
+
+(Pantallazo)
+
+
+    Exporta el segmento de datos a un fichero hexadecimal (variables4.hex) y comprueba que estén los valores de las 4 variables
+    Exporta el segmento de datos a un fichero binario (variables4.bin) y examina los bytes con el comando hd (o cualquier visor hexadecimal que tengas instalado en tu sistema). ¿Qué byte está almacenado en la quinta posición? ¿A qué dirección corresponde?
+
+
 TODO
 
 # Autores
