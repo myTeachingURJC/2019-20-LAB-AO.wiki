@@ -281,6 +281,12 @@ TODO
 
 TODO
 * Usando el RARs en línea de comando
+
+java -jar ../rars1_3_1.jar t0 dec read_int.s
+
+java -jar ../rars1_3_1.jar print_int.s
+
+
 * Suma de dos numeros: almacenamiento en memoria, suma, y guardado en memoria
 
 * programa que saque por el display de 7 segmentos el numero introducido por teclado
