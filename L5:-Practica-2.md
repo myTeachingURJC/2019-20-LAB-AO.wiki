@@ -175,7 +175,7 @@ Típicamente realiza la **inicialización** y se queda **esperando**. En un mome
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/ecall-05.png)
 
-Sabemos que en el RARs el **punto de entrada** está en la dirección **0x00400000**. Una vez que el sistema operativo nos pasa el control,  nuestro programa realiza los cálculos que sean y **termina**. Esta operación de "terminación" significa que hay que **devolver el control** otra vez al **sistema operativo**. Para ello hay que **invocar** la llamada al sistema **EXIT**. En esta figura se muestra el mismo esquema anerior, pero particularizado para el **mapa de memoria del RARS**
+Sabemos que en el RARs el **punto de entrada** está en la dirección **0x00400000**. Una vez que el sistema operativo nos pasa el control,  nuestro programa realiza los cálculos que sean y **termina**. Esta operación de "terminación" significa que hay que **devolver el control** otra vez al **sistema operativo**. Para ello hay que **invocar** la llamada al sistema **EXIT**. En esta figura se muestra el mismo esquema anterior, pero particularizado para el **mapa de memoria del RARS**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/ecall-06.png)
 
