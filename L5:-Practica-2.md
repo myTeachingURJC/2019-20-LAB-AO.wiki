@@ -38,18 +38,24 @@ Nuestros programas no se ejecutan de forma aislada, sino que **interactúan** co
 
 Para que dos programas (módulos) puedan interactuar entre sí, se definen una [ABI](https://es.wikipedia.org/wiki/Interfaz_binaria_de_aplicaciones): **Interfaz binaria de aplicaciones**. En esta interfaz se determina cómo deben intercambiar información estas aplicaciones para que sean compatibles
 
-Name    | ABI Mnemonic | Meaning                | Preserved across calls?
---------|--------------|------------------------|------------------------
-x0      | zero         | Zero                   | -- (Immutable)
-x1      | ra           | Return address         | No
-x2      | sp           | Stack pointer          | Yes
-x3      | gp           | Global pointer         | -- (Unallocatable)
-x4      | tp           | Thread pointer         | -- (Unallocatable)
-x5-x7   | t0-t2        | Temporary registers    | No
-x8-x9   | s0-s1        | Callee-saved registers | Yes
-x10-x17 | a0-a7        | Argument registers     | No
-x18-x27 | s2-s11       | Callee-saved registers | Yes
-x28-x31 | t3-t6        | Temporary registers    | No
+### Nombre ABI de los registros
+
+Una de las cosas que se especifica en la ABI es el **nombre del registros**, y el **uso** que se le da. En el RISC-V tenemos **32 registros**, denotados como **x0-x31**. A nivel de procesador, todos los registros (salvo el x0), **son iguales**: los podemos utilizar en cualquier instrucción. No hay diferencia a nivel hardware entre ellos
+
+Sin embargo, a nivel comuincación entre aplicaciones, a cada registro se le assigna un uso diferente, y por tanto, un nombre distinto. Esta nueva denominación la llamamos **nombres ABI**. En esta **tabla* se resumen los nombres ABI asignados a los registros
+
+Nombre  | Nombre ABI | Uso       | Descripción |
+--------|------------|-----------|-------------|
+x0      | zero       | Zero      | (Inmutable). Siempre está a 0  |
+x1      | ra         | Dirección de retorno   | 
+x2      | sp         | Puntero de Pila (stack pointer)  | Los accesos a la pila se hacen a través de este registro |
+x3      | gp         | Puntero global (Global pointer)  | NO USAR. Se reserva para la gestión de excepciones |
+x4      | tp         | Puntero de hilo (Thread pointer) | NO USAR. Se reserva para la gestión de excepciones |
+x5-x7   | t0-t2      | Registros temporales   | Se usan en cualquier momento, por cualquiera, para cualquier uso |
+x8-x9   | s0-s1      | Registro estáticos     | Se garantiza que mantienen su valor al llamar a cualquier módulo | 
+x10-x17 | a0-a7      | Registro de argumentos | Son registros también temporales, usados para pasar datos entre módulos | 
+x18-x27 | s2-s11     | Registro estáticos | Se garantiza que mantienen su valor al llamar a cualquier módulo |
+x28-x31 | t3-t6      | Registros temporales | Se usan en cualquier momento, por cualquiera, para cualquier uso |
 
 TODO
 * Uso de registros
