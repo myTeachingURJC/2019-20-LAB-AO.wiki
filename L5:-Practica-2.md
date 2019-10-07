@@ -139,7 +139,7 @@ Hemos visto cómo **nuestros programas** se comunican con los **periféricos** m
 
 El **mecanismo** que tienen nuestros programas para utilizar **servicios** proporcionados por el **sistema opeativo** se denomina **llamadas al sistema**
 
-Esta idea está esquematizada en esta **figura**. Una vez que nuestro programa se **empieza a ejecutar**, en cualquier momento se puede realizar una **llamada al sistema** para **acceder** a uno de los servicios que ofrece, como por ejemplo imprimir un número en la consola, o leerlo de ella
+Esta idea está esquematizada en la siguiente **figura**. Una vez que nuestro programa se **empieza a ejecutar**, en cualquier momento se puede realizar una **llamada al sistema** para **acceder** a uno de los servicios que ofrece, como por ejemplo imprimir un número en la consola, o leerlo de ella
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/ecall-01.png)
 
