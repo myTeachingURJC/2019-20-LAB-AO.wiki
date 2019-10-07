@@ -744,7 +744,7 @@ v4:	.word 0x00FABADA
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-03-1.png)
 
-2. Exportamos el segmento de datos a un fichero hexadecimal de texto. Las cuatro primeras posiciones contienen:
+2. **Exportamos** el segmento de datos a un fichero hexadecimal de texto. Las **cuatro primeras** posiciones contienen:
 
 ```
 12345678
