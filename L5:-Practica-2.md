@@ -151,7 +151,7 @@ El **sistema operativo**, en nuestro simulador, se encuentra en las **direccione
 
 **Arranca** nuestro programa(1), que se encuentra en el segmento de código (empieza en 0x00400000). En un momento determinado se realiza una **llamada al sistema**(2), por lo que el control se pasa al **sistema operativo**(3) (cuyo código está en la región debajo del segmento de código). Al finalizar **devuelvel** el control otra vez a nuestro programa (4).  Nuestro programa puede realizar **tantas llamadas al sistema como sea** conveniente, aunque en la figura, por simplicidad, sólo se ha esquematizado una. Por último nuestro programa **termina** (5) 
 
-### Llamando al sistem: ecall
+### Llamando al sistema: ecall
 
 TODO
 * Llamadas al sistema
