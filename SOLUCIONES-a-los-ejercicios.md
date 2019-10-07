@@ -678,7 +678,7 @@ Por tanto la **solución** es esta:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-02-3.png)
 
-El valor almacenado es 20 (en decimal) ó 0x14 en hexadecimal
+El **valor almacenado** es **20** (en decimal) ó **0x14** en hexadecimal
 
 6. Teniendo en cuenta que se usa el convenio **Little-endian** (los bytes de menor peso se almacenan en las direcciones más bajas), los **bytes** que se encuentran en las direcciones pedidas son:
 
