@@ -78,8 +78,59 @@ En la **columna de la izquierda**, dentro de la ventana de **registros** del sim
 
 Como ejemplo vamos a **calcular** la expresión *(a - b) + (c + 5)* para los valores iniciales de *a=1*, *b=2* y *c=3*, pero usando los registros con sus nombres ABI
 
-Usamos los **registros temporales**: t0 - t6. Por ejemplo usamos esta asignación: *t0=a*, *t1=b* y *t2=c*. El resultado final lo almacenamos en **t6**
+Usamos los **registros temporales**: t0 - t6. Podemos usar cualquier de ellos para almacenar los valores de a, b y c. Por ejemplo: *t0=a*, *t1=b* y *t2=c*. El resultado final lo almacenamos en **t6**
 
+El **programa** para evaluar la expresión es:
+
+```asm
+#-- Calculo de la expresion (a - b) + (c + 5)
+#-- Usamos los nombres ABI de los registros
+#-- Asignacion: t0 = a,  t1 = b,  t2 = c
+#-- Resultado en t6
+#-- Evaluar para a=1, b=2, c=3
+
+	.text
+	
+	#-- Inicializacion de los registros
+	#-- t0 = a = 1
+	li t0, 1
+	
+	#-- t1 = b = 2
+	li t1, 2
+	
+	#-- t2 = c = 3
+	li t2, 3
+	
+	#-------- Realizar el calculo de la expresion
+	#-- t3 = (a - b)
+	sub t3, t0, t1  
+	
+	#-- t4 = c + 5
+	addi t4, t2, 5
+	
+	#-- t6 = t3 + t4 = (a - b) + (c + 5)
+	add t6, t3, t4
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
+
+Lo **ensamblamos** y lo **ejecutamos**. Nos fijamos en la primera instrucción
+
+```asm
+li t0, 1
+```
+
+Sabemos que li es una pseudo-instrucción, y que el ensambaldor la transforma en addi. Pero además, el registro t0 se convierte a su equivalente x5, por lo que la instrucción real en ensamblador es:
+
+```asm
+addi x5, x0, 1
+```
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/regs-02.png)
+
+También observamos que en los registro **t0**, **t1** y **t2** contienen los valores iniciales: **1**, **2** y **3**. Y que efectivamente en **t6** se encuentra el resultado final: **t6 = 7**
 
 
 TODO
