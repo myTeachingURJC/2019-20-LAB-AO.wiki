@@ -234,11 +234,10 @@ En este **programa** estamos invocando el **servicio Exit**. Es un programa que 
 	li a7, EXIT
 	ecall
 ```
-
+### PrintInt: Imprimiendo un número entero en la consola
 
 TODO
 * Llamada al sistema: read int
-* Llamada al sistema: pritn int
 * Suma de dos numeros: almacenamiento en memoria, suma, y guardado en memoria
 
 
