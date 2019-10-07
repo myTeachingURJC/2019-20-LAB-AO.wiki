@@ -717,6 +717,8 @@ El **valor almacenado** es **20** (en decimal) ó **0x14** en hexadecimal
 ```
 Se vuelcan las primeras 4KiB. Las 7 primeras palabras son las que hay en el programa. El resto de posiciones de memoria están a cero
 
+#### Ejercicio 3
+
 TODO
 
 # Autores
