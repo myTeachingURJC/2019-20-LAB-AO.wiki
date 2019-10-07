@@ -361,17 +361,14 @@ En esta **animación** se muestra su **funcionamiento**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/rars-consola-03.gif)
 
+## Actividades NO guiadas
 
 TODO
-
 
 * Suma de dos numeros: almacenamiento en memoria, suma, y guardado en memoria
 
 * programa que saque por el display de 7 segmentos el numero introducido por teclado
 
-## Actividades NO guiadas
-
-TODO
 
 ### Ejercicio 1
  
