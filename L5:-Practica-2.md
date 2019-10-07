@@ -13,6 +13,7 @@
 * [Introducción](#introducci%C3%B3n)  
 * [La interfaz binario de aplicaciones (ABI) de RISC-V](#la-interfaz-binaria-de-aplicaciones-abi-de-risc-v)  
   * [nombre ABI de los registros](#nombre-abi-de-los-registros)  
+  * 
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
@@ -58,6 +59,20 @@ x8-x9   | s0-s1      | Registro estáticos     | Se garantiza que mantienen su v
 x10-x17 | a0-a7      | Registro de argumentos | Son registros también temporales, usados para pasar datos entre módulos | 
 x18-x27 | s2-s11     | Registro estáticos | Se garantiza que mantienen su valor al llamar a cualquier módulo |
 x28-x31 | t3-t6      | Registros temporales | Se usan en cualquier momento, por cualquiera, para cualquier uso |
+
+A lo largo del curso iremos viendo para qué sirve cada registro. Empezaremos usando estos registros:
+
+* **t0-t6**: **Registros temporales**. Los usaremos para cualquier cálculo intermedio o temporal
+* **a0-a7**: **Registros de argumentos**. Se usan para almacenar los argumentos en las llamadas a otros módulos, y pasar así información entre ambos módulos. Son registro temporales. Los podemos usar para cualquier cálculo intermedio
+
+A partir de ahora, **SIEMPRE USAREMOS LOS NOMBRES ABI**
+
+### Ejemplo: Cálculo de la expresión a + b - c + 5
+
+Como ejemplo vamos a **calcular** la expresión *a - b + c + 5* para los valores iniciales de *a=1*, *b=2* y *c=3*, pero usando los registros con sus nombres ABI
+
+Usamos los **registros temporales**: t0 - t6. Por ejemplo usamos esta asignación: *t0=a*, *t1=b* y *t2=c*. El resultado final lo almacenamos en **t6**
+
 
 TODO
 * Llamadas al sistema
