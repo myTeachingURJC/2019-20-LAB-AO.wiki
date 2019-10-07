@@ -179,7 +179,11 @@ Sabemos que en el RARs el **punto de entrada** está en la dirección **0x004000
 
 (Dibujo)
 
+El lugar donde se invoca el servicio exit se denomina **punto de salida**
 
+Lo siguiente es una **regla de buenas prácticas de programación**:
+
+* El **programa principal** deberá tener un **único punto de entrada** y un **único punto de salida**
 
 ### Terminando un programa: llamada al sistema EXIT
 
