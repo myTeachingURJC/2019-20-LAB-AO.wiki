@@ -67,6 +67,10 @@ A lo largo del curso iremos viendo para qué sirve cada registro. Empezaremos us
 
 A partir de ahora, **SIEMPRE USAREMOS LOS NOMBRES ABI**
 
+### Registros en simulador RARs
+
+(Pantallazo del nombre de los registros)
+
 ### Ejemplo: Cálculo de una expresión
 
 Como ejemplo vamos a **calcular** la expresión *(a - b) + (c + 5)* para los valores iniciales de *a=1*, *b=2* y *c=3*, pero usando los registros con sus nombres ABI
