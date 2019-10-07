@@ -409,30 +409,49 @@ En esta **animación** se muestra su **funcionamiento**
 
 TODO
 
-* Suma de dos numeros: almacenamiento en memoria, suma, y guardado en memoria
-
 * programa que saque por el display de 7 segmentos el numero introducido por teclado
 
 
 ### Ejercicio 1
  
+TODO: Calcular una expresión sencilla, inicializada desde variables. Usando registros con nombres ABI. (2*a - b) + d - 1
+
 ### Ejercicio 2
+
+TODO: Programa para sumar dos números enteros introducidos por el tecla
+
 
 ### Ejercicio 3
 
+TODO: Mismo programa anterior, pero tanto los valores introducidor por el usuario, como el resultado, se deben almacenar en las variables de memoria a, b y f
+
 ### Ejercicio 4
+
+Misma expresión del ejercicio 1, PERO los 3 valores de las variables a, b y c se introduen por teclado, y luego se evalua la expresión
 
 ### Ejercicio 5
 
+TODO: Programa para pedir un número entero (0 - 255) y sacarlo por el display de 7 segmentos derecho (bucle infinito?)
+
 ### Ejercicio 6
+
+Inicializacion de memoria: pedir valors e irlos introduciendo en posiciones sucesivas de memoria. Usar el monitor de memoria para coprobar que se van cambiando de color secuencialmente las palabras de memoria
 
 ### Ejercicio 7
 
+TODO: Programa con varias palabras en el segmento de datos. Programa que recorra las posiciones, una a una e imprimma su vaalor en la consola (bucle infinito) (Usar un '\n' para separar caracteres)
+
 ### Ejercicio 8
+
+TODO: Sacar la secuencia de fibonacci por la consola. Cada número debe estar separado por el carácter ','
 
 ### Ejercicio 9 
 
+TODO: Usar el servicio read-char para leer un caracter. Incrementarlo en una unidad, e imprimirlo. Repetir en bucle (cifrador sencillo)
+
 ### Ejercicio 10
+
+TODO: Servicio printhex: que hagan un ejemplo
 
 
 # Autores
