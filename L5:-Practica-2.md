@@ -328,9 +328,11 @@ Esta opción se activa en el menú **Settings/Pop up dialog for input syscalls (
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/read_int-05.png)
 
-Ahora, al **ejecutar** el programa nos aparecerá la **ventana de diálogo** pidiéndolos el número decimal:
+Ahora, al **ejecutar** el programa nos aparecerá la **ventana de diálogo** pidiéndolos el **número entero**:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/read_int-06.png)
 
+El programa funciona exactmente igual, simplemente que la entrada de datos es más visual. En esta **animación** se muestra en **funcionamiento**
 
 TODO
 
