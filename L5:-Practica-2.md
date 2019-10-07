@@ -11,7 +11,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)  
-* [La interfaz binario de aplicaciones (ABI) de RISC-V](#la-interfaz-binaria-de-aplicaciones-abi-de-risc-v)  
+* [La interfaz binaria de aplicaciones (ABI) de RISC-V](#la-interfaz-binaria-de-aplicaciones-abi-de-risc-v)  
   * [nombre ABI de los registros](#nombre-abi-de-los-registros)  
   * [Registros en el simulador RARs](#registros-en-el-simulador-rars)
   * [Ejemplo: cálculo de una expresión](#ejemplo-c%C3%A1lculo-de-una-expresi%C3%B3n)  
