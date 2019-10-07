@@ -17,7 +17,7 @@
   * [Ejemplo: cálculo de una expresión](#ejemplo-c%C3%A1lculo-de-una-expresi%C3%B3n)
 * [Llamadas al sistema](#llamadas-al-sistema)  
   * [Llamando al sistema: ecall](#llamando-al-sistema-ecall)  
-  * [Terminando un programa: Llamada al sistema EXIT](#terminando-un-programa-llamada-al-sistema-exit)
+  * [Terminando un programa: Llamada al sistema EXIT](#terminando-un-programa-llamada-al-sistema-exit)  
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
