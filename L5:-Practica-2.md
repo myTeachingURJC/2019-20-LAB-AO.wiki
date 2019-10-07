@@ -282,7 +282,7 @@ Vamos a probar ahora el servicio ReadInt, que nos permite leer un número entero
 
 Su **código** es **5**. No hay que pasarle **ninún argumento de entrada**. El número introducido por el usuario se devuelve en el **registro a0**
 
-Para **probarlo** vamos a hacer un programa que almacene en el **registro t0** el valor introducido por el usuario. Igual que antes, definimos la constante READ_INT con el valor del código:
+Para **probarlo** vamos a hacer un programa que almacene en el **registro t0** el valor introducido por el usuario. Igual que antes, definimos la constante **READ_INT** con el valor del código:
 
 ```asm
 #-- Ejemplo de uso del servicio ReadInt,
