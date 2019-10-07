@@ -6,7 +6,11 @@
 * **Fechas**: 
   * SAM: Miércoles, 09-Octubre-2019
   * Teleco: Viernes,11-Octubre-2019  
-* **Objetivos de la sesión**: TODO
+* **Objetivos de la sesión**:
+  * Aprender cómo realizar **llamadas al sistema**
+  * Conocer los **nombres ABI** de los **registros**
+  * Saber usar los **registros temporales** tx y los de **argumento** ax
+  * Manejo de las llamadas al sistema **PrintInt** y **ReadInt**
   
 ## Contenido
 
