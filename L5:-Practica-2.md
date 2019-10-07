@@ -188,14 +188,10 @@ Lo siguiente es una **regla de buenas prácticas de programación**:
 ### Terminando un programa: llamada al sistema EXIT
 
 TODO
-* Programa principal: punto entrada y punto de salida
 * Llamada al sistema: exit
 * Llamada al sistema: read int
 * Llamada al sistema: pritn int
 * Suma de dos numeros: almacenamiento en memoria, suma, y guardado en memoria
-* Cadenas de caracteres
-* Servicio: print string
-
 
 
 ## Actividades NO guiadas
