@@ -334,14 +334,36 @@ Ahora, al **ejecutar** el programa nos aparecerá la **ventana de diálogo** pid
 
 El programa funciona exactmente igual, simplemente que la entrada de datos es más visual. En esta **animación** se muestra en **funcionamiento**
 
-TODO
+## Usando el RARs en línea de comandos
 
-TODO
-* Usando el RARs en línea de comando
+El **simulador RARs** también lo podemos usar para **ejecutar nuestros programas** RISC-V desde la **consola**. En el laboratorio siempre lo utilizaremos con la interfaz gráfica, pero es interesante saber que también funciona en la consola
 
+Para **ejecutar** el ejemplo de prueba de la llamada al sistema **print_int**, hacemos los siguiente. El fichero .jar con el simulador debe estar en el mismo directorio que el fuente (o bien indicamos en qué ruta está):
+
+```
+java -jar rars1_3_1.jar print_int.s
+```
+
+El programa se ensambla y se ejecuta. Vemos el resultado: aparece 200 en la consola y el programa termina. No se ha abierto en ningún momento la interfaz gráfica
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/rars-consola-01.png)
+
+También podemos ejecutar el **ejemplo read_int**. En este caso, el programa se queda **esperando** a que introduzcamos el **valor** por la **consola**. Le pasamos el **parámetro t0** para que al terminar imprima el valor del registro t0. Y con el **parámetro dec** le decimos que lo muestre en decimal
+
+```
 java -jar ../rars1_3_1.jar t0 dec read_int.s
+```
 
-java -jar ../rars1_3_1.jar print_int.s
+**Introducimos** un valor, por ejemplo **600**. Termina y nos imprime el valor del **registro t0**, que efectivamente vale 600 en decimal:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/rars-consola-02.png)
+
+En esta **animación** se muestra su **funcionamiento**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/rars-consola-03.gif)
+
+
+TODO
 
 
 * Suma de dos numeros: almacenamiento en memoria, suma, y guardado en memoria
