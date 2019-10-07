@@ -214,6 +214,28 @@ En este **programa** estamos invocando el **servicio Exit**. Es un programa que 
 	ecall
 ```
 
+¿Podríamos mejorar este programa? ¿Ves algo que te llame la atención?
+
+¡¡Si!!! ¡Hay un **número mágico**! El **10**, que se corresponde con el código del **servicio de exit**. Siguiendo las **buenas praćticas** de programación, conviene usar **constantes** para estos números mágicos. Esta es la nueva versión del programa:
+
+```asm
+#-- Probando el servicio EXIT
+#-- Bueas prácticas de programación: definimos las
+#-- constantes al comienzo del programa
+
+        #-- Código del servicio Exit, para terminar
+	.eqv EXIT 10
+
+	.text
+	
+	#-- No se hace nada
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+
 TODO
 * Llamada al sistema: read int
 * Llamada al sistema: pritn int
