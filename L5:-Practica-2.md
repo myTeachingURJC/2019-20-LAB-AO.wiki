@@ -349,9 +349,33 @@ El **código** de servicio es el **11**. En el **registro a0** se introduce el *
 En este **ejemplo** se imprime el **carácter 'A'**, pasándole su código ASCII hexadecimal (0x41) y luego un **salto de línea** usando como notación las comillas simples: '\n'. Como son dos caracteres, se invoca dos veces seguidas al **servicio PrintChar**
 
 ```asm
+#-- Ejemplo de uso del servicio PrintChar
+#-- para imprimir un carácter ASCII
+#-- Se imprime una 'A' seguida de un salto de línea
+
+	.eqv PRINT_CHAR 11
+	.eqv EXIT 10
+
+	.text
+	
+	#-- Imprimir una A, usando su codigo ASCII
+	li a0, 0x41
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Imprimir un salto de linea, usando '\n'
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
 ```
 
-TODO
+Lo **ensamblamos** y lo **ejecutamos**. En la consola veremos que aparece la A, y dos líneas más abajo la de finalización del programa (porque hay un salto de línea)
+
+(Pantallazo)
 
 ## Usando el RARs en línea de comandos
 
