@@ -407,14 +407,13 @@ En esta **animación** se muestra su **funcionamiento**
 
 ## Actividades NO guiadas
 
-TODO
+Practica. Piensa. Escribe código. Estúdialo. Modifícalo. Observa los errores. Solucionalos. Esa es la manera en que te conviertas en un/a ingeniero/a excepcional. Recuerda: como ingeniero/a te contratarán para que resuelvas problemas. Problemas nuevos. Para eso recurren a ti
 
-* programa que saque por el display de 7 segmentos el numero introducido por teclado
-
+**NOTA**: A partir de ahora usaremos los registros con sus **nombres de la ABI** (Salvo que nos indiquen expresamente lo contrario)
 
 ### Ejercicio 1
  
-TODO: Calcular una expresión sencilla, inicializada desde variables. Usando registros con nombres ABI. (2*a - b) + d - 1
+**Escribe** un programa para calcular la expresión f = (2*a - b) + d - 1. Utiliza los registros con sus nombres de la ABI de RISC-V. Evalúa la expresión para a = 10, b = 20 y c = 30, y comprueba que el resultado es correcto
 
 ### Ejercicio 2
 
