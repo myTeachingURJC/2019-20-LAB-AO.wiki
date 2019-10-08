@@ -1075,6 +1075,47 @@ Comprobamos que al ejecutarlo efectivamente se obtiene el **patrón pedido**, y 
 
 #### Ejercicio 11
 
+Para obtener ese **patrón de acceso** a memoria podemos bien escribir cualquier valor en esas posiciones, o bien leerlo. La herramienta de visualización de memoria nos hace el recuento de los accesos en lectura y/o escritura. Usamos por ejemplo escrituras, como en el ejercicio anterior
+
+Lo que tenemos que calcular son los **desplazamientos** necesarios para acceder a las posiciones de memoria pedidas. Cada cuadrado es una palabra, y en cada línea hay 16 palabras: 16 * 4 = 64 bytes. Si se incrementa el offset en 64, se accede al cuadrado que está debajo, en la siguente fila
+
+A partir de esto vamos calculando los **offsets** de las **9 posiciones** pedidas:
+
+```asm
+#-- Generar un "smiley" en el monitor
+#-- de acceso a memoria :-)
+
+	.data
+memoria:
+
+	.text
+
+	#-- Puntero al comienzo del segmento de datos
+	la x5, memoria
+	
+	#-- Valor a almacenar en las posiciones de memoria
+	#-- vale cualquiera
+	li x10, 1
+	
+	#-- Ojos
+	sw x10, 0x48(x5)
+	sw x10, 0x50(x5)
+	sw x10, 0x88(x5)
+	sw x10, 0x90(x5)
+	
+	#-- Parte superior sonrisa
+	sw x10, 0x104(x5)
+	sw x10, 0x114(x5)
+	
+	#-- Parte inferior sonrisa
+	sw x10, 0x148(x5)
+	sw x10, 0x14C(x5)
+	sw x10, 0x150(x5)
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
 
 
 TODO
