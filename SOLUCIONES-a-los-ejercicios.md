@@ -1011,7 +1011,7 @@ En esta **animación** se muestra la simulación del programa, y cómo está fun
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-08-1.gif)
 
-2. Al ejecutarlo sin breakpoint, al cabo de un tiempo vemos que le programa se para y aparece un error en la consola
+2. Al ejecutarlo **sin breakpoint**, al cabo de un tiempo vemos que le programa se para y aparece un **error** en la consola
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-08-2.png)
 
