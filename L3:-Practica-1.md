@@ -12,7 +12,7 @@
   * Entender las **pseudoinstrucciones**
   * Saber cómo **leer palabras** de la memoria, y **almacenarlas**
   * Instrucciones **lw**, **sw**
-  * Pseudoinstrucciones li, mv, la
+  * Pseudoinstrucciones **li**, **mv**, **la**
 
 ## Vídeos
 
