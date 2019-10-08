@@ -38,7 +38,6 @@
     * [Ejercicio 9](#ejercicio-9-1)
     * [Ejercicio 10](#ejercicio-10-1)
     * [Ejercicio 11](#ejercicio-11)
-* TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
