@@ -1007,6 +1007,12 @@ bucle:
 	b bucle
 ```
 
+En esta **animación** se muestra la simulación del programa, y cómo está funcionando correctamente
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-08-1.gif)
+
+2. 
+
 TODO
 
 # Autores
