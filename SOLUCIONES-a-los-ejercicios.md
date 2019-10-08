@@ -1117,8 +1117,9 @@ memoria:
 	ecall
 ```
 
+Lo **ensamblamos** y lo **ejecutamos**. Vemos que el patrón que aparece es el pedido. También podemos ver los valores almacenados en el segmento de datos (en las 9 posiciones)
 
-TODO
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-11-1.png)
 
 # Autores
 
