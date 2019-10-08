@@ -904,7 +904,63 @@ Lo **ensamblamos** y lo **ejecutamos**. Comprobamos que funciona correctamente, 
 
 #### Ejercicio 7
 
+1. El **programa** se puede implementar de muchas formas. Pero, teniendo en cuenta los resultados de los ejercicios anteriores, usamos **un único puntero** para acceder a las variables, por lo que el programa será más **óptimo**
 
+```asm
+#-- Programa para calcular la expresion f = (a + b + c) - (d - 3)
+
+
+	#-- Variables
+	.data
+	
+a:	.word -5
+b: 	.word 2
+c:	.word 30
+d:	.word 5
+f:	.word 0
+
+	#-- Segmento de código
+	.text
+	
+	#-- Para calcular la expresion usaremos los sig. registros:
+	#-- x5 = a
+	#-- x6 = b
+	#-- x7 = c
+	#-- x8 = d
+	#-- x12 = f
+	
+	#-- Leer las variables y las situamos en los registros
+	la x4, a  #-- Usamos x4 como puntero para acceder a las varaibles
+	lw x5, 0(x4)  #-- x5 = a
+	lw x6, 4(x4)  #-- x6 = b
+	lw x7, 8(x4)  #-- x7 = c
+	lw x8, 12(x4) #-- x8 = d
+	
+	#-------------- Calcular la expresión
+	add x9, x5, x6  #-- x9 = a + b
+	add x9, x9, x7  #-- x9 = a + b + c
+	addi x10, x8, -3  #-- x10 = d - 3
+	sub x12, x9, x10  #-- x12 = (a + b + c) - (d - 3)
+	
+	#-- Almacenar el resultado en f
+	sw x12, 16(x4)  #-- f = (a + b + c) - (d - 3)
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
+
+2. Lo **ensamblamos** y lo **ejecutamos**. El valor obtenido en **f** es correcto: **25**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-07-1.png)
+
+3. El programa tiene **13 instrucciones**, por lo que **ocupa** 13 * 4 = **52 ybtes**
+
+4. En el pantallazo anterior se puede ver. Es la variable que se encuentra en la **quinta posición**. Su dirección es la **0x10010010**. También lo podemos ver mostrando la tabla de símbolos
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-07-2.png)
+
+#### Ejercicio 8
 
 TODO
 
