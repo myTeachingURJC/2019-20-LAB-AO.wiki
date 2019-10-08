@@ -441,7 +441,7 @@ Para probarlo, bajar la velocidad a **29 instrucciones por segundo**. De esta fo
 
 ### Ejercicio 7
 
-TODO: Programa con varias palabras en el segmento de datos. Programa que recorra las posiciones, una a una e imprimma su vaalor en la consola (bucle infinito) (Usar un '\n' para separar caracteres)
+**Escribe** un programa que **recorra el segmento de datos** (con bucle infinito) leyendo cada palabra e imprimiéndola en la **consola**. Inicializar el segmento de datos con los valores 1,2,3,4,5,6,7,8,9 y 10. Se debe usar el **caracter de salto de línea** para separar los valores impresos en la consola. Para probar el programa baja la velocidad a 29 instrucciones/segundo o bien utiliza un Breakpoint
 
 ### Ejercicio 8
 
