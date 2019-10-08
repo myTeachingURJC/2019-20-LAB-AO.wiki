@@ -48,6 +48,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 * [Pseudoinstrucciones li y mv](#pseudoinstrucciones-li-y-mv)
   * [li: Carga de un dato inmediato](#li-carga-de-un-dato-inmediato)
   * [mv: Mover valores entre registros](#mv-mover-valores-entre-registros)
+  * [¿Por qué hay pseudo-instrucciones?](#por-qu%C3%A9-hay-pseudo-instrucciones)
 * [El segmento de datos (data)](#el-segmento-de-datos-data)
   * [Inicializando el segmento de datos con palabras](#inicializando-el-segmento-de-datos-con-palabras)
   * [Usando etiquetas con los datos](#usando-etiquetas-con-los-datos)
