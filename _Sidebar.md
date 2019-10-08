@@ -13,7 +13,7 @@
 ### P2: E/S mapeada. Llamadas al sistema  
 
 [L4: Práctica 2-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L4:-Practica-2). E/S mapeada  
-[L5: Práctica 2-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L5:-Practica-2). Llamadas al sistema  
+[L5: Práctica 2-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L5:-Practica-2): ecall  
 
 ### P3: Bucles. Saltos condicionales  
 ### P4: Subrutinas  
