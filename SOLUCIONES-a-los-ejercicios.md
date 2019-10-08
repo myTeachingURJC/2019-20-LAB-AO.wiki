@@ -1011,7 +1011,17 @@ En esta **animación** se muestra la simulación del programa, y cómo está fun
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-08-1.gif)
 
-2. 
+2. Al ejecutarlo sin breakpoint, al cabo de un tiempo vemos que le programa se para y aparece un error en la consola
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-08-2.png)
+
+Si miramos en la parte de la derecha, el **error** dice:
+
+```
+line 29: Runtime exception at 0x00400018: address out of range 0x10400000
+```
+
+Estamos usando un **bucle infinito**, por lo que se va rellenando el segmento de datos indefinidamente. Hasta llegar a su límite: estamos intentando acceder a una dirección que está **fuera del segmento de datos**
 
 TODO
 
