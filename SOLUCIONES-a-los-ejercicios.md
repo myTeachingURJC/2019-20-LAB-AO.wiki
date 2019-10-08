@@ -1023,6 +1023,10 @@ line 29: Runtime exception at 0x00400018: address out of range 0x10400000
 
 Estamos usando un **bucle infinito**, por lo que se va rellenando el segmento de datos indefinidamente. Hasta llegar a su límite: estamos intentando acceder a una dirección que está **fuera del segmento de datos**
 
+#### Ejercicio 9
+
+
+
 TODO
 
 # Autores
