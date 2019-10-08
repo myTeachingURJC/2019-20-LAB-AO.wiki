@@ -7,24 +7,36 @@
   * SAM: Miércoles, 25-Septiembre-2019
   * Teleco: Viernes,27-Septiembre-2019  
 * **Objetivos de la sesión**:
-  * Aprender a manejar variables
-  * Entender el segmento de datos
-  * Entender las pseudoinstrucciones
-  * Saber cómo leer palabras de la memoria, y almacenarlas
-  * Instrucciones lw, sw
+  * Aprender a manejar **variables**
+  * Entender el **segmento de datos**
+  * Entender las **pseudoinstrucciones**
+  * Saber cómo **leer palabras** de la memoria, y **almacenarlas**
+  * Instrucciones **lw**, **sw**
   * Pseudoinstrucciones li, mv, la
 
 ## Vídeos
 
-* **Fecha**: 2019/Oct/xx
+* **Fecha**: 2019/Oct/08
 
-### Vídeo 1/x: TODO
+### Vídeo 1/4: Pseudo-instrucciones
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
-### Vídeo 2/x: TODO
+### Vídeo 2/4: TODO
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 3/4: TODO
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 4/4: TODO
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
