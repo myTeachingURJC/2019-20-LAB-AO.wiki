@@ -46,7 +46,7 @@
 
 ## Introducción
 
-TODO
+La **Entrada/salida** se realiza mediante el mecanismo de **dispositivos mapeados en memoria**. Sin embargo los **sistemas operativos** incorporan servicios para gestionar la entrada/salidas y facilitar su acceso desde nuestros programas. Aprenderemos cómo **invocar** estos servicios. Es lo que denominamos **llamadas al sistema**
 
 ## La Interfaz binaria de aplicaciones (ABI) de RISC-V
 
