@@ -417,8 +417,7 @@ Practica. Piensa. Escribe código. Estúdialo. Modifícalo. Observa los errores.
 
 ### Ejercicio 2
 
-TODO: Programa para sumar dos números enteros introducidos por el tecla
-
+**Escribe** un programa que realice la **suma de dos números enteros introducidos por el teclado**. Se introducen los dos números y se muestra el **resultado** de la suma en la **consola**. Intenta usar buenas prácticas de programación
 
 ### Ejercicio 3
 
