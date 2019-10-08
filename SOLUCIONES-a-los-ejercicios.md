@@ -1026,7 +1026,11 @@ Estamos usando un **bucle infinito**, por lo que se va rellenando el segmento de
 
 #### Ejercicio 9
 
+Se puede **probar** bien poniendo un breakpoint y ejecutando manualmente, o bien bajando la velocidad y que se ejecute sin breakpoint. Se comprueba que efectivamente se está accediendo secuencialmente a la memoria. En esta **animación** se muestra en acción
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-09-1.gif)
+
+#### Ejercicio 10
 
 TODO
 
