@@ -435,7 +435,7 @@ Practica. Piensa. Escribe código. Estúdialo. Modifícalo. Observa los errores.
 
 ### Ejercicio 6
 
-Inicializacion de memoria: pedir valors e irlos introduciendo en posiciones sucesivas de memoria. Usar el monitor de memoria para coprobar que se van cambiando de color secuencialmente las palabras de memoria
+**Escribe** un programa que pida al usuario cuatro valores enteros y los deposite consecutivamente en el segmento de datos. Luego los debe leer de memoria e imprimirlos en la consola. Todavía no sabemos hacer bucles, así que las escrituras y las lecturas se hacen para las 4 posiciones de memoria, una detrás de otra
 
 ### Ejercicio 7
 
