@@ -33,6 +33,7 @@
     * [Ejercicio 4](#ejercicio-4-2)
     * [Ejercicio 5](#ejercicio-5-2)
     * [Ejercicio 6](#ejercicio-6-2)
+    * [Ejercicio 7](#ejercicio-7-2)
 * TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
@@ -902,6 +903,7 @@ Lo **ensamblamos** y lo **ejecutamos**. Comprobamos que funciona correctamente, 
 3. Este programa es más optimo que el anterior, ya que ocupa menos espacio. Por ello, siempre que tengamos variables contiguas de memoria, es más óptimo acceder a ellas usando un único puntero
 
 #### Ejercicio 7
+
 
 
 TODO
