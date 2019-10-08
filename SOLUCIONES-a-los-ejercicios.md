@@ -1033,6 +1033,47 @@ Se puede **probar** bien poniendo un breakpoint y ejecutando manualmente, o bien
 
 #### Ejercicio 10
 
+Nos piden un programa que escriba el valor 0xAA5555AA en ciertas palabras del segmento de datos: en la primera (1), cuarta, quinta y octava. Esas direcciones se corresponden con los desplazamientos (offsets): 0, 0xC, 0x10 y 0x1C. Sólo hay que usar un puntero que tenga la dirección de la primera palabra y escribir el valor patrón en esos offsets:
+
+```asm
+#-- Comprobacion de la memoria
+#-- Este programa debe escribir un valor en las palabras
+#-- de la memoria 0, 3, 4 y 7
+
+	.data
+memoria:
+
+	.text
+	
+	#-- Puntero para acceder a la memoria, en x5
+	la x5, memoria
+	
+	#-- Valor de test a escribir:
+	li x10, 0xAA5555AA
+	
+	#-- Escribir en la primera posicion
+	sw x10, 0(x5)
+	
+	#-- Escribir en la cuarta palabra
+	sw x10, 0xC(x5)
+	
+	#-- Escribir en la quinta palabra
+	sw x10, 0x10(x5)
+	
+	#-- Escribir en la octava palabra
+	sw x10, 0x1C(x5)
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
+
+Comprobamos que al ejecutarlo efectivamente se obtiene el **patrón pedido**, y también vemos que en las posiciones indicadas se ha escrito el valor **0xAA5555AA**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-10-1.png)
+
+#### Ejercicio 11
+
 TODO
 
 # Autores
