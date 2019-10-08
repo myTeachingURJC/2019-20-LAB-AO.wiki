@@ -437,6 +437,8 @@ Practica. Piensa. Escribe código. Estúdialo. Modifícalo. Observa los errores.
 
 **Escribe** un programa que pida al usuario **cuatro valores enteros** y los deposite consecutivamente en el **segmento de datos**. Luego los debe **leer** de memoria e imprimirlos en la **consola**. Tras cada número se debe sacar una coma "," por la consola. Todavía no sabemos hacer bucles, así que las escrituras y las lecturas se hacen para las 4 posiciones de memoria, una detrás de otra
 
+Para probarlo, bajar la velocidad a **29 instrucciones por segundo**. De esta forma podrás ver de manera interactiva cómo se  van situando los valores en sus posiciones de memoria correspondientes
+
 ### Ejercicio 7
 
 TODO: Programa con varias palabras en el segmento de datos. Programa que recorra las posiciones, una a una e imprimma su vaalor en la consola (bucle infinito) (Usar un '\n' para separar caracteres)
