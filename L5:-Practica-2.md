@@ -417,7 +417,9 @@ Practica. Piensa. Escribe código. Estúdialo. Modifícalo. Observa los errores.
 
 ### Ejercicio 2
 
-**Escribe** un programa que realice la **suma de dos números enteros introducidos por el teclado**. Se introducen los dos números y se muestra el **resultado** de la suma en la **consola**. Intenta usar buenas prácticas de programación
+1. **Escribe** un programa que realice la **suma de dos números enteros introducidos por el teclado**. Se introducen los dos números y se muestra el **resultado** de la suma en la **consola**. Intenta usar buenas prácticas de programación. Activa los diálogos emergentes para la introducción de datos
+
+2. Prueba el programa **ejecutándolo** desde la **línea de comandos** directamente
 
 ### Ejercicio 3
 
