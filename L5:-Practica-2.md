@@ -445,11 +445,11 @@ Para probarlo, bajar la velocidad a **29 instrucciones por segundo**. De esta fo
 
 ### Ejercicio 8
 
-**Escribe** el programa del cálculo de la secuencia de Fibonacci , que ya has hecho en otros ejericicios, pero usando los registros con nombres ABI e imprimiendo cada término por la consola, separados por el carácter ','. No hay que imprimir los dos términos iniciales de fibonacci
+**Escribe** el programa del cálculo de la **secuencia de Fibonacci** , que ya has hecho en otros ejericicios, pero usando los registros con nombres ABI e imprimiendo cada término por la consola, separados por el carácter ','. No hay que imprimir los dos términos iniciales de fibonacci
 
 ### Ejercicio 9 
 
-TODO: Usar el servicio read-char para leer un caracter. Incrementarlo en una unidad, e imprimirlo. Repetir en bucle (cifrador sencillo)
+**Escribe** un programa para leer un caracter usando el **servicio ReadChar**. El programa se ejecuta en un bucle infinito. Lee el carácter, lo incrementa en una unidad y lo imprime en la consola (es un cifrado muy simple)
 
 ### Ejercicio 10
 
