@@ -862,6 +862,48 @@ d:	.word 4
 
 #### Ejercicio 6
 
+1. El **nuevo programa** es el siguiente. Aunque están definidas las etiquetas b,c y d, **sólo usamos la de a** para inicializar el puntero en **x5**. A partir de él, podemos acceder a todas las variables mediante **0(x5)**, **4(x5)**, **8(x5)** y **12(x5)**
+
+```asm
+#-- Inicializa los registros x10-x13 con los valores de 
+#-- las variables. En x5 se debe situar la direccion de la variable a 
+#-- y usarlo para acceder al resto de variables
+
+	#-- Variables en el seg. de datos
+	.data
+a:	.word 1
+b:	.word 2
+c:	.word 3
+d:	.word 4
+
+	#-- Segmento de código
+	.text
+	
+	#-- Obtener la direccion de a
+	la x5, a
+	
+	#-- Inicializar los registros
+	lw x10, 0(x5)  #-- x10 = a
+	lw x11, 4(x5)  #-- x11 = b
+	lw x12, 8(x5)  #-- x12 = c
+	lw x13, 12(x5)  #-- x13 = d
+	
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
+Lo **ensamblamos** y lo **ejecutamos**. Comprobamos que funciona correctamente, cargando en los registros x10-x13 los valores iniciales de las varaibles
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-06-1.png)
+
+2. Este programa hace lo mismo que el del ejercicio 5, pero sólo tiene **8 instrucciones**, por lo que ocupa: 8 * 4 = **32 bytes**. 
+
+3. Este programa es más optimo que el anterior, ya que ocupa menos espacio. Por ello, siempre que tengamos variables contiguas de memoria, es más óptimo acceder a ellas usando un único puntero
+
+#### Ejercicio 7
+
+
 TODO
 
 # Autores
