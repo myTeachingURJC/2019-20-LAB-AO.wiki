@@ -19,4 +19,4 @@
 ### P4: Subrutinas  
 ### P5: Memoria Dinámica  
 ### SOLUCIONES  
-[Solución a las actividades NO guiadas](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/SOLUCIONES-a-los-ejercicios)  
+[Práctica 1: Sesiones 1,2 y 3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/SOLUCIONES-a-los-ejercicios)  
