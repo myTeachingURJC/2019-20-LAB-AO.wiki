@@ -413,7 +413,7 @@ Practica. Piensa. Escribe código. Estúdialo. Modifícalo. Observa los errores.
 
 ### Ejercicio 1
  
-**Escribe** un programa para calcular la expresión f = (2*a - b) + d - 1. Utiliza los registros con sus nombres de la ABI de RISC-V. Evalúa la expresión para a = 10, b = 20 y c = 30, y comprueba que el resultado es correcto
+**Escribe** un programa para calcular la expresión f = (2*a - b) + c - 1. Utiliza los registros con sus nombres de la ABI de RISC-V. Evalúa la expresión para a = 10, b = 20 y c = 30, y comprueba que el resultado es correcto
 
 ### Ejercicio 2
 
@@ -423,11 +423,11 @@ Practica. Piensa. Escribe código. Estúdialo. Modifícalo. Observa los errores.
 
 ### Ejercicio 3
 
-TODO: Mismo programa anterior, pero tanto los valores introducidor por el usuario, como el resultado, se deben almacenar en las variables de memoria a, b y f
+**Modifica** el programa anterior para que los valores leidos se almacenen primero en las **variables** a y b. Después se debe realizar la suma leyendo estas variables, depositar el resultado en f y finalmente imprimirlo por la cosola. Usa como único puntero para acceder a las tres variables el **registro s0**. Ejecutar el programa y comprobar que las variables contienen los valores correctos, y que la suma es la que aparece en la consola
 
 ### Ejercicio 4
 
-Misma expresión del ejercicio 1, PERO los 3 valores de las variables a, b y c se introduen por teclado, y luego se evalua la expresión
+**Escribe** un programa para pedir al usuario las 3 variables a,b y c, y calcular la expresión f = (2*a - b) + c - 1 (es la misma expresión del ejercicio 1). El **resultado** se imprime en la **consola**. No hace falta almacenar a,b, y f en memoria. Usar registros temporales
 
 ### Ejercicio 5
 
