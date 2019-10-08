@@ -2,7 +2,7 @@
 
 # Soluciones a los ejercicios
 
-**Soluciones** comentadas a los **ejercicios propuestos** en las **sesiones de prácticas.** Antes de ver las soluciones es importante que hayas **intentado hacer** los ejercicios por tu cuenta
+**Soluciones** comentadas a los **ejercicios propuestos** en las **sesiones de la prácticas 1**. Antes de ver las soluciones es importante que hayas **intentado hacer** los ejercicios por tu cuenta
   
 ## Contenido
 
