@@ -431,7 +431,7 @@ Practica. Piensa. Escribe código. Estúdialo. Modifícalo. Observa los errores.
 
 ### Ejercicio 5
 
-TODO: Programa para pedir un número entero (0 - 255) y sacarlo por el display de 7 segmentos derecho (bucle infinito?)
+**Escribre** un programa para pedir un número entero (0 - 255) y sacarlo por el display de 7 segmentos derecho. Comprueba que funciona bien introduciendo diferentes valores. Con el 255 (0xFF) se deben encender todos los segmentos
 
 ### Ejercicio 6
 
