@@ -817,6 +817,50 @@ Por tanto el **programa ocupa** 10 * 4 = **40 bytes**
 
 #### Ejercicio 5
 
+1. Este es el **programa modificado**. Las variables se inicializan directamente en el segmento de datos. Una vez que se tienen sus direcciones en los registros x5,x6,x7 y x8, se procede a cargar sus valores en los registros x10,x11,x12 y x13 utilizando la instrucción de carga de palabras: **lw**
+
+```asm
+#-- Cargar las direcciones de las
+#-- variables en los registros x5-x8
+#-- Inicializa los registros x10-x13 con los valores de 
+#-- las variables 
+
+	#-- Variables en el seg. de datos
+	.data
+a:	.word 1
+b:	.word 2
+c:	.word 3
+d:	.word 4
+
+	#-- Segmento de código
+	.text
+	
+	#-- Obtener las direcciones
+	la x5, a
+	la x6, b
+	la x7, c
+	la x8, d
+	
+	#-- Inicializar los registros
+	lw x10, 0(x5)  #-- x10 = a
+	lw x11, 0(x6)  #-- x11 = b
+	lw x12, 0(x7)  #-- x12 = c
+	lw x13, 0(x8)  #-- x13 = d
+	
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
+
+**Ensamblamos** y **ejecutamos** el programa. Podemos ver los valores de las variables en memoria y cómo se han cargado en los respectivos registros
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-05-1.png)
+
+2. El programa tiene **14 instrucciones**. Por tanto **ocupa**: 14 * 4 = **56 bytes**
+
+#### Ejercicio 6
+
 TODO
 
 # Autores
