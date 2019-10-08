@@ -453,7 +453,7 @@ Para probarlo, bajar la velocidad a **29 instrucciones por segundo**. De esta fo
 
 ### Ejercicio 10
 
-TODO: Servicio printhex: que hagan un ejemplo
+**Modifica** el programa del ejercicio 7 para que se impriman los valores del segmento de datos en **hexadecimal** usando el **servicio PrintHex**. Incializa el segmento de datos con las palabras: 10,11,12,13,14,15,127,255,0x00FABADA, 0xCAFEBACA
 
 
 # Autores
