@@ -34,7 +34,14 @@ Las **cadenas de caracteres** son importantísimas. Toda nuestra comunicación c
 
 ## Definiendo cadenas
 
-TODO
+Las **cadenas** son **secuencias de caracteres** almacenados en posiciones **consecutivas** de memoria. En las cadenas que utilizaremos cada carácter ocupa **un byte**, y será almacenado por su **código ASCII**. Por tanto, **no usaremos** la letra **ñ** ni vocales son acentos: á, é, í, ó, ú: sólo los caracteres de la **tabla ASCII**
+
+Las cadenas las definimos mediante la directiva **.string** (que es un alias de la directiva .asciiz) y su **último elemento** debe ser siempre el **byte 00**. Esto nos permite detectar **dónde** acaba una cadena. Como el resto de datos, las cadenas se almacenan en el **segmento de datos**
+
+Este es un ejemplo de la definición de dos cadenas: "En un laboratorio de la URJC" y "De cuyo numero no quiero acordarme"
+
+
+
 
 
 
