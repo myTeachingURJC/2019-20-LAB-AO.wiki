@@ -85,6 +85,60 @@ cargamos el **elemento 4** en el registro x13
 
 #### Ejercicio 3
 
+En este programa tenemos que **incrementar** en una unidad **TODOS** los elementos de la tabla. Como todavía no sabemos hacer bucles, lo haremos manualmente. Primero **leemos** los valores de la tabla y los **cargamos** en los registros del x10 al x13. Al estar en los registros, ya podemos realizar las operaciones, que en este ejemplo es **incrementar** cada registro en 1 unidad. Por último, hay que **almacenar** los registros incrementados en sus posiciones de la tabla, usando **instrucciones sw**
+
+```asm
+##-- Solución al Ejercicio 3
+##-- Incrementar cada uno de los elmementos de la tabla en INC unnidades
+
+	#-- Definiciones. Estos indetificadores nos permiten acceder
+	#-- directamente a los elementos de la tabla: E1, E2, E3 y E4
+	.eqv E1 0
+	.eqv E2 4
+	.eqv E3 8
+	.eqv E4 0xC
+	
+	#-- Incremento: Valor a incrementar TODOS los elementos de la tabla
+	.eqv INC 1
+	
+	#----------------------- Variables
+	.data
+	
+	#-- Tabla de 4 elementos, inicializados a ciertos valores
+tabla:	.word 0xBEBECAFE, 0xFACEB00C, 0x00FABADA, 0xCACABACA
+	
+	
+	#------------------------ Código
+	.text
+	
+	#-- x5 es un puntero a la tabla (x5 contiene la direccion del primer elemento de la tabla)
+	la x5, tabla
+	
+	#-- Leer todos los elementos de la tabla, y situarlos en los registros x10, x11, x12 y x13
+	lw x10, E1(x5)
+	lw x11, E2(x5)
+	lw x12, E3(x5)
+	lw x13, E4(x5)
+	
+	#-- Incrementar los registros en INC unidades
+	addi x10, x10, INC
+	addi x11, x11, INC
+	addi x12, x12, INC
+	addi x13, x13, INC
+	
+	#-- Actualizar la tabla con los nuevos valores
+	sw x10, E1(x5)
+	sw x11, E2(x5)
+	sw x12, E3(x5)
+	sw x13, E4(x5)
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
+
+Esta es la forma típica de trabajor con elementos de memoria: primero se cargan a registros, ahí se hacen las operaciones, y luego se almacenan de nuevo en memoria
+
 #### Ejercicio 4
 
 #### Ejercicio 5
