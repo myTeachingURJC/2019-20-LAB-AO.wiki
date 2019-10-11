@@ -55,7 +55,7 @@ Lo **ensamblamos** y nos fijamos en el **segmento de datos**. Vemos que hay info
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/string-01.png)
 
-
+TODO
 
 
 ## Actividades NO guiadas
