@@ -225,7 +225,34 @@ bucle:
 
 Lo **ensamblamos** y lo **ejecutamos paso a paso**. Observamos cómo se van **encendido los segmentos** del display
 
-(animación)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-4/Ej05-1.gif)
+
+Para **ciertos valores** del contador, obtenemos **dígitos** y **letras reconocibles**:
+
+| Contador  | Elemento en display |
+|-----------|---------------------|
+| 6         |  Dígito 1           |
+| 7         |  Dígito 7           |
+| 30        |  Letra J            |
+| 63        |  Dígito 0           |
+| 79        |  Dígito 3           |
+| 91        |  Dígito 2           |
+| 95        |  Letra a            |
+| 103       |  Dígito 9           |
+| 102       |  Dígito 4           |
+| 109       |  Dígito 5           |
+| 110       |  Letra Y            |
+| 113       |  Letra F            |
+| 115       |  Letra P            |
+| 116       |  Letra h            |
+| 118       |  Letra H            |
+| 119       | Letra A             |
+| 121       | Letra E             |
+| 124       | Letra b             |
+| 125       | Dígito 6            |
+| 126       | Dígito 8            |
+
+(En el ejercicio no se trata de obtener todos, sino de reconocer unos cuantos y entender el funcionamiento)
 
 #### Ejercicio 6
 
