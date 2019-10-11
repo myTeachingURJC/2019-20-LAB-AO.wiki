@@ -397,8 +397,7 @@ tabla:
 ```
 Lo **ensamblamos** y lo ejecutamos paso a paso. Vemos cómo aparece la cuenta del 1 al 4 en el display
 
-(Animación)
-
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-4/Ej07-1.gif)
 
 #### Ejercicio 8
 
