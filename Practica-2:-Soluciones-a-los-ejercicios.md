@@ -693,6 +693,12 @@ Este es el aspecto que tiene la **animación** al ejecutar el programa a **baja 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-4/Ej10-1.gif)
 
+### Sesión 5
+
+#### Ejercicio 1
+
+TODO
+
 
 # Autores
 
