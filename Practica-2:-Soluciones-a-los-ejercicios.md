@@ -257,6 +257,73 @@ Para **ciertos valores** del contador, obtenemos **dígitos** y **letras reconoc
 
 #### Ejercicio 6
 
+En este ejercicio nos están pidiendo que calculemos los **valores** para sacar un **3**, y luego para **1**,**2** y **4**. Estos valores bien los podemos obtener **ejecutando el ejercicio anterior** hasta que aparezcan en el display, o bien los podemos **calcular directamente** dibujando los numeros y obteniendos los bits a 1 de los segmentos que hay que encender para que aparezca cada numo.
+
+Así, para que aparezca el **dígito 3** hay que encender los segmentos a,b,c,d y g, que se corresponden con los bits 0,1,2,3 y 6. El numero binario es: 01001111, Lo pasamos a hexadecimal: 0x4F. En decimal es 79
+
+```asm
+#-- Solucion al ejercicio 6
+#-- Programa para mostrar por el display
+#-- el digito 3
+
+	#-- CONSTANTES
+	.eqv DISPLAY 0xFFFF0010  #-- Direccion del puerto de salida del display
+	
+	#-- Valore para que se muestren en el display los diferentes digitos
+	.eqv DIG3 0x4F  #-- Digito 3
+	
+	.text
+	
+	#-- x5 es el puntero al display
+	li x5, DISPLAY
+	
+	#-- Valor a sacar por el display
+	li x6, DIG3
+	
+	#-- Sacarlo por el display
+	sw x6, 0(x5)
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
+
+Al ejecutarlo, vemos el **dígito 3** en el display:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-4/Ej06-1.png)
+
+Calculamos el valor para el resto de dígitos que nos piden, y los **almacenamos como constantes**. Cambiando la constante que cargamos en el registro x6 comprobamos el número que sale en el display. Este programa de prueba está pensado para probar sólo un valor cada vez que se ejecuta
+
+```asm
+#-- Solucion al ejercicio 6
+#-- Programa para mostrar por el display
+#-- el digito 3
+
+	#-- CONSTANTES
+	.eqv DISPLAY 0xFFFF0010  #-- Direccion del puerto de salida del display
+	
+	#-- Valore para que se muestren en el display los diferentes digitos
+	.eqv DIG1 0x06  #-- Digito 1
+	.eqv DIG2 0x5B  #-- Digito 2
+	.eqv DIG3 0x4F  #-- Digito 3
+	.eqv DIG4 0x66  #-- Digito 4
+	
+	.text
+	
+	#-- x5 es el puntero al display
+	li x5, DISPLAY
+	
+	#-- Valor a sacar por el display
+	li x6, DIG3
+	
+	#-- Sacarlo por el display
+	sw x6, 0(x5)
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
+
 #### Ejercicio 7
 
 #### Ejercicio 8
