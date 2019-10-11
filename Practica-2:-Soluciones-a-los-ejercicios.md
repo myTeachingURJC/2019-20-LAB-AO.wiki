@@ -74,12 +74,12 @@ Este programa nos enseña **cómo definir una tabla** y **cómo acceder** de man
 
 Así, con la instrucción:
 
-```
+```asm
 lw x10, E1(x5)
 ```
 hemos cargado el **elemento** 1 de la tabla en el registro x10, y con
 
-```
+```asm
 lw x13, E4(x5)
 ```
 cargamos el **elemento 4** en el registro x13
@@ -150,6 +150,43 @@ Al **ensamblar** y **ejecutar** el programa, comprobamos que los **4 elementos d
 Esta es la **forma típica** de trabajar con elementos de memoria: primero se cargan a registros, ahí se hacen las operaciones, y luego se almacenan de nuevo en memoria (Arquitectura load-store)
 
 #### Ejercicio 4
+
+En el programa **contador del ejericio 1**, se utilizaba la variable **contador**, almacenada en el **segmento de datos**. Ahora, en vez de almacenarlo en esa variable, hay que **escribirlo** en la dirección **0xFFFF0000**, donde está el **puerto de salida**. En el simulador RARS **NO** hay ningún periférico en esa dirección, por lo que en nuestro programa simplemente veremos que la posición de la dirección 0xFFFF0000 se incrementa en cada pasada del bucle
+
+
+```asm
+##-- Solución al Ejercicio 4
+##-- Contador que se envía por los LEDs
+
+	#-- DEFINICION de constantes
+	.eqv INICIO 100       #-- Valor de inicio del contador
+	.eqv INC 10           #-- Incremento del contador
+	.eqv LEDS 0xFFFF0000  #-- Direccion del puerto de salida
+	
+	#------------------------ Código
+	.text
+	
+	#-- X5: contador. Inicializar a INICIO
+	li x5, INICIO
+	
+	#-- x6: Puntero para acceso al puerto de salida
+	li x6, LEDS
+	
+bucle:
+
+	#-- Sacar el contador actual por los LEDs
+	SW x5, 0(x6)
+	
+	#-- Incrementar contador
+	addi x5, x5, INC
+	
+	#-- Repetir bucle
+	b bucle
+```
+
+Al **simularlo paso a paso** vemos cómo la ventana inferior cambia y nos muestra la **zona de E/S** (MMIO). Ahí está nuestro contador, incrementándose de uno en uno
+
+(Animación)
 
 #### Ejercicio 5
 
