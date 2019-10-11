@@ -1,11 +1,11 @@
-![]()
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/Portada/Portada.png)
 
 # Sesión Laboratorio 6: Práctica 2-3
 
 * **Tiempo**: 2h
 * **Fechas**: 
-  * SAM: Miércoles, 09-Octubre-2019
-  * Teleco: Viernes,11-Octubre-2019  
+  * SAM: Miércoles, 16-Octubre-2019
+  * Teleco: Viernes,18-Octubre-2019  
 * **Objetivos de la sesión**:
   * TODO
   
