@@ -186,7 +186,7 @@ bucle:
 
 Al **simularlo paso a paso** vemos cómo la ventana inferior cambia y nos muestra la **zona de E/S** (MMIO). Ahí está nuestro contador, incrementándose de 10 en 10
 
-(Animación)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-4/Ej04-1.gif)
 
 #### Ejercicio 5
 
