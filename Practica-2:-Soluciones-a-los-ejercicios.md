@@ -609,9 +609,12 @@ repetir:
 	sw x10, 0(x6)
 	
 	b repetir
-	
-	
 ```
+
+Lo **simulamos** a **baja velocidad** (3 instrucciones por segundo) y vemos la cuenta atrás...
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-4/Ej09-1.gif)
+
 
 #### Ejercicio 10
 
