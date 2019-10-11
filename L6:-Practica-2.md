@@ -40,7 +40,20 @@ Las cadenas las definimos mediante la directiva **.string** (que es un alias de 
 
 Este es un ejemplo de la definición de dos cadenas: "En un laboratorio de la URJC" y "de cuyo numero no quiero acordarme"
 
+```asm
+#-- Ejemplo de definición de cadenas
 
+	#-- Se definen en el segmento de datos
+	.data
+	
+	#-- Usamos la directiva .string
+	.string "En un lab de la URJC"
+	.string "de cuyo numero no quiero acordarme"
+```
+
+Lo **ensamblamos** y nos fijamos en el **segmento de datos**. Vemos que hay información almacenada, pero no la entendemos. Pinchamos en el botón que pone **ASCII** para interpretarla como caracteres ASCII
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/string-01.png)
 
 
 
