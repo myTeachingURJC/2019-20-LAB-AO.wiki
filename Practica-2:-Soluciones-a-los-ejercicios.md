@@ -137,7 +137,16 @@ tabla:	.word 0xBEBECAFE, 0xFACEB00C, 0x00FABADA, 0xCACABACA
 	ecall
 ```
 
-Esta es la forma típica de trabajor con elementos de memoria: primero se cargan a registros, ahí se hacen las operaciones, y luego se almacenan de nuevo en memoria
+Al **ensamblar** y **ejecutar** el programa, comprobamos que los **4 elementos de memoria** están incrementados en 1 unidad:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-4/Ej03-1.png)
+
+* 0xBEBECAFE --> 0xBEBECAFF
+* 0xFACEB00C --> 0xFACEB00D
+* 0x00FABADA --> 0x00FABADB
+* 0xCACABACA --> 0xCACABACB
+
+Esta es la **forma típica** de trabajar con elementos de memoria: primero se cargan a registros, ahí se hacen las operaciones, y luego se almacenan de nuevo en memoria (Arquitectura load-store)
 
 #### Ejercicio 4
 
