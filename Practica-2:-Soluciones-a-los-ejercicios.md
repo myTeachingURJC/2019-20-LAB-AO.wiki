@@ -184,7 +184,7 @@ bucle:
 	b bucle
 ```
 
-Al **simularlo paso a paso** vemos cómo la ventana inferior cambia y nos muestra la **zona de E/S** (MMIO). Ahí está nuestro contador, incrementándose de uno en uno
+Al **simularlo paso a paso** vemos cómo la ventana inferior cambia y nos muestra la **zona de E/S** (MMIO). Ahí está nuestro contador, incrementándose de 10 en 10
 
 (Animación)
 
