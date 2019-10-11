@@ -58,10 +58,32 @@ bucle:
 	#-- Bucle infinito
 	b bucle
 ```
-
-TODO
  
 #### Ejercicio 2
+
+Al ejecutar el programa, observamos que los **4 elementos de la tabla**, que tienen los
+valores 0xBEBECAFE, 0xFACEB00C, 0x00FABADA, 0xCACABACA se han **cargado** en los
+**registros** x10, x11, x12 y x13 respectivamente
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-4/Ej01-1.png)
+
+Este programa nos enseña **cómo definir una tabla** y **cómo acceder** de manera sencilla a sus elementos, usando **identificadores**. Si en vez de el identificador utilizásemos directamente los números de desplazamiento, el programa sería mucho más difícil de entender. Somo humanos. Necesitamos que los programas tengan información para humanos
+
+#### Ejercicio 3
+
+#### Ejercicio 4
+
+#### Ejercicio 5
+
+#### Ejercicio 6
+
+#### Ejercicio 7
+
+#### Ejercicio 8
+
+#### Ejercicio 9
+
+#### Ejercicio 10
 
 
 # Autores
