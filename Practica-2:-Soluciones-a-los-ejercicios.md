@@ -70,6 +70,18 @@ valores 0xBEBECAFE, 0xFACEB00C, 0x00FABADA, 0xCACABACA se han **cargado** en los
 
 Este programa nos enseña **cómo definir una tabla** y **cómo acceder** de manera sencilla a sus elementos, usando **identificadores**. Si en vez de el identificador utilizásemos directamente los números de desplazamiento, el programa sería mucho más difícil de entender. Somo humanos. Necesitamos que los programas tengan información para humanos
 
+Así, con la instrucción:
+
+```
+lw x10, E1(x5)
+```
+hemos cargado el **elemento** 1 de la tabla en el registro x10, y con
+
+```
+lw x13, E4(x5)
+```
+cargamos el **elemento 4** en el registro x13
+
 #### Ejercicio 3
 
 #### Ejercicio 4
