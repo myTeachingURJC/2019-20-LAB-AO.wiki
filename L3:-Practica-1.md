@@ -30,13 +30,13 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/oRwV7LH5_DY/0.jpg)](https://www.youtube.com/watch?v=oRwV7LH5_DY&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=8)
 
-### Vídeo 3/4: Accediendo a las variables: Instrucciones load y store
+### Vídeo 3/4: Accediendo a una variable: Instrucciones load y store
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/ABmkAWlp50A/0.jpg)](https://www.youtube.com/watch?v=ABmkAWlp50A&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=9)
 
-### Vídeo 4/4: TODO
+### Vídeo 4/4: Accediendo a varias variables
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
