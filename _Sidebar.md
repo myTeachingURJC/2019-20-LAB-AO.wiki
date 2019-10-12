@@ -4,11 +4,11 @@
 
 ## Sesiones de Prácticas
 
-### P1: Simulador RARs
+### P1: Simulador RARs :heavy_check_mark:
 
 [L1: Práctica 1-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1). RARs :heavy_check_mark:   
 [L2: Práctica 1-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-Practica-1). Ensamblador:heavy_check_mark:  
-[L3: Práctica 1-3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L3:-Practica-1). Variables  
+[L3: Práctica 1-3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L3:-Practica-1). Variables :heavy_check_mark: 
 
 ### P2: E/S mapeada. Llamadas al sistema  
 
