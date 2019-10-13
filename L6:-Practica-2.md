@@ -13,6 +13,7 @@
 
 * [Introducción](#introducci%C3%B3n)  
 * [Definiendo cadenas](#definiendo-cadenas)  
+* [Almacenamiento de las cadenas en memoria](#almacenamiento-de-las-cadenas-en-memoria)
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
