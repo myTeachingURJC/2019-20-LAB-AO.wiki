@@ -56,6 +56,8 @@ Lo **ensamblamos** y nos fijamos en el **segmento de datos**. Vemos que hay info
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/string-01.png)
 
+## Almacenamiento de las cadenas en memoria
+
 TODO
 
 
@@ -67,6 +69,7 @@ Y sobre todo. Practica. Practica. Practica
 
 ### Ejercicio 1
  
+TODO: Programa que define 3 cadenas: "Cadena 1", "Cadena 2", "Cadena 3". Preguntar por lo que está almacenado en en ciertas direcciones. Dar tabla para que completen. Preguntar por las palabras almacenadas. Preguntar por los bytes ocupados
 
 ### Ejercicio 2
 
