@@ -53,9 +53,11 @@ Este es un ejemplo de la **definición de dos cadenas**: "En un laboratorio de l
 	.string "de cuyo numero no quiero acordarme"
 ```
 
-Lo **ensamblamos** y nos fijamos en el **segmento de datos**. Vemos que hay información almacenada, pero no la entendemos. Pinchamos en el botón que pone **ASCII** para interpretarla como caracteres ASCII
+Lo **ensamblamos** y nos fijamos en el **segmento de datos**. Vemos que hay información almacenada, pero no la entendemos. Pinchamos en el botón que pone **ASCII** para interpretarla como **caracteres ASCII**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/string-01.png)
+
+La **ventana** que muestra el segmento de datos **organiza la información por palabras** (4 bytes), por eso vemos la cadena de esa forma tan extraña. Las cadenas son secuencias de bytes, por lo que hay que visualizarlo como bytes para que tenga sentido
 
 ## Almacenamiento de las cadenas en memoria
 
