@@ -59,10 +59,23 @@ Lo **ensamblamos** y nos fijamos en el **segmento de datos**. Vemos que hay info
 
 La **ventana** que muestra el segmento de datos **organiza la información por palabras** (4 bytes), por eso vemos la cadena de esa forma tan extraña. Las cadenas son secuencias de bytes, por lo que hay que visualizarlo como bytes para que tenga sentido
 
+TODO: Dibujo de la memoria como palabras
+
 ## Almacenamiento de las cadenas en memoria
 
-TODO
+TODO: Dibujo de la memoria como bytes  
+TODO: Volcado de la memoria como bytes  
 
+TODO: Cadenas definidas en tiempo de compilaciónn
+
+TODO: Imprimiendo cadenas  
+TODO: Leyendo cadenas. Cadenas definidas en tiempo de ejecución
+
+TODO: Lectura/almacenamiento de bytes
+TODO: Lectura/almacenamieto de medias palabras
+
+TODO: Escritura en los 7-segmentos izquierdo y derecho
+TODO: Lectura de una tecla
 
 ## Actividades NO guiadas
 
