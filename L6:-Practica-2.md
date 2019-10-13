@@ -12,7 +12,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)  
-* [Definiendo cadenas](#definiendo-cadenas)
+* [Definiendo cadenas](#definiendo-cadenas)  
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
