@@ -39,7 +39,7 @@ Las **cadenas** son **secuencias de caracteres** almacenados en posiciones **con
 
 Las cadenas las definimos mediante la directiva **.string** (que es un alias de la directiva .asciiz) y su **último elemento** debe ser siempre el **byte 00**. Esto nos permite detectar **dónde** acaba una cadena. Como el resto de datos, las cadenas se almacenan en el **segmento de datos**
 
-Este es un ejemplo de la definición de dos cadenas: "En un laboratorio de la URJC" y "de cuyo numero no quiero acordarme"
+Este es un ejemplo de la **definición de dos cadenas**: "En un laboratorio de la URJC" y "de cuyo numero no quiero acordarme"
 
 ```asm
 #-- Ejemplo de definición de cadenas
