@@ -167,9 +167,60 @@ En esta **figura** se ha representado la memoria **byte** a **byte**, para ver c
 
 ### Servicio ReadString
 
-Para solicitar una cadena al usuario invocamos el servicio ReadString del sistema operativo, cuyo código es el 8. Los parámetros a pasar son los siguientes:
-* a0: Dirección de memoria donde situar el primer carácter de la cadena
-* a1: Tamaño máximo de la cadena que el usuario puede introducir
+Para **solicitar una cadena al usuario** invocamos el **servicio ReadString** del sistema operativo, cuyo **código** es el **8**. Los **parámetros** a pasar son los siguientes:
+* **a0**: Dirección de memoria donde situar el primer carácter de la cadena
+* **a1**: Tamaño máximo de la cadena que el usuario puede introducir
+
+Al **invocarlo**, se le solicita la entrada de datos al usuario. Si está activada la opción **Settings/Pop up dialog for syscals** aparecerá una ventana emergente piendo explícitamente la cadena. Si no, aparecerá un cursos parpadeando en la consola. Al devolvernos el control, podremos ver en la memoria lo que ha introducido el usuario
+
+En este **programa de ejemplo** se solicita al usuario que **introduzca su nombre**, almacenándose en la cadena **cad1**
+
+```asm
+#-- Ejemplo de reserva de espacio para almacenar  
+#-- una cadena definida en tiempo de ejecucion
+
+	#--- Tamano maximo cadena
+	.eqv MAX 18
+	
+	#-- Codigo de los servicios del Sistema Operativo
+	.eqv EXIT         10
+	.eqv PRINT_STRING 4
+	.eqv READ_STRING  8	
+
+
+	.data
+	
+	#-- Reserva de espacio para una cadena
+cad1:	.space MAX
+	
+	#-- Cadena definida en tiempo de compilacion
+cad2:   .string "Nombre?: "
+	
+	.text
+	
+	#------ Imprimir mensaaje para pedir el nnombre
+	
+	#-- Situar en a0 la direccion de la cadena
+	la a0, cad2
+	
+	#-- Imprimir la cadena
+	li a7, PRINT_STRING
+	ecall 
+	
+	#--- Llamar al servicio ReadString para pedir el nombre
+	#-- Direccion donde almacenar la cadena del usuario
+	la a0, cad1
+	
+	#-- Longitud máxima de la cadena
+	li a1, MAX
+	
+	li a7, READ_STRING
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
 
 TODO
 
