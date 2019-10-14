@@ -19,7 +19,7 @@
   * [Reservando bytes: Directiva .space](#reservando-bytes-directiva-space)  
   * [Servicio ReadString](#servicio-readstring)  
 * [Errores de alineamiento de palabras](#errores-de-alineamiento-de-palabras)  
-  * [](#solucionando-problemas-de-alineamiento)  
+  * [Solucionando problemas de alineamiento](#solucionando-problemas-de-alineamiento)  
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
