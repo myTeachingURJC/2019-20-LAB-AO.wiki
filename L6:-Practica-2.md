@@ -71,9 +71,11 @@ Si **volcamos** el segmento de dato en formato **ASCII TEXT**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/string-03.png)
 
-veremos la memoria volcada como **palabras**:
+veremos la memoria volcada como **palabras**. Nos fijamos en que ambas cadenas acaban en el **carácter \0**:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/string-04.png)
 
+Si lo **exportamos a Binario** y lo vemos con las aplicaciones adecuadas (por ejemplo GHEX o hd en el terminal), como los **datos** se tratan como **bytes** podremos leer los cadenas tal cual están guardadas en memoria
 
 TODO: Volcado de la memoria como bytes  
 
