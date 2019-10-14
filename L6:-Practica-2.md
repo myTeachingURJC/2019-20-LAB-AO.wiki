@@ -222,7 +222,10 @@ cad2:   .string "Nombre?: "
 	ecall
 ```
 
-TODO
+(pantallazo 1: ejecucion: introduciendo nombre)  
+(pantallazo 2: Nombre en memoria)  
+
+(Animación)  
 
 ## Errores de alineamiento de palabras
 
