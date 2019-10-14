@@ -58,7 +58,9 @@ Lo **ensamblamos** y nos fijamos en el **segmento de datos**. Vemos que hay info
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/string-01.png)
 
-La **ventana** que muestra el segmento de datos **organiza la información por palabras** (4 bytes), por eso vemos la cadena de esa forma tan extraña. 
+La **ventana** que muestra el segmento de datos **organiza la información por palabras** (4 bytes), por eso vemos la cadena de esa forma tan extraña
+
+Estas cadenas están definidas en **tiempo de compilación**. Es decir, que cuando se ejecute el programa, las cadenas **ya están en memoria**. Su **tamaño** se conoce a priori
 
 ## Almacenamiento de las cadenas en memoria
 
