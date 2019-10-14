@@ -268,7 +268,18 @@ v1:     .space 4
 	ecall
 ```
 
-Lo **ensamblamos**. Al **ejecutarlo** observamos que se produce un **error**. ¿Qué ha pasado?
+Lo **ensamblamos**. Al **ejecutarlo** observamos que se produce un **error**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/error-01.png)
+
+El **mensaje de error** tiene esta pinta.  ¿Qué ha pasado?
+
+```
+Error in /home/obijuan/develop/myTeachingURJC/2019-20-LAB-AO/wiki/L06/download/align-error-1.s line 19: 
+Runtime exception at 0x00400008: Load address not aligned to word boundary 0x10010005
+```
+
+
 
 
 
