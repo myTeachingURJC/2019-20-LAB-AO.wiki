@@ -125,9 +125,15 @@ Lo **ensamblamos** y lo **ejecutamos**. En la consola vemos la cadena "En un lab
 
 **¡¡Ahora ya entendemos totalmente el [ejemplo "Hola Mundo"](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1#probando-el-hola-mundo) que simulamos en la sesión 1!!**. El círculo se ha cerrado, mi joven Padawan... (Recuerda que .asciiz es un alias de .string)
 
-## TODO
+## Leyendo cadenas introducidas por el usuario: Servicio Readstring
 
-TODO: Cadenas definidas en tiempo de compilaciónn
+El **sistema operativo** nos ofrece un **servicio** para solicitar al **usuario** que introduzca una cadena. Este tipo de cadenas se dice que se define en **tiempo de ejecución**, ya que antes de ejecutar el programa **desconocemos** cuál es la **cadena**
+
+Lo que sí que debemos definir es el **tamaño máximo** que reservamos en memoria para el **almacenamiento** de la cadena
+
+### Reservando bytes: directiva .space
+
+## TODO
 
 TODO: Leyendo cadenas. Cadenas definidas en tiempo de ejecución
 
