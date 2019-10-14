@@ -587,7 +587,17 @@ Los **periféricos** que tenemos disponibles en la **herramienta Tools/Digital L
 
 En esta figura se muestra el **esquema general**. Hay **3 puertos de salida**, y uno de **entrada**. Todos son de **tipo byte**, accessibles en las direcciones indicadas
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/perif-01.png)
+
+### Acceso a los dos displays
+
+Los displays de 7 segmentos se encuentran en las direcciones 0xFFFF0010 Y 0xFFFF0011. Para escribir en cada uno de ellos hay que usar la instrucción sb
+
+Este es un **ejemplo** en el que se muestra el **número 73** en los displays. El **dígito 7** se saca por el **display izquierdo** (por lo que se escribe en la dirección 0xFFFF0011) y el **dígito 3** por el **display derecho** (Dirección 0xFFFF0010)
+
+(* Programa *)
+
+(* Pantallazo *)
 
 
 
