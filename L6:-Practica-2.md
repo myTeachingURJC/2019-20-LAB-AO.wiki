@@ -409,6 +409,46 @@ Lo **ensamblamos** y lo **ejecutamos**. Vemos cómo en la consola se imprime una
 
 ### Escritura de bytes: Instrucción sb
 
+La **escribura de un byte** en memoria se hace con la **instrucción sb** (store-byte). En este ejemplo **definimos una cadena**, la **imprimimos**, modificamos su primer carácter y la volvermos a imprimir, para comprobar que efectivamente hemos ***escrito un byte**
+
+```asm
+#-- Ejemplo de escritura de un byte
+#-- Se modifica el primer caracter de l cadena
+
+	#-- Código de servicios del S.O
+	.eqv EXIT         10
+	.eqv PRINT_STRING 4
+	
+
+	.data
+	
+cad1:	.string "Hola\n"
+
+	.text
+	
+	#-- Puntero de acceso a la cadena
+	la t0, cad1
+	
+	#-- Imprimir la cadena original
+	mv a0, t0
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Modificar el primer caracter por una 'B'
+	li t1, 'B'
+	sb t1, 0(t0)
+	
+	#-- Imprimir la nueva cadena
+	mv a0, t0
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall 
+```
+
+Lo **ensamblamos** y lo **probamos**. En la consola vemos que efectivamente, la primera "H" se ha cambiado por una "B", por lo que aparecen los mensajes "Hola" y "Bola". También lo podemos ver en el **segmento de datos**
 
 (* Ejemplo de escribura: modificr primer caracter de la cadena *)
 
