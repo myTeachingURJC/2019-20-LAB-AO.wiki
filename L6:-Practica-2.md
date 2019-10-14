@@ -502,7 +502,49 @@ Lo **ensamblamos** y miramos el **segmento de datos**. Ahí están nuestras **me
 
 ### Lectura de medias palabras: Instrucción lh
 
-### Escribura de medias palabras: Instrucción sh
+Para leer una media palabra en un registro usamos la **insrucción lh**. En este ejemplo se **leen 3 medias palabras** y se almacenan en los registros **t1**, **t2** y **t3**
+
+```asm
+#-- Ejemplo de lectura de medias
+#-- palabras
+
+
+	#-- Código de los servivios del S.O
+	.eqv EXIT 10
+
+	.data
+
+datos:		
+	.half 0xCAFE
+	.half 0xBACA
+	.half 0xCACA
+	
+	.text
+	
+	
+	#-- Usamos le puntero t0 para acceder a las
+	#-- medias palabras
+	la t0, datos
+	
+	#-- En t1 se mete la primera media-palabra
+	lh t1, 0(t0)
+	
+	#-- En t2 se mete la segunda media-palabra
+	lh t2, 2(t0)
+	
+	#-- En t3 se mete la tercera media-palabra
+	lh t3, 4(t0)
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+Lo **ensamblamos** y lo **ejecutamos**. Vemos que efectivamente, los 16-bits de menor peso de los registros t1,t2 y t3 contienen los valores de las medias palabras que se habían almaceando en memoria: 0xCAFE, 0xBACA y 0xCACA
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/halt-load-1.png)
+
+### Escritura de medias palabras: Instrucción sh
 
 
 
