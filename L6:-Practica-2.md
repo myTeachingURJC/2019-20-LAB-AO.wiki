@@ -686,11 +686,11 @@ bucle:
 	b bucle
 ```
 
-Para **probarlo** lo **ensamblamos**, y **bajamos la velocidad** (Si está a su máxima velocidad el teclado NO funcionará). Le damos al **play** y nos fijamos en el **registro t2**. Cuando no hay ninguna tecla apretada, su valor es 0. Cuando hay una tecla pulsada (la tecla está en verde) veremos su código
+Para **probarlo** lo **ensamblamos**, y **bajamos la velocidad** (Si está a su máxima velocidad el teclado NO funcionará). Le damos al **play** y nos fijamos en el **registro t2**. Cuando no hay ninguna tecla apretada, su valor es **0**. Cuando hay una tecla pulsada (la tecla está en verde) veremos su código
 
-(Animacion)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/perif-03.gif)
 
-
+Como sólo se está seleccionando la **primera fila**, si se aprieta cualquier tecla que NO esté en esta fila el código leido será 0
 
 ## Actividades NO guiadas
 
