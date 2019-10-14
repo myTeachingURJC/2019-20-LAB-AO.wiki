@@ -788,9 +788,11 @@ En esta **animación** se muestra un ejemplo de funcionamiento del programa pedi
 
 ### Ejercicio 4
 
+TODO: Ejemplo de lectura de cadena (tiempo de ejecución)
 
 ### Ejercicio 5
 
+TODO: Errore de alineamiento
 
 ### Ejercicio 6
 
