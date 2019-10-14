@@ -452,6 +452,14 @@ Lo **ensamblamos** y lo **probamos**. En la consola vemos que efectivamente, la 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/store-byte-1.png)
 
+### Directiva .byte
+
+Podemos almacenar bytes aislados en la memoria usando la directiva .byte. En este ejemplo declaramos 3 bytes, inicializados con los valores 01, 02 y 03:
+
+(Prog)
+
+(Pantallazo)
+
 ## Lectura/almacenamiento de medias palabras
 
 TODO
