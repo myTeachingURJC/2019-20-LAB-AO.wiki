@@ -22,6 +22,7 @@
   * [Solucionando problemas de alineamiento](#solucionando-problemas-de-alineamiento)  
 * [Trabajando con bytes](#trabajando-con-bytes)  
   * [Lectura de bytes: Instrucción lb](#lectura-de-bytes-instrucci%C3%B3n-lb)  
+  * [Escritura de bytes: Instrucción sb](#escritura-de-bytes-instrucci%C3%B3n-sb)  
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
