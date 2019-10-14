@@ -769,7 +769,7 @@ Y sobre todo. **Practica**. **Practica**. **Practica***
 
 | Direccion | Carácter |
 |-----------|----------|
-|           |          |
+|  ....     |  .....   |
 |  ....     |  .....   |
 
 
