@@ -21,6 +21,7 @@
 * [Errores de alineamiento de palabras](#errores-de-alineamiento-de-palabras)  
   * [Solucionando problemas de alineamiento](#solucionando-problemas-de-alineamiento)  
 * [Trabajando con bytes](#trabajando-con-bytes)  
+  * [Lectura de bytes: Instrucción lb](#lectura-de-bytes-instrucci%C3%B3n-lb)  
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
