@@ -477,6 +477,12 @@ Lo **ensamblamos** y miramos el segmento de datos. Vemos que los 3 bytes están 
 
 TODO
 
+### Lectura de medias palabras: Instrucción lh
+
+### Escribura de medias palabras: Instrucción sh
+
+### La directiva .half
+
 ## Accediendo a los dos Displays de 7 segmentos y el teclado hexadecimal
 
 TODO: Escritura en los 7-segmentos izquierdo y derecho
