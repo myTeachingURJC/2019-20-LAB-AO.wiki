@@ -760,11 +760,11 @@ Y sobre todo. **Practica**. **Practica**. **Practica***
 
 1. **Escribe** un programa que almacene, en **tiempo de compilación**, las siguientes tres cadenas en el **segmento de datos**: "Cadena 1", "Cadena 2" y "Cadena 3"
 
-2. ¿Cual es el contenido de la segunda palabra del segmento de datos, en ASCII?
+2. ¿Cual es el contenido de la **segunda palabra** del segmento de datos, en ASCII?
 
-3. ¿Cuántos bytes del segmento de datos se están usando?
+3. ¿Cuántos **bytes** del **segmento de datos** se están usando?
 
-4. Completa la siguiente tabla, poniendo en la izquierda la dirección y en la derecha el carácter almacenado. Debe tener tantas filas como bytes almacenados en el segmento de datos
+4. Completa la siguiente **tabla**, poniendo en la izquierda las direcciones y en la derecha los **caracteres** almacenados en cada dirección. Debe tener **tantas filas** como **bytes almacenados** en el segmento de datos
 
 
 | Direccion | Carácter |
