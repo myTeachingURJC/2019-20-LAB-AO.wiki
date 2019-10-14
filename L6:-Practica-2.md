@@ -782,6 +782,10 @@ Y sobre todo. **Practica**. **Practica**. **Practica***
 **Escribe** un programa que realice la **suma** de **dos números enteros** que se piden al  
 **usuario**. El programa **imprimirá** el mensaje correspondiente en cada momento, **informando** al usuario de lo que debe hacer: "Introduce primer numero", "Introduce el segundo numero", y "La suma es: "
 
+En esta **animación** se muestra un ejemplo de funcionamiento del programa pedido
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/Ejercicios-01.gif)
+
 ### Ejercicio 4
 
 
