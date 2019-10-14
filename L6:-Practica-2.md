@@ -454,11 +454,22 @@ Lo **ensamblamos** y lo **probamos**. En la consola vemos que efectivamente, la 
 
 ### Directiva .byte
 
-Podemos almacenar bytes aislados en la memoria usando la directiva .byte. En este ejemplo declaramos 3 bytes, inicializados con los valores 01, 02 y 03:
+Podemos **almacenar bytes** aislados en la memoria usando la **directiva .byte**. En este ejemplo declaramos 3 bytes, inicializados con los valores 01, 02 y 03:
 
-(Prog)
+```asm
+#-- Ejemplo de almacenamiento de 3 bytes
+#-- con la directiva .byte
 
-(Pantallazo)
+	.data
+	
+	.byte 01
+	.byte 02
+	.byte 03
+```
+
+Lo **ensamblamos** y miramos el segmento de datos. Vemos que los 3 bytes están ahí almacenados, dentro de la primera palabra
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/directiva-byte.png)
 
 ## Lectura/almacenamiento de medias palabras
 
