@@ -198,7 +198,7 @@ cad2:   .string "Nombre?: "
 	
 	.text
 	
-	#------ Imprimir mensaaje para pedir el nnombre
+	#------ Imprimir mensaje para pedir el nnombre
 	
 	#-- Situar en a0 la direccion de la cadena
 	la a0, cad2
