@@ -471,7 +471,7 @@ Lo **ensamblamos** y miramos el segmento de datos. Vemos que los 3 bytes están 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/directiva-byte.png)
 
-## Lectura/almacenamiento de medias palabras
+## Trabajando con medias palabras
 
 TODO
 
