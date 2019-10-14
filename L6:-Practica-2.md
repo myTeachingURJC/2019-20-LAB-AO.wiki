@@ -160,14 +160,14 @@ Vamos a echar un vistazo a **cómo queda** organizado el **segmento de datos**. 
 
 En los **primeros 18 bytes** encontramos que no hay nada: Es el **espacio reservado** para almacenar la cadena que pediremos al usuario. A continuación comienza la cadena que hemos definido en **tiempo de compilación**. Las cadenas son bytes, por lo que pueden comenzar en **cualquier dirección** (no tienen que comenzar en direcciones alineadas)
 
-En esta **figura** se ha representado la memoria **byte** a **byte**, para ver cómo están los datos en el **segmento de datos**:
+En esta **figura** se ha representado la memoria **byte** a **byte**, para ver cómo están los datos en el **segmento de datos**: Los primeros 18 bytes están a cero. A partir de la dirección **0x10010012** empieza la cadena **"Nombre?: \0"**
 
-(Dibujo inkscape de la memoria)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/space-02.png)
 
-### Servicio ReadS
+### Servicio ReadString
+
 TODO
 
-(Ejemplo
 
 ## TODO
 
