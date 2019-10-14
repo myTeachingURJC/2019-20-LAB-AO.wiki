@@ -484,6 +484,18 @@ Es necesario que las **medias palabras** estén almacenadas en **direcciones mú
 
 ### La directiva .half
 
+Para **definir variables** de tipo **media-palabra** usamos la directiva **.half**. El ensambaldor se encarga de que estén **correstamente alineadas**. En este ejemplo definimos 3 medias palabras:
+
+```asm
+#-- Ejemplo de definicion de
+#-- medias palabras
+	.data
+	
+	.half 0xCAFE
+	.half 0xBACA
+	.half 0xCACA
+```
+
 ### Lectura de medias palabras: Instrucción lh
 
 ### Escribura de medias palabras: Instrucción sh
