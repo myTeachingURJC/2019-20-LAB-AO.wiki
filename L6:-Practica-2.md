@@ -592,11 +592,52 @@ En esta figura se muestra el **esquema general**. Hay **3 puertos de salida**, y
 
 ### Acceso a los dos displays
 
-Los displays de 7 segmentos se encuentran en las direcciones 0xFFFF0010 Y 0xFFFF0011. Para escribir en cada uno de ellos hay que usar la instrucción sb
+Los **displays de 7 segmentos** se encuentran en las direcciones **0xFFFF0010** y **0xFFFF0011**. Para escribir en cada uno de ellos hay que usar la **instrucción sb**
 
 Este es un **ejemplo** en el que se muestra el **número 73** en los displays. El **dígito 7** se saca por el **display izquierdo** (por lo que se escribe en la dirección 0xFFFF0011) y el **dígito 3** por el **display derecho** (Dirección 0xFFFF0010)
 
-(* Programa *)
+```asm
+#-- Ejemplo de uso de los 2 displays
+#-- de 7 segmentos: el izquierdo y el derecho
+#-- Se saca el numero 73 por ellos
+
+	#-- Puertos de perifericos
+	.eqv BASE 0xFFFF0010  #-- Direccion base
+	
+	#-- Servicios del S.O
+	.eqv EXIT 10
+	
+	#-- Offset de acceso a los displays
+	.eqv DISP_R 0  #-- Display derecho: BASE + 0
+	.eqv DISP_L 1  #-- Display izquierdo: BASE + 1
+		
+	#-- Codigo de los digitos
+	.eqv DIG_7 0x07
+	.eqv DIG_3 0x4F
+	
+	.text
+	
+	#-- Puntero de acceso a los displays
+	#-- Se toma la dirección base. A partir de ella se accede 
+	#-- a ambos displays
+	li t0, BASE
+	
+	#-- Sacar el numero 3 por el display derecho
+	li t1, DIG_3
+	sb t1, DISP_R(t0)
+	
+	#-- Sacar el numero 7 por el display izquierdo
+	li t1, DIG_7
+	sb t1, DISP_L(t0)
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+Se **accede** a ambos displays usando la **dirección base** 0xFFFF0010, y definiendo los **desplazamientos** DISP_R y DISP_L. **Ensamblamos** le programa y lo **ejecutamos**. Este es el resultado:
+
+
 
 (* Pantallazo *)
 
