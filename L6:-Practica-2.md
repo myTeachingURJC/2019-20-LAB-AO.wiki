@@ -695,7 +695,7 @@ Como sólo se está seleccionando la **primera fila**, si se aprieta cualquier t
 
 ## La directiva .include
 
-Para **facilitarnos** la programación, el ensamblador del RARs incluye una **directiva** que permite **incluir** otro **fichero en ensamblador** dentro de nuestro fichero. Esto es muy útil, por ejemplo, para tener almacenadas las constantes en un fichero, y poder compartirlas con varios programas
+Para **facilitarnos** la programación, el ensamblador del RARs incluye una **directiva** que permite **incluir** otro **fichero en ensamblador** dentro de nuestro fichero. Esto es muy útil, por ejemplo, para tener almacenadas las **constantes** en un fichero, y poder compartirlas con varios programas
 
 Un ejemplo muy útil es el de tener los **códigos** de los **servicios** del **sistema operativo** en el fichero **servicios.asm**:
 
