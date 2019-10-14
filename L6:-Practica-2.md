@@ -289,6 +289,76 @@ lw t1, 0(t0)
 ```
 ### Solucionando problemas de alineamiento
 
+Estos **problemas de alineamiento** se solucionas de manera sencilla. Tenemos **varias soluciones**:
+
+* **Solución 1**: Usar **.word** para definir las palabras
+
+Siempre que usemos la **directiva .word** para definir una palabra en memoria, el **ensamblador** se encargará de que se encuentre en **una dirección alineada**, y que **NO** se produzcan estos errores. El ejemplo anterior quedaría así:
+
+```asm
+#-- Error de alineamiento: Solucionado
+
+	.eqv EXIT 10
+
+	#-- En el segmento de datos se define
+	#-- una cadena y una variable (palabra)
+	.data
+str:	.string "Hola"
+
+	#-- Variable
+v1:     .word 4
+
+	.text
+	
+	#-- t0 es el puntero a v1
+	la t0, v1
+	
+	#-- Leer la variable v1 y meterla en el reg t1
+	lw t1, 0(t0)
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+* **Solución 2**: Usar **.align 2** antes de definir la palabra
+
+La directiva .align le dice al ensamblador que la siguiente direción esté alineada. Los distintos tipos de alineamiento se especifican mediante el parámetro de .align (consultar el manual). Así, con 
+
+```asm
+   .align 2
+```
+
+se indica que se quiere un **alineamiento de palabra**. Esto lo colocamos justo antes de definir el espacio para la palabra. El **ejemplo modificado** quedaría así:
+
+```asm
+#-- Error de alineamiento: Solucionado
+
+	.eqv EXIT 10
+
+	#-- En el segmento de datos se define
+	#-- una cadena y una variable (palabra)
+	.data
+str:	.string "Hola"
+
+	#-- Variable
+	.align 2
+v1:     .space 4
+
+	.text
+	
+	#-- t0 es el puntero a v1
+	la t0, v1
+	
+	#-- Leer la variable v1 y meterla en el reg t1
+	lw t1, 0(t0)
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+
 
 TODO
 
