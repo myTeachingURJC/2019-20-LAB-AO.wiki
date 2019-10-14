@@ -86,11 +86,44 @@ Si lo **exportamos a Binario** y lo vemos con las aplicaciones adecuadas (por ej
 
 Podemos **imprimir** cualquier **cadena** invocando el servicio **PrintString**, cuyo **código** es el **4**. Hay que colocar en **a0** la dirección donde está el primer carácter de la cadena
 
-**Ampliamos** el ejemplo anterior para imprimir la primera cadena:
+**Ampliamos** el ejemplo anterior para **imprimir** la **primera cadena**:
 
-(Prog)
+```asm
+#-- Ejemplo impresion de una cadena
 
-(Pantallazo)
+	#-- Codigo de los servicios del Sistema Operativo
+	.eqv EXIT         10
+	.eqv PRINT_STRING 4
+
+	.data
+	
+	#-- Definimos las cadenas en
+	#-- tiempo de compilacion
+cad1: 	.string "En un lab de la URJC"
+cad2:	.string " de cuyo numero no quiero acordarme"
+	
+	
+	.text
+	
+	#------ Imprimir la primera cadena
+	
+	#-- Situar en a0 la direccion de la cadena
+	la a0, cad1
+	
+	#-- Imprimir la cadena
+	li a7, PRINT_STRING
+	ecall 
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+Lo **ensamblamos** y lo **ejecutamos**. En la consola vemos la cadena "En un lab de la URJC"
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L06/string-06.png)
+
+**¡¡Ahora ya entendemos totalmente el [ejemplo "Hola Mundo"](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1#probando-el-hola-mundo) que simulamos en la sesión 1!!**. El círculo se ha cerrado, mi joven Padawan... (Recuerda que .asciiz es un alias de .string)
 
 ## TODO
 
