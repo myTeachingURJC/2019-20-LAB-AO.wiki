@@ -496,6 +496,10 @@ Para **definir variables** de tipo **media-palabra** usamos la directiva **.half
 	.half 0xCACA
 ```
 
+Lo **ensamblamos** y miramos el **segmento de datos**. Ahí están nuestras **medias palabras**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/halt-1.png)
+
 ### Lectura de medias palabras: Instrucción lh
 
 ### Escribura de medias palabras: Instrucción sh
