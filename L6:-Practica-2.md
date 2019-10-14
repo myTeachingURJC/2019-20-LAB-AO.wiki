@@ -25,7 +25,9 @@
   * [Escritura de bytes: Instrucción sb](#escritura-de-bytes-instrucci%C3%B3n-sb)  
   * [La directiva .byte](#directiva-byte)  
 * [Trabajando con medias palabras](#trabajando-con-medias-palabras)  
+  * [La directiva .half](#la-directiva-half)
   * [Lectura de medias palabras: Instrucción lh](#lectura-de-medias-palabras-instrucci%C3%B3n-lh)  
+
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
