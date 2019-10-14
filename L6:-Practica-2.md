@@ -167,6 +167,10 @@ En esta **figura** se ha representado la memoria **byte** a **byte**, para ver c
 
 ### Servicio ReadString
 
+Para solicitar una cadena al usuario invocamos el servicio ReadString del sistema operativo, cuyo código es el 8. Los parámetros a pasar son los siguientes:
+* a0: Dirección de memoria donde situar el primer carácter de la cadena
+* a1: Tamaño máximo de la cadena que el usuario puede introducir
+
 TODO
 
 ## Errores de alineamiento de palabras
