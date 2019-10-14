@@ -780,8 +780,7 @@ Y sobre todo. **Practica**. **Practica**. **Practica***
 ### Ejercicio 3
 
 **Escribe** un programa que realice la **suma** de **dos números enteros** que se piden al  
-**usuario**. El programa **imprimirá** el mensaje correspondiente en cada momento, **informando** al usuario  
-de lo que debe hacer: "Introduce primer numero", "Introduce el segundo numero", y "La suma es: "
+**usuario**. El programa **imprimirá** el mensaje correspondiente en cada momento, **informando** al usuario de lo que debe hacer: "Introduce primer numero", "Introduce el segundo numero", y "La suma es: "
 
 ### Ejercicio 4
 
