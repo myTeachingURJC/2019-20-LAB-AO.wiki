@@ -358,22 +358,20 @@ v1:     .space 4
 	ecall
 ```
 
-
-
-TODO
-
 ## Lectura/almacenamiento de bytes
-
-TODO
-
-## Accediendo a los dos Displays de 7 segmentos y el teclado hexadecimal
 
 TODO
 
 ## Lectura/almacenamiento de medias palabras
 
+TODO
+
+## Accediendo a los dos Displays de 7 segmentos y el teclado hexadecimal
+
 TODO: Escritura en los 7-segmentos izquierdo y derecho
 TODO: Lectura de una tecla
+
+
 
 ## Actividades NO guiadas
 
