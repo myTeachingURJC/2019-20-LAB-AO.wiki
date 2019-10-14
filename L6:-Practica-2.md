@@ -746,9 +746,9 @@ msg1:   .string "HOLA!!"
 
 ## Actividades NO guiadas
 
-Presta atención a los detalles. Lee los manuales. Comprende el porqué de las cosas. Modifica aquí y allá para ver qué ocurre. No hay código mágico: debes entender lo que significa cada una de las instrucciones que usas. Sólo así lograrás ser un buen ingeniero. Un ingeniero al que todos llamen para resolver sus problemas
+Presta atención a los **detalles**. Lee los **manuales**. Comprende el **porqué** de las cosas. **Modifica** aquí y allá para ver qué ocurre. No hay código mágico: debes entender lo que significa cada una de las instrucciones que usas. Sólo así lograrás ser un **buen ingeniero**. Un ingeniero al que todos llamen para resolver sus problemas
 
-Y sobre todo. Practica. Practica. Practica
+Y sobre todo. **Practica**. **Practica**. **Practica***
 
 ### Ejercicio 1
  
