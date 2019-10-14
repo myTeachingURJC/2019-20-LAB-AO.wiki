@@ -370,9 +370,44 @@ Cuando trabajamos con bytes, las **direcciones puedes ser cualesquiera**, no tie
 
 En este ejemplo se **define una cadena**, se **lee el primer carácter** y se imprime usando el servicio **PrintChar**. Como se trata de un único carácter, lo leemos con **lb**
 
-(* Programa  *)
+```asm
+#-- Ejemplo de lectura de un byte
+#-- Se define una cadena y se imprime en la 
+#-- consola su primer carácter
 
-(pantallazo)  
+	#-- Código de servicios del S.O
+	.eqv EXIT       10
+	.eqv PRINT_CHAR 11
+	
+
+	.data
+	
+cad1:	.string "Hola"
+
+	.text
+	
+	#-- Puntero de acceso a la cadena
+	la t0, cad1
+	
+	#-- Leemos el primer caracter
+	lb t1, 0(t0)
+	
+	#-- Imprimir el caracter
+	mv a0, t1
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall 
+```
+
+Lo **ensamblamos** y lo **ejecutamos**. Vemos cómo en la consola se imprime una "H", que es nuestro primer carácter
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/read-byet-1.png)
+
+### Escritura de bytes: Instrucción sb
+
 
 (* Ejemplo de escribura: modificr primer caracter de la cadena *)
 
