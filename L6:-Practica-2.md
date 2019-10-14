@@ -15,6 +15,7 @@
 * [Definiendo cadenas](#definiendo-cadenas)  
 * [Almacenamiento de las cadenas en memoria](#almacenamiento-de-las-cadenas-en-memoria)  
 * [Imprimiendo cadenas: Servicio PrintString](#imprimiendo-cadenas-servicio-printstring)  
+* [Leyendo cadenas introducidas por el usuario](#leyendo-cadenas-introducidas-por-el-usuario)
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
@@ -125,7 +126,7 @@ Lo **ensamblamos** y lo **ejecutamos**. En la consola vemos la cadena "En un lab
 
 **¡¡Ahora ya entendemos totalmente el [ejemplo "Hola Mundo"](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1#probando-el-hola-mundo) que simulamos en la sesión 1!!**. El círculo se ha cerrado, mi joven Padawan... (Recuerda que .asciiz es un alias de .string)
 
-## Leyendo cadenas introducidas por el usuario: Servicio Readstring
+## Leyendo cadenas introducidas por el usuario
 
 El **sistema operativo** nos ofrece un **servicio** para solicitar al **usuario** que introduzca una cadena. Este tipo de cadenas se dice que se define en **tiempo de ejecución**, ya que antes de ejecutar el programa **desconocemos** cuál es la **cadena**
 
