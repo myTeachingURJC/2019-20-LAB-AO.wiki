@@ -172,8 +172,6 @@ TODO
 
 ## TODO
 
-TODO: Leyendo cadenas. Cadenas definidas en tiempo de ejecución
-
 TODO: Lectura/almacenamiento de bytes
 TODO: Lectura/almacenamieto de medias palabras
 
