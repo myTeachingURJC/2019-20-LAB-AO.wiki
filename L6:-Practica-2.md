@@ -57,13 +57,17 @@ Lo **ensamblamos** y nos fijamos en el **segmento de datos**. Vemos que hay info
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/string-01.png)
 
-La **ventana** que muestra el segmento de datos **organiza la información por palabras** (4 bytes), por eso vemos la cadena de esa forma tan extraña. Las cadenas son secuencias de bytes, por lo que hay que visualizarlo como bytes para que tenga sentido
-
-TODO: Dibujo de la memoria como palabras
+La **ventana** que muestra el segmento de datos **organiza la información por palabras** (4 bytes), por eso vemos la cadena de esa forma tan extraña. 
 
 ## Almacenamiento de las cadenas en memoria
 
-TODO: Dibujo de la memoria como bytes  
+Las cadenas son **secuencias de bytes**, que se almacenan consecutivamente. Los 8 primeros bytes de la cadena definida en el apartado anterior está almacenada en memoria así:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/string-02.png)
+
+Cuando lo vemos como "palabras" es cuando el orden nos parece extraño, ya que se utiliza la organización little-endian
+
+
 TODO: Volcado de la memoria como bytes  
 
 TODO: Cadenas definidas en tiempo de compilaciónn
