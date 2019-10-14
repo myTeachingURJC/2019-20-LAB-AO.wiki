@@ -361,6 +361,18 @@ v1:     .space 4
 
 ## Lectura/almacenamiento de bytes
 
+Para trabajar con **cadenas** tenemos que leer **bytes** de memoria, y escribir **bytes** en ella. Los **acceso a memoria** de **tipo byte** los hacemos con las instrucciones **lb** y **sb** (load-byte, store-byte). Son iguales que lw y sw, pero los accesos son sólo a bytes
+
+Cuando trabajamos con bytes, las **direcciones puedes ser cualesquiera**, no tienen que estar alineadas
+
+En este ejemplo se **define una cadena**, se **lee el primer carácter** y se imprime usando el servicio **PrintChar**. Como se trata de un único carácter, lo leemos con **lb**
+
+(* Programa  *)
+
+(pantallazo)  
+
+(* Ejemplo de escribura: modificr primer caracter de la cadena *)
+
 TODO
 
 ## Lectura/almacenamiento de medias palabras
