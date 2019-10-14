@@ -156,7 +156,7 @@ cad2:   .string "Nombre?: "
 ```
 Vamos a echar un vistazo a **cómo queda** organizado el **segmento de datos**. **Ensamblamos** el programa
 
-(Screenshot)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/space-01.png)
 
 (Dibujo inkscape de la memoria)
 
