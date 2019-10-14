@@ -585,6 +585,10 @@ Lo **ensamblamos** y **ejecutamos**. Vemos que se ha transferido la media palabr
 
 Los **periféricos** que tenemos disponibles en la **herramienta Tools/Digital Labs Sim** son **dos displays de 7** segmentos y un **teclado hexadecimal**. Ya sabemos cómo acceder al display derecho. Lo hemos usado con la intrucción sw.  En realidad, el acceso a estos periféricos se hace mediante **4 puertos de tipo byte**. Cada byte tiene una función diferente
 
+En esta figura se muestra el **esquema general**. Hay **3 puertos de salida**, y uno de **entrada**. Todos son de **tipo byte**, accessibles en las direcciones indicadas
+
+(Dibujo)
+
 
 
 TODO: Escritura en los 7-segmentos izquierdo y derecho
