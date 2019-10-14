@@ -67,6 +67,13 @@ Las cadenas son **secuencias de bytes**, que se almacenan consecutivamente. Los 
 
 Cuando lo vemos como **palabras** es cuando el orden nos parece extraño, ya que se utiliza la organización little-endian. Pero esto no es un problema ya que... ¡Las cadenas siempre las trataremos como bytes independientes!
 
+Si **volcamos** el segmento de dato en formato **ASCII TEXT**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/string-03.png)
+
+veremos la memoria volcada como **palabras**:
+
+
 
 TODO: Volcado de la memoria como bytes  
 
