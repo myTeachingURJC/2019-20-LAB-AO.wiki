@@ -20,6 +20,7 @@
   * [Servicio ReadString](#servicio-readstring)  
 * [Errores de alineamiento de palabras](#errores-de-alineamiento-de-palabras)  
   * [Solucionando problemas de alineamiento](#solucionando-problemas-de-alineamiento)  
+* [Lectura/Almacenamiento de bytes](#lecturaalmacenamiento-de-bytes)  
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
