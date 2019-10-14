@@ -700,8 +700,49 @@ Para **facilitarnos** la programación, el ensamblador del RARs incluye una **di
 Un ejemplo muy útil es el de tener los **códigos** de los **servicios** del **sistema operativo** en el fichero **servicios.asm**:
 
 ```asm
+#-- Código de los servicios del sistema operativo
+#-- Incluir estos archivos en tus programas
+#-- para acceder a ellos fácilmente, y hacerlos más
+#-- legibles
 
+	.eqv PRINT_INT    1
+	.eqv READ_INT     5
+	.eqv PRINT_STRING 4
+	.eqv READ_STRING  8
+	.eqv PRINT_CHAR   11
+	.eqv READ_CHAR    12
+	.eqv EXIT         10
 ```
+
+Ahora desde cualquier otro programa, que esté en el **mismo directorio** que el fichero servicios.asm, simplemente **añadimos** esta directiva, y el **fichero se incluirá** automáticamente:
+
+```asm
+.include "servicios.asm"
+```
+Este es un **programa de ejemplo** que accede a los servicios de **PrintString** y **Exit**, cuyos códigos están en el fichero **servicios.asm**:
+
+```asm
+#-- Ejemplo de la directiva include
+
+	#-- Incluir fichero con los códigos
+	#-- de los servicios del Sistema operativo
+	.include "servicios.asm"
+	
+	.data
+msg1:   .string "HOLA!!"
+	
+	.text
+	
+	#-- Imprimir la cadena
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
 
 ## Actividades NO guiadas
 
