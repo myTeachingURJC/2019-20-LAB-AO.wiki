@@ -222,8 +222,15 @@ cad2:   .string "Nombre?: "
 	ecall
 ```
 
-(pantallazo 1: ejecucion: introduciendo nombre)  
-(pantallazo 2: Nombre en memoria)  
+Lo **ensamblamos** y lo **probamos**. Al ejecutarlo nos pide que **introduzcamos el nombre**. Fíjate que nos dice que la **cantidad máxima de caracteres** a introducir es **17**. Nosotros hemos reservado 18, y se lo hemos pasado como argumento en a1. Hay que tener en cuenta que el **carácter de fin de cadana**: '\0' **FORMA PARTE DE LA CADENA**. Y hay que incluirlo. Por tanto, la cadena sólo puede tener como máximo 17 caracteres y el '\0' (Total: 18 bytes)
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/read-string-01.png)
+
+Introducimos el nombre del usuario y **pinchamos en OK** (o si lo hemos hecho desde la consola pulsamos Enter). En el **segmento de datos** veremos que aparece el nombre introducido. Observamos también que se ha **añadido el carácter '\n'** (y por supuesto termina con un '\0')
+
+(*Pantallazo*)
+
+En esta **animación** se muestra el funcionamiento:
 
 (Animación)  
 
