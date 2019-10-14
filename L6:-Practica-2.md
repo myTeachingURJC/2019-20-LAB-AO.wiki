@@ -547,7 +547,40 @@ Lo **ensamblamos** y lo **ejecutamos**. Vemos que efectivamente, los 16-bits de 
 
 ### Escritura de medias palabras: Instrucción sh
 
+Para **almacenar** una **media-palabra** se usa la **instrucción sh**. En este ejemplo se carga un valor de **16-bits** en el registro t1 y se **guarda** en la media-palabra definida en la memoria
 
+```asm
+#-- Ejemplo de escritura de medias
+#-- palabras en memoria
+
+
+	#-- Código de los servivios del S.O
+	.eqv EXIT 10
+
+	.data
+
+	#-- Variable v1: es una media palabra
+v1:	.half 0
+	
+	.text
+	
+	
+	#-- t0: Puntero de acceso a la media palabra
+	la t0, v1
+	
+	#-- Inicializamos t1 con el valor a guardar en memoria
+	li t1, 0xDEBE
+	
+	#-- Almacenar la media palabra en memoria
+	sh t1, 0(t0)
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+Lo **ensamblamos** y **ejecutamos**. Vemos que se ha transferido la media palabra a memoria
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/half-store-1.png)
 
 ## Accediendo a los dos Displays de 7 segmentos y el teclado hexadecimal
 
