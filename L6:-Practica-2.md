@@ -581,7 +581,7 @@ Lo **ensamblamos** y **ejecutamos**. Vemos que se ha transferido la media palabr
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/half-store-1.png)
 
-## Accediendo a los dos Displays de 7 segmentos y el teclado hexadecimal
+## Accediendo a los Displays y al teclado
 
 TODO: Escritura en los 7-segmentos izquierdo y derecho
 TODO: Lectura de una tecla
