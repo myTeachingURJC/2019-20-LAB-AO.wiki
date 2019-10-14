@@ -279,8 +279,14 @@ Error in /home/obijuan/develop/myTeachingURJC/2019-20-LAB-AO/wiki/L06/download/a
 Runtime exception at 0x00400008: Load address not aligned to word boundary 0x10010005
 ```
 
+Si nos fijamos en la **tabla de símbolos**, vemos que la **etiqueta v1** se corresponde con la **dirección 0x10010005**, que NO es múltiplo de 4, y por tanto NO está alineada
 
+En la **línea 19** estamos usando la **instrucción lw** para **leer una palabra** de una dirección **NO alineada**. Esto **no es posible**, y por eso sale el mensaje de error
 
+```asm
+lw t1, 0(t0)
+```
+### Solucionando problemas de alineamiento
 
 
 TODO
