@@ -169,11 +169,19 @@ En esta **figura** se ha representado la memoria **byte** a **byte**, para ver c
 
 TODO
 
+## Errores de alineamiento de palabras
 
-## TODO
+TODO
 
-TODO: Lectura/almacenamiento de bytes
-TODO: Lectura/almacenamieto de medias palabras
+## Lectura/almacenamiento de bytes
+
+TODO
+
+## Lectura/almacenamiento de medias palabras
+
+TODO
+
+## Acceso directo a periféricos
 
 TODO: Escritura en los 7-segmentos izquierdo y derecho
 TODO: Lectura de una tecla
