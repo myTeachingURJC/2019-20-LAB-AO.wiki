@@ -244,11 +244,11 @@ TODO
 
 TODO
 
-## Lectura/almacenamiento de medias palabras
+## Accediendo a los dos Displays de 7 segmentos y el teclado hexadecimal
 
 TODO
 
-## Acceso directo a periféricos
+## Lectura/almacenamiento de medias palabras
 
 TODO: Escritura en los 7-segmentos izquierdo y derecho
 TODO: Lectura de una tecla
