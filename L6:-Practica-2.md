@@ -475,7 +475,9 @@ Lo **ensamblamos** y miramos el segmento de datos. Vemos que los 3 bytes están 
 
 ## Trabajando con medias palabras
 
-TODO
+En el **RISC-V** también podemos trabajar con **medias palabras** (16 bits, 2 bytes): usamos las instrucciones **lh** y **sh** (la h significa half-word)
+
+Es necesario que las **medias palabras** estén almacenadas en **direcciones múltiplos de 2**: deben acabar siempre en 0,2,4,6,8,A,C,E. Si no es así se producirá un **error de acceso** al usar lh o sh
 
 ### Lectura de medias palabras: Instrucción lh
 
