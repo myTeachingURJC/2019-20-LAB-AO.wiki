@@ -228,11 +228,12 @@ Lo **ensamblamos** y lo **probamos**. Al ejecutarlo nos pide que **introduzcamos
 
 Introducimos el nombre del usuario y **pinchamos en OK** (o si lo hemos hecho desde la consola pulsamos Enter). En el **segmento de datos** veremos que aparece el nombre introducido. Observamos también que se ha **añadido el carácter '\n'** (y por supuesto termina con un '\0')
 
-(*Pantallazo*)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/read-string-02.png)
 
-En esta **animación** se muestra el funcionamiento:
+En esta **animación** se muestra el **funcionamiento**:
 
-(Animación)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/read-string-03.gif)
+
 
 ## Errores de alineamiento de palabras
 
