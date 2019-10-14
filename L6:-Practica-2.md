@@ -137,6 +137,8 @@ Lo que sí que debemos definir es el **tamaño máximo** que reservamos en memor
 
 La **directiva .space** sirva para especificar el **número de bytes** que queremos **reservar**. Los usaremos para **almacenar la cadena pedida al usuario**, pero en general nos sirve para cualquier uso (no sólo cadenas)
 
+En este ejemplo **reservamos 18 bytes**, y a continuación definimos una cadena en **tiempo de compilación**
+
 ```asm
 #-- Ejemplo de reserva de espacio para almacenar  
 #-- una cadena definida en tiempo de ejecucion
@@ -150,8 +152,19 @@ La **directiva .space** sirva para especificar el **número de bytes** que quere
 cad1:	.space MAX
 	
 	#-- Cadena definida en tiempo de compilacion
-cad2:   .string "Soy una cadena definida"
+cad2:   .string "Introduce tu nombre: "
 ```
+Vamos a echar un vistazo a **cómo queda** organizado el **segmento de datos**. **Ensamblamos** el programa
+
+(Screenshot)
+
+(Dibujo inkscape de la memoria)
+
+### Servicio ReadString
+
+TODO
+
+(Ejemplo
 
 ## TODO
 
