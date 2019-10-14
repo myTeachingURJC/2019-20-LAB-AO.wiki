@@ -450,9 +450,7 @@ cad1:	.string "Hola\n"
 
 Lo **ensamblamos** y lo **probamos**. En la consola vemos que efectivamente, la primera "H" se ha cambiado por una "B", por lo que aparecen los mensajes "Hola" y "Bola". También lo podemos ver en el **segmento de datos**
 
-(* Ejemplo de escribura: modificr primer caracter de la cadena *)
-
-TODO
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/store-byte-1.png)
 
 ## Lectura/almacenamiento de medias palabras
 
