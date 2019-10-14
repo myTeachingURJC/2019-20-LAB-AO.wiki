@@ -637,13 +637,10 @@ Este es un **ejemplo** en el que se muestra el **número 73** en los displays. E
 
 Se **accede** a ambos displays usando la **dirección base** 0xFFFF0010, y definiendo los **desplazamientos** DISP_R y DISP_L. **Ensamblamos** le programa y lo **ejecutamos**. Este es el resultado:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/perif-02.png)
 
+### Lectura del teclado
 
-(* Pantallazo *)
-
-
-
-TODO: Escritura en los 7-segmentos izquierdo y derecho
 TODO: Lectura de una tecla
 
 
