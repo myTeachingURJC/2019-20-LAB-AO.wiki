@@ -28,8 +28,7 @@
   * [La directiva .half](#la-directiva-half)
   * [Lectura de medias palabras: Instrucción lh](#lectura-de-medias-palabras-instrucci%C3%B3n-lh)  
   * [Escritura de medias palabras: Instrucción sb](#escritura-de-medias-palabras-instrucci%C3%B3n-sh)
-
-TODO
+* [Accediendo a los dos displays de 7 segmentos y el teclado hexadecimal](#accediendo-a-los-dos-displays-de-7-segmentos-y-el-teclado-hexadecimal)
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
