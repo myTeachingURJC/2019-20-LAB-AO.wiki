@@ -30,6 +30,7 @@
   * [Escritura de medias palabras: Instrucción sb](#escritura-de-medias-palabras-instrucci%C3%B3n-sh)
 * [Accediendo a los displays y al teclado](#accediendo-a-los-displays-y-al-teclado)
   * [Acceso a los dos displays](#acceso-a-los-dos-displays)
+  * [Lectura del teclado](#lectura-del-teclado)
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
