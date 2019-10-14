@@ -135,6 +135,24 @@ Lo que sí que debemos definir es el **tamaño máximo** que reservamos en memor
 
 ### Reservando bytes: directiva .space
 
+La **directiva .space** sirva para especificar el **número de bytes** que queremos **reservar**. Los usaremos para **almacenar la cadena pedida al usuario**, pero en general nos sirve para cualquier uso (no sólo cadenas)
+
+```asm
+#-- Ejemplo de reserva de espacio para almacenar  
+#-- una cadena definida en tiempo de ejecucion
+
+	#--- Tamano maximo cadena
+	.eqv MAX 18
+
+	.data
+	
+	#-- Reserva de espacio para una cadena
+cad1:	.space MAX
+	
+	#-- Cadena definida en tiempo de compilacion
+cad2:   .string "Soy una cadena definida"
+```
+
 ## TODO
 
 TODO: Leyendo cadenas. Cadenas definidas en tiempo de ejecución
