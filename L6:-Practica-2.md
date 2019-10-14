@@ -480,11 +480,13 @@ En el **RISC-V** también podemos trabajar con **medias palabras** (16 bits, 2 b
 
 Es necesario que las **medias palabras** estén almacenadas en **direcciones múltiplos de 2**: deben acabar siempre en 0,2,4,6,8,A,C,E. Si no es así se producirá un **error de acceso** al usar lh o sh
 
+### La directiva .half
+
 ### Lectura de medias palabras: Instrucción lh
 
 ### Escribura de medias palabras: Instrucción sh
 
-### La directiva .half
+
 
 ## Accediendo a los dos Displays de 7 segmentos y el teclado hexadecimal
 
