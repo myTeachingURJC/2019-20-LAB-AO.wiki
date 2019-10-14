@@ -7,7 +7,13 @@
   * SAM: Miércoles, 16-Octubre-2019
   * Teleco: Viernes,18-Octubre-2019  
 * **Objetivos de la sesión**:
-  * TODO
+  * Saber definir **cadenas**
+  * Entender cómo se **almacenan** las cadenas en memoria
+  * Servicios **PrintString** y **ReadString**
+  * Instrucciones para trabajar con **bytes**: lb y sb
+  * Instrucciones para trabajar con **medias palabras**: lh y sh
+  * Acceso a los 2 **displays** de 7 segmentos y **teclado** de RARs
+  * Directiva **.include**
   
 ## Contenido
 
