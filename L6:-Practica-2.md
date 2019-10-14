@@ -27,6 +27,7 @@
 * [Trabajando con medias palabras](#trabajando-con-medias-palabras)  
   * [La directiva .half](#la-directiva-half)
   * [Lectura de medias palabras: Instrucción lh](#lectura-de-medias-palabras-instrucci%C3%B3n-lh)  
+  * [Escritura de medias palabras: Instrucción sb](#escritura-de-medias-palabras-instrucci%C3%B3n-sh)
 
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
