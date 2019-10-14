@@ -14,6 +14,7 @@
 * [Introducción](#introducci%C3%B3n)  
 * [Definiendo cadenas](#definiendo-cadenas)  
 * [Almacenamiento de las cadenas en memoria](#almacenamiento-de-las-cadenas-en-memoria)  
+* [Imprimiendo cadenas: Servicio PrintString](#imprimiendo-cadenas-servicio-printstring)  
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
