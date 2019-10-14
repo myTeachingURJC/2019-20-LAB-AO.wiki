@@ -152,7 +152,7 @@ En este ejemplo **reservamos 18 bytes**, y a continuación definimos una cadena 
 cad1:	.space MAX
 	
 	#-- Cadena definida en tiempo de compilacion
-cad2:   .string "Introduce tu nombre: "
+cad2:   .string "Nombre?: "
 ```
 Vamos a echar un vistazo a **cómo queda** organizado el **segmento de datos**. **Ensamblamos** el programa
 
