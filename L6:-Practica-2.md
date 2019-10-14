@@ -18,6 +18,7 @@
 * [Leyendo cadenas introducidas por el usuario](#leyendo-cadenas-introducidas-por-el-usuario)  
   * [Reservando bytes: Directiva .space](#reservando-bytes-directiva-space)  
   * [Servicio ReadString](#servicio-readstring)  
+* [Errores de alineamiento de palabras](#errores-de-alineamiento-de-palabras)  
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
