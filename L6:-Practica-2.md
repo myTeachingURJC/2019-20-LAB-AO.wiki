@@ -84,6 +84,14 @@ Si lo **exportamos a Binario** y lo vemos con las aplicaciones adecuadas (por ej
 
 ## Imprimiendo cadenas: Servicio PrintString
 
+Podemos **imprimir** cualquier **cadena** invocando el servicio **PrintString**, cuyo **código** es el **4**. Hay que colocar en **a0** la dirección donde está el primer carácter de la cadena
+
+**Ampliamos** el ejemplo anterior para imprimir la primera cadena:
+
+(Prog)
+
+(Pantallazo)
+
 ## TODO
 
 TODO: Cadenas definidas en tiempo de compilaciónn
