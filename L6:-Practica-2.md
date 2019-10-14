@@ -77,11 +77,14 @@ veremos la memoria volcada como **palabras**. Nos fijamos en que ambas cadenas a
 
 Si lo **exportamos a Binario** y lo vemos con las aplicaciones adecuadas (por ejemplo GHEX o hd en el terminal), como los **datos** se tratan como **bytes** podremos leer los cadenas tal cual están guardadas en memoria
 
-TODO: Volcado de la memoria como bytes  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/string-05.png)
+
+## Imprimiendo cadenas: Servicio PrintString
+
+## TODO
 
 TODO: Cadenas definidas en tiempo de compilaciónn
 
-TODO: Imprimiendo cadenas  
 TODO: Leyendo cadenas. Cadenas definidas en tiempo de ejecución
 
 TODO: Lectura/almacenamiento de bytes
