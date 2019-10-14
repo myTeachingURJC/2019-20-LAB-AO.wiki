@@ -757,8 +757,21 @@ Presta atención a los **detalles**. Lee los **manuales**. Comprende el **porqu�
 Y sobre todo. **Practica**. **Practica**. **Practica***
 
 ### Ejercicio 1
- 
-TODO: Programa que define 3 cadenas: "Cadena 1", "Cadena 2", "Cadena 3". Preguntar por lo que está almacenado en en ciertas direcciones. Dar tabla para que completen. Preguntar por las palabras almacenadas. Preguntar por los bytes ocupados
+
+1. **Escribe** un programa que almacene, en **tiempo de compilación**, las siguientes tres cadenas en el **segmento de datos**: "Cadena 1", "Cadena 2" y "Cadena 3"
+
+2. ¿Cual es el contenido de la segunda palabra del segmento de datos, en ASCII?
+
+3. ¿Cuántos bytes del segmento de datos se están usando?
+
+4. Completa la siguiente tabla, poniendo en la izquierda la dirección y en la derecha el carácter almacenado. Debe tener tantas filas como bytes almacenados en el segmento de datos
+
+
+| Direccion | Carácter |
+|-----------|----------|
+|           |          |
+|  ....     |  .....   |
+
 
 ### Ejercicio 2
 
