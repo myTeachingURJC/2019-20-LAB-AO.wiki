@@ -792,19 +792,27 @@ TODO: Ejemplo de lectura de cadena (tiempo de ejecución)
 
 ### Ejercicio 5
 
-TODO: Errore de alineamiento
+TODO: Errores de alineamiento
 
 ### Ejercicio 6
 
+TODO: Modificación del caracter 4 de la cadena "Hola". Que la imprima, que modifique la a por una i, y que la vuelva a imrimir
 
 ### Ejercicio 7
 
+TODO: Encriptación simple: sumar un incremento a cada caracter de la cadena "Hola" (sin bucles, a pelo)
 
 ### Ejercicio 8
 
+TODO: Tres variables en memoria: palabra, media palabra y byte. Programa que incremente en una unidad cada una de ellas
+
 ### Ejercicio 9 
 
+TODO: Contador. En display derecho coloca contador, y en izquierdo contador +1
+
 ### Ejercicio 10
+
+TODO: Lectura de teclado y sacar el byte leido por el display izquierdo
 
 
 # Autores
