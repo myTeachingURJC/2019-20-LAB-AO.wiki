@@ -642,7 +642,53 @@ Se **accede** a ambos displays usando la **dirección base** 0xFFFF0010, y defin
 
 ### Lectura del teclado
 
-TODO: Lectura de una tecla
+El **teclado** dispone de **dos puertos** de acceso (de 1 byte). Con el puerto de salida (0xFFFF0012) se selecciona la **fila** del teclado que se quiere comprobar. Leyendo del **puerto de entrada** (0xFFFF0014) se obtiene el **código de la tecla** pulsada, ó **0** si no hay ninguna apretada
+
+Para **seleccionar** la fila a comprobar, se usan los **códigos** 1,2,4,y 8, correspondietes a las filas de la **1** a la **4**.  En este ejemplo se lee la **primera fila** del teclado y se carga en el **registro t2** el **código** de la tecla pulsada
+
+```asm
+#-- Ejemplo de lectura de las teclas
+#-- de la primera fila delt eclado
+
+	#-- Direccion BASE
+	.eqv BASE 0xFFFF0010
+	
+	#-- Servicios del S.O
+	.eqv EXIT 10
+	
+	#-- Codigo de los digitos
+	.eqv DIG_7 0x07
+	.eqv DIG_3 0x4F
+	
+	#------ Acceso al teclado
+	
+	#-- Seleccion de la fila
+	.eqv KEY_ENA 02  #-- BASE + 2
+	
+	#-- Lectura del codigo de tecla
+	.eqv KEY_RD  04  #-- BASE + 4
+	
+	.text
+	
+	#-- Puntero base de acceso a perifericos
+	li t0, BASE
+
+	#-- Bucle infinito que está constntemente leyendo la 
+	#-- primera fila
+bucle:		
+	#-- Seleccionar la fila 1
+	li t1, 01
+	sb t1, KEY_ENA(t0)
+	
+	#-- Leer la tecla
+	lb t2, KEY_RD(t0)
+	
+	b bucle
+```
+
+Para **probarlo** lo **ensamblamos**, y **bajamos la velocidad** (Si está a su máxima velocidad el teclado NO funcionará). Le damos al **play** y nos fijamos en el **registro t2**. Cuando no hay ninguna tecla apretada, su valor es 0. Cuando hay una tecla pulsada (la tecla está en verde) veremos su código
+
+(Animacion)
 
 
 
