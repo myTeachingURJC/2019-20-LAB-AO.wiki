@@ -154,7 +154,7 @@ cad1:	.space MAX
 	#-- Cadena definida en tiempo de compilacion
 cad2:   .string "Nombre?: "
 ```
-Vamos a echar un vistazo a **cómo queda** organizado el **segmento de datos**. **Ensamblamos** el programa
+Vamos a echar un vistazo a **cómo queda** organizado el **segmento de datos**. Ensamblamos el programa
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/space-01.png)
 
