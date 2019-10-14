@@ -17,6 +17,7 @@
 * [Imprimiendo cadenas: Servicio PrintString](#imprimiendo-cadenas-servicio-printstring)  
 * [Leyendo cadenas introducidas por el usuario](#leyendo-cadenas-introducidas-por-el-usuario)  
   * [Reservando bytes: Directiva .space](#reservando-bytes-directiva-space)  
+  * [Servicio ReadString](#servicio-readstring)  
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
