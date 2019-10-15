@@ -820,7 +820,14 @@ Holi
 
 ### Ejercicio 7
 
-TODO: Encriptación simple: sumar un incremento a cada caracter de la cadena "Hola" (sin bucles, a pelo)
+**Escribir** un programa para hacer un cifrado simple de la cadena definida en tiempo de compilación "Hola\n". Primero se imprime el mensaje original: "Hola". A continuación se incrementan los 4 caracteres en una unidad 1 unidad (sin hacer bucles, porque todavía no sabemos). Finalmente se imprime la cadena resultante, que ya está cifrada. En la consola deberá aparecer:
+
+```
+Hola
+Ipmb
+```
+
+Para **incrementar** cada carácter hay que cargarlo en un **registro**, sumarle una unidad, y volverlo a guardar en su posición
 
 ### Ejercicio 8
 
