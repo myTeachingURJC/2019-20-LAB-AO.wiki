@@ -800,7 +800,14 @@ En esta animación se muestra un ejemplo:
 
 ### Ejercicio 5
 
-TODO: Errores de alineamiento
+**Analiza** el siguiente programa y responde a las preguntas. El **código** lo ha hecho una persona que no ha puesto ningún comentario, por lo que no está claro cuál es el propósito del código
+
+1. ¿Cual es el **tamaño total** en **bytes** de los **datos** almacenados en el **segmento de datos**?  
+2. ¿Cuántas **palabras** del segmento de datos se están usando?  
+3. ¿Cuales son los **bytes** almacenados?  
+4. **Ejecuta** el programa. ¿Qué ocurre?  
+5. **Soluciona** el error, pero sólo modificando el **segmento de datos**  
+6. A partir del código original, **soluciona** el error pero sólo modificando el **segmento de código**  
 
 ### Ejercicio 6
 
