@@ -835,7 +835,9 @@ Para **incrementar** cada carácter hay que cargarlo en un **registro**, sumarle
 
 ### Ejercicio 9 
 
-TODO: Contador. En display derecho coloca contador, y en izquierdo contador +1
+En este ejemplo vamos a manejar los **dos displays de 7 segmentos**: el derecho y el izquierdo. **Escribir** un programa que defina **dos contadores**, uno inicializado a **0** y otro inicializado a **1**.  Los **valores** de estos contadores se **escribirán** en los puertos de salida del **display derecho** y el **izquierdo**, respectivamente (recordar que son bytes). Luego se **incrementan** los contadores y se repite en un **bucle infinito**.
+
+Para probarlo, bien **bajar la velocidad de ejecución** o bien colocar un **breakpoint** y ejecutar con el play. En los dos displays veremos ciertos segmentos encendidos y ciertos apagados. 
 
 ### Ejercicio 10
 
