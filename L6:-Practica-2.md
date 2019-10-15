@@ -811,7 +811,12 @@ En esta animación se muestra un ejemplo:
 
 ### Ejercicio 6
 
-TODO: Modificación del caracter 4 de la cadena "Hola". Que la imprima, que modifique la a por una i, y que la vuelva a imrimir
+**Escribe** un programa en el que se defina la cadena "Hola\n" en tiempo de compilación. El programa la imprmirá en la consola. A continuación accederá a memoria y cambiará el carácter 'a' por una 'i', e imprimirá la nueva cadena. Al ejecutar el programa, en la consola deberá aparecer lo siguiente:
+
+```
+Hola
+Holi
+```
 
 ### Ejercicio 7
 
