@@ -788,7 +788,16 @@ En esta **animación** se muestra un ejemplo de funcionamiento del programa pedi
 
 ### Ejercicio 4
 
+1. **Escribe** un programa que saque un mensaje pidiendo al usuario que entre un texto: "Introduce un texto: ", el usuario lo introduce y se almacena en una cadena en memoria. A continuación se escribe el mensaje "Esto es lo que has escrito: ". En la siguiente línea debe aparecer el texto introducido por el usuario
+
+En esta animación se muestra un ejemplo:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/Ejercicios-02.gif)
 TODO: Ejemplo de lectura de cadena (tiempo de ejecución)
+
+Reserva en memoria 1024 bytes para el almacenamiento de esta cadena definida en tiempo de ejecución
+
+2. Una vez que te funcione, pruébalo con la siguiente cadena: "Busca el caracter X" (introdúcelo sin las comillas). ¿En qué dirección está almacenado el carácter X?
 
 ### Ejercicio 5
 
