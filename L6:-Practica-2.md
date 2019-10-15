@@ -841,8 +841,7 @@ Para probarlo, bien **bajar la velocidad de ejecución** o bien colocar un **bre
 
 ### Ejercicio 10
 
-TODO: Lectura de teclado y sacar el byte leido por el display izquierdo
-
+**Escribe** un programa para leer el código de cualquiera de las **teclas** de la **primera fila** del **teclado hexadecimal**. Este código se debe escribir en el **puerto de salida** del **display de 7 segmentos izquierdo**. Meterlo en un **bucle infinito** para que esta operación se realiza todo el tiempo. No olvidar probarlo a **baja velocidad**, para que se refresque el teclado y el display
 
 # Autores
 
