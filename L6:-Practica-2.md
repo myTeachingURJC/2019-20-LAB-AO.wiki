@@ -831,7 +831,7 @@ Para **incrementar** cada carácter hay que cargarlo en un **registro**, sumarle
 
 ### Ejercicio 8
 
-**Escribir** un programa que defina tres variales en la memoria, en este orden. Primero una palabra (v1), después una media palabra (v2) y finalmente un byte (v3). Deben estar inicializados con los valores 0xCADACAFE, 0xBACA y 0xEA respectivamente. El programa deberá incrementar en una unidad cada una de estas variables, y terminar
+**Escribir** un programa que defina tres variales en la memoria, en este orden. Primero una **palabra** (v1), después una **media palabra** (v2) y finalmente un **byte** (v3). Deben estar **inicializados** con los valores 0xCADACAFE, 0xBACA y 0xEA respectivamente. El programa deberá **incrementar en una unidad** cada una de estas variables, y terminar
 
 ### Ejercicio 9 
 
