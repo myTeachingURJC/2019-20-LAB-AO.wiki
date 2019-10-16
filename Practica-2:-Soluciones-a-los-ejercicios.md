@@ -740,6 +740,8 @@ Nos piden escribir un programa para **calcular la expresión**: f = (2*a - b) + 
 	ecall
 ```
 
+Recuerda que se puede hacer de muchas formas, tantas como programadores haya :wink: Puedes utilizar los registros **t0-t6** que quieras. Si para los cálculos itermedios no estás realizando llamadas al sistema, tambień podrías usar los registros **a0-a7**
+
 Comprobamos que el **cálculo es correcto**. En el **registro t5** se almacena el **resultado final**, que es **29**, para los valores iniciales: a=10, b=20 y c=30
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-01-1.png)
@@ -755,6 +757,53 @@ f
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-01-2.png)
 
 #### Ejercicio 2
+
+Para **calcular la suma** de dos números tenemos que almacenarlos en dos registros de RISC-V y realizar la operación de suma. Podemos usar, por ejemplo, los registros **t0** y **t1**. Como no nos dicen nada de variables, directamente usamos los registros
+
+Para **pedir al usuari**o los números invocamos al **servicio READ_INT** dos veces. Al pedir el primer número, el sistema operativa nos lo devuelve en el **registro a0**. Para no perder este valor, porque en la siguiete llamada al sistema se escribirá el segundo, **lo guardamos en t0**, usando la **mv**
+
+```asm
+#-- Suma de dos numeros introducidor por el teclado
+
+	#-- Códigos de servicio
+	.eqv EXIT      10
+	.eqv READ_INT  5
+	.eqv PRINT_INT 1
+	
+	.text
+	
+	#-- Pedir el primer numero al usuario
+	li a7, READ_INT
+	ecall
+	
+	#-- El valor introducido se devuelve en a0
+	
+	#-- t0 = primer numero
+	mv t0, a0
+	
+	#-- Pedir el segundo numero
+	li a7, READ_INT
+	ecall
+	
+	#-- t1 = segundo numero
+	mv t1, a0
+	
+	#-- Realizar la suma
+	#-- a0 = t0 + t1
+	add a0, t0, t1
+	
+	#-- Imprimir el numero en la consola
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+``` 
+
+En esta **animación** se muestra el programa en funcionamiento. Se ha activado la opción *Setting/pop up dialog...*
+
+(Animacion)
 
 TODO
 
