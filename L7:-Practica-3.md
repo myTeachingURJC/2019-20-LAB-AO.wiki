@@ -1,4 +1,4 @@
-![]()
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/Portada/Portada.png)
 
 # Sesión Laboratorio 7: Práctica 3-1
 
