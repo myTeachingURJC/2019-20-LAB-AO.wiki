@@ -1222,7 +1222,63 @@ En esta **animación** lo vemos en **funcionamiento**:
 
 #### Ejercicio 8
 
-TODO
+El programa es **similar** al que hemos hecho en ejercicios pasados, pero usando los **registros t0**, **t1** y **t2** para almacenar los términos de fibonacci
+
+```asm
+#-- Ejercicio 8. Calcular la secuencia de fibonacci e
+#-- imprimirla en la consola
+
+	#-- Códigos de servicio
+	.eqv EXIT      10
+	.eqv PRINT_INT 1
+	.eqv PRINT_CHAR 11
+
+	#-- Valores de fibonacci iniciales
+	.eqv INI0  0
+	.eqv INI1  1
+
+
+	.text
+
+	#-- Usamos los registros t0 y t1 para los dos terminos anteriores
+	li t0, INI0
+	li t1, INI1
+	
+	#-- Los terminos iniciales no se imprimen
+	
+bucle:
+	#-- calcular el siguiente termino
+	add t2, t1, t0
+	
+	#-- Imprimir el siguiente termino
+	mv a0, t2
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Imprimir el caracter ,
+	li a0, ','
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Actualizar los terminos
+	mv t0, t1
+	mv t1, t2
+	 
+	#-- Bucle infinito
+	b bucle
+```
+
+Lo **ejecutamos** bien paso a paso (con Breakpoints) o bien a velocidad lenta y vemos cómo en la consola va apareciendo la **serie de Fibonacci**:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-08-1.png)
+
+En esta **animación** se muestra en **funcionamiento**:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-08-2.gif)
+
+#### Ejercicio 9
+
+#### Ejercicio 10
 
 
 # Autores
