@@ -975,6 +975,16 @@ En el **ejercicio 1** se nos pidió que evaluásemos la **expresión** f = (2*a 
 	li a7, EXIT
 	ecall
 ```
+Si se prueba con los valores 10,20 y 30, obtenemos el valor 29, que se mostró que es correcto
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-04-1.png)
+
+En esta **animación** se muestra el programa completo en **funcionamiento**:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-04-2.gif)
+
+#### Ejercicio 5
+
 TODO
 
 
