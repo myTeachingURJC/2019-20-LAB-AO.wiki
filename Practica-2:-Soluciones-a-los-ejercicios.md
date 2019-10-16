@@ -1159,6 +1159,12 @@ datos:
 	ecall
 ```
 
+En esta **animación** se muestra en **funcionamiento**:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-06-2.gif)
+
+#### Ejercicio 7
+
 TODO
 
 
