@@ -813,6 +813,21 @@ En esta **animación** se muestra el programa en funcionamiento
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-02-1.gif)
 
+2. Desde la **consola** ejecutamos el programa de esta forma:
+
+```
+java -jar rars1_3_1.jar Ejercicio-02.s
+RARS 1.3  Copyright 2003-2019 Pete Sanderson and Kenneth Vollmar
+
+10
+20
+30
+Program terminated by calling exit
+```
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-02-2.png)
+
+
+#### Ejercicio 3
 
 TODO
 
