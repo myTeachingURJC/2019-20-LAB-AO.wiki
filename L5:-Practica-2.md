@@ -423,7 +423,7 @@ Practica. Piensa. Escribe código. Estúdialo. Modifícalo. Observa los errores.
 
 ### Ejercicio 3
 
-**Modifica** el programa anterior para que los valores leidos se almacenen primero en las **variables** a y b. Después se debe realizar la suma leyendo estas variables, depositar el resultado en la variable f y finalmente imprimirlo por la cosola. Usa como único puntero para acceder a las tres variables el **registro s0**. Ejecutar el programa y comprobar que las variables contienen los valores correctos, y que la suma es la que aparece en la consola
+**Modifica** el programa anterior para que los valores leidos se almacenen primero en las **variables** *a* y *b*. Después se debe **realizar la suma leyendo estas variables**, depositar el resultado en la variable **f** y finalmente imprimirlo por la cosola. Usa como único puntero para acceder a las tres variables el **registro s0**. Ejecutar el programa y comprobar que las variables contienen los **valores correctos**, y que la suma es la que aparece en la **consola**
 
 ### Ejercicio 4
 
