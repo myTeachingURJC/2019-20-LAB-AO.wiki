@@ -801,7 +801,15 @@ Para **pedir al usuari**o los números invocamos al **servicio READ_INT** dos ve
 	ecall
 ``` 
 
-En esta **animación** se muestra el programa en funcionamiento. Se ha activado la opción *Setting/pop up dialog...*
+Activamos la opción *Setting/pop up dialog...* para que sea más fácil. Lo ejecutamos y lo probamos con los valores 10 y 20. En la consola veremos esto:
+
+```
+**** user input : 10
+**** user input : 20
+30
+```
+
+En esta **animación** se muestra el programa en funcionamiento
 
 (Animacion)
 
