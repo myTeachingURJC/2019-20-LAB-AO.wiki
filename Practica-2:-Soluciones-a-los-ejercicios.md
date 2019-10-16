@@ -811,7 +811,8 @@ Activamos la opción *Setting/pop up dialog...* para que sea más fácil. Lo eje
 
 En esta **animación** se muestra el programa en funcionamiento
 
-(Animacion)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-02-1.gif)
+
 
 TODO
 
