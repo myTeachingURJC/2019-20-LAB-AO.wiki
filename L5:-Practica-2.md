@@ -445,7 +445,7 @@ Para probarlo, bajar la velocidad a **29 instrucciones por segundo**. De esta fo
 
 ### Ejercicio 8
 
-**Escribe** el programa del cálculo de la **secuencia de Fibonacci** , que ya has hecho en otros ejericicios, pero usando los registros con nombres ABI e imprimiendo cada término por la consola, separados por el carácter ','. No hay que imprimir los dos términos iniciales de fibonacci
+**Escribe** el programa del cálculo de la **secuencia de Fibonacci** , que ya has hecho en otros ejericicios, pero usando los registros con **nombres ABI** e **imprimiendo cada término** por la consola, separados por el **carácter ','**. No hay que imprimir los dos términos iniciales de fibonacci
 
 ### Ejercicio 9 
 
