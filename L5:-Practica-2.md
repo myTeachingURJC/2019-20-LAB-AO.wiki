@@ -449,7 +449,7 @@ Para probarlo, bajar la velocidad a **29 instrucciones por segundo**. De esta fo
 
 ### Ejercicio 9 
 
-**Escribe** un programa para leer un caracter usando el **servicio ReadChar**. El programa se ejecuta en un bucle infinito. Lee el carácter, lo incrementa en una unidad y lo imprime en la consola (es un cifrado muy simple)
+**Escribe** un programa para leer un caracter usando el **servicio ReadChar**. El programa se ejecuta en un bucle infinito. Lee el carácter, lo incrementa en una unidad , lo imprime en la consola (es un cifrado muy simple) e imprime un salto de línea
 
 ### Ejercicio 10
 
