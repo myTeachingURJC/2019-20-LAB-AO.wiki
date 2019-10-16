@@ -1312,6 +1312,14 @@ bucle:
 	b bucle
 ```
 
+Después de haber introducido estos 4 caracteres: 'h', 'o', 'l' y 'a', en la **consola** veremos su siguiente letra en el alfabeto
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-09-1.png)
+
+En esta **animación** se muestra en **funcionamiento**:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-09-2.gif)
+
 #### Ejercicio 10
 
 
