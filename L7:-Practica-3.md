@@ -30,6 +30,7 @@ TODO
 
 ## Introducción
 
+https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L6:-Pr%C3%A1ctica-3
 TODO
 
 ## Actividades NO guiadas
