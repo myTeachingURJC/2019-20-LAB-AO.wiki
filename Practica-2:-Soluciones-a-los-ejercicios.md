@@ -699,6 +699,62 @@ Este es el aspecto que tiene la **animación** al ejecutar el programa a **baja 
 
 #### Ejercicio 1
 
+Nos piden escribir un programa para **calcular la expresión**: f = (2*a - b) + c - 1. En ella hay **4 variables matemáticas**: *a*, *b*,*c* y *f*.  Para su implementación, como no nos lo piden explícitamente, usamos **registros **para los cálculos. ¿Qué registros? A partir de ahora siempre usaremos registros definidos en la **ABI**. Para hacer **cáclulos temporales** usaremos los registros del **t0** al **t6**
+
+```asm
+#-- Ejercicio 1. Programa para calcular
+#-- la expresion f = (2*a - b) + c - 1
+#-- Para su evaluacion usar los valores:
+#-- a=10, b=20, c=30
+#-- Resultado: t5 = 29
+
+	.eqv EXIT 10
+
+	.text
+	
+	#- Asignacion de registros:
+	#- t0 = a, t1 = b, t2 = c, t5 = f
+	
+	#-- Inicializacion
+	li t0, 10  #-- a = 10
+	li t1, 20  #-- b = 20
+	li t2, 30  #-- c = 30
+	
+	#----- Calculo de la expresion
+	
+	#-- t0 = 2*a
+	add t0, t0, t0
+	
+	#-- t3 = (2*a - b)
+	sub t3, t0, t1
+	
+	#-- t4 = c - 1
+	addi t4, t2, -1
+	
+	#-- t5 = (2*a - b) + c - 1
+	add t5, t3, t4
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+Comprobamos que el **cálculo es correcto**. En el **registro t5** se almacena el **resultado final**, que es **29**, para los valores iniciales: a=10, b=20 y c=30
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-01-1.png)
+
+Desde el terminal de **python** comprobamos rápidamente que esto es así, con estos comandos:
+
+```
+a,b,c = 10,20,30
+f = (2*a - b) + c - 1
+f
+```
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-01-2.png)
+
+#### Ejercicio 2
+
 TODO
 
 
