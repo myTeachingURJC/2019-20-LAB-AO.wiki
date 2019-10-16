@@ -1211,6 +1211,16 @@ bucle:
 	b bucle
 ```
 
+Tras ejecutarlo con el **Breakpoint**, vemos en la consola cómo aparecen los números del 1 al 10, que estaban en la memoria. Luego se imprimen ceros, que es lo que hay en las posiciones de memoria consecutivas
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-07-1.png)
+
+En esta **animación** lo vemos en **funcionamiento**:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-07-2.gif)
+
+#### Ejercicio 8
+
 TODO
 
 
