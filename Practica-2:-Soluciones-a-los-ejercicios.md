@@ -1025,6 +1025,10 @@ En esta **animación** lo vemos en funcionamiento. Se ejecuta dos veces, una int
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-05-2.gif)
 
+Esta es una forma **fácil** de experimentar con el display de 7 segmentos, y **comprobar** si un valor calculado efectivamente activa los segmentos que se quiere
+
+#### Ejercicio 6
+
 TODO
 
 
