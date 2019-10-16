@@ -1023,7 +1023,7 @@ Hacemos una **comprobación** introduciendo el **número 255**, que hace que se 
 
 En esta **animación** lo vemos en funcionamiento. Se ejecuta dos veces, una introduciendo **255** y la otra **79**, que se corresponde con el **dígito 3**
 
-(Animación)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-05-2.gif)
 
 TODO
 
