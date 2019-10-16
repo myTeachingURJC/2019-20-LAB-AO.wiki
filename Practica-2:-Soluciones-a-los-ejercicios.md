@@ -706,6 +706,8 @@ Este es el aspecto que tiene la **animación** al ejecutar el programa a **baja 
 
 ### Sesión 5
 
+Solución a los ejercicios de la [Sesión de laboratorio L5:2-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L5:-Practica-2)
+
 #### Ejercicio 1
 
 Nos piden escribir un programa para **calcular la expresión**: f = (2*a - b) + c - 1. En ella hay **4 variables matemáticas**: *a*, *b*,*c* y *f*.  Para su implementación, como no nos lo piden explícitamente, usamos **registros **para los cálculos. ¿Qué registros? A partir de ahora siempre usaremos registros definidos en la **ABI**. Para hacer **cáclulos temporales** usaremos los registros del **t0** al **t6**
@@ -1374,6 +1376,14 @@ Esto es lo que sale en la **consola**, tras **11 iteraciones**:
 Y en esta **animación** lo vemos en **funcionamiento**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-10-2.gif)
+
+### Sesión 6
+
+Solución a los ejercicios de la [Sesión de laboratorio L6:2-3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L6:-Practica-2)
+
+#### Ejercicio 1
+
+TODO
 
 # Autores
 
