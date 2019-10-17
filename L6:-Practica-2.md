@@ -802,6 +802,25 @@ En esta animación se muestra un ejemplo:
 
 **Analiza** el siguiente programa y responde a las preguntas. El **código** lo ha hecho una persona que no ha puesto ningún comentario, por lo que no está claro cuál es el propósito del código
 
+```asm
+	.data
+	
+	.string "1234"
+v1:	.byte 0xAA
+	.byte 0xBB
+	.byte 0xCC
+	.byte 0xDD
+	
+	.text
+	
+	la t0, v1
+	lw t1, 0(t0)
+	
+	li a7,10
+	ecall
+```
+
+
 1. ¿Cual es el **tamaño total** en **bytes** de los **datos** almacenados en el **segmento de datos**?  
 2. ¿Cuántas **palabras** del segmento de datos se están usando?  
 3. ¿Cuales son los **bytes** almacenados?  
