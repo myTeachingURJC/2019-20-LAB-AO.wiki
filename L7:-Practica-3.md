@@ -111,7 +111,7 @@ En esta asignatura **NO veremos** las instrucciones comprimidas
 
 ### Salto hacia atrás
 
-En este ejemplo se realiza un **salto incondicional hacia atrás**. El programa principal inicializa los registro **t0** y **t1** con los valores **0** y **2** respectivamente. Incrementa t0 en uno, t1 en dos y salta dos instrucciones hacia atrás para repetir el proceso.  El ciclo se repite indefinidamente hasta que paramos el simulador o apagamos el microprocesador real. Se denomina **bucle infinito** (y es algo que se debe evitar. El control siempre hay quue devolvérselo al sistema operativo)
+También se pueden realizar **saltos hacia atrás**, retrocediendo hacia direcciones más bajas de memoria, como se muestra en este **ejemplo**. El programa principal inicializa los registro **t0** y **t1** con los valores **0** y **2** respectivamente. Incrementa t0 en uno, t1 en dos y **salta** dos instrucciones **hacia atrás** para repetir el proceso.  El ciclo se repite indefinidamente hasta que paramos el simulador o apagamos el microprocesador real. Se denomina **bucle infinito** (y es algo que se debe evitar. El control siempre hay que devolvérselo al sistema operativo)
 
 ```asm
 #-- Ejemplo de salto incondicional
