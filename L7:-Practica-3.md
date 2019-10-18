@@ -83,7 +83,7 @@ En esta **animación** de la **ejecución paso a paso** del programa se ve más 
 
 ### Instrucción b
 
-La **instrucción b** es en realidad una **pseudoinstrucción**, que en el ejemplo 1 se traduce a la siguiente instrucción básica:
+La **instrucción b** es en realidad una **pseudoinstrucción**, que en el ejemplo 1 se traduce a la siguiente **instrucción básica**:
 
 ```asm
 jal x0, 0x08
