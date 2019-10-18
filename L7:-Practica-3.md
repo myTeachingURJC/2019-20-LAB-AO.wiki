@@ -14,6 +14,7 @@
 * [Introducción](#introducci%C3%B3n)  
 * [Saltos incondicionales](#saltos-incondicionales)  
   * [Instrucción b](#instrucci%C3%B3n-b)  
+  * [Juego de instrucciones comprimido](#juego-de-instrucciones-comprimido)
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
