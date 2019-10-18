@@ -196,9 +196,9 @@ Esto hace que la siguiente instrucción a ejecutar sea la que **está en la dire
 
 Las instrucciones de **salto condicional** permiten al procesador **tomar decisiones**. Son muy importantes. Con ellas podemos **comparar** los valores de los registros y realizar unas **acciones** u otras en función los resultados. También nos sirven para hacer **bucles** que terminen al cumplirse alguna **condición**
 
-Las instrucciones de **salto condicional** son: **beq**, **bne**, **bge** y **blt**. Realizan las operaciones de **comparación de igualdad** (=), de **desigualdad** (!=), **mayor o igual** (>=) ó **menor que** (<) 
+Las instrucciones básicas de **salto condicional** son: **beq**, **bne**, **bge** y **blt**. Realizan las operaciones de **comparación de igualdad** (=), de **desigualdad** (!=), **mayor o igual** (>=) ó **menor que** (<). Como los saltos condicionales se utilizan mucho, se definen más **pseudo-instrucciones** para facilitarnos la vida: beqz, bgez, bgt, ble...
 
-### Ejemplo 3: Comprobar si dos registros son iguales
+### Ejemplo: Comprobar si dos registros son iguales
 
 En este ejemplo damos dos valores a los registros **t0** y **t1**. Utilizando la ***instrucción beq** los comparamos, y si se imprimen mensajes diferentes en la consola dependiendo de si son **iguales** o **no**. Cuando son iguales se imprime el mensaje "IGUALES", y en caso contrario "DIFERENTES"
 
