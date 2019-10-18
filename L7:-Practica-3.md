@@ -18,8 +18,8 @@
   * [Juego de instrucciones comprimido](#juego-de-instrucciones-comprimido)  
   * [Salto hacia atrás](#salto-hacia-atr%C3%A1s)  
   * [Salto con offset-0: Bucle infinito en una instrucción](#salto-con-offset-0-bucle-infinito-de-una-instrucci%C3%B3n)  
-  * [Ejemplo: Comprobar si dos registros son iguales](#ejemplo-comprobar-si-dos-registros-son-iguales)  
 * [Saltos condicionales](#saltos-condicionales)  
+  * [Ejemplo: Comprobar si dos registros son iguales](#ejemplo-comprobar-si-dos-registros-son-iguales)  
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
