@@ -471,6 +471,7 @@ TODO
 
 ### Ejercicio 1
 
+TODO: comparar dos enteros introducidos por el usuario. Pedir dos números. En la consola se imprimirá el mensaje "IGUALES" si son iguales, o "DIFERENTES" si son distintos
 
 ### Ejercicio 2
 
