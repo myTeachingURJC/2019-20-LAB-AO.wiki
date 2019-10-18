@@ -105,6 +105,8 @@ Las instrucciones de salto realizan un **salto relativo**, en el que tienen un c
 
 La razón por la que el **offset** de los saltos se mide en **medias palabras** es porque el RISC-V tiene una **extensión**, conocida como **RV32C**, que implementa un **juego de instrucciones comprimido**. Algunas instrucciones comunes se codifican de forma que ocupen **16 bits**, en vez de 32. De esta forma, se pueden **comprimir** dos instrucciones en lo que antes ocupaba una, con lo que se consiguen ahorros de hasta un 25% en el tamaño de los programas. Puedes encontrar **más información** en este documento: [riscv-compressed-spec-v1.7.pdf](https://riscv.org/wp-content/uploads/2015/05/riscv-compressed-spec-v1.7.pdf)
 
+En esta asignatura **NO veremos** las instrucciones comprimidas
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L6:-Pr%C3%A1ctica-3
