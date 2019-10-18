@@ -41,7 +41,7 @@ Mediante las **instrucciones de salto incondicional** modificamos el comportamie
 
 ### Salto hacia adelante
 
-En este ejemplo le damos **dos valores** testigo a los registros **t0** y **t1** al comienzo del programa. Realizamos un **salto hacia adelante** para continuar con la ejecución de las instrucciones situadas a partir de la **dirección de memoria** indicada por la **etiqueta salta**. El código de ahí simplemente devuelve el control al sistema operativo
+En este ejemplo le damos **los dos valores** testigo *0xCAFE* y *0xBACA* a los registros **t0** y **t1** al comienzo del programa. Realizamos un **salto hacia adelante** para continuar con la ejecución de las instrucciones situadas a partir de la **dirección de memoria** indicada por la **etiqueta salta**. El código de ahí simplemente devuelve el control al sistema operativo
 
 ```asm
 #-- Ejemplo de salto incondicional
