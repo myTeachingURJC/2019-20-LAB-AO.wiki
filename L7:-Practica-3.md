@@ -39,6 +39,46 @@ Sin embargo, ese comportamiento lo podemos **alterar** para que se ejecuten **in
 
 Mediante las **instrucciones de salto incondicional** modificamos el comportamiento del microprocesador para que siga **ejecutando** instrucciones situadas en **otro punto de la memoria**. En vez de continuar con la siguiente instrucción, podemos indicarle que ejecute las que se encuentran a partir de una **dirección de memoria**. La **instrucción** que utilizaremos para hacer estos **saltos** es **b** (branch)
 
+### Salto hacia adelante
+
+En este ejemplo le damos **dos valores** testigo a los registros **t0** y **t1** al comienzo del programa. Realizamos un **salto hacia adelante** para continuar con la ejecución de las instrucciones situadas a partir de la **dirección de memoria** indicada por la **etiqueta salta**. El código de ahí simplemente devuelve el control al sistema operativo
+
+```asm
+#-- Ejemplo de salto incondicional
+#-- hacia adelante	
+	.text
+	
+	#-- Dar valores a t0 y t1
+	li t0, 0xCAFE
+	li t1, 0xBACA
+	
+	#-- El procesador comienza a ejecutar
+	#-- las instrucciones etiquetadas como salta
+	b salta
+	
+	#-- "Salta" por encima de estas instrucciones,
+	#-- que NO se ejecutan
+	li t0, 0x0000
+	li t1, 0xFFFF
+
+salta:
+	#-- Terminar
+	li a7, 10
+	ecall	
+	
+	#-- Los registros t0 y t1 
+	#-- valen CAFE y BACA respectivamente
+```
+
+Observamos que hay **dos instrucciones** que dan los valores **0x0000** y **0xFFFF** a los registros **t0** y **t1**, que **NUNCA** se ejecutan. El procesador ha pasado por "encima de ellas" (decimos que las ha saltado) para continuar ejecutando las que están a partir de la etiqueta salta
+
+De esta forma, al **ejecutar el programa**, observamos que los valores de **t0** y **t1** son los que se han establecido al comienzo: **0xCAFE** y **0xBACA**
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-01.png)
+
+En esta **animación** de la **ejecución paso a paso** del programa se ve más claramente **el salto** que hace el microprocesador
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-01.gif)
 
 ## TODO
 
