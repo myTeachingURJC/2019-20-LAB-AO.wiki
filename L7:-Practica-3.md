@@ -16,7 +16,7 @@
   * [Salto hacia adelante](#salto-hacia-adelante)
   * [Instrucción b](#instrucci%C3%B3n-b)  
   * [Juego de instrucciones comprimido](#juego-de-instrucciones-comprimido)  
-  * [Salto hacia atrás](#esalto-hacia-atr%C3%A1s)  
+  * [Salto hacia atrás](#salto-hacia-atr%C3%A1s)  
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
