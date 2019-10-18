@@ -163,6 +163,300 @@ Los **offsets** de las instrucciones de salto los podemos convertir fácilmente 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/b-atras-1.png)
 
+### Salto con offset 0: Bucle infinito de una instrucción
+
+Este es un ejemplo de una **instrucción que salta a sí misma**, y por tanto se entra en un bucle infinito que no hace nada
+
+```asm
+#-- Ejemplo de salto incondicional
+#-- a la propia instrucción: offset 0
+	.text
+	
+	#-- Salto a la propia instruccion
+	#-- Esto es un bucle infinito, que
+	#-- no hace nada
+inf:	b inf
+```
+
+El programa sólo tiene **una instrucción**, que se sitúa al comienzo del **segmento de código**. Por tanto, la **etiqueta inf** tiene ese mismo valor: **0x00400000**
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-07.png)
+
+La instrucción de salto generada tiene **offset 0**:
+
+```asm
+jal x0, 0x0
+```
+
+Esto hace que la siguiente instrucción a ejecutar sea la que **está en la dirección actual más 0**. Es decir, otra vez la que se acaba de ejecutar. Así hasta el infinito... o hasta que se quite la alimentación del microprocesador
+
+## Saltos condicionales
+
+Las instrucciones de **salto condicional** permiten al procesador **tomar decisiones**. Son muy importantes. Con ellas podemos **comparar** los valores de los registros y realizar unas **acciones** u otras en función los resultados. También nos sirven para hacer **bucles** que terminen al cumplirse alguna **condición**
+
+Las instrucciones de **salto condicional** son: **beq**, **bne**, **bge** y **blt**. Realizan las operaciones de **comparación de igualdad** (=), de **desigualdad** (!=), **mayor o igual** (>=) ó **menor que** (<) 
+
+### Ejemplo 3: Comprobar si dos registros son iguales
+
+En este ejemplo damos dos valores a los registros **t0** y **t1**. Utilizando la ***instrucción beq** los comparamos, y si se imprimen mensajes diferentes en la consola dependiendo de si son **iguales** o **no**. Cuando son iguales se imprime el mensaje "IGUALES", y en caso contrario "DIFERENTES"
+
+```asm
+# Ejemplo de comparacion de dos registros
+# Si el valor dado los registros es el mismo,
+# el programa imprimirá la cadena: "IGALES"
+# de lo contrario imprimirá "DISTINTOS"
+
+
+#-- En el segmento de datos guardamos las
+#-- cadenas a imprimir
+	         .data
+msg_iguales:     .asciz "IGUALES"
+msg_diferentes:  .asciz "DIFERENTES"
+
+#-- Comienzo del programa
+		 .text
+		 
+		 #-- Dar dos valores cualesquiera a los registros t0 y t1
+		 #-- Según si son iguales o no, el programa hará una
+		 #-- cosa u otra. Probaremos poniendo valores iguales primero
+		 li t0, 20
+		 li t1, 20
+		 
+		 #-- Realizar la comparacion
+		 #  ¿t0 == t1?. Si es asi saltar a la etiqueta iguales
+		 beq t0, t1, iguales    
+		 
+		 #-- Si NO son iguales el microprocesador continua
+		 #-- ejecutando instrucciones por aqui
+		 
+		 #-- Imprimimos el mensaje de que NO son iguales 
+		 la a0, msg_diferentes
+		 b print
+		 
+iguales:	#-- Este codigo se ejecuta si los registros son iguales
+		#-- Imprimimos la cadena
+		
+		la a0, msg_iguales
+		
+print:		#-- Imprimir el mensaje. En a0 se encuentra la direccion de
+                #-- la cadena a imprimir
+                li a7, 4
+                ecall 
+                
+                #-- Terminar
+                li a7, 10
+                ecall
+```
+
+La clave está en la **instrucción beq**:
+
+```asm
+beq t0, t1, iguales
+```
+Cuando **t0** y **t1** son **iguales**, el micro **ejecuta** las instrucciones que están a partir de la **etiqueta iguales**. En caso contrario, continúa ejecutando las que están a continuación del beq
+
+La **lógica** que se está implementando en el programa es el equivalente al **if** de los lenguajes de **alto nivel**:
+
+```python
+  if t0 == t1:
+    print("IGUALES")
+  else:
+    print("DIFERENTES")
+```
+
+Al **ejecutarlo** vemos que en la consola aparece la cadena **IGUALES**
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/beq-01.png) 
+
+En esta **animación** se muestra el funcionamiento. Inicialmente cuando los dos registros son iguales. Lueg se cambia para que sean diferentes y se prueba
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/beq-02.gif)
+
+### Ejemplo 4: Comparando si dos registros son diferentes
+
+La **instrucción bne** realiza un **salto** si los **dos registros** indicados son **diferentes**. Es la instrucción dual de beq (hace justo lo contrario)
+
+Este programa es el mismo que el ejemplo 3, pero usando **bne** en lugar de **beq**:
+
+```asm
+# Ejemplo de comparacion de dos registros, usando bne
+# Si el valor dado los registros es el mismo,
+# el programa imprimirá la cadena: "IGALES"
+# de lo contrario imprimirá "DISTINTOS"
+
+
+#-- En el segmento de datos guardamos las
+#-- cadenas a imprimir
+	         .data
+msg_iguales:     .asciz "IGUALES"
+msg_diferentes:  .asciz "DIFERENTES"
+
+#-- Comienzo del programa
+		 .text
+		 
+		 #-- Dar dos valores cualesquiera a los registros t0 y t1
+		 #-- Según si son iguales o no, el programa hará una
+		 #-- cosa u otra. Probaremos poniendo valores iguales primero
+		 li t0, 20
+		 li t1, 25
+		 
+		 #-- Realizar la comparacion
+		 #  ¿t0 != t1?. Si es asi saltar a la etiqueta no_iguales
+		 bne t0, t1, no_iguales    
+		 
+		 #-- Si son iguales el microprocesador continua
+		 #-- ejecutando instrucciones por aqui
+		 
+		 #-- Imprimimos el mensaje de que son iguales 
+		 la a0, msg_iguales
+		 b print
+		 
+no_iguales:	#-- Este codigo se ejecuta si los registros son diferentes
+		#-- Imprimimos la cadena
+		
+		la a0, msg_diferentes
+		
+print:		#-- Imprimir el mensaje. En a0 se encuentra la direccion de
+                #-- la cadena a imprimir
+                li a7, 4
+                ecall 
+                
+                #-- Terminar
+                li a7, 10
+                ecall      
+```
+
+La **instrucción clave** es:
+
+```asm
+bne t0,t1, no_iguales
+```
+Si los registros **t0** y **t1** son diferentes, salta a ejecutar el código situado a partir de la **etiqueta no_iguales**. En caso contrario continúa ejecutando las instrucciones que están a **continuación de bne**
+
+Si lo expresamos en **lógica** de un **lenguaje de alto nivel**, este programa hace lo siguiente:
+
+```python
+if t0 != t1:
+  print("DIFERENTES")
+else:
+  print("IGUALES")
+```
+
+## Haciendo bucles
+
+Las instrucciones de **salto condicional** nos permite hacer **bucles** que terminen cuando se **cumpla una condición de salida**
+
+### Ejemplo 5: Imprimiendo los números de 1 al 10
+
+La **instrucción blt** realiza un **salto** si el primer registro es **estrictamente menor** que el segundo. Esto es muy útil para hacer, por ejemplo bucles que terminen cuando se alcanza un valor máximo
+
+Eso es justo lo que hace el ejemplo 5: se utiliza el **registro t0** para **contar** de **1** a **10**. Mientras que t0 sea **menor a 11**, se repite el bucle. En cuanto es 11, se termina
+
+```asm
+# Imprimir los numeros del 1 al 10
+# Ejemplo de creacion de un bucle
+
+#-- Comienzo del programa
+	.text
+
+	#-- Usamos el registro t0 para contar
+	li t0, 1
+	
+	#-- Usamos t1 para almacenar el valor tope
+	li t1, 11
+	
+bucle:
+	#-- Imprimir t0
+	mv a0, t0
+	li a7, 1
+	ecall  #-- PrintInt
+	
+	#-- Imprimir un espacio
+	#-- para separar los numeros
+	li a0, ' '
+	li a7, 11
+	ecall  #-- PrintChar
+	
+	#-- Incrementar el reg t0
+	addi t0, t0, 1
+	
+	#-- Mientras que t0 < 11, repetir bucle
+	blt t0, t1, bucle
+			 
+        #-- Terminar
+        li a7, 10
+        ecall
+```
+
+La **instrucción clave** es:
+
+```asm
+blt t0, t1, bucle
+```
+
+Mientras que **t0 < t1**, se **repite** el bucle. A t1 se le ha asignado el valor constante **11**. El código equivalente en un lenguaje de **alto nivel** sería el siguiente:
+
+```python
+while(t0 < 11):
+  print(t0)
+  t0 += 1
+```
+
+Al **ejecutar** el programa, vemos los números del 1 al 10 impresos en la consola
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/beq-03.png)
+
+### Ejemplo 6: Contando la longitud de una cadena
+
+Este programa calcula el **número de caracteres** que hay en una **cadena**. Cuando se usa la directiva **.asciz** para almacenar cadenas, se sitúa un **0** al final para indicar su terminación. El programa usa un puntero, **t0**, para acceder a todos los elementos de la cadena hasta que alguno de ellos es 0. En ese caso se la llegado al **final**, y se imprime su longitud
+
+```asm
+# Calcular la longitud de una cadena
+	.data
+cad1:	.asciz "Cadena de prueba"
+
+#-- Comienzo del programa
+	.text
+
+	#-- Usamos el registro t0 para contener la direccion
+	#-- del caracter actual
+	la t0, cad1
+	
+	#-- Usamos el registro t1 como contador de caracteres
+	li t1, 0
+
+bucle:	
+	#-- Leer el caracter actual (apuntado por t0)
+	lb t2, 0(t0)
+	
+	#-- Es 0? Si: terminar. Hemos llegado al final
+	beq t2, zero, fin
+
+	#-- No se ha llegado al final
+	#-- Apuntar al siguiente caracter: t0 = t0 + 1
+	addi t0, t0, 1
+	
+	#-- Incrementar el contador de caracteres
+	#-- t1 = t1 + 1
+	addi t1, t1, 1
+	
+	#-- Repetir el bucle
+	b bucle		
+	
+fin:	#-- Imprimir la longitud de la cadena
+	mv a0, t1
+	li a7, 1
+	ecall  #-- PrintInt
+			 
+        #-- Terminar
+        li a7, 10
+        ecall           
+```
+
+Al ejecutar el programa obtenemos **16**, que es efectivamente la longitud de la cadena usada de ejemplo
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/beq-04.png)
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L6:-Pr%C3%A1ctica-3
