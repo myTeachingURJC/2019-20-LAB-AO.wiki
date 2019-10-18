@@ -107,6 +107,56 @@ La razón por la que el **offset** de los saltos se mide en **medias palabras** 
 
 En esta asignatura **NO veremos** las instrucciones comprimidas
 
+### Ejemplo 2: Salto hacia atrás
+
+En este ejemplo se realiza un **salto incondicional hacia atrás**. El programa principal inicializa los registro **t0** y **t1** con los valores **0** y **2** respectivamente. Incrementa t0 en uno, t1 en dos y salta dos instrucciones hacia atrás para repetir el proceso.  El ciclo se repite indefinidamente hasta que paramos el simulador o apagamos el microprocesador real. Se denomina **bucle infinito** (y es algo que se debe evitar. El control siempre hay quue devolvérselo al sistema operativo)
+
+```asm
+#-- Ejemplo de salto incondicional
+#-- hacia atras	
+	.text
+	
+	#-- Inicializar t0 a 0
+	li t0, 0
+	
+	#-- Inicializar t1 a 2
+	li t1, 2
+	
+bucle:
+	#-- Incrementar t0 en 1
+	addi t0, t0, 1
+	
+	#-- Incrementar t1 en 2 unidades
+	addi t1, t1, 2
+	
+	#-- Repetir el bucle (infinitas veces)
+	#-- Salto hacia atras
+	b bucle
+	
+	#-- Como es un bucle infinito
+	#-- El codigo que hay aqui nunca se ejecuta
+```
+
+En esta **animación** se muestra el programa en funcionamiento. El micro ejecuta las instrucciones, una detrás de otra. Al llegar a la última **retrocede 2 instrucciones**, y continua ejecutando
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-04.gif)
+
+En la **tabla de simbolos podemos** ver la dirección asignada a la **etiqueta bucle**: 0x00400008
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-05.png)
+
+Si observamos la **instrucción de salto** que se ha generado, es:
+
+```asm
+jal x0, 0xfffffffc
+```
+
+El offset se interpreta como un **número con signo**. Como el salto es **hacia atrás**, esto se interpreta como **negativo** (la dirección de memoria se decrementa). El salto es ahora **2 instrucciones** hacia atrás
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-06.png)
+
+Como el offset se especifica en **medias palabras**, se está realizando un **salto de 4 medias palabras hacia atrás**. Es decir, el **offset es de -4**. Que puesto en complemento a dos de 32 bits es el número **0xFFFFFFFC**
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L6:-Pr%C3%A1ctica-3
