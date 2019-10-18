@@ -16,7 +16,7 @@
   * [Salto hacia adelante](#salto-hacia-adelante)
   * [Instrucción b](#instrucci%C3%B3n-b)  
   * [Juego de instrucciones comprimido](#juego-de-instrucciones-comprimido)  
-  * [Salto hacia atrás](#ejemplo-2-salto-hacia-atr%C3%A1s)  
+  * [Salto hacia atrás](#esalto-hacia-atr%C3%A1s)  
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
@@ -109,7 +109,7 @@ La razón por la que el **offset** de los saltos se mide en **medias palabras** 
 
 En esta asignatura **NO veremos** las instrucciones comprimidas
 
-### Ejemplo 2: Salto hacia atrás
+### Salto hacia atrás
 
 En este ejemplo se realiza un **salto incondicional hacia atrás**. El programa principal inicializa los registro **t0** y **t1** con los valores **0** y **2** respectivamente. Incrementa t0 en uno, t1 en dos y salta dos instrucciones hacia atrás para repetir el proceso.  El ciclo se repite indefinidamente hasta que paramos el simulador o apagamos el microprocesador real. Se denomina **bucle infinito** (y es algo que se debe evitar. El control siempre hay quue devolvérselo al sistema operativo)
 
