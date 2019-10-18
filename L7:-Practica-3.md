@@ -13,6 +13,7 @@
 
 * [Introducción](#introducci%C3%B3n)  
 * [Saltos incondicionales](#saltos-incondicionales)  
+  * [Salto hacia adelante](#salto-hacia-adelante)
   * [Instrucción b](#instrucci%C3%B3n-b)  
   * [Juego de instrucciones comprimido](#juego-de-instrucciones-comprimido)  
   * [Salto hacia atrás](#ejemplo-2-salto-hacia-atr%C3%A1s)  
