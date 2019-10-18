@@ -30,6 +30,17 @@ TODO
 
 ## Introducción
 
+Ya vimos que el **comportamiento** por defecto del procesador es **leer** una instrucción de memoria, **ejecutarla**, leer la siguiente, ejecutarla... Las instrucciones se van ejecutando **secuencialmente**, una detrás e otra
+
+Sin embargo, ese comportamiento lo podemos **alterar** para que se ejecuten **instrucciones situadas** en **otros lugares** de la memoria. Es lo que se denominan **saltos**
+
+## Saltos incondicionales
+
+Mediante las **instrucciones de salto incondicional** modificamos el comportamiento del microprocesador para que siga **ejecutando** instrucciones situadas en **otro punto de la memoria**. En vez de continuar con la siguiente instrucción, podemos indicarle que ejecute las que se encuentran a partir de una **dirección de memoria**. La **instrucción** que utilizaremos para hacer estos **saltos** es **b** (branch)
+
+
+## TODO
+
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L6:-Pr%C3%A1ctica-3
 TODO
 
