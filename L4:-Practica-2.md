@@ -12,6 +12,30 @@
   * Aprender cómo funciona el sistema de **Entrada/Salida mapeado** en memoria
   * Practicar con un **display de 7 segmentos** 
 
+## Vídeos
+
+* **Fecha**: 2019/Oct/20
+
+### Vídeo 1/3: Entrada/salida mapeada en memoria
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/agvuoVbqBKQ/0.jpg)](https://www.youtube.com/watch?v=agvuoVbqBKQ&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=11)
+
+### Vídeo 2/3: 
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 3/3: 
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+
+
 # Parte 1: Test
 
 En la primera parte del laboratorio llegó el momento de hacer un **test** (Tanto de la parte de teoría como del propio laboratorio). Dedicaremos la primera hora a ello. **¡Mucha suerte!**  Si has hecho los ejercicios propuestos te resultará muy muy muy sencillo :wink: (Aunque tienes que responder a las preguntas muy rápido. Hay poco tiempo. Deja preparado el RARs. Haz copy&paste del código de las preguntas al simulador, ensambla y busca lo que se pide)
