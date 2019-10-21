@@ -1761,6 +1761,58 @@ hola:	.string "Hola\n"
 
 #### Ejercicio 7
 
+La **solución general** se haría usando un bucle, pero todavía no los hemos visto. Así que se hace carácter a carácter. El objetivo del ejericicio es practicar con la manipulación de cadenas sencillas. Cambiando el **desplazamiento** (offset) accedemos fácilmente a los diferentes **caracteres**, manteniendo el mismo puntero al comienzo de la cadena
+
+```asm
+#-- Solucion del ejercicio 7
+#-- Cifrado sencillo de una cadena de 4 bytes,
+#-- Simplemente se suma 1 a cada caracter
+
+	#-- Códigos de los servicios del S.O
+	.include "servicios.asm"
+
+	.data
+	
+msg:	.string "Hola\n"
+
+	.text
+	
+	#-- Puntero a la cadena
+	la a0, msg
+	
+	#-- Imprimir el mensaje original
+	li a7, PRINT_STRING
+	ecall
+	
+	#---------- CIFRADO
+	#-- Leer cada byte de la cadena, incrementarlo y guardarlo
+	lb t0, 0(a0)
+	addi t0, t0, 1
+	sb t0, 0(a0)
+	
+	lb t0, 1(a0)
+	addi t0, t0, 1
+	sb t0, 1(a0)
+	
+	lb t0, 2(a0)
+	addi t0, t0, 1
+	sb t0, 2(a0)
+	
+	lb t0, 3(a0)
+	addi t0, t0, 1
+	sb t0, 3(a0)
+	
+	#-- Imprimir el mensaje cifrado
+	li a7, PRINT_STRING
+	ecall
+
+	#-- Terminar
+	li a7, EXIT
+	ecall 
+```
+
+#### Ejercicio 8
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
