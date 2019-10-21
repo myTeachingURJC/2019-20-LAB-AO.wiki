@@ -25,7 +25,7 @@
   * [Salto con offset-0: Bucle infinito en una instrucción](#salto-con-offset-0-bucle-infinito-de-una-instrucci%C3%B3n)  
 * [Saltos condicionales](#saltos-condicionales)  
   * [Ejemplo: Comprobar si dos registros son iguales](#ejemplo-comprobar-si-dos-registros-son-iguales)  
-  * [Comparando si dos registros son diferentes](#comparando-si-dos-registros-son-diferentes)  
+  * [Comprobando si dos registros son diferentes](#comprobando-si-dos-registros-son-diferentes)  
 * [Haciendo bucles](#haciendo-bucles)  
   * [Ejemplo: Imprimiendo los números del 1 al 10](#ejemplo-imprimiendo-los-n%C3%BAmeros-de-1-al-10)  
   * [Contando los caracteres de una cadena](#contando-los-caracteres-de-una-cadena)  
