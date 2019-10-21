@@ -38,6 +38,7 @@
     * [Ejercicio 6](#ejercicio-6-2)  
     * [Ejercicio 7](#ejercicio-7-2)  
     * [Ejercicio 8](#ejercicio-8-2)  
+    * [Ejercicio 9](#ejercicio-9-2)  
 
 TODO
 * [Autores](#autores)
@@ -1864,6 +1865,7 @@ Al **ejecutarlo**, se incrementan las tres variables, y lo vemos en la **memoria
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej08-2.png)
 
 #### Ejercicio 9
+
 
 
 # Autores
