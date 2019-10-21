@@ -1866,7 +1866,7 @@ Al **ejecutarlo**, se incrementan las tres variables, y lo vemos en la **memoria
 
 #### Ejercicio 9
 
-El acceso a **ambos displays** lo tenemos que hacer usando **sb**, porque son puertos de **salida de byte**
+El acceso a **ambos displays** lo tenemos que hacer usando **sb**, porque son puertos de **salida de byte**. No nos piden sacar dígitos, sino simplemente **escribir** el valor de dos contadores a los **puerto de salida**, por lo que se encenderán diferentes segmentos, sin formar dígitos necesariamente 
 
 ```asm
 #-- Solucion al ejercicio 9
@@ -1905,6 +1905,8 @@ bucle:	#-- Escribir contadores en los puertos de salida de los displays
 	#-- Repetir
 	b bucle
 ```
+
+Lo **ensamblamos** y lo **ejecutamos a baja velocidad**, para ver los **segmentos de los displays**
 
 (Animación)
 
