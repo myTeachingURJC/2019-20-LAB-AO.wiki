@@ -1412,9 +1412,39 @@ También lo podemos contador directamente en el segmento de datos:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej01-3.png). Vemos que hay 6 palabras completas (6 * 4 = 24 bytes) más 3 bytes de la ultima palabra. Que hacen un total de 27 bytes
 
+4. Las **cadenas** se almacenan carácter a carácter, cada uno en una dirección consecutiva, y terminado en '\0'. Por tanto, en la **memoria** tendremos esto:
 
+| Direccion | Carácter |
+|-----------|----------|
+| 0x10010000| 'C' |
+| 0x10010001| 'a' |
+| 0x10010002| 'd' |
+| 0x10010003| 'e' |
+| 0x10010004| 'n' |
+| 0x10010005| 'a' |
+| 0x10010006| ' ' |
+| 0x10010007| '1' |
+| 0x10010008| '\0'|
+| 0x10010009| 'C' |
+| 0x1001000A| 'a' |
+| 0x1001000B| 'd' |
+| 0x1001000C| 'e' |
+| 0x1001000D| 'n' |
+| 0x1001000E| 'a' |
+| 0x1001000F| ' ' |
+| 0x10010010| '2' |
+| 0x10010011| '\0'|
+| 0x10010012| 'C' |
+| 0x10010013| 'a' |
+| 0x10010014| 'd' |
+| 0x10010015| 'e' |
+| 0x10010016| 'n' |
+| 0x10010017| 'a' |
+| 0x10010018| ' ' |
+| 0x10010019| '3' |
+| 0x1001001A| '\0'|
 
-TODO
+Que son exactamente **27 bytes**
 
 # Autores
 
