@@ -497,6 +497,49 @@ TODO
 
 ### Ejercicio 3
 
+La operación de *comparación de registros** (beq) es muy útil para comprobar si un carácter es uno u otro. En este ejericicio la utilizaremos para comprobar si el carácter introducido por el usuario es el '1' ó el '2', y realizar un operacion diferente según su valor
+
+**Escribe** un programa que presente el siguiente menú, con dos opciones:
+
+```
+Menu de opciones
+================
+1. Incrementar contador
+2.Exit
+
+Opcion? :
+```
+
+Cuando el usuario introduce el **carácter '1'**, se incrementará un **contador** y se imprimirá su valor en la consola. Estará inicializado a 0, por lo que la primera vez que se ejecute esta opción aparecerá:
+
+```
+Contador: 1
+```
+
+y se volverá a imprimir el menú. La segunda vez que se introduzca esta opción, obtendremos esto:
+
+```
+Contador: 2
+```
+
+y así sucesivamente. Después de incrementar el contador e imprimirlo en la consola, se volverá a sacar el menú
+
+Si el usuario introduce el carácter '2', el programa terminará, imprimiendo la siguiente cadena:
+
+```
+EXIT: Terminando el programa
+```
+
+Si se introduce una opción no conocida, se mostrará el sigueinte mensaje de error, y se volverá a mostrar el menú de opciones:
+
+```
+ERROR: Opcion invalida
+```
+
+En esta **animación** se muestra el **programa en funcionamiento**. En este ejemplo se solicita **tres veces** la opción 1, por lo que el contador se incrementará hasta 3, luego se introduce una **opción incorrecta**, y por último se **termina**, con la opción 2
+
+(Animación)
+
 
 ### Ejercicio 4
 
