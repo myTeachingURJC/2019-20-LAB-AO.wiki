@@ -1629,9 +1629,9 @@ texto:	.space MAX
 	ecall
 ```
 
-2. Cuando se introduce la cadena "Búsca el carácter X", el **carácter 'X'** está almacenado en al **dirección 0x10010041**
+2. Cuando se introduce la cadena "Búsca el carácter X", el **carácter 'X'** está almacenado en la **dirección 0x10010045**
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej04-1.png)
 
 # Autores
 
