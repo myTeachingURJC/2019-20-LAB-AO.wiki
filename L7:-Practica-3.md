@@ -23,6 +23,7 @@
   * [Comparando si dos registros son diferentes](#comparando-si-dos-registros-son-diferentes)  
 * [Haciendo bucles](#haciendo-bucles)  
   * [Ejemplo: Imprimiendo los números del 1 al 10](#ejemplo-imprimiendo-los-n%C3%BAmeros-de-1-al-10)  
+  * [Contando los caracteres de una cadena](#contando-los-caracteres-de-una-cadena)  
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
