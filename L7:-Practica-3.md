@@ -485,7 +485,9 @@ TODO
 
 ### Ejercicio 1
 
-**Escribe un programa** que pida al usuario **dos números enteros** e imprima el mensaje "IGUALES" si son iguales y "DIFERENTES" si son distintos. Utiliza la **instrucción beq** para hacer la comparación
+**Escribe un programa** que pida al usuario **dos números enteros** e imprima el mensaje "IGUALES" si son iguales y "DIFERENTES" si son distintos. Utiliza la **instrucción beq** para hacer la comparación. En esta animación se muestra cómo debe funcionar:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/Ej01-1.gif)
 
 ### Ejercicio 2
 
