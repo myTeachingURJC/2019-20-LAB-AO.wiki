@@ -618,7 +618,7 @@ Alguien ha escrito un programa en el simulador RARs, que al ensamblarlo produce 
 1. La primera instrucción es un **salto**. ¿A qué dirección se realiza este salto?  
 2. ¿Cuál es, por tanto, la **instrucción** que se ejecuta tras el jal?  
 3. ¿Cuál sería el **código fuente** del programa ensamblador que al ensamblarlo produce ese segmento de código?  
-
+4. **Comprobar** que el código es correcto, **ensamblándolo** y viendo que efectivamente el segmento de código generado es igual al mostrado en la imagen
 
 
 # Autores
