@@ -205,61 +205,6 @@ Empezaremos practicando con la **instrucción beq** que nos permite saber si **d
 
 En este **ejemplo** damos dos valores a los registros **t0** y **t1**, y los comparamos. Si son iguales, se imprime la cadena "IGUALES", pero si son diferentes se imprimirá "DIFERENTES"
 
-```asm
-# Ejemplo de comparacion de dos registros
-# Si el valor dado los registros es el mismo,
-# el programa imprimirá la cadena: "IGALES"
-# de lo contrario imprimirá "DISTINTOS"
-
-
-#-- En el segmento de datos guardamos las
-#-- cadenas a imprimir
-	         .data
-msg_iguales:     .asciz "IGUALES"
-msg_diferentes:  .asciz "DIFERENTES"
-
-#-- Comienzo del programa
-		 .text
-		 
-		 #-- Dar dos valores cualesquiera a los registros t0 y t1
-		 #-- Según si son iguales o no, el programa hará una
-		 #-- cosa u otra. Probaremos poniendo valores iguales primero
-		 li t0, 20
-		 li t1, 20
-		 
-		 #-- Realizar la comparacion
-		 #  ¿t0 == t1?. Si es asi saltar a la etiqueta iguales
-		 beq t0, t1, iguales    
-		 
-		 #-- Si NO son iguales el microprocesador continua
-		 #-- ejecutando instrucciones por aqui
-		 
-		 #-- Imprimimos el mensaje de que NO son iguales 
-		 la a0, msg_diferentes
-		 b print
-		 
-iguales:	#-- Este codigo se ejecuta si los registros son iguales
-		#-- Imprimimos la cadena
-		
-		la a0, msg_iguales
-		
-print:		#-- Imprimir el mensaje. En a0 se encuentra la direccion de
-                #-- la cadena a imprimir
-                li a7, 4
-                ecall 
-                
-                #-- Terminar
-                li a7, 10
-                ecall
-```
-
-La clave está en la **instrucción beq**:
-
-```asm
-beq t0, t1, iguales
-```
-Cuando **t0** y **t1** son **iguales**, el micro **ejecuta** las instrucciones que están a partir de la **etiqueta iguales**. En caso contrario, continúa ejecutando las que están a continuación del beq
-
 La **lógica** que se está implementando en el programa es el equivalente al **if** de los lenguajes de **alto nivel**:
 
 ```python
@@ -268,6 +213,68 @@ La **lógica** que se está implementando en el programa es el equivalente al **
   else:
     print("DIFERENTES")
 ```
+
+Este es el programa en **ensamblador**
+
+```asm
+#-- Comparar el valor de dos registros
+#-- Si son iguales imprime el mensaje "IGUALES"
+#-- Si son diferentes, se imprime "DIFERENTES"
+
+	.include "servicios.asm"
+	
+	#-- Valores constantes a comparar
+	.eqv VALOR1 10
+	.eqv VALOR2 10
+	
+	.data
+	
+	#-- Mensajes a imprimir en la consola
+msg_iguales:     .string "IGUALES\n"
+msg_diferentes:  .string "DIFERENTES\n"
+
+	.text
+	
+	#-- Inicializar los registro t0 y t1 con dos valores
+	li t0, VALOR1
+	li t1, VALOR2
+	
+	#-- Realizar la comparacion de t0 y t1
+	beq t0, t1, iguales
+	
+	#-- NO son iguales. 
+	#-- Imprmir el mensaje "DIFERENTES"
+	la a0, msg_diferentes
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Para terminar saltamos al codigo que hemos definido
+	#-- para terminar. RECUERDA: es conveniente que SOLO haya un 
+	#-- PUNTO DE SALIDA
+	b fin
+	
+	#-- Son iguales. Se imprime el mensaje IGUALES
+iguales:
+
+	la a0, msg_iguales
+	li a7, PRINT_STRING
+	ecall
+
+
+	#-- PUNTO DE SALIDA
+	#-- BUENAS PRÁCTICAS DE PROGRAMACIÓN: que el punto de salida sea UNICO	
+fin:	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+La clave está en la **instrucción beq**:
+
+```asm
+beq t0, t1, iguales
+```
+Cuando **t0** y **t1** son **iguales**, el micro **ejecuta** las instrucciones que están a partir de la **etiqueta iguales**. En caso contrario, continúa ejecutando las que están a continuación del beq
 
 Al **ejecutarlo** vemos que en la consola aparece la cadena **IGUALES**
 
