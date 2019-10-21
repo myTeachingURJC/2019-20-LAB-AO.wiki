@@ -524,7 +524,7 @@ Contador: 2
 
 y así sucesivamente. Después de incrementar el contador e imprimirlo en la consola, se volverá a sacar el menú
 
-Si el usuario introduce el carácter '2', el programa terminará, imprimiendo la siguiente cadena:
+Si el usuario introduce el **carácter '2'**, el programa terminará, imprimiendo la siguiente cadena:
 
 ```
 EXIT: Terminando el programa
