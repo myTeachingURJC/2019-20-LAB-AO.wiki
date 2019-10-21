@@ -586,6 +586,8 @@ En esta **animación** lo puedes ver en funcionamiento
 
 ### Ejercicio 7
 
+**Escribe** un programa que **pida números enteros** al usuario, los sume, imprima el total y termine. El número 0 se utiliza como terminador: al introducirse, el programa deja de pedir números y muestra el resultado de la suma
+
 
 ### Ejercicio 8
 
