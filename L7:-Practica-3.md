@@ -22,6 +22,7 @@
   * [Ejemplo: Comprobar si dos registros son iguales](#ejemplo-comprobar-si-dos-registros-son-iguales)  
   * [Comparando si dos registros son diferentes](#comparando-si-dos-registros-son-diferentes)  
 * [Haciendo bucles](#haciendo-bucles)  
+  * [Ejemplo: Imprimiendo los números del 1 al 10](#ejemplo-imprimiendo-los-n%C3%BAmeros-de-1-al-10)  
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
