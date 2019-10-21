@@ -570,6 +570,11 @@ En esta **animación** se muestra el **programa en funcionamiento**. En este eje
 
 ### Ejercicio 5
 
+**Escribe** un programa que pida al usuario que **introduzca una cadena**, que **calcule su longitud**, la **imprima** en la consola y **termine**. El **tamaño máximo** de la cadena será de **1024 bytes**. Ten en cuenta que el servicio READ_STRING introduce el carácter **'\n'** al final de la cadena. Usa este carácter para encontrar el final
+
+En esta **animación** se muestra el programa en funcionamiento:
+
+(animación)
 
 ### Ejercicio 6
 
