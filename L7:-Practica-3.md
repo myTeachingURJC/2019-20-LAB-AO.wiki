@@ -602,7 +602,12 @@ Para un valor de la constante **N = 10**, la **salida** del programa es:
 
 ### Ejercicio 9 
 
-TODO: numero de 'a's
+**Escribe** un programa que pida al usuario una cadena (de tamaño máximo 1024 bytes) y cuente la cantidad de caracteres 'a' que hay en ella. Ese resultado lo debe mostrar en la consola
+
+Este es una **aminación** con el **funcionamiento** del programa:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/Ej09-1.gif)
+
 
 ### Ejercicio 10
 
