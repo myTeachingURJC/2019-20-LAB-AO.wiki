@@ -1386,6 +1386,20 @@ Solución a los ejercicios de la [Sesión de laboratorio L6:2-3](https://github.
 
 #### Ejercicio 1
 
+1. Las cadenas en **tiempo de compilación** se definen con la directiva **.string** (.asciz es equivalente). El programa pedido es el siguiente:
+
+```asm
+#-- Solucion Ejercicio 1
+
+	.data
+	
+	.string "Cadena 1"
+	.string "Cadena 2"
+	.string "Cadena 3"
+```
+
+2. 
+
 TODO
 
 # Autores
