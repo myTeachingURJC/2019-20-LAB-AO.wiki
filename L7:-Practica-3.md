@@ -292,7 +292,7 @@ En esta **animación** se muestra el funcionamiento. Primero se asigna el mismo 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/beq-02.gif)
 
-### Comparando si dos registros son diferentes
+### Comprobando si dos registros son diferentes
 
 La condición de que **dos registros sean diferentes** se comprueba con la **instrucción bne** que realiza un salto si NO son iguales. Es justo la **contraria** de beq
 
