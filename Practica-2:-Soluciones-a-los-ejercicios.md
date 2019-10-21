@@ -1633,6 +1633,8 @@ texto:	.space MAX
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej04-1.png)
 
+#### Ejercicio 5
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
