@@ -588,6 +588,9 @@ En esta **animación** lo puedes ver en funcionamiento
 
 **Escribe** un programa que **pida números enteros** al usuario, los sume, imprima el total y termine. El número 0 se utiliza como terminador: al introducirse, el programa deja de pedir números y muestra el resultado de la suma
 
+En esta **animación** se muestra un ejemplo de funcionamiento
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/Ej07-1.gif)
 
 ### Ejercicio 8
 
