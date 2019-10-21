@@ -564,7 +564,7 @@ En esta **animación** se muestra el **programa en funcionamiento**. En este eje
 
 ### Ejercicio 4
 
-**Escribe** un programa que pida al usuario que introduzca un número entero (n), se impriman en pantalla los números de 1 hasta n, separados por una el carácter ','y termine. En esta **animación** se muestra un ejemplo de funcionamiento del programa. Se ejecuta dos veces. En la primera se introduce n=5, y e la segunda n=10:
+**Escribe** un programa que pida al usuario que introduzca un **número entero** (n), se **impriman** en pantalla los números de **1** hasta **n**, separados por una el carácter ','y termine. En esta **animación** se muestra un **ejemplo** de funcionamiento del programa. Se ejecuta dos veces. En la primera se introduce **n=5**, y e la segunda **n=10**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/Ej04-1.gif)
 
