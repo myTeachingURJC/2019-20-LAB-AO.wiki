@@ -16,7 +16,9 @@
 [L5: Práctica 2-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L5:-Practica-2): Inst. ecall  
 [L6: Práctica 2-3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L6:-Practica-2): Cadenas  
 
-### P3: Bucles. Saltos condicionales  
+### P3: Bucles y Saltos condicionales  
+[L7: Práctica 3-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L7:-Practica-3): Saltos y bucles  
+
 ### P4: Subrutinas  
 ### P5: Memoria Dinámica  
 ### SOLUCIONES  
