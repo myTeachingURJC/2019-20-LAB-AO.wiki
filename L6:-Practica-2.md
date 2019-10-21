@@ -830,7 +830,7 @@ v1:	.byte 0xAA
 
 ### Ejercicio 6
 
-**Escribe** un programa en el que se defina la cadena "Hola\n" en tiempo de compilación. El programa la imprmirá en la consola. A continuación accederá a memoria y cambiará el carácter 'a' por una 'i', e imprimirá la nueva cadena. Al ejecutar el programa, en la consola deberá aparecer lo siguiente:
+**Escribe** un programa en el que se defina la cadena "Hola\n" en **tiempo de compilación**. El programa la **imprimirá** en la consola. A continuación accederá a memoria y **cambiará** el carácter 'a' por una 'i', e imprimirá la nueva cadena. Al ejecutar el programa, en la consola deberá aparecer lo siguiente:
 
 ```
 Hola
