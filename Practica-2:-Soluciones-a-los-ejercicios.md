@@ -1576,7 +1576,62 @@ msg3:   .string "La suma es: "
 
 #### Ejercicio 4
 
+Este ejercicio es para practicar con las **cadenas** definidas en **tiempo de ejecución**. Hay que usar la **directiva .space** para reservar espacio para su almacenamiento. Tenemos que calcular su **tamaño máximo**. En este ejericcio nos dicen explícitamente que el tamaño máximo debe ser de **1024**. Si no nos dijeran, estbleceríamos nosotros su valor (un valor sensato) 
 
+1. Este es el **programa**. Usamos la **constante MAX** para establecer el tamaño máximo. La usamos con la directiva **.space** y con el servicio READ_STRING. Así, si queremos establecer otro valor sólo hay que modificar esta constante al comienzo del programa
+
+```asm
+#-- Solucion ejercicio 4
+#-- Lectura de una cadena
+#-- Se pide al usuario que introduzca un texto
+#-- que luego se imprime en la consola
+
+	#-- Codigo de servicios
+	.include "servicios.asm"
+	
+	#-- Tamaño máximo del texto
+	.eqv MAX 1024
+
+	.data
+	
+	#-- Mensajes de salida
+msg1:	.string "Introduce un texto: "
+msg2:   .string "Esto es lo que has escrito: \n"
+
+	#-- Texto introducido por el usuario
+texto:	.space MAX
+
+	.text
+	
+	#-- Imprimir mensaje 1 pidiendo un texto
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+
+	#-- Leer texto introducido
+	la a0, texto
+	li a1, MAX
+	li a7, READ_STRING
+	ecall
+	
+	#-- Imprimir mensaje 2
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir texto introducido por el usuario
+	la a0, texto
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+2. Cuando se introduce la cadena "Búsca el carácter X", el **carácter 'X'** está almacenado en al **dirección 0x10010041**
+
+(Dibujo)
 
 # Autores
 
