@@ -282,7 +282,7 @@ Al **ejecutarlo** vemos que en la consola aparece la cadena **IGUALES**
 
 En esta **animación** se muestra el funcionamiento. Primero se asigna el mismo valor a ambos registros, y se comprueba que se obtiene la cadena "IGUALES". Luego se vuelve a ejecutar pero colocando valores diferentes: ahora aparece la cadena "DIFERENTES"
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/beq-02.gif)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/beq-02.gif)
 
 ### Ejemplo 4: Comparando si dos registros son diferentes
 
