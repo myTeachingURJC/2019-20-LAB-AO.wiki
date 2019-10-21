@@ -594,10 +594,16 @@ En esta **animación** se muestra un ejemplo de funcionamiento
 
 ### Ejercicio 8
 
+TODO: Fibonacci
 
 ### Ejercicio 9 
 
+TODO: numero de 'a's
+
 ### Ejercicio 10
+
+TODO: Jal.... ¿qué instrucción se ejecuta a continuación?
+
 
 
 # Autores
