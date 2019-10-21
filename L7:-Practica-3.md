@@ -7,7 +7,12 @@
   * SAM: Miércoles, 23-Octubre-2019
   * Teleco: Viernes,25-Octubre-2019  
 * **Objetivos de la sesión**:
-  TODO
+  * Comprender el concepto de "salto"
+  * Aprender cómo el procesador toma decisiones
+  * Saber aplicar las intrustrucciones de salto condicional para:
+    * Hacer bucles que terminen cuando se cumple una condición
+    * Comparar valores en los registros
+  * Practicar. Practicar. Practicar
   
 ## Contenido
 
