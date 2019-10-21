@@ -40,8 +40,6 @@
     * [Ejercicio 8](#ejercicio-8-2)  
     * [Ejercicio 9](#ejercicio-9-2)  
   * [Ejercicio 10](#ejercicio-10-2)  
-
-TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
@@ -1958,7 +1956,7 @@ bucle:
 
 En esta **animación** se muestra en funcionamiento
 
-(Animacion)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej10-1.gif)
 
 # Autores
 
