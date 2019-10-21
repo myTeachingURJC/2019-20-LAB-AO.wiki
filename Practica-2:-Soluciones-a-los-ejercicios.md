@@ -1636,6 +1636,46 @@ texto:	.space MAX
 
 #### Ejercicio 5
 
+1. La cadena ocupa 5 bytes (4 caracteres + el \0). A continuación hay definidos 4 bytes, por lo que el **tamaño total** es de 5 + 4 = **9 bytes**. Esta es la posición de los elementos en el segmento de datos:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej05-1.png)
+
+2. En total los datos ocupan **3 palabras**, aunque de la última sólo se usa un bytes
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej05-2.png)
+
+3. Los **bytes almacenados**, en orden, son '1','2','3','4','\0',0xAA,0xBB,0xCC, 0xDD
+
+4. Al ejecutarlo se produce un **error en tiempo de ejecución** (una excepción). Estos errores se consideran graves, porque se aborta el programa por completo. En concreto, es un error de alineamiento de palabras
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej05-3.png)
+
+5. Como no está claro el propósito del programa, porque el programador **no ha puesto comentarios**, vamos a analizar las diferentes alternativas. El error es debido a que se está intentando **leer la palabra** que está en la **direcciónn 0x10010005**, que **NO** está alineada. Una solución es alinearla, colocando **.align 2**:
+
+```asm
+#-- Solución ejercicio 5
+	
+	.data
+	
+	.string "1234"
+	
+	#-- Solucion 1: Alinear la etiqueta v1
+	.align 2
+	
+v1:	.byte 0xAA
+	.byte 0xBB
+	.byte 0xCC
+	.byte 0xDD
+	
+	.text
+	
+	la t0, v1
+	lw t1, 0(t0)
+	
+	li a7,10
+	ecall
+```
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
