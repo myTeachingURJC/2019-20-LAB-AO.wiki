@@ -201,7 +201,9 @@ Las instrucciones básicas de **salto condicional** son: **beq**, **bne**, **bge
 
 ### Ejemplo: Comprobar si dos registros son iguales
 
-En este ejemplo damos dos valores a los registros **t0** y **t1**. Utilizando la **instrucción beq** los comparamos, y si se imprimen mensajes diferentes en la consola dependiendo de si son **iguales** o **no**. Cuando son iguales se imprime el mensaje "IGUALES", y en caso contrario "DIFERENTES"
+Empezaremos practicando con la **instrucción beq** que nos permite saber si **dos registros son iguales** o no. En caso de ser iguales se realiza un **salto**. Si no son iguales se **continúa ejecutando** el código que sigue a beq
+
+En este **ejemplo** damos dos valores a los registros **t0** y **t1**, y los comparamos. Si son iguales, se imprime la cadena "IGUALES", pero si son diferentes se imprimirá "DIFERENTES"
 
 ```asm
 # Ejemplo de comparacion de dos registros
