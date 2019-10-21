@@ -284,11 +284,22 @@ En esta **animación** se muestra el funcionamiento. Primero se asigna el mismo 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/beq-02.gif)
 
-### Ejemplo 4: Comparando si dos registros son diferentes
+### Comparando si dos registros son diferentes
 
-La **instrucción bne** realiza un **salto** si los **dos registros** indicados son **diferentes**. Es la instrucción dual de beq (hace justo lo contrario)
+La condición de que **dos registros sean diferentes** se comprueba con la **instrucción bne** que realiza un salto si NO son iguales. Es justo la **contraria** de beq
 
-Este programa es el mismo que el ejemplo 3, pero usando **bne** en lugar de **beq**:
+Como **ejemplo** haremos el **mismo ejemplo anterio**r de comparación de dos números, pero usando **bne** en lugar de beq. Si los números son **diferentes**, se imprime el mensaje "DIFERENTES" y si son iguales se imprime "IGUALES"
+
+Si lo expresásemos en un **lenguaje de alto nivel**, este sería el código:
+
+```python
+if t0 != t1:
+  print("DIFERENTES")
+else:
+  print("IGUALES")
+```
+
+Este es el **programa en ensamblador**:
 
 ```asm
 #-- Comparar el valor de dos registros
@@ -350,14 +361,7 @@ bne t0,t1, no_iguales
 ```
 Si los registros **t0** y **t1** son diferentes, salta a ejecutar el código situado a partir de la **etiqueta no_iguales**. En caso contrario continúa ejecutando las instrucciones que están a **continuación de bne**
 
-Si lo expresamos en **lógica** de un **lenguaje de alto nivel**, este programa hace lo siguiente:
 
-```python
-if t0 != t1:
-  print("DIFERENTES")
-else:
-  print("IGUALES")
-```
 
 ## Haciendo bucles
 
