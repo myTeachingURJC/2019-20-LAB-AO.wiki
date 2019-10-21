@@ -284,51 +284,56 @@ La **instrucción bne** realiza un **salto** si los **dos registros** indicados 
 Este programa es el mismo que el ejemplo 3, pero usando **bne** en lugar de **beq**:
 
 ```asm
-# Ejemplo de comparacion de dos registros, usando bne
-# Si el valor dado los registros es el mismo,
-# el programa imprimirá la cadena: "IGALES"
-# de lo contrario imprimirá "DISTINTOS"
+#-- Comparar el valor de dos registros
+#-- Si son iguales imprime el mensaje "IGUALES"
+#-- Si son diferentes, se imprime "DIFERENTES"
+
+	.include "servicios.asm"
+	
+	#-- Valores constantes a comparar
+	.eqv VALOR1 10
+	.eqv VALOR2 10
+	
+	.data
+	
+	#-- Mensajes a imprimir en la consola
+msg_iguales:     .string "IGUALES\n"
+msg_diferentes:  .string "DIFERENTES\n"
+
+	.text
+	
+	#-- Inicializar los registro t0 y t1 con dos valores
+	li t0, VALOR1
+	li t1, VALOR2
+	
+	#-- Realizar la comparacion de t0 y t1
+	beq t0, t1, iguales
+	
+	#-- NO son iguales. 
+	#-- Imprmir el mensaje "DIFERENTES"
+	la a0, msg_diferentes
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Para terminar saltamos al codigo que hemos definido
+	#-- para terminar. RECUERDA: es conveniente que SOLO haya un 
+	#-- PUNTO DE SALIDA
+	b fin
+	
+	#-- Son iguales. Se imprime el mensaje IGUALES
+iguales:
+
+	la a0, msg_iguales
+	li a7, PRINT_STRING
+	ecall
 
 
-#-- En el segmento de datos guardamos las
-#-- cadenas a imprimir
-	         .data
-msg_iguales:     .asciz "IGUALES"
-msg_diferentes:  .asciz "DIFERENTES"
-
-#-- Comienzo del programa
-		 .text
-		 
-		 #-- Dar dos valores cualesquiera a los registros t0 y t1
-		 #-- Según si son iguales o no, el programa hará una
-		 #-- cosa u otra. Probaremos poniendo valores iguales primero
-		 li t0, 20
-		 li t1, 25
-		 
-		 #-- Realizar la comparacion
-		 #  ¿t0 != t1?. Si es asi saltar a la etiqueta no_iguales
-		 bne t0, t1, no_iguales    
-		 
-		 #-- Si son iguales el microprocesador continua
-		 #-- ejecutando instrucciones por aqui
-		 
-		 #-- Imprimimos el mensaje de que son iguales 
-		 la a0, msg_iguales
-		 b print
-		 
-no_iguales:	#-- Este codigo se ejecuta si los registros son diferentes
-		#-- Imprimimos la cadena
-		
-		la a0, msg_diferentes
-		
-print:		#-- Imprimir el mensaje. En a0 se encuentra la direccion de
-                #-- la cadena a imprimir
-                li a7, 4
-                ecall 
-                
-                #-- Terminar
-                li a7, 10
-                ecall      
+	#-- PUNTO DE SALIDA
+	#-- BUENAS PRÁCTICAS DE PROGRAMACIÓN: que el punto de salida sea UNICO	
+fin:	
+	#-- Terminar
+	li a7, EXIT
+	ecall
 ```
 
 La **instrucción clave** es:
