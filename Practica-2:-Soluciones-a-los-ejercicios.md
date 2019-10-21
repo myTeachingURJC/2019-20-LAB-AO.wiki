@@ -1906,9 +1906,12 @@ bucle:	#-- Escribir contadores en los puertos de salida de los displays
 	b bucle
 ```
 
-Lo **ensamblamos** y lo **ejecutamos a baja velocidad**, para ver los **segmentos de los displays**
+Lo **ensamblamos** y lo **ejecutamos a baja velocidad**, para ver los **segmentos de los displays**. En esta **animación** lo vemos en **funcionamiento**:
 
-(Animación)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej09-1.gif)
+
+#### Ejercicio 10
+
 
 # Autores
 
