@@ -1404,6 +1404,9 @@ Solución a los ejercicios de la [Sesión de laboratorio L6:2-3](https://github.
 
 Si la vemos en **ASCII**, su contenido es: **1 an**
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej01-2.png)
+
+3. Lo podemos contar de varias formas. Una es contando los **caracteres** que hay en las cadenas, contabilizando también los **'\0**' de terminación de cada cadena. Así cada cadena tiene en total 9 bytes, y como hay 3 cadenas, nos sale un total de 9 * 3 = **27 bytes**
 
 
 TODO
