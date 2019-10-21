@@ -473,7 +473,7 @@ TODO
 
 ### Ejercicio 1
 
-TODO: comparar dos enteros introducidos por el usuario. Pedir dos números. En la consola se imprimirá el mensaje "IGUALES" si son iguales, o "DIFERENTES" si son distintos
+**Escribe un programa** que pida al usuario **dos números enteros** e imprima el mensaje "IGUALES" si son iguales y "DIFERENTES" si son distintos
 
 ### Ejercicio 2
 
