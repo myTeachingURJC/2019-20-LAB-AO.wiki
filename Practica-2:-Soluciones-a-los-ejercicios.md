@@ -1449,6 +1449,72 @@ Que son exactamente **27 bytes**
 
 #### Ejercicio 2
 
+Las cadenas se definen en **tiempo de compilación** con **.string** (o .asciz, que es equivalente). Para imprimirlas se invoca dos veces al servicio de **PrintString**
+
+```asm
+#-- Solucion Ejercicio 2
+
+	.eqv PRINT_STRING 4
+	.eqv EXIT         10
+
+	.data
+	
+cad1:	.string "Hola\n"
+cad2:	.string "Adios\n"
+	
+		
+	.text
+	
+	#-- Imprimir la primera cadena
+	la a0, cad1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir la segunda cadena
+	la a0, cad2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+En vez de usar "numeros mágicos" para los **códigos** de los servicios de **EXIT** y **PrintString**, se han definido **identificadores**, como ya sabemos hacer. Sin embargo, a partir de ahora estos códigos los incluiremos en un **fichero separado** (servicios.asm) y usaremos **.include** para incluirlos en nuestros programas. Así, el código quedaría de esta forma:
+
+```asm
+#-- Solucion Ejercicio 2
+
+	.include "servicios.asm"
+
+	.data
+	
+cad1:	.string "Hola\n"
+cad2:	.string "Adios\n"
+	
+		
+	.text
+	
+	#-- Imprimir la primera cadena
+	la a0, cad1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir la segunda cadena
+	la a0, cad2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+Al **ensamblarlo** y ejecutarlo vemos las **cadenas** en la consola:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej02-1.png)
+
+#### Ejercicio 3
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
