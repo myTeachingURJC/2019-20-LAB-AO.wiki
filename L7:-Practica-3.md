@@ -431,9 +431,9 @@ while (t0 < MAX):
 
 Al **ejecutar** el programa, vemos los números del 1 al 10 impresos en la consola
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/beq-03.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/bucle-01.png)
 
-### Ejemplo 6: Contando la longitud de una cadena
+### Contando los caracteres de una cadena
 
 Este programa calcula el **número de caracteres** que hay en una **cadena**. Cuando se usa la directiva **.asciz** para almacenar cadenas, se sitúa un **0** al final para indicar su terminación. El programa usa un puntero, **t0**, para acceder a todos los elementos de la cadena hasta que alguno de ellos es 0. En ese caso se la llegado al **final**, y se imprime su longitud
 
