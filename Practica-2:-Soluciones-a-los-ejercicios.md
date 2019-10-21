@@ -1446,6 +1446,8 @@ También lo podemos contador directamente en el segmento de datos:
 
 Que son exactamente **27 bytes**
 
+#### Ejercicio 2
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
