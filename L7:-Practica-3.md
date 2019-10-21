@@ -492,6 +492,7 @@ TODO
 
 ### Ejercicio 2
 
+**Modificar** el programa anterior para que **funcione exactamente igual**, pero usando la **instrucción bne** en vez de beq
 
 ### Ejercicio 3
 
