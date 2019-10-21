@@ -1408,6 +1408,11 @@ Si la vemos en **ASCII**, su contenido es: **1 an**
 
 3. Lo podemos contar de varias formas. Una es contando los **caracteres** que hay en las cadenas, contabilizando también los **'\0**' de terminación de cada cadena. Así cada cadena tiene en total 9 bytes, y como hay 3 cadenas, nos sale un total de 9 * 3 = **27 bytes**
 
+También lo podemos contador directamente en el segmento de datos:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej01-3.png). Vemos que hay 6 palabras completas (6 * 4 = 24 bytes) más 3 bytes de la ultima palabra. Que hacen un total de 27 bytes
+
+
 
 TODO
 
