@@ -485,7 +485,7 @@ TODO
 
 ### Ejercicio 1
 
-**Escribe un programa** que pida al usuario **dos números enteros** e imprima el mensaje "IGUALES" si son iguales y "DIFERENTES" si son distintos
+**Escribe un programa** que pida al usuario **dos números enteros** e imprima el mensaje "IGUALES" si son iguales y "DIFERENTES" si son distintos. Utiliza la **instrucción beq** para hacer la comparación
 
 ### Ejercicio 2
 
