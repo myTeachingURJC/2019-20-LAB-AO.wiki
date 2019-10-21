@@ -775,7 +775,7 @@ Y sobre todo. **Practica**. **Practica**. **Practica***
 
 ### Ejercicio 2
 
-**Escribe** un programa que defina las dos cadenas siguientes: "Hola\n" y "Adios\n" en tiempo de compilación, y que las imprima por la consola, de manera independiente (primero una cadena y luego la otra)
+**Escribe** un programa que defina las dos cadenas siguientes: "Hola\n" y "Adios\n" en **tiempo de compilación**, y que las **imprima por la consola**, de manera independiente (primero una cadena y luego la otra)
 
 ### Ejercicio 3
 
