@@ -1695,6 +1695,28 @@ v1:	.word 0xDDCCBBAA
 	li a7,10
 	ecall
 ```
+6. Otra posibilidaad es que el programador en realidad sólo quería leer el **byte** situado en **v1**, pero hay una errata y puso **lw** en lugar de **lb**. En ese caso hay que sustutir lw por lb y ya no se producirá el error de alineamiento
+
+```asm
+#-- Solución ejercicio 5
+	
+	.data
+	
+	.string "1234"
+v1:	.byte 0xAA
+	.byte 0xBB
+	.byte 0xCC
+	.byte 0xDD
+	
+	.text
+	
+	la t0, v1
+	lb t1, 0(t0)
+	
+	li a7,10
+	ecall
+```
+
 
 # Autores
 
