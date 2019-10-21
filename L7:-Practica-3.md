@@ -441,51 +441,63 @@ Los bucles nos sirven **recorrer cadenas**, detectando cuándo se llega al final
 Este programa calcula el **número de caracteres** que hay en una **cadena**. El programa usa un puntero, **t0**, para acceder a todos los elementos de la cadena hasta que alguno de ellos es **0**. En ese momento se imprime su **longitud**
 
 ```asm
-# Calcular la longitud de una cadena
-	.data
-cad1:	.asciz "Cadena de prueba"
+#-- Ejemplo de uso de bucles
+#-- Recorrer una cadena para calcular su longitud
 
-#-- Comienzo del programa
-	.text
-
-	#-- Usamos el registro t0 para contener la direccion
-	#-- del caracter actual
-	la t0, cad1
+	.include "servicios.asm"
 	
-	#-- Usamos el registro t1 como contador de caracteres
+	.data
+cad:	.string "Cadena de prueba"
+msg:    .string "Longitud de la cadena: "
+	
+	.text
+	
+	#-- t0 es el puntero a la cadena
+	la t0, cad
+	
+	#-- t1 es el contador de caracteres de la cadena
 	li t1, 0
 
 bucle:	
-	#-- Leer el caracter actual (apuntado por t0)
+	#--- Leer el primer caracter de la cadena
 	lb t2, 0(t0)
 	
-	#-- Es 0? Si: terminar. Hemos llegado al final
-	beq t2, zero, fin
-
-	#-- No se ha llegado al final
-	#-- Apuntar al siguiente caracter: t0 = t0 + 1
-	addi t0, t0, 1
+	#-- Si el caracter es zero, hemos terminado de 
+	#-- recorrer la cadena
+	beq t2, zero, fin_bucle
 	
-	#-- Incrementar el contador de caracteres
-	#-- t1 = t1 + 1
+	#-- El caracter NO es cero. Incrementar el contador
 	addi t1, t1, 1
 	
-	#-- Repetir el bucle
-	b bucle		
+	#-- Apuntar al siguiente caracter
+	addi t0, t0, 1
 	
-fin:	#-- Imprimir la longitud de la cadena
+	#-- Repetir
+	b bucle
+	
+	
+	#-- Se ha alcanzado el final de la cadena
+fin_bucle:
+	
+	#-- Print "Longitud cadena: "
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir el numero de carateres, que está
+	#-- en el contador t1
 	mv a0, t1
-	li a7, 1
-	ecall  #-- PrintInt
-			 
-        #-- Terminar
-        li a7, 10
-        ecall           
+	li a7, PRINT_INT
+	ecall 
+
+	#-- Terminar
+	li a7, EXIT
+	ecall     
 ```
 
 Al ejecutar el programa obtenemos **16**, que es efectivamente la longitud de la cadena usada de ejemplo
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/beq-04.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/bucle-02.png)
 
 ## TODO
 
