@@ -30,7 +30,8 @@
     * [Ejercicio 9](#ejercicio-9-1)  
     * [Ejercicio 10](#ejercicio-10-1)  
   * [Sesión-6](#sesi%C3%B3n-6)  
-    * [Ejercicio 1](#ejercicio-1-2)
+    * [Ejercicio 1](#ejercicio-1-2)  
+    * [Ejercicio 2](#ejercicio-2-2)  
 
 TODO
 * [Autores](#autores)
