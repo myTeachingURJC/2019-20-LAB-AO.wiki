@@ -20,6 +20,7 @@
   * [Salto con offset-0: Bucle infinito en una instrucción](#salto-con-offset-0-bucle-infinito-de-una-instrucci%C3%B3n)  
 * [Saltos condicionales](#saltos-condicionales)  
   * [Ejemplo: Comprobar si dos registros son iguales](#ejemplo-comprobar-si-dos-registros-son-iguales)  
+  * [Comparando si dos registros son diferentes](#comparando-si-dos-registros-son-diferentes)  
 TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
