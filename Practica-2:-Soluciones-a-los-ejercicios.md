@@ -1398,7 +1398,13 @@ Solución a los ejercicios de la [Sesión de laboratorio L6:2-3](https://github.
 	.string "Cadena 3"
 ```
 
-2. 
+2. **Ensamblamos** el programa y observamos el contenido de la **segunda palabra**. En hexadecimal es: **0x3120616e**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej01-1.png)
+
+Si la vemos en **ASCII**, su contenido es: **1 an**
+
+
 
 TODO
 
