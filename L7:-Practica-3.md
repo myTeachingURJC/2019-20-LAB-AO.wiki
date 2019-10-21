@@ -580,6 +580,10 @@ En esta **animación** se muestra el programa en funcionamiento:
 
 **Escribe** un programa que pida al usuario dos números enteros (n1 y n2) y te indique en la pantalla cuál es la relación entre ellos, imprimiendo alguna de estas cadenas:  "n1 < n2", "n1 == n2" o "n1 > n2"
 
+En esta **animación** lo puedes ver en funcionamiento
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/Ej06-1.gif)
+
 ### Ejercicio 7
 
 
