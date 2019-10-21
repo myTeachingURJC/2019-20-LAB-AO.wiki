@@ -800,7 +800,7 @@ En esta animación se muestra un ejemplo:
 
 ### Ejercicio 5
 
-**Analiza** el siguiente programa y responde a las preguntas. El **código** lo ha hecho una persona que no ha puesto ningún comentario, por lo que no está claro cuál es el propósito del código
+**Analiza** el siguiente programa y responde a las preguntas. El **código** lo ha hecho una persona que no ha puesto **ningún comentario**, por lo que no está claro cuál es el propósito del código
 
 ```asm
 	.data
