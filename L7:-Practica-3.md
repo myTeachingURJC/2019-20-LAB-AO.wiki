@@ -497,9 +497,9 @@ TODO
 
 ### Ejercicio 3
 
-La operación de **comparación de registros** (beq) es muy útil para comprobar si un carácter es uno u otro. En este ejericicio la utilizaremos para comprobar si el carácter introducido por el usuario es el '1' ó el '2', y realizar un operacion diferente según su valor
+La operación de **comparación de registros** (beq) es muy útil para comprobar si un carácter es uno u otro. En este ejericicio la utilizaremos para comprobar si el **carácter** introducido por el usuario es el '1' ó el '2', y realizar un operacion diferente según su valor
 
-**Escribe** un programa que presente el siguiente menú, con dos opciones:
+**Escribe** un programa que presente el siguiente **menú**, con dos opciones:
 
 ```
 Menu de opciones
