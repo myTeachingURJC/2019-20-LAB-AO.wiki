@@ -365,46 +365,51 @@ Por lo demás, este código es **prácticamente igual** al del ejemplo anterior.
 
 Las instrucciones de **salto condicional** nos permite hacer **bucles** que terminen cuando se **cumpla una condición de salida**
 
-### Ejemplo 5: Imprimiendo los números de 1 al 10
+### Ejemplo: Imprimiendo los números de 1 al 10
 
-La **instrucción blt** realiza un **salto** si el primer registro es **estrictamente menor** que el segundo. Esto es muy útil para hacer, por ejemplo bucles que terminen cuando se alcanza un valor máximo
+La **instrucción blt** realiza un **salto** si el primer registro es **estrictamente menor** que el segundo. Esto es muy útil para hacer, por ejemplo **bucles** que terminen cuando se alcanza un **valor máximo**
 
-Eso es justo lo que hace el ejemplo 5: se utiliza el **registro t0** para **contar** de **1** a **10**. Mientras que t0 sea **menor a 11**, se repite el bucle. En cuanto es 11, se termina
+En este ejemplo se utiliza el **registro t0** para **contar** de **1** a **10**. Mientras que t0 sea **menor a 10**, se repite el bucle. En cuanto es 10, se termina
 
 ```asm
-# Imprimir los numeros del 1 al 10
-# Ejemplo de creacion de un bucle
+#-- Ejemplo de uso de bucles
+#-- El programa imprime los números de 1 al 10
+#-- en la consola y termina
 
-#-- Comienzo del programa
-	.text
-
-	#-- Usamos el registro t0 para contar
-	li t0, 1
+	.include "servicios.asm"
 	
-	#-- Usamos t1 para almacenar el valor tope
-	li t1, 11
+	#-- Valor maximo del contador
+	.eqv MAX 10
+	
+	#-- Caracter de salto de linea (\n)
+	.eqv LF 10
+	
+	.text
+	
+	#-- t0 lo usamos de contador: 1,2,3,4...
+	li t0, 0
 	
 bucle:
-	#-- Imprimir t0
-	mv a0, t0
-	li a7, 1
-	ecall  #-- PrintInt
-	
-	#-- Imprimir un espacio
-	#-- para separar los numeros
-	li a0, ' '
-	li a7, 11
-	ecall  #-- PrintChar
-	
-	#-- Incrementar el reg t0
+	#-- Incrementar el contador
 	addi t0, t0, 1
 	
-	#-- Mientras que t0 < 11, repetir bucle
+	#-- Imprimir su valor
+	mv a0, t0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Imprimir '\n' para separar los numeros
+	li a0, LF
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Si t0 < MAX repetir
+	li t1, MAX
 	blt t0, t1, bucle
-			 
-        #-- Terminar
-        li a7, 10
-        ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
 ```
 
 La **instrucción clave** es:
@@ -413,12 +418,14 @@ La **instrucción clave** es:
 blt t0, t1, bucle
 ```
 
-Mientras que **t0 < t1**, se **repite** el bucle. A t1 se le ha asignado el valor constante **11**. El código equivalente en un lenguaje de **alto nivel** sería el siguiente:
+Mientras que **t0 < t1**, se **repite** el bucle. A t1 se le ha asignado el valor constante MAX. El código equivalente en un lenguaje de **alto nivel** sería el siguiente:
 
 ```python
-while(t0 < 11):
-  print(t0)
+t0 = 0
+MAX = 10
+while (t0 < MAX):
   t0 += 1
+  print(t0)
 ```
 
 Al **ejecutar** el programa, vemos los números del 1 al 10 impresos en la consola
