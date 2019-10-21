@@ -498,14 +498,9 @@ Al ejecutar el programa obtenemos **16**, que es efectivamente la longitud de la
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/bucle-02.png)
 
-## TODO
-
-https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L6:-Pr%C3%A1ctica-3
-TODO
-
 ## Actividades NO guiadas
 
-TODO
+**Escribe** muchos programas. Pruébalos. Modifícalos. Piensa en todos los casos posibles. Piensa qué ocurriría si.... Es la única manera de **dominar la programación**. Lo más importante, la clave de todo, es **aprender a pensar**. Es aprender a resolver problemas nuevos
 
 ### Ejercicio 1
 
@@ -574,7 +569,7 @@ En esta **animación** se muestra el **programa en funcionamiento**. En este eje
 
 En esta **animación** se muestra el programa en funcionamiento:
 
-(animación)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/Ej05-1.gif)
 
 ### Ejercicio 6
 
