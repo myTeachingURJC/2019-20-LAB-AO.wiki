@@ -538,8 +538,7 @@ ERROR: Opcion invalida
 
 En esta **animación** se muestra el **programa en funcionamiento**. En este ejemplo se solicita **tres veces** la opción 1, por lo que el contador se incrementará hasta 3, luego se introduce una **opción incorrecta**, y por último se **termina**, con la opción 2
 
-(Animación)
-
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/Ej03-1.gif)
 
 ### Ejercicio 4
 
