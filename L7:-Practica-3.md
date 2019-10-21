@@ -278,9 +278,9 @@ Cuando **t0** y **t1** son **iguales**, el micro **ejecuta** las instrucciones q
 
 Al **ejecutarlo** vemos que en la consola aparece la cadena **IGUALES**
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/beq-01.png) 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/beq-01.png) 
 
-En esta **animación** se muestra el funcionamiento. Inicialmente cuando los dos registros son iguales. Lueg se cambia para que sean diferentes y se prueba
+En esta **animación** se muestra el funcionamiento. Primero se asigna el mismo valor a ambos registros, y se comprueba que se obtiene la cadena "IGUALES". Luego se vuelve a ejecutar pero colocando valores diferentes: ahora aparece la cadena "DIFERENTES"
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/beq-02.gif)
 
