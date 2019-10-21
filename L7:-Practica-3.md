@@ -615,7 +615,7 @@ Alguien ha escrito un programa en el simulador RARs, que al ensamblarlo produce 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/Ej10-1.png)
 
-1. La primera instrucción es un **salto**. ¿A qué dirección se realiza el salto?  
+1. La primera instrucción es un **salto**. ¿A qué dirección se realiza este salto?  
 2. ¿Cuál es, por tanto, la **instrucción** que se ejecuta tras el jal?  
 3. ¿Cuál sería el **código fuente** del programa ensamblador que al ensamblarlo produce ese segmento de código?  
 
