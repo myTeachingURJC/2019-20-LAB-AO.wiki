@@ -22,11 +22,11 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/agvuoVbqBKQ/0.jpg)](https://www.youtube.com/watch?v=agvuoVbqBKQ&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=11)
 
-### Vídeo 2/3: 
+### Vídeo 2/3: Probando el Puerto de salida en un sistema Real
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/0u7cVD8Rjoc/0.jpg)](https://www.youtube.com/watch?v=0u7cVD8Rjoc&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=12)
 
 ### Vídeo 3/3: 
 
