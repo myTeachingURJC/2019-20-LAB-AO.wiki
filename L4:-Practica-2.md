@@ -30,7 +30,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 ### Vídeo 3/3: 
 
-ENN CONSTRUCCIÓN...
+EN CONSTRUCCIÓN...
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
