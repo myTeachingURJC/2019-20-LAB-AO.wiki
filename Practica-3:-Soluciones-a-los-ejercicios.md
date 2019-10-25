@@ -13,6 +13,7 @@
     * [Ejercicio 3](#ejercicio-3)  
     * [Ejercicio 4](#ejercicio-4)  
     * [Ejercicio 5](#ejercicio-5)  
+    * [Ejercicio 6](#ejercicio-6)  
 
 * TODO
 * [Autores](#autores)
@@ -411,6 +412,9 @@ fin_bucle:
 ```
 
 #### Ejercicio 6
+
+```asm
+```
 
 TODO
 
