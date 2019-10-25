@@ -268,6 +268,10 @@ menu_str: .ascii "\n\n"
 
 #### Ejercicio 4
 
+Se define el contador en el **registro t0**, que se incrementa y se imprime en un buble. La condición de terminación del bucle es cuando **t0 es igual** al número **n** introducido por el usuario
+
+Este programa tiene muchas solucionens diferentes. Esta sería una. Pero a tí se te puede ocurrir otra
+
 ```asm
 #-- Solucion al ejercicio 4
 #-- Pedir al usuario que introducezca un numero
@@ -326,6 +330,8 @@ fin_bucle:
 	li a7, EXIT
 	ecall
 ```
+
+
 
 TODO
 
