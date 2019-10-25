@@ -621,6 +621,100 @@ fin:
 
 #### Ejercicio 9
 
+Para resolver este ejercicio hay que **recorrer la cadena de principio** a fin. Cuando el carácter leído sea igual a **'a'** se incrementa el contador de 'a's, almacenado **t1**
+
+Los caracter son números. Para comparar el carácter leido con el de una constante, bien lo indicamos dando su valor ASCII (97) o bien usamos la notación 'a'
+
+Si en **t2** tenemos el carácter actual, leido de la cadena, para comprobar si es igual a 'a' hacemos lo siguiente:
+
+```asm
+li t3, 'a'  ##-- Cargar en t3 el valor (ASCII) del carácter
+beq t2, t3, etiqueta  #-- Saltar a etiqueta si t2 == 'a'
+```
+
+Este es el **programa completo**:
+
+```asm
+#-- Solución al ejercicio 9
+#-- Contar la cantidad de caracteres 'a' que hay en una
+#-- cadena introducida por el usuario
+
+	.include "servicios.asm"
+	
+	#-- Tamaño máximo de la cadena pedida al usuario 
+	.eqv MAX 1024
+	
+	.data
+msg_pide_cad:  .string "Introduce una cadena: "	
+msg_result:    .string "Contador del caracter 'a': "
+
+	#--- Cadena pedida al usuario
+cad:	       .space MAX
+	
+	.text
+	
+	#-- Pedir cadena al usuario
+	
+	la a0, msg_pide_cad
+	li a7, PRINT_STRING
+	ecall
+	
+	la a0, cad
+	li a1, MAX
+	li a7, READ_STRING
+	ecall
+	
+	#-- En t0 metermos el puntero a la cadena, para recorrerla
+	la t0, cad
+	
+	#-- En t1 metemos el contador de 'a's
+	li t1, 0
+	
+	
+bucle:
+
+	#-- Leer el caracter actual
+	lb t2, 0(t0)
+		
+	#-- Comprobar si se ha llegado al final de la cadena
+	beq t2, zero, fin_bucle
+	
+	#-- Comprobar si es el caracter 'a'
+	li t3, 'a'
+	bne t2, t3, continua  #--> NO, continua
+	
+	#-- Se ha encontrado una 'a'
+	#-- Incrementar contador
+	addi t1, t1, 1
+	 
+continua: 
+	
+	#-- Pasar al siguiente caracter: Incrementar puntero
+	addi t0, t0, 1
+	
+	b bucle
+	
+	#--- Imprimir el resultado
+fin_bucle:
+
+	la a0, msg_result
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir el valor del contador de 'a's
+	mv a0, t1
+	li a7, PRINT_INT
+	ecall	
+	
+fin:	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+#### Ejercicio 10
+
+
 TODO
 
 # Autores
