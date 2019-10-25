@@ -6,7 +6,7 @@
   
 ## Contenido
 
-* Práctica 3
+* [Práctica 3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-3:-Soluciones-a-los-ejercicios#pr%C3%A1ctica-3)  
 * TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
