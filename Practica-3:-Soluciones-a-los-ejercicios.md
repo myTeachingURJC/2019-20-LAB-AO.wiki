@@ -18,6 +18,7 @@
     * [Ejercicio 8](#ejercicio-8)  
     * [Ejercicio 9](#ejercicio-9)  
     * [Ejercicio 10](#ejercicio-10)  
+  * [Sesión 8](#sesi%C3%B3n-8)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
