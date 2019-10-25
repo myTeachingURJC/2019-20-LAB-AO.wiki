@@ -154,6 +154,119 @@ fin:	li a7, EXIT
 
 #### Ejercicio 3
 
+El **menú** es en realidad **UNA ÚNICA CADENA**, que tiene caracteres de salto de línea '\n' entre medias. Por tanto, se puede definir usando la directiva .string de esta manera:
+
+```asm
+menu_str:  .string "\n\nMenu de opciones\n================\n1. Incrementar contador\n2.Exit\n\nOpcion? :"
+```
+
+El programa **imprime** el menú en la consola, invocando al servicio **PRINT_STRING**. Luego se invoca el servicio **READ_CHAR** para leer un carácter. En función del carácter introducido, se salta a las etiquetas *opcion1* y *opcion2* para ejecutar la opción que toque. Si no es ninguna de esas opciones se imprime el mensaje de error. Se usa la instrucción **beq** para realizar las comparaciones
+
+```asm
+#-- Solucion al ejericio 3: Menu con 2 opciones
+
+	.include "servicios.asm"
+
+	.data
+	#-- Definicion de las cadenas con los mensajes a sacar
+menu_str:  .string "\n\nMenu de opciones\n================\n1. Incrementar contador\n2.Exit\n\nOpcion? :"
+cont_str:  .string "\nContador: "
+error:     .string "\nERROR: Opcion invalida"
+exit_str:  .string "\nEXIT: Terminando el programa\n"
+
+	.text
+	
+	#-- t2 lo usamos como contador
+	li t2, 0
+	
+	#-- Bucle principal
+menu:	
+	#-- Imprimir el menu
+	la a0, menu_str
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Pedir la opcion al usuario. Usamos el servicio READ_CHAR porque es
+	#-- una especificación del enunciado
+	li a7, READ_CHAR
+	ecall
+	
+	#-- a0 contiene la opcion elegida, como caracter
+	
+	
+	#-- ¿Es la opcion 1?
+	li t0, '1'
+	beq a0, t0, opcion1
+	
+	#-- ¿Es la opcion 2?
+	li t0, '2'
+	beq a0, t0, opcion2
+	
+	#-- Si llega aqui es que es una opcion incorrecta
+	#-- Imprimir mensaje error y volver al menu
+	la a0, error
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- volver el menu
+	b menu
+	
+	#-- Opcion 1:  Incrementar el contador e imprimir su valor
+opcion1:
+	#-- Incrementar el contador
+	addi t2, t2, 1
+
+	#------- Mostrar el valor del contador: "Contador: "
+	la a0, cont_str
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir valor del contador
+	li a7, PRINT_INT
+	mv a0, t2
+	ecall
+	
+	#-- Volver al comienzo para sacar el menu
+	b menu
+	
+	#-- Opcion 2: Terminar
+opcion2:
+	#-- Imprimir mensaje de fin
+	la a0, exit_str
+	li a7, PRINT_STRING
+	ecall	
+	
+	#-- PUNTO DE SALIDA
+fin:	li a7, EXIT
+	ecall
+```
+
+Si se estuviese haciendo un programa con un menú con más opciones, incluir todo el menú en una directiva .string puede resultar poco legible. Se puede implementar en múltiples líneas teniendo en cuenta que ES UNA UNICA CADENA, y que su final está determinado por el carácter '\0'
+
+Así, podemos usarla directiva **.ascii** que me almacena en memoria una serie de caracteres SIN AÑADIR EL '\0' al final. Colocamos una directiva .ascii por cada línea y al final añadimos el carácter '\0':
+
+```asm
+
+	.data
+	
+	#-- Una cadena UNICA, pero definida linea a linea
+menu_str: .ascii "\n\n"
+          .ascii "Menu de opciones\n"
+          .ascii "================\n"
+          .ascii "\n1. Incrementar contador\n"
+          .ascii "2.Exit\n"
+          .ascii "\n"
+          .ascii "Opcion? :"
+          
+          #-- Hay que añadir el byte 0 
+          #-- para indicar el final de la cadena
+          .byte 0
+
+          #-- El resto del programa es igual....
+```
+
+#### Ejercicio 4
+
 TODO
 
 # Autores
