@@ -1,4 +1,4 @@
-![]()
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Portada/Portada-P3.png)
 
 # Práctica 2: Soluciones a los ejercicios
 
