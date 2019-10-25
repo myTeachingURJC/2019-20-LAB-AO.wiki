@@ -753,6 +753,14 @@ next:	li t5, 5
       ecall
 ```
 
+### Sesión 8
+
+Solución a los ejercicios de la Sesión de laboratorio L8:3-2
+
+#### Ejercicio 1
+
+TODO
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
