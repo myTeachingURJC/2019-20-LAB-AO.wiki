@@ -1,3 +1,5 @@
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L08/Portada/Portada.png)
+
 # Sesión Laboratorio 8: Práctica 3-2
 
 * **Tiempo**: 2h
