@@ -32,6 +32,10 @@
 
 TODO
 
+## TODO
+
+https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L7:-Pr%C3%A1ctica-3_2
+
 ## Actividades NO guiadas
 
 
