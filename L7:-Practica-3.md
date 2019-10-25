@@ -594,7 +594,7 @@ En esta **animación** se muestra un ejemplo de funcionamiento
 
 ### Ejercicio 8
 
-**Escribe** un programa para calcular todos los **términos de la serie de fibonacci **hasta el **N**, donde N es una **constante** con el **valor 10**. Los dos primeros términos 0 y 1, se imprimen directamente (como la cadena "0,1,") y el resto los calcula el programa
+**Escribe** un programa para calcular todos los **términos de la serie de fibonacci** hasta el **N**, donde N es una **constante** con el **valor 10**. Los dos primeros términos 0 y 1, se imprimen directamente (como la cadena "0,1,") y el resto los calcula el programa
 
 Para un valor de la constante **N = 10**, la **salida** del programa es:
 
