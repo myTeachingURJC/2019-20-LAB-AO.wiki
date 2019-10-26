@@ -28,15 +28,11 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/0u7cVD8Rjoc/0.jpg)](https://www.youtube.com/watch?v=0u7cVD8Rjoc&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=12)
 
-### Vídeo 3/3: 
-
-EN CONSTRUCCIÓN...
+### Vídeo 3/3: Display de 7 segmentos
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
-
-
+[![Click to see the youtube video](http://img.youtube.com/vi/B8o4NUaWSik/0.jpg)](https://www.youtube.com/watch?v=B8o4NUaWSik&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=13)
 
 # Parte 1: Test
 
