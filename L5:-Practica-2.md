@@ -11,6 +11,34 @@
   * Conocer los **nombres ABI** de los **registros**
   * Saber usar los **registros temporales** *tx* y los de **argumento** *ax*
   * Manejo de las llamadas al sistema **PrintInt**, **ReadInt** y **PrintChar**
+
+## Vídeos
+
+* **Fecha**: 2019/Oct/26
+
+### Vídeo 1/3: ---
+
+TODO
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 2/3: ---
+
+TODO
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 3/3: ---
+
+TODO
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
   
 ## Contenido
 
