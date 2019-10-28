@@ -127,6 +127,29 @@ En esta **animación** se muestra en funcionamiento, usando **ipython3**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/ascii-02.gif)
 
+### Códigos ASCII de los dígitos decimales
+
+Los **dígitos decimales** 0, 1, 2 ... 9 también son **caracteres**. Y por tanto tienen un **código ASCII** asociado. Así, el número 2, es **diferente** del carácter '2'. El primero es un número (0x02) y el segundo es el código ascii asociado al carácter 2: 0x32
+
+Los **códigos ASCII** asociados los caracteres '0' al '9' se muestran en esta **tabla**:
+
+| Carácter | Código ASCII | Código ASCII (hex) |
+|----------|--------------|--------------------|
+|    0     |  48          |  0x30              |
+|    1     |  49          |  0x31              |
+|    2     |  50          |  0x32              |
+|    3     |  51          |  0x33              |
+|    4     |  52          |  0x34              |
+|    5     |  53          |  0x35              |
+|    6     |  54          |  0x36              |
+|    7     |  55          |  0x37              |
+|    8     |  56          |  0x38              |
+|    9     |  57          |  0x39              |
+
+
+(Ejemplo)
+
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L7:-Pr%C3%A1ctica-3_2
