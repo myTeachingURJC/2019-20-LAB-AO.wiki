@@ -206,13 +206,23 @@ Las **cadenas** pueden contener cualquier carácter. En muchas ocasiones **conti
 
 En ese dibujo se han representado los caracter entrecomillados, pero en realidad lo que está almacenado es su **código ASCII**:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/conversion-02.png)
 
+En este **programa de ejemplo** vemos la diferencia. En el **segmento de datos** almacenamos la cadena "255" y a continuación el número 255, que ocupa un byte
 
-(Dibujo)
+```asm
+#-- Ejemplo de almacenamiento en memoria
+#-- de la cadena "255" y del número 255 
 
-En este programa de ejemplo vemos la diferencia. En el segmento de datos almacenamos la cadena "255" y a continuación el número 255, que ocupa un byte
+	.include "servicios.asm"
+	
+	.data
+cad:   .string "255"
+num:   .byte 255
+	
+```
 
-(Programa)
+**Ensamblamos** el programa y miramos lo que hay en el **segmento de datos**:
 
 (pantallazo)
 
