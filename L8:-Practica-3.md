@@ -215,7 +215,7 @@ Su **funcionamiento** se muestra en esta **animación**
 
 ### Ejercicio 2
 
-
+TODO: Conversión character - ASCII
 
 ### Ejercicio 3
 
