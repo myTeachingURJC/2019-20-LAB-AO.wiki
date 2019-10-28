@@ -407,7 +407,9 @@ Una vez que se ha introducido un **carácter correcto**, se **convierte al núme
 
 ### Ejercicio 4
 
-TODO: Número de 2 dígitos. Usando la fórmula: d1*10 + d0
+**Escribir** un programa para realizar la **conversión** de una cadena de 2 caracteres en un **número**. Esta cadena se **pide al usuario**. Si alguno de los caracteres NO es un dígito, se deberá sacar un mensaje de error: "Dígito incorrecto". El resultado de la conversión se imprime en la consola. Usar la fórmula  num = (d1 - 48) * 10  + (d0 - 48), donde d1 es el primer carácter de la cadena y d0 el segundo
+
+Animación
 
 ### Ejercicio 5
 
