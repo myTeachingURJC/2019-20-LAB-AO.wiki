@@ -200,7 +200,7 @@ Al **imprimir '2'** como número, obtenemos su código ASCII, que es **50** en d
 
 ## Conversiones entre cadenas y números
 
-Las **cadenas** pueden contener cualquier carácter. En muchas ocasiones **contienen dígitos decimales**. Así, por ejemplo, la cadena "255" está formada por 3 caracteres más el '\0' final. NO ES UN NUMERO. En memoria está almacenada de esta forma:
+Las **cadenas** pueden contener cualquier carácter. En muchas ocasiones **contienen dígitos decimales**. Así, por ejemplo, la **cadena "255"** está formada por **3 caracteres** más el '\0' final. NO ES UN NUMERO. En memoria está almacenada de esta forma:
 
 (Dibujo)
 
