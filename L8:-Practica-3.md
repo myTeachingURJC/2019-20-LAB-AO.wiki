@@ -358,9 +358,9 @@ fin:
 	ecall
 ```
 
+Lo **ensamblamos** y lo **probramos**
 
-
-(pantallazo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/conversion-06.png)
 
 ### Conversión de cualquier cadena a número
 TODO
