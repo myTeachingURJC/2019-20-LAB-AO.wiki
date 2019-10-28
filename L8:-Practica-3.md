@@ -45,30 +45,61 @@ Cuando escribimos un caracter con sus **comillas**: 'g', en realidad nos estamos
 
 ### Ejemplo: Codificación en ASCII
 
-Desde nuestros programas en ensamblador podemos **referirnos** al código ASCII de cualquier carácter colocando las **comillas simples**
+Desde nuestros programas en ensamblador podemos **referirnos** al código ASCII de cualquier carácter colocando las **comillas simples**. Así por ejemplo, si cargamos en el registro **t0** el valor 'g', el ensamblador sustituye 'g' por su valor ASCII (103 en decimal, 0x67 en hexa)
 
+En este **ejemplo** lo comprobamos. Cargamos en **registro t0** el carácter 'g' y luego llamamos al servicio **PRINT_CHAR** para imprimir el carácter y a **PRINT_INT** para imprimir su **código ASCII**
 
-
-
-. En este ejemplo cargamos en los registros **t0** y **t1** los valores ASCII correspondientes a los caracteres **'g'** y **'G'**, y los imprimimos en la **consola** usando el servicio **PRINT_CHAR que ya conocemos
 
 ```asm
-#-- Ejemplo de codificacion en ascii
-#-- Usando las comillas simples nos
-#-- referimos al código ASCII de un carácter
+##-- Imprimir el código ASCII de un carácter
+##-- Cargamos en un registro un carácter constante
+##-- Lo imprimimos en la consola interpretándolo de dos formas:
+##--  * Si llamamos al servicio PRINT_CHAR: Lo interpretamos con un carácter
+##--  * Si llamamos al servicio PRINT_INT: lo interpretamos como número entero
 
+	.include "servicios.asm"
+	
+	.data
+msg1:   .string "Caracter: "
+msg2:   .string "\nCódigo ASCII: "
+	
 	.text
 	
-	#-- Que valores se cargan en t0 y t1?
-	li t0, 'G'  
-	li t1, 'g'
+	#--- Cargamos en a0 el código ASCII de un carácter
+	li t0, 'g'
 	
-	#-- Terminar
-	li a7, 10
+	#-- En el registro t0 veremos su código ascii (el ensamblador lo convierte)
+	#-- Llamamos al servicio PRINT_CHAR para imprimir el caracter
+	
+	#-- Imprimir mensaje 1
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#--- Llamamos al servicio PRINT_CHAR para imprimir el caracter
+	mv a0, t0
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Imprimir mensaje 2
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Llamamos al servicio PRINT_INT para imprimir su código ASCII
+	mv a0, t0
+	li a7, PRINT_INT
+	ecall
+	
+	
+	#--- Terminar
+	li a7, EXIT
 	ecall
 ```
 
-* **Ejecutar** el programa anterior, y observar los **valores** que se cargan en t0 y t1. **Comprobar** en una tabla ASCII que efectivamente se corresponden con los caracteres G y g
+**Ensamblamos** y **ejecutamos** el programa:
+
+
 
 ## TODO
 
