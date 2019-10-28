@@ -218,7 +218,9 @@ Su **funcionamiento** se muestra en esta **animación**
 
 ### Ejercicio 2
 
-TODO: Conversión character - ASCII
+**Escribe** un programa que pida al usuario que introduzca un **carácter** y que imprima su **código ASCII**. Su **funcionamiento** se muestra en esta **animación**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/Ej02-1.gif)
 
 ### Ejercicio 3
 
