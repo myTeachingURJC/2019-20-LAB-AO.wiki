@@ -413,7 +413,7 @@ Una vez que se ha introducido un **carácter correcto**, se **convierte al núme
 
 ### Ejercicio 5
 
-**Escribir** un programa para **pedir al usuario** una **cadena** de como **máximo 10 caracteres** y convertirla a un **número** entero. **NO** se realizará una comprobación de **errores**. Debes implementar el **algoritmo** descrito en el apartado xxxx. En esta **animación** se muestra su **funcionamiento**
+**Escribir** un programa para **pedir al usuario** una **cadena** de como **máximo 10 caracteres** y convertirla a un **número** entero. **NO** se realizará una comprobación de **errores**. Debes implementar el **algoritmo** descrito en este [apartado](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L8:-Practica-3#conversi%C3%B3n-de-cualquier-cadena-a-n%C3%BAmero). En esta **animación** se muestra su **funcionamiento**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/Ej05-1.gif)
 
