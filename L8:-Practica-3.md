@@ -413,7 +413,9 @@ Una vez que se ha introducido un **carácter correcto**, se **convierte al núme
 
 ### Ejercicio 5
 
-TODO: atoi: (sin validación). Convertir cadena de cualquier longitud a número
+**Escribir** un programa para **pedir al usuario** una **cadena** de como **máximo 10 caracteres** y convertirla a un **número** entero. **NO** se realizará una comprobación de **errores**. Debes implementar el **algoritmo** descrito en el apartado xxxx. En esta **animación** se muestra su **funcionamiento**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/Ej05-1.gif)
 
 ### Ejercicio 6
 
