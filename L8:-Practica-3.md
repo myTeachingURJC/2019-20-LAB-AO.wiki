@@ -380,6 +380,10 @@ La **implementación** de este algoritmo se deja como ejercicio (Ejercicio 5)
 
 ## Operaciones con cadenas
 
+Con las **cadenas** se pueden realizar muchas **operaciones** como copiarlas de una parte de memoria a otra, realizar conversiones en ellas (paso a mayúsculas, encriptación...), búsquedas, comprobación de si cumplen alguna propiedad (Por ejemplo si son palíndromos), etc...
+
+Para realizarlas se declaran uno o más **punteros**, que se van incrementando o decrementando para recorrer la cadena (hacia adelate o hacia atrás)
+
 ### Manipulación de caracteres
 
 ### Copias
