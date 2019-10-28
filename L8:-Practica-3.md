@@ -224,11 +224,17 @@ num:   .byte 255
 
 **Ensamblamos** el programa y miramos lo que hay en el **segmento de datos**:
 
-(pantallazo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/conversion-03.png)
 
-Para practicar la programación del RISC-V, veremos cómo hacer conversiones entre cadenas con dígitos numéricos y su número correspondiente. ¿Cómo transformar la cadena "255" en el número 255?
+Si lo miramos en **ASCII**, veremos los dígitos '2', '5' y '5'
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/conversion-04.png)
+
+Para practicar la programación del RISC-V, veremos cómo hacer **conversiones** entre **cadenas con dígitos numéricos** y su **número correspondiente**. ¿Cómo transformar la cadena "255" en el número 255?
 
 ### Números de un dígito
+
+Empezaremos primero con la conversión de dígitos aislados
 
 TODO
 
