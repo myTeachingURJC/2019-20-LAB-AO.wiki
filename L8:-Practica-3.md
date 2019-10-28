@@ -68,7 +68,7 @@ msg2:   .string "\nCódigo ASCII: "
 	
 	.text
 	
-	#--- Cargamos en a0 el código ASCII de un carácter
+	#--- Cargamos en t0 el código ASCII de un carácter
 	li t0, 'g'
 	
 	#-- En el registro t0 veremos su código ascii (el ensamblador lo convierte)
