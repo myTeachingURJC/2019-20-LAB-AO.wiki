@@ -147,9 +147,55 @@ Los **códigos ASCII** asociados los caracteres '0' al '9' se muestran en esta *
 |    8     |  56          |  0x38              |
 |    9     |  57          |  0x39              |
 
+En este ejemplo cargamos en el registro t0 el carácter '2' y en el registro t1 el número 2, y luego llamamos al servicio PRINT_INT para sacar por consola sus valores, y comprobar que efectivamente **'2' y 2 SON DIFERENTES**
 
-(Ejemplo)
+```asm
+##-- Diferencia entre el número 2 y el carácter '2'
 
+	.include "servicios.asm"
+	llam
+	.data
+msg1:   .string "Caracter '2': "
+msg2:   .string "\nNumero 2: "
+	
+	.text
+	
+	#--- Cargamos en t0 el código ASCII de un carácter
+	li t0, '2'
+	li t1, 2
+	
+	#-- Imprimir mensaje 1
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir t0 como  numero, usando PRINT_INT
+	mv a0, t0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Imprimir mensaje 2
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	
+	#-- Imprimir t1 como número, usando PRINT_INT
+	mv a0, t1
+	li a7, PRINT_INT
+	ecall 
+	
+	
+	#--- Terminar
+	li a7, EXIT
+	ecall
+```
+
+Lo **ensamblamos** y lo **probamos**:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/ascii-02.png)
+
+Al **imprimir '2'** como número, obtenemos su código ASCII, que es **50** en decimal. Al imprimir el **número 2**, obtenemos el **dígito 2**, como era de esperar
 
 ## TODO
 
