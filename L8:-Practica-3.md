@@ -301,9 +301,7 @@ Su **funcionamiento** se muestra en esta **animación**
 
 Una vez que se ha introducido un **carácter correcto**, se **convierte al número entero** que representa y se **imprime** en la consola
 
-(Animación)
-
-
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/Ej03-1.gif)
 
 ### Ejercicio 4
 
