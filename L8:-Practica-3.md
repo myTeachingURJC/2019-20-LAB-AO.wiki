@@ -440,20 +440,19 @@ TODO: atoi: Tener en cuenta el signo
 
 ### Ejercicio 7
 
-TODO: Convertir hasta que el siguiente caracter sea un NO dígito
+TODO: Copia de una cadena
 
 ### Ejercicio 8
 
-
+TODO: Paso a mayúsculas
 
 ### Ejercicio 9 
 
-
-
+TODO: Encriptar
 
 ### Ejercicio 10
 
-
+TODO: Cadena inversa Hola --> aloH
 
 # Autores
 
