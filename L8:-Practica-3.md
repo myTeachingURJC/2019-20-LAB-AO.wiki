@@ -12,6 +12,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)  
+* [Caracteres alfanuméricos: Tabla ASCII](#caracteres-alfanum%C3%A9ricos-tabla-ascii)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
