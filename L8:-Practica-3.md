@@ -281,12 +281,14 @@ Por ejemplo, si tenemos la **cadena "23"**, en memoria se representaría así:
 Como sabemos que tiene **2 dígitos**, directamente podemos calcular la fórmula:
 
 ```python
-num = 10 * d1 + d0
+num = 10 * n1 + n0
 ```
 
-Donde **d1** son las decenas y **d0** las unidades
+Donde **n1** es el dígito de las decenas convertido a número y **n0** dígito de las unidades también convertido a número. Por el apartado anterior ya sabemos convertir un dígito a su número
 
-(Operación de multiplicación)
+La **operación de multiplicación** en el RISCV es **mul**, y tiene la **misma sintáxis** que la suma add
+
+(Dibujo multiplicación)
 
 (Programa ejemplo)
 
