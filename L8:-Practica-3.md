@@ -268,7 +268,9 @@ En este programa en ensamblador se muestra un **ejemplo** de conversión del car
 
 Lo **ensamblamos** y lo **probamos**. Nos fijamos en los registros: **t1 contiene 0x32** (el ASCII del dígito 2), mientras que **t2 contiene 0x02**: que es el **número 2**.  Hemos convertido el carácter '2' en su número correspondiente 2 
 
-TODO
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/conversion-05.png)
+
+### Números de 2 dígitos
 
 ## TODO
 
