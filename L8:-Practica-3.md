@@ -16,6 +16,7 @@
   * [Ejemplo: Codificación en ASCII](#ejemplo-codificaci%C3%B3n-en-ascii)  
   * [Conversión carácter -- código ASCII en python](#conversi%C3%B3n-car%C3%A1cter---c%C3%B3digo-ascii-en-python)
   * [Códigos ASCII de los dígitos decimales](#c%C3%B3digos-ascii-de-los-d%C3%ADgitos-decimales)  
+* [Conversiones entre cadenas y números](#conversiones-entre-cadenas-y-n%C3%BAmeros)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
