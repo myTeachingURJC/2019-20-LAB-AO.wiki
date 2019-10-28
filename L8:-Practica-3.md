@@ -32,6 +32,16 @@
 
 TODO
 
+## Caracteres alfanuméricos: Tabla ASCII
+
+Los procesadores son **sistemas digitales**. Esto significa que funcionan con **números**. Son capaces de **almacenar**, **transportar** y **transformar números**. Estos números representan **instrucciones** o **datos**. Los números usados como datos pueden a su vez representar una **imagen**, un **vídeo**, un **sonido**, un **carácter**...
+
+Los caracteres son **letras** (a,b,c...), **dígitos** (0,1,2...) o **signos de puntuación** (espacios, comas, paréntesis...). Para representar caracteres se usa una **codificación**: se asignan números para representar cada caracter. Una codificación muy extendida es el [Código ASCII](https://es.wikipedia.org/wiki/ASCII). Es el que usaremos
+
+Así, por ejemplo, el código ASCII correspondiente a la **letra 'G'** es el **71** (0x47), y para la **letra 'g'** el **103** (0x67)
+
+Cuando escribimos un caracter con sus **comillas**: 'g', en realidad nos estamos refiriendo a su **código ASCII**. En este caso sería el número 71
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L7:-Pr%C3%A1ctica-3_2
