@@ -103,6 +103,29 @@ msg2:   .string "\nCódigo ASCII: "
 
 En el programa fuente indicamos que queremos cargar en el registro t0 el carácter 'g'. El ensamblador lo convierte a ASCII, y lo que se **almacena en t0** es **103**. Según al servicio que se llame, este número se interpreta de una forma u otra. El servicio **PRINT_CHAR** lo **interpreta como ASCII**, e imprime su carácter equivalente: **'g'**. El servicio **PRINT_INT** lo **interpreta como un número enter**o, imprimiendo en la consola **103**. Pero en todo momento, lo que está almacenado en t0 es el numero 103 en binario **01100111** (0x67)
 
+### Conversión carácter - código ASCII en python
+
+El **intérprete de python** se pueden usar para obtener los códigos ASCII de un carácter, o lo contrarios: el carácter que se corresponde con un código ASCII. Simplemente abrimos el intérprete de python desde un terminal y ejecutamos las siguientes órdenes:
+
+* **ord('g')** : Obtener el código ASCII del carácter g
+* **chr(103)** : Obtener el carácter cuyo código ascii es 103
+
+```python
+$ python3
+Python 3.6.8 (default, Oct  7 2019, 12:59:55) 
+[GCC 8.3.0] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> ord('g')
+103
+>>> chr(103)
+'g'
+>>> 
+```
+
+En esta **animación** se muestra en funcionamiento, usando **ipython3**:
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L07/ascii-01.gif)
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L7:-Pr%C3%A1ctica-3_2
