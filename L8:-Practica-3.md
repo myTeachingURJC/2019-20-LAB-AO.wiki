@@ -124,7 +124,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 En esta **animación** se muestra en funcionamiento, usando **ipython3**:
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L07/ascii-01.gif)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/ascii-02.gif)
 
 ## TODO
 
