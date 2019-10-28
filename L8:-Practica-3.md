@@ -235,7 +235,7 @@ Para practicar la programación del RISC-V, veremos cómo hacer **conversiones**
 
 ### Números de un dígito
 
-Empezaremos primero con la conversión de dígitos aislados
+Empezaremos primero con la **conversión de dígitos aislados** en sus **números** correspondientes
 
 TODO
 
