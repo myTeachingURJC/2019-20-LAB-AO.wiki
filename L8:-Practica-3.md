@@ -358,7 +358,7 @@ fin:
 	ecall
 ```
 
-Lo **ensamblamos** y lo **probramos**
+Lo **ensamblamos** y lo **probamos**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/conversion-06.png)
 
