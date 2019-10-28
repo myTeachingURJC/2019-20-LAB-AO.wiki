@@ -407,9 +407,9 @@ Una vez que se ha introducido un **carácter correcto**, se **convierte al núme
 
 ### Ejercicio 4
 
-**Escribir** un programa para realizar la **conversión** de una cadena de 2 caracteres en un **número**. Esta cadena se **pide al usuario**. Si alguno de los caracteres NO es un dígito, se deberá sacar un mensaje de error: "Dígito incorrecto". El resultado de la conversión se imprime en la consola. Usar la fórmula  num = (d1 - 48) * 10  + (d0 - 48), donde d1 es el primer carácter de la cadena y d0 el segundo
+**Escribir** un programa para realizar la **conversión** de una cadena de 2 caracteres en un **número**. Esta cadena se **pide al usuario**. **NO** se realizará **comprobación de errores**. Daremos por supuesto que los caracteres introducidos por el usuario son correctos. El **resultado de la conversión** se imprime en la **consola**. Usar la fórmula  num = (d1 - 48) * 10  + (d0 - 48), donde **d1** es el primer carácter de la cadena y **d0** el segundo
 
-Animación
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/Ej04-1.gif)
 
 ### Ejercicio 5
 
