@@ -364,7 +364,18 @@ Lo **ensamblamos** y lo **probamos**
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/conversion-06.png)
 
 ### Conversión de cualquier cadena a número
-TODO
+
+Para convertir una **cadena genérica**, de cualquier longitud, a un **número** tenemos que **recorrer** la cadena empezando por su **primer dígito** hasta llegar al final ('\0'). El **algoritmo** es el siguiente:
+
+* Inicializar el resultado parcial a cero: num = 0
+* Leer un caracter de la cadena (car)
+* Si car es un salto de línea '\n', entonces hemos terminado. El resultado está en num
+* Multiplicar num por 10:  num = num * 10
+* Convertir el dígito car a su número: n = car - '0'
+* Calcular: num = num + n
+* Repetir el bucle
+
+La **implementación** de este algoritmo se deja como ejercicio (Ejercicio 5)
 
 ## Operaciones con cadenas
 
