@@ -207,6 +207,9 @@ https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L7:-Pr%C3%A1ctica-3_2
 
 ### Ejercicio 1
 
+**Escribir** un programa que pida al usuario un **número entero** y que imprima por pantalla su **carácter ASCII** correspondiente. NOTA: Para que sea un **caraćter ASCII visible**, el entero deberá estar comprendido entre **33** y **126**
+
+(Animación)
 
 
 ### Ejercicio 2
