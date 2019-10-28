@@ -18,6 +18,7 @@
   * [Códigos ASCII de los dígitos decimales](#c%C3%B3digos-ascii-de-los-d%C3%ADgitos-decimales)  
 * [Conversiones entre cadenas y números](#conversiones-entre-cadenas-y-n%C3%BAmeros)  
   * [Números de un dígito](#n%C3%BAmeros-de-un-d%C3%ADgito)  
+  * [Números de dos dígitos](#n%C3%BAmeros-de-2-d%C3%ADgitos)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
