@@ -237,6 +237,37 @@ Para practicar la programación del RISC-V, veremos cómo hacer **conversiones**
 
 Empezaremos primero con la **conversión de dígitos aislados** en sus **números** correspondientes
 
+Para convertir un **carácter ASCII numérico** en el número que representa sólo hay que restar el valor **0x30**, que se corresponde con el carácter ASCII '0'. Así, si queremos convertir el **carácter '1'** en el **número 1**, hay que hacer esta operación:  **'1' - '0'**, que representa la resta de sus códigos ascii: **49 - 48 = 1**
+
+En este programa en ensamblador se muestra un **ejemplo** de conversión del carácter '2' al número 2. El carácter '2' se introduce en el registro **t1** y en el regitros **t2** se deja el resultado de la conversión:
+
+```asm
+#-- Ejemplo de conversión de un digito decimal ASCII
+#-- a su número
+
+	.include "servicios.asm"
+	
+	.text
+	
+	#-- En t1 ponemos el carácter '2'
+	#-- Es el que queremos convertir a numero
+	li t1, '2'
+	
+	#-- En t0 metemos el caracter '0' que usaremos
+	#-- para hacer la conversion
+	li t0, '0'
+	
+	#-- Realizar la conversion
+	#-- t2 = t1 - t0  ('2' - '0') 
+	sub t2, t1, t0
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+Lo **ensamblamos** y lo **probamos**. Nos fijamos en los registros: **t1 contiene 0x32** (el ASCII del dígito 2), mientras que **t2 contiene 0x02**: que es el **número 2**.  Hemos convertido el carácter '2' en su número correspondiente 2 
+
 TODO
 
 ## TODO
