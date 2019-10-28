@@ -43,6 +43,33 @@ Así, por ejemplo, el código ASCII correspondiente a la **letra 'G'** es el **7
 
 Cuando escribimos un caracter con sus **comillas**: 'g', en realidad nos estamos refiriendo a su **código ASCII**. En este caso sería el número 71
 
+### Ejemplo: Codificación en ASCII
+
+Desde nuestros programas en ensamblador podemos **referirnos** al código ASCII de cualquier carácter colocando las **comillas simples**
+
+
+
+
+. En este ejemplo cargamos en los registros **t0** y **t1** los valores ASCII correspondientes a los caracteres **'g'** y **'G'**, y los imprimimos en la **consola** usando el servicio **PRINT_CHAR que ya conocemos
+
+```asm
+#-- Ejemplo de codificacion en ascii
+#-- Usando las comillas simples nos
+#-- referimos al código ASCII de un carácter
+
+	.text
+	
+	#-- Que valores se cargan en t0 y t1?
+	li t0, 'G'  
+	li t1, 'g'
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
+
+* **Ejecutar** el programa anterior, y observar los **valores** que se cargan en t0 y t1. **Comprobar** en una tabla ASCII que efectivamente se corresponden con los caracteres G y g
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L7:-Pr%C3%A1ctica-3_2
