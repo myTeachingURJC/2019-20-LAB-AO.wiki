@@ -91,7 +91,6 @@ msg2:   .string "\nCódigo ASCII: "
 	li a7, PRINT_INT
 	ecall
 	
-	
 	#--- Terminar
 	li a7, EXIT
 	ecall
@@ -99,7 +98,9 @@ msg2:   .string "\nCódigo ASCII: "
 
 **Ensamblamos** y **ejecutamos** el programa:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/ascii-01.png)
 
+En el programa fuente indicamos que queremos cargar en el registro t0 el carácter 'g'. El ensamblador lo convierte a ASCII, y lo que se **almacena en t0** es **103**. Según al servicio que se llame, este número se interpreta de una forma u otra. El servicio **PRINT_CHAR** lo **interpreta como ASCII**, e imprime su carácter equivalente: **'g'**. El servicio **PRINT_INT** lo **interpreta como un número enter**o, imprimiendo en la consola **103**. Pero en todo momento, lo que está almacenado en t0 es el numero 103 en binario **01100111** (0x67)
 
 ## TODO
 
