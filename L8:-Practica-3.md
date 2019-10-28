@@ -188,7 +188,6 @@ msg2:   .string "\nNumero 2: "
 	li a7, PRINT_INT
 	ecall 
 	
-	
 	#--- Terminar
 	li a7, EXIT
 	ecall
@@ -273,6 +272,38 @@ Lo **ensamblamos** y lo **probamos**. Nos fijamos en los registros: **t1 contien
 
 ### Números de 2 dígitos
 
+Para **convertir a número** una cadena con **dos dígitos** hay que multiplicar el dígito de **mayor peso** por **10** (decenas) y sumar el de **menor peso** (unidades)
+
+Por ejemplo, si tenemos la **cadena "23"**, en memoria se representaría así:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/ascii-03.png)
+
+Como sabemos que tiene **2 dígitos**, directamente podemos calcular la fórmula:
+
+```python
+num = 10 * d1 + d0
+```
+
+Donde **d1** son las decenas y **d0** las unidades
+
+(Operación de multiplicación)
+
+(Programa ejemplo)
+
+(pantallazo)
+
+### Conversión de cualquier cadena a número
+TODO
+
+## Operaciones con cadenas
+
+### Manipulación de caracteres
+
+### Copias
+
+### Palíndromos
+
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L7:-Pr%C3%A1ctica-3_2
@@ -305,18 +336,19 @@ Una vez que se ha introducido un **carácter correcto**, se **convierte al núme
 
 ### Ejercicio 4
 
+TODO: Número de 2 dígitos. Usando la fórmula: d1*10 + d0
 
 ### Ejercicio 5
 
-
+TODO: atoi: (sin validación). Convertir cadena de cualquier longitud a número
 
 ### Ejercicio 6
 
-
+TODO: atoi: Tener en cuenta el signo
 
 ### Ejercicio 7
 
-
+TODO: Convertir hasta que el siguiente caracter sea un NO dígito
 
 ### Ejercicio 8
 
