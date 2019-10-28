@@ -204,7 +204,7 @@ Las **cadenas** pueden contener cualquier carácter. En muchas ocasiones **conti
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/conversion-01.png)
 
-En ese dibujo se han representado los caracter entrecomillados, pero en realidad lo que está almacenado es su **código ASCII**:
+En ese dibujo se han representado los **caracteres entrecomillados**, pero en realidad lo que está almacenado es su **código ASCII**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/conversion-02.png)
 
