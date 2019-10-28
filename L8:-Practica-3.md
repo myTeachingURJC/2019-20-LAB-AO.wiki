@@ -200,6 +200,22 @@ Al **imprimir '2'** como número, obtenemos su código ASCII, que es **50** en d
 
 ## Conversiones entre cadenas y números
 
+Las **cadenas** pueden contener cualquier carácter. En muchas ocasiones **contienen dígitos decimales**. Así, por ejemplo, la cadena "255" está formada por 3 caracteres más el '\0' final. NO ES UN NUMERO. En memoria está almacenada de esta forma:
+
+(Dibujo)
+
+En este programa de ejemplo vemos la diferencia. En el segmento de datos almacenamos la cadena "255" y a continuación el número 255, que ocupa un byte
+
+(Programa)
+
+(pantallazo)
+
+Para practicar la programación del RISC-V, veremos cómo hacer conversiones entre cadenas con dígitos numéricos y su número correspondiente. ¿Cómo transformar la cadena "255" en el número 255?
+
+### Números de un dígito
+
+TODO
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L7:-Pr%C3%A1ctica-3_2
@@ -223,6 +239,8 @@ Su **funcionamiento** se muestra en esta **animación**
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/Ej02-1.gif)
 
 ### Ejercicio 3
+
+
 
 
 ### Ejercicio 4
