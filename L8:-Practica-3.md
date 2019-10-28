@@ -21,7 +21,7 @@
   * [Números de dos dígitos](#n%C3%BAmeros-de-2-d%C3%ADgitos)  
   * [Conversión de cualquier cadena a número](#conversi%C3%B3n-de-cualquier-cadena-a-n%C3%BAmero)   
 * [Operaciones con cadenas](#operaciones-con-cadenas)  
-  * [Manipulación de cadenas](h#manipulaci%C3%B3n-de-caracteres)
+  * [Manipulación de cadenas](#manipulaci%C3%B3n-de-caracteres)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
