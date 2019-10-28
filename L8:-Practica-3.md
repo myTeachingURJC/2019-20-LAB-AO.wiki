@@ -202,6 +202,12 @@ Al **imprimir '2'** como número, obtenemos su código ASCII, que es **50** en d
 
 Las **cadenas** pueden contener cualquier carácter. En muchas ocasiones **contienen dígitos decimales**. Así, por ejemplo, la **cadena "255"** está formada por **3 caracteres** más el '\0' final. NO ES UN NUMERO. En memoria está almacenada de esta forma:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/conversion-01.png)
+
+En ese dibujo se han representado los caracter entrecomillados, pero en realidad lo que está almacenado es su **código ASCII**:
+
+
+
 (Dibujo)
 
 En este programa de ejemplo vemos la diferencia. En el segmento de datos almacenamos la cadena "255" y a continuación el número 255, que ocupa un byte
