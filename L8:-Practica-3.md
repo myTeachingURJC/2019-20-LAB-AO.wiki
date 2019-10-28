@@ -436,7 +436,9 @@ Una vez que se ha introducido un **carácter correcto**, se **convierte al núme
 
 ### Ejercicio 6
 
-TODO: atoi: Tener en cuenta el signo
+**Modificar** el programa del ejercicio anterior para que el usuario pueda introducir también **números negativos** como cadenas, usando el carácter '-' al comienzo, y que se convierta la cadena correctamente al número positivo o negativo que le corresponda. **NO** se realizará una comprobación de **errores**. Se dará por sentado que el número introducido por el usuario es correcto (y que no tiene caracteres extraños)
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/Ej06-1.gif)
 
 ### Ejercicio 7
 
