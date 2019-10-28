@@ -297,6 +297,11 @@ Su **funcionamiento** se muestra en esta **animación**
 
 ### Ejercicio 3
 
+**Escribir** un programa que pida un carácter al usuario y lo convierta a su número correspondiente. El carácter debe ser un dígito '0'-'9'. Si el usuario introduce un carácter diferente, se imprimirá un mensaje de error y se volverá a pedir otro carácter
+
+Una vez que se ha introducido un **carácter correcto**, se **convierte al número entero** que representa y se **imprime** en la consola
+
+(Animación)
 
 
 
