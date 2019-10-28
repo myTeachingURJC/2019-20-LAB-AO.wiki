@@ -197,6 +197,8 @@ Lo **ensamblamos** y lo **probamos**:
 
 Al **imprimir '2'** como número, obtenemos su código ASCII, que es **50** en decimal. Al imprimir el **número 2**, obtenemos el **dígito 2**, como era de esperar
 
+## Conversiones entre cadenas numéricas y números
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L7:-Pr%C3%A1ctica-3_2
