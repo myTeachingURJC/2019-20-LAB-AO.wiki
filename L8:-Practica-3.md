@@ -625,6 +625,10 @@ fin:
 	ecall
 ```
 
+En esta **animación** se muestra en funcionamiento. Al introducir la palabra "hola", nos indica que **NO** es un palíndromo. Pero si introducimos "rotor" la detecta correctamente
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/cadena-op-05.gif)
+
 ## Actividades NO guiadas
 
 TODO
