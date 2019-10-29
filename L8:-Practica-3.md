@@ -464,7 +464,11 @@ Este es un ejemplo de **funcionamiento**:
 
 ### Ejercicio 10
 
-TODO: Cadena inversa Hola --> aloH
+**Escribe** un programa que pida al usuario una cadena y la modifique para ponerla del revés. Deberá imprimir la cadena invertida
+
+En esta **animación** se muestra un ejemplo de **funcionamiento**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/Ej10-1.gif)
 
 # Autores
 
