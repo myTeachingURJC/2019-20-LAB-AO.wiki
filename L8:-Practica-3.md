@@ -444,13 +444,13 @@ Una vez que se ha introducido un **carácter correcto**, se **convierte al núme
 
 TODO: Copia de una cadena
 
-### Ejercicio 8
-
-TODO: Paso a mayúsculas
-
-### Ejercicio 9 
+### Ejercicio 8 
 
 TODO: Encriptar
+
+### Ejercicio 9
+
+TODO: Paso a mayúsculas
 
 ### Ejercicio 10
 
