@@ -7,7 +7,8 @@
   * SAM: Miércoles, 30-Octubre-2019
   * Teleco: Jueves, 31-Octubre-2019  
 * **Objetivos de la sesión**:
-  * TODO
+  * Practicar con la manipulación de cadenas
+  * Aplicar todos los conceptos aprendidos hasta el momento
   
 ## Contenido
 
@@ -41,7 +42,9 @@
 
 ## Introducción
 
-TODO
+Las **cadenas de caracteres** son muy importantes. Ahora que ya sabemos hacer **bucles** y tomar **decisiones** podemos implementar **algoritmos sencillos** para **manipular cadenas**. Haremos un **repaso** de los conceptos implicados, muchos de los cuales ya se han expuesto antes y se conocen, pero se incluyen aquí como referencia
+
+Lo más importante es **analizar los ejemplos** y **practicar** intentando **resolver los ejercicios**
 
 ## Caracteres alfanuméricos: Tabla ASCII
 
