@@ -505,9 +505,7 @@ Para **practicar** los bucles y el manejo de cadenas de caracteres, vamos a hace
 
 Antes de empezar a programar, hay que pensar **cómo resolver el problema** (el algoritmo) y luego se implementa. El **algoritmo** que usaremos se explica a continuación
 
-* Una vez que el usuario **ha introducido la cadena**, quedará **almacenada en memoria** y tendremo un **registro** que contendrá la dirección donde se encuentra el **primer carácter** de esta cadena. Este registro es lo que llamamo un **puntero**
-
-**NOTA**: Al usar el servicio 8 (ReadString), se almacena la cadena con los caracteres '\n' y '\0' al final
+* Una vez que el usuario **ha introducido la cadena**, quedará **almacenada en memoria** y tendremos un puntero que apunta al primer carácter 
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L07/palindromo-01.png)
 
@@ -519,7 +517,7 @@ Antes de empezar a programar, hay que pensar **cómo resolver el problema** (el 
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L07/palindromo-03.png)
 
-* **Repetimos** la operación anterior. Cuando llegamos a la situación en la que los punteros "se cruzan" (el derecho es menor que el izquierdo) entonces sabemos que la palabra **SÍ es un palíndromo**, y terminamos
+* **Repetimos** la operación anterior. Cuando llegamos a la situación en la que los punteros "se cruzan" (el derecho es menor o igual que el izquierdo) entonces sabemos que la palabra **SÍ es un palíndromo**, y terminamos
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L07/palindromo-04.png)
 
