@@ -22,6 +22,7 @@
   * [Conversión de cualquier cadena a número](#conversi%C3%B3n-de-cualquier-cadena-a-n%C3%BAmero)   
 * [Operaciones con cadenas](#operaciones-con-cadenas)  
   * [Manipulación de cadenas](#manipulaci%C3%B3n-de-caracteres)
+  * [Copias](#copias)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
