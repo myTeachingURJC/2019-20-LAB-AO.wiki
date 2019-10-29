@@ -18,6 +18,7 @@
 
 ### P3: Bucles y Saltos condicionales  
 [L7: Práctica 3-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L7:-Practica-3): Bucles y saltos  
+[L8: Práctica 3-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L8:-Practica-3): Cadenas II  
 
 ### P4: Subrutinas  
 ### P5: Memoria Dinámica  
