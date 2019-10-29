@@ -1081,8 +1081,9 @@ imprimir:
 	#-- Terminar
 	li a7, EXIT
 	ecall
-	
 ```
+
+#### Ejercicio 6
 
 TODO
 
