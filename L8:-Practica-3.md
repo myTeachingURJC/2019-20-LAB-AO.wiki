@@ -448,7 +448,11 @@ Una vez que se ha introducido un **carácter correcto**, se **convierte al núme
 
 ### Ejercicio 8 
 
-TODO: Encriptar
+**Escribe** un programa que **pida una cadena** al usuario, la **cifre** y la **imprima**. El cifrado consistirá en **sumar** una **constante K** a cada uno de los caracteres de la cadena
+
+En esta **animación** se muestra en funcionamiento, para un cifrado con **K=5**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/Ej08-1.gif)
 
 ### Ejercicio 9
 
