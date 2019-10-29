@@ -480,7 +480,7 @@ La cadena original es "Holaaaa". Tras su modificación se imprime en la consola 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/cadena-op-02.png)
 
-En esta animación se muestra en acción. Inicialmente se ve que en la memoria está "Holaaaa". Tras la ejecución, la cadena se ha modificado en memoria
+En esta animación se muestra en acción. Inicialmente se ve que en la memoria está "Holaaaa". Tras la ejecución, la cadena se ha **modificado en memoria**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/cadena-op-03.gif)
 
