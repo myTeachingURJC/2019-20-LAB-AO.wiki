@@ -499,14 +499,126 @@ Su implementación se deja como **ejericio** (Ejercicio 7)
 
 ### Palíndromos
 
+Un [palíndromo](https://es.wikipedia.org/wiki/Pal%C3%ADndromo) es una palabra que se lee igual al derecho que al revés. Por ejemplo, **rotor** es un palíndromo
 
-## TODO
+Para **practicar** los bucles y el manejo de cadenas de caracteres, vamos a hacer un programa que **pida al usuario** una cadena y que detecte si es un **palíndromo** o no
 
-https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L7:-Pr%C3%A1ctica-3_2
+Antes de empezar a programar, hay que pensar **cómo resolver el problema** (el algoritmo) y luego se implementa. El **algoritmo** que usaremos se explica a continuación
+
+* Una vez que el usuario **ha introducido la cadena**, quedará **almacenada en memoria** y tendremo un **registro** que contendrá la dirección donde se encuentra el **primer carácter** de esta cadena. Este registro es lo que llamamo un **puntero**
+
+**NOTA**: Al usar el servicio 8 (ReadString), se almacena la cadena con los caracteres '\n' y '\0' al final
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L07/palindromo-01.png)
+
+* Utilizaremos **dos punteros**, uno que apunte al **carácter izquierdo** y otro al **derecho**. Para obtener el puntero derecho, copiamos el puntero inicial y lo incrementamos hasta llegar al '\0' (detectar el final de la cadena) y luego retrocedemos 2 caracteres, para apuntar al carácter de la derecha
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L07/palindromo-02.png)
+
+* **Leemos** los **caracteres** apuntados por ambos punteros. Si son **diferentes**, la palabra **NO es un palíndromo**, por lo que terminamos. Pero si son **iguales**, hay que **actualizar los punteros** para apuntar a los siguientes caracteres. El puntero izquierdo lo **incrementamos**, y el derecho lo **decrementamos**
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L07/palindromo-03.png)
+
+* **Repetimos** la operación anterior. Cuando llegamos a la situación en la que los punteros "se cruzan" (el derecho es menor que el izquierdo) entonces sabemos que la palabra **SÍ es un palíndromo**, y terminamos
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L07/palindromo-04.png)
+
+Este es el **código**
+
+```asm
+#-- Determinar si una cadena es un palindromo o no
+#-- El usuario debe introducir la palabra por la consola
+#-- Ejemplos de palindromos:  rotor
+
+	.data
+	
+	#-- Almacenamiento de la cadena introducida por el usuario
+cadena:	.space 1024
+
+	#-- Mensajes a imprimir en la consola
+pal_si:  .asciz "ES UN PALINDROMO"
+pal_no:  .asciz "NO es palindromo"
+
+	.text
+	
+	#-- Esperar a que el usuario introduzca la cadena
+	la a0, cadena
+	li a1, 1024
+	li a7, 8 #-- ReadString
+	ecall 
+	
+	#-- Inicializar los punteros a la cadena
+	#-- t0: Puntero izquierdo
+	#-- t1: Puntero derecho
+	la t0, cadena
+	mv t1, t0
+	 
+	#----------- Actualizar t1 para que apunte al final de la cadena
+	#-- Comprobar si el caracter actual es 0
+bucle1:
+	lb t2, 0(t1)
+	beq t2, zero, final_cadena
+	
+	#-- Apuntar al siguiente caracter
+	addi t1, t1, 1
+	b bucle1
+	
+final_cadena:	
+	#-- t1 apunta al final de la cadena
+	#-- Hay que retroceder 2 caracteres: uno es el 0, el otro \n
+	addi t1, t1, -2
+	
+	#-- Ahora t1 apunta al último carácter ASCII legible
+	#-- Que comiencen los juegos del palindromo!
+
+bucle:		
+	#-- Condicion de salida: si el puntero derecho (t1) 
+        #   es menor que el izquierdo (t0):Terminamos: 
+        #   es un palindromo
+	blt t1, t0, es_palindromo
+	
+	#-- Leer caracteres izquierdo (t2) y derecho (t3)
+	lb t2, 0(t0)
+	lb t3, 0(t1)
+	
+	#-- Si no son iguales: no es un palindromo
+	bne t2, t3, no_palindromo
+	
+	#-- Actualizar los punteros
+	addi t0, t0, 1  #-- Puntero izquierdo
+	addi t1, t1, -1 #-- Puntero derecho
+	
+	#-- repetir
+	b bucle
+	
+
+	#------- La palabra NO es un palindromo
+no_palindromo:	
+	#-- Imprimir mensaje
+	la a0, pal_no
+	li a7, 4  # -- PrintString
+	ecall
+	
+	b fin
+
+						
+	#--------- La palabra SÍ es un palíndromo
+es_palindromo:
+	
+	#-- Imprimir mensaje
+	la a0, pal_si
+	li a7, 4  #-- PrintString
+	ecall
+
+fin:	
+	# -- Terminar
+	li a7, 10
+	ecall #-- Exit
+```
 
 ## Actividades NO guiadas
 
-
+TODO
 
 ### Ejercicio 1
 
