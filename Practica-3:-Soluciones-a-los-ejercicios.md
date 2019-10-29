@@ -20,8 +20,9 @@
     * [Ejercicio 10](#ejercicio-10)  
   * [Sesión 8](#sesi%C3%B3n-8)  
     * [Ejercicio 1](#ejercicio-1-1)  
-    * [Ejercicio 2 ](#ejercicio-2-1)  
-
+    * [Ejercicio 2](#ejercicio-2-1)  
+    * [Ejercicio 3](#ejercicio-3-1)  
+TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
