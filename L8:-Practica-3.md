@@ -464,7 +464,7 @@ Este es un ejemplo de **funcionamiento**:
 
 ### Ejercicio 10
 
-**Escribe** un programa que pida al usuario una cadena y la modifique para ponerla del revés. Deberá imprimir la cadena invertida
+**Escribe** un programa que pida al usuario una cadena y la modifique para ponerla **del revés**. Deberá imprimir la cadena invertida
 
 En esta **animación** se muestra un ejemplo de **funcionamiento**
 
