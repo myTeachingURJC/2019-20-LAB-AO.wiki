@@ -524,25 +524,36 @@ Antes de empezar a programar, hay que pensar **cómo resolver el problema** (el 
 Este es el **código**
 
 ```asm
+#-- Ejemplo de manejo de cadenas
 #-- Determinar si una cadena es un palindromo o no
 #-- El usuario debe introducir la palabra por la consola
 #-- Ejemplos de palindromos:  rotor
 
+	.include "servicios.asm"
+
+	.eqv MAX 1024
+
 	.data
 	
 	#-- Almacenamiento de la cadena introducida por el usuario
-cadena:	.space 1024
+cadena:	.space MAX
 
 	#-- Mensajes a imprimir en la consola
-pal_si:  .asciz "ES UN PALINDROMO"
-pal_no:  .asciz "NO es palindromo"
+msg1:    .string "Introduzca cadena: "
+pal_si:  .string "ES UN PALINDROMO"
+pal_no:  .string "NO es palindromo"
 
 	.text
 	
+	#-- Imprimir mensaje 1
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
 	#-- Esperar a que el usuario introduzca la cadena
 	la a0, cadena
-	li a1, 1024
-	li a7, 8 #-- ReadString
+	li a1, MAX
+	li a7, READ_STRING
 	ecall 
 	
 	#-- Inicializar los punteros a la cadena
@@ -571,9 +582,9 @@ final_cadena:
 
 bucle:		
 	#-- Condicion de salida: si el puntero derecho (t1) 
-        #   es menor que el izquierdo (t0):Terminamos: 
+        #   es menor o igual que el izquierdo (t0):Terminamos: 
         #   es un palindromo
-	blt t1, t0, es_palindromo
+	ble t1, t0, es_palindromo
 	
 	#-- Leer caracteres izquierdo (t2) y derecho (t3)
 	lb t2, 0(t0)
@@ -594,7 +605,7 @@ bucle:
 no_palindromo:	
 	#-- Imprimir mensaje
 	la a0, pal_no
-	li a7, 4  # -- PrintString
+	li a7, PRINT_STRING
 	ecall
 	
 	b fin
@@ -605,13 +616,13 @@ es_palindromo:
 	
 	#-- Imprimir mensaje
 	la a0, pal_si
-	li a7, 4  #-- PrintString
+	li a7, PRINT_STRING
 	ecall
 
 fin:	
 	# -- Terminar
-	li a7, 10
-	ecall #-- Exit
+	li a7, EXIT
+	ecall
 ```
 
 ## Actividades NO guiadas
