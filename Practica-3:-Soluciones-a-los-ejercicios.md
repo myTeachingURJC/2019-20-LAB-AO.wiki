@@ -762,6 +762,51 @@ Solución a los ejercicios de la Sesión de laboratorio L8:3-2
 
 #### Ejercicio 1
 
+Con el **servicio READ_INT** solicitamos un **número enter**o al usuario. En **a0** obtenemos el número introducido. Para que se **imprima como carácter** sólo hay que invocar al **servicio PRINT_CHAR**, que interpretará este número como un código ASCII y sacará en la consola su carácter correspondiente
+
+```asm
+##-- Solución al ejercicio 1
+##-- Obtener el carácter correspondiente al código ASCII
+##-- pedido al usuario
+
+	.include "servicios.asm"
+	
+	.data
+msg1:   .string "Introduzca codigo ASCII: "
+msg2:   .string "El caracter es: "
+	
+	.text
+	
+	#-- Imprimir mensaje 1
+	la a0,msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Pedir código ASCII al usuario
+	li a7, READ_INT
+	ecall
+	
+	#-- a0 contiene el numero introducido
+	#-- Lo guardamos en t0
+	mv t0, a0
+	
+	#-- Imprimir mensaje 2
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir caracter ASCII correspondiente
+	mv a0, t0
+	li a7, PRINT_CHAR
+	ecall
+	
+	#--- Terminar
+	li a7, EXIT
+	ecall
+```
+
+#### Ejercicio 2
+
 TODO
 
 # Autores
