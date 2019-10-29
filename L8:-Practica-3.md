@@ -487,6 +487,16 @@ En esta animación se muestra en acción. Inicialmente se ve que en la memoria e
 
 ### Copias
 
+La **copia** o duplicado de cadenas es una operación **muy frecuente**. Para realizarla necesitamos **dos punteros**: uno para la **cadena origen** y otro para la **cadena destino**. Inicialmente apuntan a la posición del **primer carácter**
+
+El proceso de copia se **resume** en este dibujo
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/cadena-op-04.png)
+
+Es **muy importante** copiar también el **caracter de terminación** '\0'
+
+Su implementación se deja como **ejericio** (Ejercicio 7)
+
 ### Palíndromos
 
 
