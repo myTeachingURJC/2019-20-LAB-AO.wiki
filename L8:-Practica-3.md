@@ -456,7 +456,11 @@ En esta **animación** se muestra en funcionamiento, para un cifrado con **K=5**
 
 ### Ejercicio 9
 
-TODO: Paso a mayúsculas
+**Escribe** un programa que **pida una cadena** al usuario y los caracteres que estén en minúsculas los **pase a Mayúsculas**. Sólo los caracteres 'a' - 'z' se pasan a mayúsculas, el resto se **dejan igual**
+
+Este es un ejemplo de **funcionamiento**:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/Ej09-1.gif)
 
 ### Ejercicio 10
 
