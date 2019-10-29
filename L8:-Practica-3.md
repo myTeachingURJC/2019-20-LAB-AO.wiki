@@ -387,6 +387,42 @@ Para realizarlas se declaran uno o más **punteros**, que se van incrementando o
 
 ### Manipulación de caracteres
 
+Los caracteres de una cadena se pueden **modificar**, para sustituirlos por otros, o **encontrar** su posición dentro de la cadena. En todos los casos necesitamos un **puntero** que contenga la dirección del primer carácter. Este puntero se va **incrementando** para leer los caracteres (bytes) uno a uno y realizar la operación requerida
+
+Así, si estamos usando el **registro t0** como puntero, las operaciones que típicamente se realizan son:
+
+1. **Inicialización**: Asignar a t0 la dirección del primer caracter de la cadena
+
+```asm
+la t0, etiqueta_cadena
+```
+
+2. **Recorrer** la cadena: Para pasar al siguiente carácter hay que incrementar el puntero en 1 byte
+
+```asm
+addi t0, t0, 1
+```
+
+3. **Leer carácter**: Para leer el carácter usamos **load-byte** (lb). Una vez leído en un registro ya podemos tomar decisiones con las instrucciones de **salto condicional** (beq, bne, bgt...)
+
+```asm
+lb t1, 0(t0)  #-- Leer el caracter en t1
+```
+
+4. **Modificación del carácter**: Para cambiar el carácter actual hay que hacer un store-byte (sb). Si en el registro t1 tenemos el nuevo carácter a escribir, usamos la instrucciónn:
+
+```asm
+sb t1, 0(t0) #-- Escribir el carácter de t1 en la posición actual de la cadena
+```
+
+5. **Detección del final**: El final de la cadena lo detectamos bien usando el carácter de terminación '\0' o bien el carácter '\n' que se introduce siempre al final de la cadena (antes del '\0') al invocar el servicio READ_STRING. Hay que leer el carácter actual, y si es alguno de esos, hemos terminado de recorrer la cadena
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/cadena-op-01.png)
+
+En este ejemplo se **recorre** una cadena definida en **tiempo de compilación** y se sustituyen todos los caracteres 'a' por 'i'
+
+(Ejemplo)
+
 ### Copias
 
 ### Palíndromos
