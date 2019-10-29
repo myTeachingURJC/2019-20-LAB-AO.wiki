@@ -634,7 +634,7 @@ En esta **animación** se muestra en funcionamiento. Al introducir la palabra "h
 
 ## Actividades NO guiadas
 
-TODO
+**Estudia** los ejemplos presentados en esta sesió. **Compréndelos** muy bien. **Modifícalos**. Aplica lo aprendido a resolver los ejercicios. Algunos son muy sencillos, pero en otros tendrás que pensar más. Y tomar decisiones. Y resolver ambigüedades. Recuerda: hay infinitas soluciones. Los problemas se pueden resolver con programas diferentes
 
 ### Ejercicio 1
 
