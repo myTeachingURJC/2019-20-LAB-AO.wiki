@@ -442,7 +442,9 @@ Una vez que se ha introducido un **carácter correcto**, se **convierte al núme
 
 ### Ejercicio 7
 
-TODO: Copia de una cadena
+**Escribe** un programa que **pida una cadena** al usuario y que se almacene al **comienzo** del segmento de datos. Luego el programa la **copiará** a otra posición de memoria. Finalmente **imprimirá** la cadena copia en la consola
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/Ej07-1.gif)
 
 ### Ejercicio 8 
 
