@@ -7,6 +7,7 @@
   * SAM: Miércoles, 30-Octubre-2019
   * Teleco: Jueves, 31-Octubre-2019  
 * **Objetivos de la sesión**:
+  * Instrucción de multiplicación: mul
   * Practicar con la manipulación de cadenas
   * Aplicar todos los conceptos aprendidos hasta el momento
   
