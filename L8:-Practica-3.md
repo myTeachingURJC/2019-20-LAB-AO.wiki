@@ -374,11 +374,12 @@ Lo **ensamblamos** y lo **probamos**
 Para convertir una **cadena genérica**, de cualquier longitud, a un **número** tenemos que **recorrer** la cadena empezando por su **primer dígito** hasta llegar al final ('\0'). El **algoritmo** es el siguiente:
 
 * Inicializar el resultado parcial a cero: num = 0
-* Leer un caracter de la cadena (car)
+* Leer el carácter actual de la cadena (car)
 * Si car es un salto de línea '\n', entonces hemos terminado. El resultado está en num
 * Multiplicar num por 10:  num = num * 10
 * Convertir el dígito car a su número: n = car - '0'
 * Calcular: num = num + n
+* Apuntar al siguiente carácter
 * Repetir el bucle
 
 La **implementación** de este algoritmo se deja como ejercicio (Ejercicio 5)
