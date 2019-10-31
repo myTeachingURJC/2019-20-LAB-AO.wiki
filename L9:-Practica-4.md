@@ -39,6 +39,13 @@ Luego seguiremos con la sesión 9
 
 ## Introducción
 
+Ya sabemos realizar saltos (condicionales o no) para lograr que el micropocesador ejecute instrucciones situadas en **otras posiciones de memoria**. En esta sesión aprenderemos a hacer **subrutinas**, que son trozos de código que realizan una **función específica**, y que al terminar **devuelven el control** a punto siguiente en el que **fueron invocadas**. Esto es importantísimo, porque nos permite **reutilizar** código fácilmente, y **organizar** nuestros programas. Para resolver un problema complejo, **dividimos** el código en trozos más pequeños: **las subrutinas**
+
+Las subrutinas es lo que permite que en los **lenguajes de alto nivel** (python, C, Ada, C++...) se implementen **funciones**, **procedimientos** o **métodos**
+
+## TODO
+
+https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L8:-Pr%C3%A1ctica-4
 
 ## Actividades NO guiadas
 
