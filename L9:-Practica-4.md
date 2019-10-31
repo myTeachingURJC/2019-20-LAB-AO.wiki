@@ -7,7 +7,8 @@
   * SAM: Miércoles, 6-Nov-2019
   * Teleco: Jueves, 8-Nov-2019  
 * **Objetivos de la sesión**:
-  TODO
+  * Hacer los **tests** de teoría y práctica (1h)
+  * TODO
   
 ## Contenido
 
