@@ -43,6 +43,10 @@ Ya sabemos realizar saltos (condicionales o no) para lograr que el micropocesado
 
 Las subrutinas es lo que permite que en los **lenguajes de alto nivel** (python, C, Ada, C++...) se implementen **funciones**, **procedimientos** o **métodos**. Por eso usaremos indistintamente los términos **subrutina** o **función** para referirnos al mismo concepto
 
+## Programa principal y subrutinas
+
+
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L8:-Pr%C3%A1ctica-4
