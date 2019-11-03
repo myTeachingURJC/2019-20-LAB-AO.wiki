@@ -733,6 +733,9 @@ msg_saludo: .string "Hola!\n"
 
 ### Ejercicio 2
 
+1. Escribir un programa que **pida al usuario** un **número entero**, al que llamaremos **x**. A continuación el programa imprimirán una lína con **x** caracteres '*' (asteriscos). Así, si se introduce el 10, el programa imprimirá la cadena: "**********"
+
+Este programa debe llamar a la **subrutina línea(x)** que recibe como **entrada** el parámetro x (número de asteriscos a imprimir) y no devuelve nada. El **programa principal** pide el número de caracteres al usuario, llama a la **función linea** y termina
 
 ### Ejercicio 3
 
