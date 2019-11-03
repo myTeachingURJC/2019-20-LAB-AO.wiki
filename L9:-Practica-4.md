@@ -637,7 +637,7 @@ El **convenio de uso de registros** es muy sencillo, pero es **traicionero**. A 
 
 ## Actividades NO guiadas
 
-Los conceptos de **subrutina** y **programa principal** son muy importantes. Sólo se llega a comprenderlos correctamente haciendo ejericicios, y practicando mucho. Lo mismo con el **convenio de uso de los registros**. Recuerda: No los puedes usar de cualquier manera. Y 3s fácil violar estas reglas si no se han practicado mucho
+Los conceptos de **subrutina** y **programa principal** son muy importantes. Sólo se llega a comprenderlos correctamente haciendo ejericicios, y practicando mucho. Lo mismo con el **convenio de uso de los registros**. Recuerda: No los puedes usar de cualquier manera. Y es fácil violar estas reglas si no se han practicado mucho
 
 
 ### Ejercicio 1
