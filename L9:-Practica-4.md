@@ -350,7 +350,11 @@ Al **ejecutarlo paso a paso** vemos lo que ocurre: Con la instrucción **jal sub
 
 El procesador **salta** a la dirección **0x0040000c**, que es el **punto de entrada** de la subrutina. Ahí se encuentra la **instrucción ret**. Al ejecutarla, se realiza un salto a la dirección indicada por ra, con lo cual se retorna
 
-(Animación)
+En esta **animación** lo vemos en funcionamiento
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-09.gif)
+
+
 
 ## TODO
 
@@ -361,6 +365,10 @@ Al **ensamblarlo**, comprobamos en qué **instrucciones básicas** se convierten
 La **instrucción jal x1, 6** almacena la dirección de la siguiente instrucción en el **registro x1** y realiza un salto de 6 medias palabras hacia adelante (3 instrucciones)
 
 La **instrucción jalr x0,x1,0** es una variante de jal que salta a la dirección almacenada en **x1 + 0** y almacena en x0 la dirección de la siguiente instrucción (pero como sabemos, el registro x0 es siempre 0)
+
+
+
+
 
 ## TODO
 
