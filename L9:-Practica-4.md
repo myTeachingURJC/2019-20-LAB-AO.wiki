@@ -26,6 +26,7 @@
   * [Ejemplo: Función de incremento](#ejemplo-funci%C3%B3n-de-incremento)  
   * [Separación por ficheros](#separaci%C3%B3n-por-ficheros)  
 * [Convenio de uso de los registros](#convenio-de-uso-de-los-registros)  
+* [Algunos consejos para NO violar el convenio de uso de los registros](#algunos-consejos-para-no-violar-el-convenio-de-uso-de-los-registros)
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
