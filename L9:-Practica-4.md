@@ -21,6 +21,7 @@
   * [Solución: La tarea 1 es una subrutina](#soluci%C3%B3n-la-tarea-1-es-una-subrutina)  
   * [Las instrucciones jal/ret](#las-instrucciones-jalret)  
   * [La magia de la instrucción ret](#la-magia-de-la-instrucci%C3%B3n-ret)  
+* [El registro ra](#el-registro-ra)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
