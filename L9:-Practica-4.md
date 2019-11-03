@@ -524,7 +524,9 @@ incrementar:
 	#-- Retornar
 	ret
 ```
+### Separación por ficheros
 
+Sin embargo, tanto el **programa principal** como las subrutinas las podemos colocar en **ficheros separados**. De esta forma el trabajo se divide en varios programadores, cada uno trabajando en un fichero diferente
 
 ## TODO
 
