@@ -624,7 +624,7 @@ Los registros **NO PODEMOS** usarlos como queramos, porque hay unos convenios pa
 * Los **registros del t0-t6** son **temporales**. Esto significa que tras la llamada a una subrutina debemos suponer que **HAN CAMBIADO**. O dicho de otra manera, si después de llamar a una subrutina usamos los registros temporales, es OBLIGATORIO inicializarlos con algún valor (no podemos dar por supuesto que tienen el mismo valor que antes de llamar a la subrutina)
 * La misma regla anterior se aplica a los **registros a0-a7**: Se consideran temporales, aunque su uso está establecido para el paso de parámetros
 
-## Algunos consejos para no violar el uso de los registros
+## Algunos consejos para no violar el convenio de uso de los registros
 
 El **convenio de uso de registros** es muy sencillo, pero es **traicionero**. A veces pensamos que NO lo estamos violando, pero en realidad sí. Aquí exponemos algunas reglas que seguiremos en los ejercicios para garantizar que se cumple el convenio:
 
