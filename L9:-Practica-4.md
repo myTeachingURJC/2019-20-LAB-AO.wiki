@@ -215,7 +215,9 @@ La **llamada** se realiza con la **instrucción jal**. Esta instrucción realiza
 
 El **punto de salida** de la subrutina se define con la **instrucción ret**. Cuando se ejecuta este instrucción, se realiza un **salto incondicional** a la dirección de retorno, que había sido almacenada previamente por la instrucción jal
 
+Estas ideas se esquematizan en esta **figura**
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-06.png)
 
 
 ## TODO
