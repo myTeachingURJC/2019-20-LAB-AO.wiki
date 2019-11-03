@@ -309,6 +309,32 @@ En esta **animación** vemos el proceso de ejecución. Al ejecutar ret, en cada 
 
 ## El registro ra
 
+¿Cuál es el **mecanismo** que permite al procesador **recordar** la **dirección de retorno** al ejecutar ret?. Cada vez que se ejecuta la **instrucción jal**, se guarda la dirección de la siguiente instrucción en el **registro ra** (return address). Al ejecutarse la **instrucción ret**, el procesador salta a la dirección almacenada en ra
+
+El **registro ra** es en realidad el **registro x1**. Es un registro de propósito general, que se puede usar para cualquier otra cosa. Sin embargo, en la **ABI del RISCV** se ha establecido que **SOLO LO PODEMOS USAR** con este propósito de **almacenar la dirección de retorno**. Por ello, **NO DEBEMOS USARLO NUNCA CON OTROS FINES**
+
+Las instrucciones **jal / ret** son en realidad **pseudoinstrucciones**. Para entender su funcionamiento metemos en el simulador el siguiente código:
+
+```asm
+.text
+	
+	jal subrutina
+	
+	li a7, 10
+	ecall
+	
+subrutina:
+	ret
+```
+
+Al **ensamblarlo**, comprobamos en qué **instrucciones básicas** se convierten:
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L08/subrutina-03.png)
+
+La **instrucción jal x1, 6** almacena la dirección de la siguiente instrucción en el **registro x1** y realiza un salto de 6 medias palabras hacia adelante (3 instrucciones)
+
+La **instrucción jalr x0,x1,0** es una variante de jal que salta a la dirección almacenada en **x1 + 0** y almacena en x0 la dirección de la siguiente instrucción (pero como sabemos, el registro x0 es siempre 0)
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L8:-Pr%C3%A1ctica-4
