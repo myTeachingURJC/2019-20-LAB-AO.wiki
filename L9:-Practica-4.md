@@ -57,7 +57,20 @@ Esto es válido en **cualquier lenguaje de programación**. Cuando trabajamos en
 
 ## Programa principal y una subrutina
 
-Para compreder el **mecanismo de funcionamiento de las subrutinas**, empezamos por el caso más sencillo. Tenemos que hacer un programa que realice cierta (cuyos detalles nos dan igual: calcular una expresión, la serie de fibonacci o lo que sea). Para simplificar  los simularemos **imprimiendo una cadena** en la consola: **"Tarea 1"**
+Para compreder el **mecanismo de funcionamiento de las subrutinas** partiremos de lo que ya conocemos e iremos introduciendo el resto de conceptos poco a poco. Partiremos de un **ejemplo** en el que hay que realizar una **tarea genérica** y terminar. Esta tarea puede ser cualquier, pero la representaremos mediante la impresión en la consola del mensaje **"TAREA 1"***
+
+Vamos ir viendo las diferentes **formas de organizarlo**
+
+### Programa principal
+
+Definimos **programa principal** como el **código** que está comprendido entre el **PUNTO DE ENTRADA** y **EL PUNTO DE SALIDA**. El sistema operativo pasa el control a nuestro programa, y se empieza a ejecutar su **primera instrucción** (que en el caso del simulador RARs sabemos que la primera del segmento de código: 0x00400000). Luego realiza la Tarea 1 y finalmente termina
+
+Esto lo podemos **esquematizar** con el siguiente diagrama
+
+(Dibujo)
+
+
+ empezamos por el caso más sencillo. Tenemos que hacer un programa que realice cierta **tarea** (cuyos detalles nos dan igual: calcular una expresión, la serie de fibonacci o lo que sea). Para simplificar  los simularemos **imprimiendo una cadena** en la consola: **"Tarea 1"**
 
 Con lo que sabemos hasta ahora, este **programa** lo implementaríamos de la siguiente manera:
 
@@ -85,6 +98,12 @@ tarea1:	.string "\nTAREA 1\n"
 	li a7, EXIT
 	ecall
 ```
+
+(Pantallazo)
+
+
+
+Ahora resulta que tenemos que **realizar la tarea varias veces**, y hay que ejecutarla desde diferentes puntos de mi programa. Por ejemplo una vez al **comenzar** y otra vez al **finalizar** el programa
 
 
 ## TODO
