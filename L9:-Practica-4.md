@@ -15,6 +15,7 @@
 * [Introducción](#introducci%C3%B3n)  
 * [Ideas claves: Organnización y reutilización](#ideas-claves-organizaci%C3%B3n-y-reutilizaci%C3%B3n)  
 * [Programa principal y una subrutina](#programa-principal-y-una-subrutina)  
+  * [Programa principal](#programa-principal)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
