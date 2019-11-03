@@ -602,7 +602,9 @@ incrementar:
 	ecall
 ```
 
-Para realizar
+Para que el simulador pueda generar correctamente el código máquina cuando hay varios ficheros, tennemos que abrir todos los ficheros implicados (y sólo esos ficheros) en las pestañas del editor y activar la opción: **settings/assemble all files currently open**
+
+(Screenshot)
 
 ## Convenio de uso de los registros
 
