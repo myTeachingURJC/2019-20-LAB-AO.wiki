@@ -81,7 +81,7 @@ El **programa** de ejemplo, que realiza la **tarea 1**, es el siguiente:
 	
 	.data
 	
-tarea1:	.string "\nTAREA 1\n"
+msg_tarea1:	.string "\nTAREA 1\n"
 	
 	.text 
 	
@@ -89,14 +89,14 @@ tarea1:	.string "\nTAREA 1\n"
 	#------------------------ PROGRAMA PRINCIPAL (MAIN)-------------------------
 	#-- PUNTO DE ENTRADA
 	
+	
 	#-- Se realizan las inicializaciones u otras acciones necesarias
 	#-- ....
 	
 	#-- Acción de la Tarea 1: La simulamos imprimiendo un 
 	#-- mensaje en la consola, pero la tarea podría ser cualquiera
 	#-- que necesitasemos en nuestro proyecto
-	la a0, tarea1
-	
+	la a0, msg_tarea1
 	li a7, PRINT_STRING
 	ecall
 	
@@ -108,9 +108,23 @@ tarea1:	.string "\nTAREA 1\n"
 	li a7, EXIT
 	ecall
 	#-----------------------------------------------------------------------
+	
 ```
 
 (Pantallazo)  
+
+### Repetición de la tarea 1
+
+Supongamos que ahora nuestro ha sufrido **modificaciones** y es necesario ***ejecutar la Tarea 1 dos veces**: una al **comenzar**, y otra al **terminar**
+
+Con lo que sabemos hasta ahora, nuestra única opción es hacer "copy" y "paste" del **código de la tarea 1**. El **esquema** quedaría ahora ahí:
+
+(Dibujo)
+
+(Código)
+
+(Pantallazo)
+
 
 ## TODO
 
