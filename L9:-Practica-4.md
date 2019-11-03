@@ -602,9 +602,15 @@ incrementar:
 	ecall
 ```
 
-Para que el simulador pueda generar correctamente el código máquina cuando hay varios ficheros, tennemos que abrir todos los ficheros implicados (y sólo esos ficheros) en las pestañas del editor y activar la opción: **settings/assemble all files currently open**
+Para que el **simulador** pueda **generar** correctamente el código máquina cuando hay **varios ficheros**, tennemos que **abrir todos los ficheros implicados** (y sólo esos ficheros) en las pestañas del editor y **activar** la opción: **settings/assemble all files currently open**
 
-(Screenshot)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-12.png)
+
+Ahora **NOS SITUAMOS SOBRE EL PROGRAMA PRINCIPAL** y lo ensamblamos. Si tenemos activada la visualización de la **tabla de símbolos**, veremos que la **etiqueta incrementar** está marcada como **global**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-13.png)
+
+Lo ejecutamos normalmente
 
 ## Convenio de uso de los registros
 
