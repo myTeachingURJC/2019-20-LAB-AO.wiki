@@ -126,9 +126,49 @@ Con lo que sabemos hasta ahora, nuestra única opción es hacer "copy" y "paste"
 
 Y este es el **código**:
 
-(Código)
+```asm
+##-- Esquema de un programa que realiza la tarea 1, 
+#--  La tarea 1 se realiza al comienzo y al final
+#--  Está estructura en UN UNICO PROGRAMA PRINCIPAL
 
-(Pantallazo)
+	.include "servicios.asm"
+	
+	.data
+	
+msg_tarea1:	.string "\nTAREA 1\n"
+	
+	.text 
+	
+	
+	#------------------------ PROGRAMA PRINCIPAL (MAIN)-------------------------
+	#-- PUNTO DE ENTRADA
+	
+	#-- Comienzo
+	#-- Ejecutar la Tarea 1
+	la a0, msg_tarea1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- ....
+	#-- Otros cálculos y operaciones de mi programa
+	#-- ...
+	
+	#-- Final
+	#-- Ejecutar la Tarea 1
+	#-- Ejecutar la Tarea 1
+	la a0, msg_tarea1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- PUNTO DE SALIDA
+	li a7, EXIT
+	ecall
+	#-----------------------------------------------------------------------
+```
+
+Al **ensamblarlo** y **ejecutarlo**, vemos dos veces el mensaje que saca la tarea 1, como era de esperar
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-04.png)
 
 
 ## TODO
