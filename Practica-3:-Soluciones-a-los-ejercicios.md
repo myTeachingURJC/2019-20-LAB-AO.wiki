@@ -1,6 +1,6 @@
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Portada/Portada-P3.png)
 
-# Práctica 2: Soluciones a los ejercicios
+# Práctica 3: Soluciones a los ejercicios
 
 **Soluciones** comentadas a los **ejercicios propuestos** en las **sesiones de la práctica 3**. Antes de ver las soluciones es importante que hayas **intentado hacer** los ejercicios por tu cuenta
   
