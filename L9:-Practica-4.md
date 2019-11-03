@@ -277,9 +277,15 @@ Si lo **ensamblamos** y lo **ejecutamos**, el resultado es exactamente igual que
 
 La **siguente instrucción** es otro **jal**, que vuelve a llamar a la **subrutina tarea1**. Al ejecutar el ret, ahora se **devuelve el control** a la instrucción de la línea 30 (dirección 0x00400008)
 
-En esta **animación** vemos el proceso de ejecución. Al ejecutar ret, en cada caso salta hacia atrás a un lugar diferente
+El **punto de entrada** de la subrutina está dado por la **etiqueta tarea1**, cuyo valor lo podemos ver en la **tabla de símbolos**: 0x00400010
 
-(Animación)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-08.png)
+
+En esta **animación** vemos el proceso de ejecución. Al ejecutar ret, en cada caso salta hacia atrás a un lugar diferente. Al ejecutar las instrucciones jal se salta siempre a la dirección 0x00400010, donde comienza la subrutina, pero el salto al retornar es a una dirección diferente, dependiendo de desde dónde se haya llamado
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-07.gif)
+
+
 
 
 ## TODO
