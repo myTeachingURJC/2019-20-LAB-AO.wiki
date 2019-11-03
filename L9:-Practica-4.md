@@ -386,23 +386,27 @@ El **convenio** establecido para el **paso de parámetros** y de **valores de re
 
 ### Ejemplo: función de incremento
 
-Vamos a programar una **subrutina** (función) a la que se le pasa como **entrada un número** y **devuelve** su valor incrementado en una unidad. El nombre de la función es incrementar. Si la implementásemos en **lenguaje C**, sería así:
+Vamos a programar una **subrutina** (función) a la que se le pasa como **entrada un número** y **devuelve** su valor incrementado en una unidad. El nombre de la función es **incrementar**. Si la implementásemos en **lenguaje C**, sería así:
 
 ```c
-//-- Función para incrementar un número
+/* Función para incrementar un número */
 int incrementar(int num)
 {
-  return num+1;
+  return ++num;
 }
 ```
 
-Si la implementásemos en python, sería así:
+Si la implementásemos en **python**, sería así:
 
 ```python
 def incrementar(num): 
     return num+1 
 ```
 
+La implementación de la **subrutina en ensamblador** sería así:
+
+```asm
+```
 
 El **programa principal** imprime el valor original, llama a la función de incremento, imprime el resultado y termina
 
