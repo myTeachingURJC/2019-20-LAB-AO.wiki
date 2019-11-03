@@ -64,7 +64,7 @@ Vamos ir viendo las diferentes **formas de organizarlo**
 
 ### Programa principal
 
-Definimos **programa principal** como el **código** que está comprendido entre el **PUNTO DE ENTRADA** y **EL PUNTO DE SALIDA**. El sistema operativo pasa el control a nuestro programa, y se empieza a ejecutar su **primera instrucción** (que en el caso del simulador RARs sabemos que la primera del segmento de código: 0x00400000). Luego realiza la Tarea 1 y finalmente termina
+Definimos **programa principal** como el **código** que está comprendido entre el **PUNTO DE ENTRADA** y **EL PUNTO DE SALIDA**. El sistema operativo pasa el control a nuestro programa, y se empieza a ejecutar su **primera instrucción** (que en el caso del simulador RARs sabemos que la primera del segmento de código: 0x00400000). Luego realiza la **Tarea 1** y finalmente termina
 
 Esto lo podemos **esquematizar** con el siguiente diagrama
 
