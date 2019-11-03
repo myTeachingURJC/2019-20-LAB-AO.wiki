@@ -739,6 +739,10 @@ Este programa debe llamar a la **subrutina línea(x)** que recibe como **entrada
 
 Tanto el **programa principal** como la subrutina deben estar en **ficheros separados**
 
+En esta **animación** lo puedes ver en funcionamiento. Se ha ejecutado **2 veces**, con valores distintos
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/Ej02-1.gif)
+
 ### Ejercicio 3
 
 
