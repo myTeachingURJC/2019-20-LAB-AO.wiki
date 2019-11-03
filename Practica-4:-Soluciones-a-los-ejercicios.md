@@ -119,7 +119,7 @@ saludar:  #-- Punto de entrada
 	ret
 ```
 
-2. Ahora nos piden lo mismo, pero separado en dos fichero: Ej1-main1.s y saludar.s
+2. Ahora nos piden lo mismo, pero **separado en dos ficheros**: Ej1-main1.s y saludar.s
 
 * Fichero con el programa principal: **Ej1-main1.s**
 
