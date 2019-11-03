@@ -725,7 +725,7 @@ msg_saludo: .string "Hola!\n"
 	ecall
 	#-----------------------------------------
 ```
-2. Modificar la implementación para que el **programa principal** se encuentre en un fichero: *Ej1-main1.s* y la **función saludar** en otro: *saludar.s*. Ejecutarlo y comprobar que el funcionamiento es igual. Ambos ficheros tiene que tener las direcivas **.text** y **.data** para indicar al ensamblador qué es código y qué son datos (dato que ambas partes tienen tanto código como datos) 
+2. **Modificar** la implementación para que el **programa principal** se encuentre en un fichero: *Ej1-main1.s* y la **función saludar** en otro: *saludar.s*. Ejecutarlo y comprobar que el funcionamiento es igual. Ambos ficheros tiene que tener las direcivas **.text** y **.data** para indicar al ensamblador qué es **código** y qué son **datos** (dato que ambas partes tienen tanto código como datos) 
 
 ### Ejercicio 2
 
