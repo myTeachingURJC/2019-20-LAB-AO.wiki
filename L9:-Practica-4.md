@@ -120,7 +120,9 @@ Supongamos que ahora nuestro ha sufrido **modificaciones** y es necesario **ejec
 
 Con lo que sabemos hasta ahora, nuestra única opción es hacer "copy" y "paste" del **código de la tarea 1**. El **esquema** quedaría ahora así:
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-02.png)
+
+Y este es el **código**:
 
 (Código)
 
