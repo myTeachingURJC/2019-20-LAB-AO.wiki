@@ -23,7 +23,7 @@
   * [La magia de la instrucción ret](#la-magia-de-la-instrucci%C3%B3n-ret)  
 * [El registro ra](#el-registro-ra)  
 * [Paso de parámetros](#paso-de-par%C3%A1metros)  
-  * [Ejemplo: Función de incremento](h#ejemplo-funci%C3%B3n-de-incremento)  
+  * [Ejemplo: Función de incremento](#ejemplo-funci%C3%B3n-de-incremento)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
