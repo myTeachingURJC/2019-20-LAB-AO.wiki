@@ -209,6 +209,13 @@ Y por supuesto, esta subrutina es más **fácil de mantener**. Normalmente las s
 
 ### Las instrucciones jal/ret
 
+El **punto de entrada** de una subrutina lo definimos mediante una **etiqueta**, como hacemos siempre. Es la dirección donde está la **primera instrucción de la subrutina**
+
+La **llamada** se realiza con la **instrucción jal**. Esta instrucción realiza un **salto incondicional** a la subrutina, pero **almacena la dirección de retorno**: es la dirección de la siguiente instrucción a jal
+
+El **punto de salida** de la subrutina se define con la **instrucción ret**. Cuando se ejecuta este instrucción, se realiza un **salto incondicional** a la dirección de retorno, que había sido almacenada previamente por la instrucción jal
+
+
 
 
 ## TODO
