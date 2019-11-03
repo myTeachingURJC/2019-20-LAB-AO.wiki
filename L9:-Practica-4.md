@@ -749,26 +749,31 @@ TODO:  Ejercicio 2 pero la función tiene 2 parámetros de entrada: el carácter
 
 ### Ejercicio 4
 
-TODO: Función len(). Se le pasa el puntero a la cadea introducida por le usuario y devuelve su longitud. El programa principal imprime su longitud
+TODO: Función int len(*cad). Se le pasa el puntero a la cadea introducida por le usuario y devuelve su longitud. El programa principal imprime su longitud
 
 ### Ejercicio 5
 
-TODO: 
+TODO: Funcion int count(*cad, car). Cuenta la cantidad de caracteres car que hay en la cadena apuntada por cad. La cadena se pide al usuario y se debe imprimir el numero de 'a' y el numero de 'e'
 
 ### Ejercicio 6
 
+TODO: Mezclar 4 y 5 (tres ficheros). Se imprime la longitud de la cadena y el número de 'A' y de 'e'
 
 ### Ejercicio 7
 
+TODO: Función bool palíncromo(*cad): Devuelve 1 si es palíndromo y 0 si no lo es. El programa principal pide la cadena al usuario. Si la cadena contiene sólo el '\n' se termina, de lo contrario continua pidiendo cadenas indefinidamente
 
 ### Ejercicio 8 
 
+TODO: funcionn cifra(*cad, K). Cifrar una cadena que se pide al usuario
 
 ### Ejercicio 9
 
+TODO: función upcase(*cad): Pasar a mayúsculas una cadena
 
 ### Ejercicio 10
 
+TODO: función int atoi(*cad): Convertir a numero una cadena. Supondremos que el usuario sólo ha introducido los caracteres '0' - '9'
 
 
 # Autores
