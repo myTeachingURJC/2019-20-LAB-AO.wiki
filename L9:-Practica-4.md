@@ -617,7 +617,7 @@ Lo ejecutamos normalmente
 
 Cuando se hace la **división** en **programa principal** y **subrutinas**, cada parte tendrá **código** y opcionalmente **datos**. De esta manera, en cada subrutina habrá que colocar también la **directiva .text** para indicar la parte del código y **.data** si hubiese datos que son sólo de la subrutina. Esto es especialmente importante si cada parte está en un fichero diferente
 
-La plantilla sería así:
+La **plantilla** sería así:
 
 ```asm
 #-- Plantilla con programa principal y Subrutinas
@@ -648,6 +648,9 @@ La plantilla sería así:
 #--- SUBRUTINA 1
 #---------------------------------------------------------------
 
+	#-- Hacer el punto de entrada global
+	.globl subr1
+
 	#-- Datos de la subrutina 1
 	.data	
 	
@@ -661,7 +664,10 @@ subr1:
 	
 	#-- PUNTO DE SALIDA
 	ret
+
 ```
+
+Bien lo podemos poner todo en el **mismo fichero**, o bien lo podemos **separar** en varios ficheros
 
 ## Convenio de uso de los registros
 
