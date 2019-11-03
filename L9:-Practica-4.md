@@ -370,9 +370,18 @@ La **instrucción ret** se ha sustituido por:
 ```asm
 jalr x0, x1, 0
 ```
+Su significado es: Salta a la dirección dada por el **registro x1 + 0**, y la dirección siguiente a jalr guardarla en x0 (es decir, ignorarla)
 
-Que significa: Salta a la dirección dada por el **registro x1 + 0**, y la dirección siguiente a jalr guardarla en x0 (es decir, ignorarla)
+## Paso de parámetros
 
+Tanto el **programa principal** como la **subrutina** pueden intercambiar **información**. El programa principal envía información mediante los **parámetros de entrada** y la subrutina devuelve información mediante los **valores de retorno**
+
+El **convenio** establecido para el **paso de parámetros** y de **valores de retorno** es el siguiente:
+
+* El **programa principal** envía datos a la subrutina mediante los **registros a0-a7** (¡¡¡Y SÓLO ESOS!!!). Además se hace en orden: si sólo tiene un argumento, se pasa por a0. Si tiene dos, se pasa el primero por a0 y el segundo por a1. Y así sucesivamente
+* La **subrutina** devuelve los **valores de retorno** en los **registros a0 y a1**, también en orden. Si sólo devuelve un valor, tiene que ser por a0
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L08/subrutina-04.png)
 
 ## TODO
 
