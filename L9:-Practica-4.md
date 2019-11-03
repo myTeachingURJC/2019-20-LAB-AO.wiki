@@ -54,8 +54,14 @@ Las **funciones** tienen dos misiones fundamentales:
 
 Esto es válido en **cualquier lenguaje de programación**. Cuando trabajamos en ensamblador, las funciones se llaman **subrutinas**
 
-## Programa principal y subrutinas
+## Programa principal y una subrutina
 
+Para compreder el **mecanismo de funcionamiento de las subrutinas**, empezamos por el caso más sencillo. Tenemos que hacer un programa que realice ciertos **cálculos**. Estos cálculos pueden ser cualesquiera. Para simplificar  los simularemos **imprimiendo una cadena** en la consola: **"Cálculos realizados"**
+
+Con lo que sabemos hasta ahora, este programa lo implementaríamos de la siguiente manera:
+
+```asm
+```
 
 
 ## TODO
