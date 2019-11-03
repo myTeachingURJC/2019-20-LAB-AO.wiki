@@ -59,9 +59,31 @@ Esto es válido en **cualquier lenguaje de programación**. Cuando trabajamos en
 
 Para compreder el **mecanismo de funcionamiento de las subrutinas**, empezamos por el caso más sencillo. Tenemos que hacer un programa que realice cierta (cuyos detalles nos dan igual: calcular una expresión, la serie de fibonacci o lo que sea). Para simplificar  los simularemos **imprimiendo una cadena** en la consola: **"Tarea 1"**
 
-Con lo que sabemos hasta ahora, este programa lo implementaríamos de la siguiente manera:
+Con lo que sabemos hasta ahora, este **programa** lo implementaríamos de la siguiente manera:
 
 ```asm
+##-- Un programa que realiza ciertos cálculos: Tarea 1
+
+	.include "servicios.asm"
+	
+	.data
+	
+tarea1:	.string "\nTAREA 1\n"
+	
+	.text 
+	#-- PUNTO DE ENTRADA
+	
+	#-- Acción de la Tarea 1: La simulamos imprimiendo un 
+	#-- mensaje en la consola, pero la tarea podría ser cualquiera
+	#-- que necesitasemos en nuestro proyecto
+	la a0, tarea1
+	
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- PUNTO DE SALIDA
+	li a7, EXIT
+	ecall
 ```
 
 
