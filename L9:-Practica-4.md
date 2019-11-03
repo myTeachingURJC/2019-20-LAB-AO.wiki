@@ -406,9 +406,62 @@ def incrementar(num):
 La implementación de la **subrutina en ensamblador** sería así:
 
 ```asm
+#--------------------------------------------
+#-- Funcion de incremento:
+#--   Entradas: a0: numero a incrementar
+#-- Salidas:
+#--   a0: Numero incrementado
+#--------------------------------------------
+incrementar:
+
+	#-- Incrementar a0
+	addi a0, a0, 1
+	
+	#-- Retornar
+	ret
 ```
 
-El **programa principal** imprime el valor original, llama a la función de incremento, imprime el resultado y termina
+Como sólo tiene **un parámetro de entrada**, es **obligatorio** pasarlo por **a0**. Como sólo tiene **un parámetro de salida**, es obligatorio devolverlo por **a0**
+
+El **programa principal** imprime el valor original, llama a la función incrementar, imprime un salto de línea, luego imprime el resultado y termina. Lo implementamos de esta manera:
+
+```asm
+##-- Ejemplo de subrutina
+##-- Funcion para devolver el incremento de su parámetro
+
+	.include "servicios.asm"
+
+	#-- Valor a incrementar
+	.eqv VALOR 2
+
+	.text
+	
+	#-- Imprimir el valor original
+	li a0, VALOR
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Llamar a la subrutina de incrementar
+	li a0, 2
+	jal incrementar
+	
+	#-- Guardar a0 en t0
+	mv t0, a0
+	
+	#-- Imprimir '\n'
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Imprimir el valor incrementado
+	mv a0, t0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
 
 
 
