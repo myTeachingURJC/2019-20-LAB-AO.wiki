@@ -339,6 +339,18 @@ subrutina:
 	ret
 ```
 
+Lo **ensamblamos** y nos fijamos en la **tabla de símbolos**:
+
+| Etiqueta | Direccion | Descripción |
+|----------|-----------|-------------|
+| retorno  | 0x00400004 | Dirección de retorno (siguiente a jal) |
+| subrutina| 0x0040000c | Punto de entrada de la subrutina |
+
+Al **ejecutarlo paso a paso** vemos lo que ocurre: Con la instrucción **jal subrutina**, se almacena en **ra** la **dirección de retorno**, que es la **0x00400004**, la siguiente al jal
+
+El procesador **salta** a la dirección **0x0040000c**, que es el **punto de entrada** de la subrutina. Ahí se encuentra la **instrucción ret**. Al ejecutarla, se realiza un salto a la dirección indicada por ra, con lo cual se retorna
+
+(Animación)
 
 ## TODO
 
