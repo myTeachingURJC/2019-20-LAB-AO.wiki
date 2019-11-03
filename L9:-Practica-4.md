@@ -110,6 +110,8 @@ tarea1:	.string "\nTAREA 1\n"
 	#-----------------------------------------------------------------------
 ```
 
+(Pantallazo)  
+
 ## TODO
 
 Ahora resulta que tenemos que **realizar la tarea varias veces**, y hay que ejecutarla desde diferentes puntos de mi programa. Por ejemplo una vez al **comenzar** y otra vez al **finalizar** el programa
