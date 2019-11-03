@@ -181,7 +181,7 @@ saludar:  #-- Punto de entrada
 	ret
 ```
 
-Para ejecutarlo deben estar ***abiertos ambos ficheros** en las pestañas del editor, y la opción **settings/assemble all files currently open** también activada
+Para ejecutarlo deben estar **abiertos ambos ficheros** en las pestañas del editor, y la opción **settings/assemble all files currently open** también activada
 
 # Autores
 
