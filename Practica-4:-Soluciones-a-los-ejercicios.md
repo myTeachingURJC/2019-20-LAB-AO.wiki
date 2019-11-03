@@ -119,7 +119,69 @@ saludar:  #-- Punto de entrada
 	ret
 ```
 
+2. Ahora nos piden lo mismo, pero separado en dos fichero: Ej1-main1.s y saludar.s
 
+* Fichero con el programa principal: **Ej1-main1.s**
+
+```asm
+#-- Solución al ejercicio 1-2
+
+	.include "servicios.asm"
+	
+	    .data
+msg_main:   .string "Comienza el programa principal\n"	
+	
+	.text
+	
+	#----- PROGRAMA PRINCIPAL ----------------
+	
+	#-- Imprimir mensaje desde programa principal
+	la a0, msg_main
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Llamar a la subrutina
+	jal saludar
+	
+	#-- Terminar (Punto de salida)
+	li a7, EXIT
+	ecall
+	#-----------------------------------------
+```
+
+* Fichero con la subrutina: **saludar.s**
+
+```asm
+#-------------------------------------------------------------------	
+#------ SUBRUTINA: saludar
+#------   * Parametros de entrada: Ninguno
+#------   * Parametros de salida: Ninguno
+#-------------------------------------------------------------------
+
+	.include "servicios.asm"
+
+	#-- Punto de entrada de la subrutina
+	.globl saludar
+
+	     #--- Datos usados sólo por la subrutina
+	     .data
+msg_saludo: .string "Hola!\n"
+
+
+	#-- Código de la subrutina
+	.text
+saludar:  #-- Punto de entrada
+
+	 #-- Saludar
+	la a0, msg_saludo
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Retornar (Punto de salida)
+	ret
+```
+
+Para ejecutarlo deben estar ***abiertos ambos ficheros** en las pestañas del editor, y la opción **settings/assemble all files currently open** también activada
 
 # Autores
 
