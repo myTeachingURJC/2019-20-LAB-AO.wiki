@@ -70,15 +70,12 @@ Esto lo **esquematizamos** con el siguiente **diagrama**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-01.png)
 
-(Dibujo)
-
-
- empezamos por el caso más sencillo. Tenemos que hacer un programa que realice cierta **tarea** (cuyos detalles nos dan igual: calcular una expresión, la serie de fibonacci o lo que sea). Para simplificar  los simularemos **imprimiendo una cadena** en la consola: **"Tarea 1"**
-
-Con lo que sabemos hasta ahora, este **programa** lo implementaríamos de la siguiente manera:
+El **programa** de ejemplo, que realiza la **tarea 1**, es el siguiente:
 
 ```asm
-##-- Un programa que realiza ciertos cálculos: Tarea 1
+##-- Esquema de un programa que realiza la tarea 1, 
+#--  entre otras cosas
+#--  Está estructura en UN UNICO PROGRAMA PRINCIPAL
 
 	.include "servicios.asm"
 	
@@ -87,7 +84,13 @@ Con lo que sabemos hasta ahora, este **programa** lo implementaríamos de la sig
 tarea1:	.string "\nTAREA 1\n"
 	
 	.text 
+	
+	
+	#------------------------ PROGRAMA PRINCIPAL (MAIN)-------------------------
 	#-- PUNTO DE ENTRADA
+	
+	#-- Se realizan las inicializaciones u otras acciones necesarias
+	#-- ....
 	
 	#-- Acción de la Tarea 1: La simulamos imprimiendo un 
 	#-- mensaje en la consola, pero la tarea podría ser cualquiera
@@ -97,14 +100,17 @@ tarea1:	.string "\nTAREA 1\n"
 	li a7, PRINT_STRING
 	ecall
 	
+	#-- ....
+	#-- Por aqui habria más código
+	#-- ...
+	
 	#-- PUNTO DE SALIDA
 	li a7, EXIT
 	ecall
+	#-----------------------------------------------------------------------
 ```
 
-(Pantallazo)
-
-
+## TODO
 
 Ahora resulta que tenemos que **realizar la tarea varias veces**, y hay que ejecutarla desde diferentes puntos de mi programa. Por ejemplo una vez al **comenzar** y otra vez al **finalizar** el programa
 
