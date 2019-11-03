@@ -698,7 +698,7 @@ Los conceptos de **subrutina** y **programa principal** son muy importantes. Só
 
 ### Ejercicio 1
 
-1. Se tiene este **programa principal** que imprime en la consola dos mensajes: Uno para indicar que comienza el programa y otro para saludar. Crea una subrutina llamada **saludar**, que se encargue de **imprimir el mensaje del saludo**. El programa principal debe imprimir el primer mensaje, llamar a la subrutina saludar para imprimmir el segundo mensaje (el saludo) y terminar. Implementar la subrutina en el **mismo fichero** que el programa principal, con nsu punto de entrada después del punto de salida del programa principal
+1. Se tiene este **programa principal** que imprime en la consola dos mensajes: Uno para indicar que comienza el programa y otro para saludar. Crea una subrutina llamada **saludar**, que se encargue de **imprimir el mensaje del saludo**. El programa principal debe imprimir el primer mensaje, llamar a la subrutina saludar para imprimir el segundo mensaje (el saludo) y terminar. Implementar la subrutina en el **mismo fichero** que el programa principal, con su punto de entrada después del punto de salida del programa principal
 
 ```asm
 	
