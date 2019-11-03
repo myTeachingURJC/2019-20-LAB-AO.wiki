@@ -25,7 +25,7 @@
 * [Paso de parámetros](#paso-de-par%C3%A1metros)  
   * [Ejemplo: Función de incremento](#ejemplo-funci%C3%B3n-de-incremento)  
   * [Separación por ficheros](#separaci%C3%B3n-por-ficheros)  
-* TODO
+* [Convenio de uso de los registros](#convenio-de-uso-de-los-registros)  
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
