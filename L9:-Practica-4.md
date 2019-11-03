@@ -525,6 +525,12 @@ incrementar:
 	#-- Retornar
 	ret
 ```
+
+**Ensamblamos** el programa y lo **ejecutamos**. En la consola vemos primero el número 2 y debajo el 3: es el 2 incrementado en una unidad por nuestra función
+
+(Pantallazo)
+
+
 ### Separación por ficheros
 
 Sin embargo, tanto el **programa principal** como las subrutinas las podemos colocar en **ficheros separados**. De esta forma el trabajo se divide en varios programadores, cada uno trabajando en un fichero diferente
