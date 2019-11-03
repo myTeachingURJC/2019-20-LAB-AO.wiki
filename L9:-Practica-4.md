@@ -271,6 +271,17 @@ tarea1:  #-- PUNTO DE ENTRADA
 
 Si lo **ensamblamos** y lo **ejecutamos**, el resultado es exactamente igual que antes: en la consola nos aparece dos veces el mensaje TAREA1
 
+### La magia de la instrucción ret
+
+**Ejecutamos** el programa anterior **paso a paso**. La **magia de las subrutina**s está en que al ejecutar la ***instrucción ret**, siempre **se retorna a la instrucción siguiente al jal** usado para su invocación. Así, el primer jal está en la línea 19 (Dirección 0x00400000). Se invoca tarea1 y cuando termina devuelve el control a la siguiente instrucción, que está en la línea 27 (Dirección 0x00400004)
+
+La **siguente instrucción** es otro **jal**, que vuelve a llamar a la **subrutina tarea1**. Al ejecutar el ret, ahora se **devuelve el control** a la instrucción de la línea 30 (dirección 0x00400008)
+
+En esta **animación** vemos el proceso de ejecución. Al ejecutar ret, en cada caso salta hacia atrás a un lugar diferente
+
+(Animación)
+
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L8:-Pr%C3%A1ctica-4
