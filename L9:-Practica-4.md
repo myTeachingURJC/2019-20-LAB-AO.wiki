@@ -528,14 +528,81 @@ incrementar:
 
 **Ensamblamos** el programa y lo **ejecutamos**. En la consola vemos primero el número 2 y debajo el 3: es el 2 incrementado en una unidad por nuestra función
 
-(Pantallazo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-11.png)
 
 
 ### Separación por ficheros
 
-Sin embargo, tanto el **programa principal** como las subrutinas las podemos colocar en **ficheros separados**. De esta forma el trabajo se divide en varios programadores, cada uno trabajando en un fichero diferente
+Sin embargo, tanto el **programa principal** como las subrutinas las podemos colocar en **ficheros separados**. El **ensamblado** se hace de **forma independiente**, cada fichero por separado y un programa llamado **enlazador** (linker) se encarga de unirlos y colocarlos correctamente en memoria
 
-(TODO)
+Para realizar la separación en ficheros, hay que usar la **directiva .globl** en el fichero de la **subrutina** para que la etiqueta con su **punto de entrada** sea accesible desde el otro fichero. Así, el ejemplo anterior lo divimos en dos ficheros:
+
+* Fichero **incrementar.s**:  contiene la subrutina
+
+```asm
+#-- Fichero con la subrutina e incremento
+		
+	#-- Hacer accesible el punto de entrada
+	#-- incrementar desde otro ficheros	
+	.globl incrementar	
+	
+	#-- La funcion se encuentra en el segmento de texto
+	.text
+#--------------------------------------------
+#-- Funcion de incremento:
+#--   Entradas: a0: numero a incrementar
+#-- Salidas:
+#--   a0: Numero incrementado
+#--------------------------------------------
+incrementar:
+
+	#-- Incrementar a0
+	addi a0, a0, 1
+	
+	#-- Retornar
+	ret
+```
+* Fichero **incrementar_main.s**: Contiene el programa principal
+
+```asm
+#-- Programa principal
+#-- Usa la subrutina incrementar() que está en otro fichero
+
+	.include "servicios.asm"
+
+	#-- Valor a incrementar
+	.eqv VALOR 2
+
+	.text
+	
+	#-- Imprimir el valor original
+	li a0, VALOR
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Llamar a la subrutina de incrementar
+	li a0, 2
+	jal incrementar
+	
+	#-- Guardar a0 en t0
+	mv t0, a0
+	
+	#-- Imprimir '\n'
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Imprimir el valor incrementado
+	mv a0, t0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+Para realizar
 
 ## Convenio de uso de los registros
 
