@@ -11,6 +11,8 @@
   * Comprender la división entre **programa principal** y **subrutina** (un nivel)
   * Entender el mecanismos **jal/ret** que permite hacer **subrutinas**
   * Saber cómo escribir el **programa principal** y las **subrutinas** en **ficheros serparados**
+  * Aprender a pasar parámetros en el programa principal y la subrutina
+  * Conocer el convenio de uso de registros
   * Practicar, practicar, practicar
   
 ## Contenido
