@@ -112,11 +112,13 @@ msg_tarea1:	.string "\nTAREA 1\n"
 	
 ```
 
-(Pantallazo)  
+Lo **ensamblamos** y lo **ejecutamos**. En la consola vemos el mensaje de que la TAREA 1 se ha ejecutado
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-03.png)
 
 ### Repetición de la tarea 1
 
-Supongamos que ahora nuestro ha sufrido **modificaciones** y es necesario **ejecutar la Tarea 1 dos veces**: una al **comenzar**, y otra al **terminar**
+Supongamos que ahora nuestro proyecto ha sufrido **modificaciones** y es necesario **ejecutar la Tarea 1 dos veces**: una al **comenzar**, y otra al **terminar**
 
 Con lo que sabemos hasta ahora, nuestra única opción es hacer "copy" y "paste" del **código de la tarea 1**. El **esquema** quedaría ahora así:
 
