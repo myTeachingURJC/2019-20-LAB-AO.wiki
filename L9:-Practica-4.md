@@ -43,6 +43,12 @@ Ya sabemos realizar saltos (condicionales o no) para lograr que el micropocesado
 
 Las subrutinas es lo que permite que en los **lenguajes de alto nivel** (python, C, Ada, C++...) se implementen **funciones**, **procedimientos** o **métodos**. Por eso usaremos indistintamente los términos **subrutina** o **función** para referirnos al mismo concepto
 
+Las **funciones** tienen dos misiones fundamentales:
+
+* **Organizar y estructurar** nuestro código: Aplicamos la idea de "divide y vencerás". Para resolver un problema complejo lo dividimos en pequeños trozos (funciones). Cada función realiza una operación muy concreta
+
+* **Reutilizar el código**: El mismo código lo podemos invocar desde difentes partes de nuestro programa, ahorrando memoria, y haciendo más fácil el mantenimiento y depuración de los programas
+
 ## Programa principal y subrutinas
 
 
