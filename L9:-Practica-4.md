@@ -384,6 +384,30 @@ El **convenio** establecido para el **paso de parámetros** y de **valores de re
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L08/subrutina-04.png)
 
+### Ejemplo: función de incremento
+
+Vamos a programar una **subrutina** (función) a la que se le pasa como **entrada un número** y **devuelve** su valor incrementado en una unidad. El nombre de la función es incrementar. Si la implementásemos en **lenguaje C**, sería así:
+
+```c
+//-- Función para incrementar un número
+int incrementar(int num)
+{
+  return num+1;
+}
+```
+
+Si la implementásemos en python, sería así:
+
+```python
+def incrementar(num): 
+    return num+1 
+```
+
+
+El **programa principal** imprime el valor original, llama a la función de incremento, imprime el resultado y termina
+
+
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L8:-Pr%C3%A1ctica-4
