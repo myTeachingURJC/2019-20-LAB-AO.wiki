@@ -18,6 +18,106 @@ Solución a los ejercicios de la [Sesión de laboratorio L9:4-1](https://github.
 
 #### Ejercicio 1
 
+1. La **función** a implementar **NO tiene parámetros** de entrada ni de salida. Su nomblre es *saludar* por lo que usaremos una etiqueta con ese mismo nombre para definir su punto de entrada. Para llamar a la función desde el programa principal usaremos *jal saludar*
+
+```asm
+#-- Solución al ejercicio 1-1
+
+	.include "servicios.asm"
+	
+	    .data
+msg_main:   .string "Comienza el programa principal\n"
+msg_saludo: .string "Hola!\n"	
+	
+	.text
+	
+	#----- PROGRAMA PRINCIPAL ----------------
+	
+	#-- Imprimir mensaje desde programa principal
+	la a0, msg_main
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Llamar a la subrutina
+	jal saludar
+	
+	#-- Terminar (Punto de salida)
+	li a7, EXIT
+	ecall
+	#-----------------------------------------
+	
+#-------------------------------------------------------------------	
+#------ SUBRUTINA: saludar
+#------   * Parametros de entrada: Ninguno
+#------   * Parametros de salida: Ninguno
+#-------------------------------------------------------------------
+saludar:  #-- Punto de entrada
+
+	 #-- Saludar
+	la a0, msg_saludo
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Retornar (Punto de salida)
+	ret
+```
+
+Los **datos** de la cadena de saludo están almacenados en el **segmento de datos**, junto a los datos usados por el programa principal. Sin embargo, es más conveniente situar **los datos de la subrutina junto su código**. De esta forma, el p**rograma principal** tendrá su **código** y **sus datos**, y los mismo la **subrutina**: su **código** y sus **datos**.  Es el **enlazador** del simulador el que luego lo junta todo y sitúa todo el código en el segmento de código y todos los datos en el segmento de datos.
+
+El programa es igual, pero ahora también incluimos las **directivas .data** y **.text** para la subrutina:
+
+```asm
+#-- Solución al ejercicio 1-1
+#-- La subrutina tiene su propio segmento de 
+#-- datos y código
+
+	.include "servicios.asm"
+	
+	    .data
+msg_main:   .string "Comienza el programa principal\n"	
+	
+	.text
+	
+	#----- PROGRAMA PRINCIPAL ----------------
+	
+	#-- Imprimir mensaje desde programa principal
+	la a0, msg_main
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Llamar a la subrutina
+	jal saludar
+	
+	#-- Terminar (Punto de salida)
+	li a7, EXIT
+	ecall
+	#-----------------------------------------
+	
+#-------------------------------------------------------------------	
+#------ SUBRUTINA: saludar
+#------   * Parametros de entrada: Ninguno
+#------   * Parametros de salida: Ninguno
+#-------------------------------------------------------------------
+
+	     #--- Datos usados sólo por la subrutina
+	     .data
+msg_saludo: .string "Hola!\n"
+
+
+	#-- Código de la subrutina
+	.text
+saludar:  #-- Punto de entrada
+
+	 #-- Saludar
+	la a0, msg_saludo
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Retornar (Punto de salida)
+	ret
+```
+
+
 
 # Autores
 
