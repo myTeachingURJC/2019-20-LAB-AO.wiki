@@ -188,11 +188,19 @@ El **diseño correcto** es convertir la **tarea 1** en una **función** o **subr
 * **El programa principal**: Es el que se comienza a ejecutar, llama a la función tarea1 al comienzo realiza los calculos pertinentes, vuelve a invocar la tarea1 y termina (punto de salida)
 * **Una subrutina para realizar la tarea 1**
 
-(Dibujo)
+El **esquema** es el siguiente:
 
-## TODO
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-05.png)
 
-Ahora resulta que tenemos que **realizar la tarea varias veces**, y hay que ejecutarla desde diferentes puntos de mi programa. Por ejemplo una vez al **comenzar** y otra vez al **finalizar** el programa
+Ahora el **programa principal** realiza una **llamada a la subrutina**. Se ejecuta la **tarea 1**. Y esta devuelve el control al punto del programa principal desde donde se **invocó**
+
+El **programa principal** realiza el resto de operaciones. Y por último vuelve a **invocar** a la subrutina tarea 1. Cuando termina, le **devuelve el control** al mismo punto desde donde fue invocada
+
+Estas son las ideas importantes:
+
+* La **subrutina** tiene un **ÚNICO PUNTO DE ENTRADA**, y un **ÚNICO PUNTO DE SALIDA**.  Por supuesto, igual que ocurre con el programa principal, podría haber varios puntos de salida. Sin embargo, es una **buena práctica de programación** el tener sólo un único puento de salida
+
+* La **subrutina** devuelve el control al punto desde donde fue invocada. Por tanto, existe un mecanismo que debe recordar a qué dirección retornar. ¿Cuál es este mecanismo?
 
 
 ## TODO
