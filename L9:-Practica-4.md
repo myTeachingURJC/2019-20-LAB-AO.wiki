@@ -8,7 +8,10 @@
   * Teleco: Jueves, 8-Nov-2019  
 * **Objetivos de la sesión**:
   * Hacer los **tests** de teoría y práctica (1h)
-  * TODO
+  * Comprender la división entre **programa principal** y **subrutina** (un nivel)
+  * Entender el mecanismos **jal/ret** que permite hacer **subrutinas**
+  * Saber cómo escribir el **programa principal** y las **subrutinas** en **ficheros serparados**
+  * Practicar, practicar, practicar
   
 ## Contenido
 
