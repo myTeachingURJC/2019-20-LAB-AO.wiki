@@ -57,7 +57,7 @@ Esto es válido en **cualquier lenguaje de programación**. Cuando trabajamos en
 
 ## Programa principal y una subrutina
 
-Para compreder el **mecanismo de funcionamiento de las subrutinas** partiremos de lo que ya conocemos e iremos introduciendo el resto de conceptos poco a poco. Partiremos de un **ejemplo** en el que hay que realizar una **tarea genérica** y terminar. Esta tarea puede ser cualquier, pero la representaremos mediante la impresión en la consola del mensaje **"TAREA 1"***
+Para compreder el **mecanismo de funcionamiento de las subrutinas** partiremos de lo que ya conocemos e iremos introduciendo el resto de conceptos poco a poco. Partiremos de un **ejemplo** en el que hay que realizar una **tarea genérica** y terminar. Esta tarea puede ser cualquier, pero la representaremos mediante la **impresión en la consola** del mensaje **"TAREA 1"**
 
 Vamos ir viendo las diferentes **formas de organizarlo**
 
