@@ -285,8 +285,7 @@ En esta **animación** vemos el proceso de ejecución. Al ejecutar ret, en cada 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-07.gif)
 
-
-
+## El registro ra
 
 ## TODO
 
