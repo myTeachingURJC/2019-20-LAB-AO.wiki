@@ -202,6 +202,9 @@ Estas son las ideas importantes:
 
 * La **subrutina** devuelve el control al punto desde donde fue invocada. Por tanto, existe un mecanismo que debe recordar a qué dirección retornar. ¿Cuál es este mecanismo?
 
+Con este nuevo esquema se **solucionan** los problemas anteriores. Ahora sólo hay un **único código** que ejecuta la tarea 1 (NO está duplicado). El programa principal simplemente lo invoca dos veces, pero no está duplicado en memoria. Si es necesario, el programa principal lo puede **invocar tantas veces como quiera**, sin incrementar apenas el tamaño del programa
+
+Y por supuesto, esta subrutina es más **fácil de mantener**. Normalmente las subrutinas las implementan personas diferentes. El **jefe de proyecto** hace la división de las tareas, y cada ingeniero se encarga de asegurar que su subrutina funciona correctamente 
 
 ## TODO
 
