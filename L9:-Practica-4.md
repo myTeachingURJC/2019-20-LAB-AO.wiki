@@ -613,6 +613,56 @@ Ahora **NOS SITUAMOS SOBRE EL PROGRAMA PRINCIPAL** y lo ensamblamos. Si tenemos 
 
 Lo ejecutamos normalmente
 
+### Datos y código
+
+Cuando se hace la **división** en **programa principal** y **subrutinas**, cada parte tendrá **código** y opcionalmente **datos**. De esta manera, en cada subrutina habrá que colocar también la **directiva .text** para indicar la parte del código y **.data** si hubiese datos que son sólo de la subrutina. Esto es especialmente importante si cada parte está en un fichero diferente
+
+La plantilla sería así:
+
+```asm
+#-- Plantilla con programa principal y Subrutinas
+
+	.include "servicios.asm"
+	
+#-----------------------------------------------------------
+#--- PROGRAMA PRINCIPAL
+#-----------------------------------------------------------
+
+	#-- Datos para el programa principal
+	.data	
+	
+	#-- Código del programa principal
+	.text
+	
+	#-- Punto de ENTRADA
+	
+	#---  ....
+	
+	#-- Punto de SALIDA
+	li a7, EXIT
+	ecall
+	
+#---------------- FIN PROGRAMA PRINCIPAL ------------------------
+
+#---------------------------------------------------------------
+#--- SUBRUTINA 1
+#---------------------------------------------------------------
+
+	#-- Datos de la subrutina 1
+	.data	
+	
+	#-- Código de la subrutina 1
+	.text
+	
+	#-- PUNTO DE ENTRADA
+subr1:  
+
+	#--- .....
+	
+	#-- PUNTO DE SALIDA
+	ret
+```
+
 ## Convenio de uso de los registros
 
 Los registros **NO PODEMOS** usarlos como queramos, porque hay unos convenios para que podamos reutilizar los programas. La violación de estos convenios se considera un **ERROR GRAVE**, y aunque el programa realice su función correctamente, sería incompatible con el código hecho por otros miembros del equipo
