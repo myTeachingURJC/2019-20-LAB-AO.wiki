@@ -13,12 +13,13 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)  
-* [Ideas claves: Organnización y reutilización](#ideas-claves-organizaci%C3%B3n-y-reutilizaci%C3%B3n)  
+* [Ideas claves: Organización y reutilización](#ideas-claves-organizaci%C3%B3n-y-reutilizaci%C3%B3n)  
 * [Programa principal y una subrutina](#programa-principal-y-una-subrutina)  
   * [Programa principal](#programa-principal)  
   * [Repetición de la tarea 1](#repetici%C3%B3n-de-la-tarea-1)  
   * [Análisis del programa](#an%C3%A1lisis-del-programa)  
   * [Solución: La tarea 1 es una subrutina](#soluci%C3%B3n-la-tarea-1-es-una-subrutina)  
+  * [Las instrucciones jal/ret](#las-instrucciones-jalret)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
