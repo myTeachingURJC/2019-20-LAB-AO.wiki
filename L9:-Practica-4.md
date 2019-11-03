@@ -316,16 +316,31 @@ El **registro ra** es en realidad el **registro x1**. Es un registro de propósi
 Las instrucciones **jal / ret** son en realidad **pseudoinstrucciones**. Para entender su funcionamiento metemos en el simulador el siguiente código:
 
 ```asm
-.text
+##-- Entendiendo las instrucciones jal/ret
+
+	.include "servicios.asm"
+
+	.text
 	
+	#-- Salto a la subrutina
 	jal subrutina
 	
-	li a7, 10
+retorno:  #-- Aquí se retorna. Ponemos una etiqueta
+          #-- para ver la direccion en la tabla de simbolos
+	
+	#-- Terminar
+	li a7, EXIT
 	ecall
 	
+#-- PUnto de entrada de la subrutina	
 subrutina:
+
+	#-- Punto de salida de la subrutina
 	ret
 ```
+
+
+## TODO
 
 Al **ensamblarlo**, comprobamos en qué **instrucciones básicas** se convierten:
 
