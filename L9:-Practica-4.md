@@ -313,7 +313,7 @@ En esta **animación** vemos el proceso de ejecución. Al ejecutar ret, en cada 
 
 El **registro ra** es en realidad el **registro x1**. Es un registro de propósito general, que se puede usar para cualquier otra cosa. Sin embargo, en la **ABI del RISCV** se ha establecido que **SOLO LO PODEMOS USAR** con este propósito de **almacenar la dirección de retorno**. Por ello, **NO DEBEMOS USARLO NUNCA CON OTROS FINES**
 
-Las instrucciones **jal / ret** son en realidad **pseudoinstrucciones**. Para entender su funcionamiento metemos en el simulador el siguiente código:
+Para entender el funcionamiento, usaremos este código, que simplemente llama a una subrutina vacía, que sólo contiene la **instrucción ret**
 
 ```asm
 ##-- Entendiendo las instrucciones jal/ret
@@ -354,20 +354,24 @@ En esta **animación** lo vemos en funcionamiento
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-09.gif)
 
+En realidad **jal / ret** son pseudoinstrucciones. En el ejemplo anterior, el ensamblador las ha convertido a las **instrucciones reales**:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L09/subrutina-10.png)
 
-## TODO
+El **salto a la subrutina** se hace mediante la instrucción:
 
-Al **ensamblarlo**, comprobamos en qué **instrucciones básicas** se convierten:
+```asm
+jal x1,6
+```
+Esta instrucción significa: Saltar hacia adelante **6 medias palabras** (3 instrucciones) y almacenar en el **registro x1** (que es ra) la dirección siguiente a la propia instrucción jal
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L08/subrutina-03.png)
+La **instrucción ret** se ha sustituido por:
 
-La **instrucción jal x1, 6** almacena la dirección de la siguiente instrucción en el **registro x1** y realiza un salto de 6 medias palabras hacia adelante (3 instrucciones)
+```asm
+jalr x0, x1, 0
+```
 
-La **instrucción jalr x0,x1,0** es una variante de jal que salta a la dirección almacenada en **x1 + 0** y almacena en x0 la dirección de la siguiente instrucción (pero como sabemos, el registro x0 es siempre 0)
-
-
-
+Que significa: Salta a la dirección dada por el **registro x1 + 0**, y la dirección siguiente a jalr guardarla en x0 (es decir, ignorarla)
 
 
 ## TODO
