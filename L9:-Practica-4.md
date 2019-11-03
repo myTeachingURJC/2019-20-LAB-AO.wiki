@@ -733,7 +733,7 @@ msg_saludo: .string "Hola!\n"
 
 ### Ejercicio 2
 
-1. Escribir un programa que **pida al usuario** un **número entero**, al que llamaremos **x**. A continuación el programa imprimirán una lína con **x** caracteres '\*' (asteriscos). Así, si se introduce el 10, el programa imprimirá la cadena: "**********"
+**Escribe** un programa que **pida al usuario** un **número entero**, al que llamaremos **x**. A continuación el programa imprimirán una lína con **x** caracteres '\*' (asteriscos). Así, si se introduce el 10, el programa imprimirá la cadena: "**********"
 
 Este programa debe llamar a la **subrutina línea(x)** que recibe como **entrada** el parámetro x (número de asteriscos a imprimir) y no devuelve nada. El **programa principal** pide el número de caracteres al usuario, llama a la **función linea** y termina
 
@@ -745,12 +745,15 @@ En esta **animación** lo puedes ver en funcionamiento. Se ha ejecutado **2 vece
 
 ### Ejercicio 3
 
+TODO:  Ejercicio 2 pero la función tiene 2 parámetros de entrada: el carácter y la cantidad. El programa principal pide ambos
 
 ### Ejercicio 4
 
+TODO: Función len(). Se le pasa el puntero a la cadea introducida por le usuario y devuelve su longitud. El programa principal imprime su longitud
 
 ### Ejercicio 5
 
+TODO: 
 
 ### Ejercicio 6
 
