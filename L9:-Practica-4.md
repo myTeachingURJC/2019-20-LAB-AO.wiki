@@ -169,6 +169,15 @@ Al **ensamblarlo** y **ejecutarlo**, vemos dos veces el mensaje que saca la tare
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-04.png)
 
+### Análisis del programa
+
+Como se trata de un ejemplo muy sencillo, y la tarea 1 tiene muy pocas líneas de código, nos puede parecer una solución correcta. Sin embargo **NO LO ES**. Tiene los siguientes **problemas**:
+
+* **Duplicación de código**:  En dos partes del programa estamos duplicando el código, por lo que nuestro programa va a aumentar de tamaño. Si la tarea 1 fuese más compleja y tuviese muchísimas instrucciones, crecería mucho en tamaño
+
+* **No escalable**: ¿Y si ahora fuese necesario ejecutar la tarea 3 veces?. Habría que triplicar su tamaño... Esta solución, no escala. No es general
+
+* **Difícil de mantener**. Si hay que modificar la tarea 1 para que añadir más funcionalidad... hay que hacer en dos sitios. Esto es propenso a errores y es una **mala prácctica de programación**
 
 ## TODO
 
