@@ -273,9 +273,29 @@ tarea1:  #-- PUNTO DE ENTRADA
 
 Si lo **ensamblamos** y lo **ejecutamos**, el resultado es exactamente igual que antes: en la consola nos aparece dos veces el mensaje TAREA1
 
+La **llamadas a la subrutina** se realizan con esta instrucción:
+
+```asm
+jal tarea1
+```
+
+El **punto de entrada** de tarea1 es este:
+
+```asm
+tarea1:
+```
+
+Se define mediante una **etiqueta**, igual que cualquier otra etiqueta normal
+
+El **punto de salida** de la subrutina lo define la instrucción ret
+
+```asm
+ret
+```
+
 ### La magia de la instrucción ret
 
-**Ejecutamos** el programa anterior **paso a paso**. La **magia de las subrutina**s está en que al ejecutar la ***instrucción ret**, siempre **se retorna a la instrucción siguiente al jal** usado para su invocación. Así, el primer jal está en la línea 19 (Dirección 0x00400000). Se invoca tarea1 y cuando termina devuelve el control a la siguiente instrucción, que está en la línea 27 (Dirección 0x00400004)
+**Ejecutamos** el programa anterior **paso a paso**. La **magia de las subrutina**s está en que al ejecutar la **instrucción ret**, siempre **se retorna a la instrucción siguiente al jal** usado para su invocación. Así, el primer jal está en la línea 19 (Dirección 0x00400000). Se invoca tarea1 y cuando termina devuelve el control a la siguiente instrucción, que está en la línea 27 (Dirección 0x00400004)
 
 La **siguente instrucción** es otro **jal**, que vuelve a llamar a la **subrutina tarea1**. Al ejecutar el ret, ahora se **devuelve el control** a la instrucción de la línea 30 (dirección 0x00400008)
 
