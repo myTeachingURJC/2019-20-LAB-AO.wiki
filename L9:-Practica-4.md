@@ -206,6 +206,10 @@ Con este nuevo esquema se **solucionan** los problemas anteriores. Ahora sólo h
 
 Y por supuesto, esta subrutina es más **fácil de mantener**. Normalmente las subrutinas las implementan personas diferentes. El **jefe de proyecto** hace la división de las tareas, y cada ingeniero se encarga de asegurar que su subrutina funciona correctamente 
 
+### Las instrucciones jal/ret
+
+
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L8:-Pr%C3%A1ctica-4
