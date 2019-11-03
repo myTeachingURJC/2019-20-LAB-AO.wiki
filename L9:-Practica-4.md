@@ -118,7 +118,7 @@ msg_tarea1:	.string "\nTAREA 1\n"
 
 Supongamos que ahora nuestro ha sufrido **modificaciones** y es necesario **ejecutar la Tarea 1 dos veces**: una al **comenzar**, y otra al **terminar**
 
-Con lo que sabemos hasta ahora, nuestra única opción es hacer "copy" y "paste" del **código de la tarea 1**. El **esquema** quedaría ahora ahí:
+Con lo que sabemos hasta ahora, nuestra única opción es hacer "copy" y "paste" del **código de la tarea 1**. El **esquema** quedaría ahora así:
 
 (Dibujo)
 
