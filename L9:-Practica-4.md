@@ -729,7 +729,7 @@ msg_saludo: .string "Hola!\n"
 
 3. **Modificar** el programa principal para que **llame a la función saludar 2 veces** y nos aparezca el saludo dos veces por tanto (no usar bucle, sino simplemente llamar a la función dos veces seguidas)
 
-
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/Ej01-3.png)
 
 ### Ejercicio 2
 
