@@ -750,7 +750,16 @@ En esta **animación** lo puedes ver en funcionamiento. Se ha ejecutado **2 vece
 
 ### Ejercicio 3
 
-TODO:  Ejercicio 2 pero la función tiene 2 parámetros de entrada: el carácter y la cantidad. El programa principal pide ambos
+**Modificar** el programa anterior, tanto el **principal** como la subrutina **línea** para que ahora la función línea admita dos parámetros: car y x, siendo car el carácter a repetir y x el número de repeticiones:
+
+Este sería el **propotitpo** de la nueva función:
+
+* *void linea (char car, int x)*
+  El primer argumento es un carácter y el segundo un entero. La función No devuelve nada
+
+El **programa principal** deberá pedir al usuario que introduzca el carácter y la cantidad, y luego invocar a la función *linea* con ellos
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/Ej03-1.gif)
 
 ### Ejercicio 4
 
