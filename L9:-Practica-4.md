@@ -777,7 +777,15 @@ En esta **animación** se muestra en **funcionamiento**
 
 ### Ejercicio 5
 
-TODO: Funcion int count(*cad, car). Cuenta la cantidad de caracteres car que hay en la cadena apuntada por cad. La cadena se pide al usuario y se debe imprimir el numero de 'a' y el numero de 'e'
+**Escribir** la subrutina *count* que cuenta el número de veces que aparece un cierto carácter en la cadena. Su primer argumento es el puntero a la cadena introducida por el usuario y el segundo el carácter a contador. El prototipo es:
+
+* int count(*cad, car)
+
+Esta **subrutina** debe estar en su **propio fichero**
+
+Hacer un **programa principal** en un fichero separado que pida al usuario una cadena, y que indique la cantidad de caracteres 'a' y 'e' que hay en ella. Para hacerlo, deberá llamar dos veces a la subrutina count
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/Ej05-1.gif)
 
 ### Ejercicio 6
 
