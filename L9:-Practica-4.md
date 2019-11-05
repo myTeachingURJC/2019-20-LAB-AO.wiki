@@ -797,7 +797,17 @@ Usando la **función count** del ejercicio 5 (en su propio fichero) y la **funci
 
 ### Ejercicio 7
 
-TODO: Función bool palíncromo(*cad): Devuelve 1 si es palíndromo y 0 si no lo es. El programa principal pide la cadena al usuario. Si la cadena contiene sólo el '\n' se termina, de lo contrario continua pidiendo cadenas indefinidamente
+**Escribir** la función **palindromo** que tiene un parámetro de entrada con el puntero a la cadena a analizar y devuelve un 1 si es un palíndromo y un 0 si NO lo es. Prototipo:
+
+* int palindromo(*cad)
+
+Escribir la **subrutina** en un **fichero separado**
+
+Escribe un **programa principal** para probar la función palindromo, que pida al usuario una cadena e imprima un mensaje indicando si es o no un palíndromo. Esto se repite en un bucle hasta que el usuario introduzca una cadena vacía (pulsando Enter). En ese momento terminará. La cadena vacía se caracteriza porque su primer elemento es el carácter '\n'
+
+En esta **animación** se muestra en **funcionamiento**. Se introduce las palabras "hola" y "rotor". La tercera vez se introduce la cadena vacía y el programa finaliza
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/Ej07-1.gif)
 
 ### Ejercicio 8 
 
