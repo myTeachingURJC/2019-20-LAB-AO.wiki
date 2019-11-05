@@ -821,7 +821,13 @@ Hacer un **programa principal** que pida al usuario una cadena, llame a la funci
 
 ### Ejercicio 9
 
-TODO: función upcase(*cad): Pasar a mayúsculas una cadena
+**Escribir** la función *upper*, cuyo primer parámetro es el puntero a una cadena y no devuelve nada. Se encarga de pasar la cadena a mayúsculas. Los caracteres que no sean 'a'-'z' se dejan igual. Deberá estar en un fichero separado. El prototipo de la función es:
+
+* void upper(*cad)
+
+Hacer un **programa principal** que pida al usuario una cadena, llame a la función upper, imprima la cadena en mayúsculas y finalice. Deberá estar en un fichero separado
+
+![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/L08/Ej09-1.gif)
 
 ### Ejercicio 10
 
