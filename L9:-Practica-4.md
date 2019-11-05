@@ -763,7 +763,17 @@ El **programa principal** deberá pedir al usuario que introduzca el carácter y
 
 ### Ejercicio 4
 
-TODO: Función int len(*cad). Se le pasa el puntero a la cadea introducida por le usuario y devuelve su longitud. El programa principal imprime su longitud
+**Escribe** un programa para pedir al usuario una cadena y calcular su longitud. El programa principal pide la cadena al usuario, llama a la función **len**, que es la encargada de calcular la longitud, y se imprime su valor en la consola
+
+La **función len** tiene como **primer argumento** el puntero a la cadena a calcular su longitud y devuelve dicha longitud. El **prototipo** de la función es:
+
+* int len(*cad)
+
+Tanto el **programa principal** como la subrutina deben estar en **ficheros separados**
+
+En esta **animación** se muestra en **funcionamiento**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/Ej04-1.gif)
 
 ### Ejercicio 5
 
