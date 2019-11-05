@@ -811,7 +811,11 @@ En esta **animación** se muestra en **funcionamiento**. Se introduce las palabr
 
 ### Ejercicio 8 
 
-TODO: funcionn cifra(*cad, K). Cifrar una cadena que se pide al usuario
+**Escribir** la función *cifrar*, cuyo primer parámetro es el puntero a una cadena y el segundo el número K a incrementar cada carácter para realizar el cifrado. Deberá estar en su propio fichero
+
+Hacer un **programa principal** que pida al usuario una cadena, llame a la función cifrar, imprima la cadena cifrada y finalice. Deberá estar en un fichero separado
+
+![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/L08/Ej08-1.gif)
 
 ### Ejercicio 9
 
