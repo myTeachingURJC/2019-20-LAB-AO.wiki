@@ -785,6 +785,8 @@ Esta **subrutina** debe estar en su **propio fichero**
 
 Hacer un **programa principal** en un fichero separado que pida al usuario una cadena, y que indique la cantidad de caracteres 'a' y 'e' que hay en ella. Para hacerlo, deberá llamar dos veces a la subrutina count
 
+En esta **animación** el programa se ejecuta **dos veces**, para ver su funcionamiento
+
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/Ej05-1.gif)
 
 ### Ejercicio 6
