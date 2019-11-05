@@ -791,7 +791,9 @@ En esta **animación** el programa se ejecuta **dos veces**, para ver su funcion
 
 ### Ejercicio 6
 
-TODO: Mezclar 4 y 5 (tres ficheros). Se imprime la longitud de la cadena y el número de 'A' y de 'e'
+Usando la **función count** del ejercicio 5 (en su propio fichero) y la **función len** del ejecicio 4 (también en su propio fichero), crear un **programa principal** (en otro fichero) que pida al usuario una cadena, imprima su longitud, y luego imprima el número de veces que aparece el carácter 'a' y 'e'
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/Ej06-1.gif)
 
 ### Ejercicio 7
 
