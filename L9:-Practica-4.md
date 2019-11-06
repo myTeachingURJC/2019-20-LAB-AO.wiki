@@ -195,7 +195,7 @@ Como se trata de un ejemplo muy sencillo, y la tarea 1 tiene muy pocas líneas d
 
 ### Solución: La tarea 1 es una SUBRUTINA
 
-El **diseño correcto** es convertir la **tarea 1** en una **función** o **subrutina**: Es un fragmento de código que realiza una **tarea específica**, y que el programa principal debe invocar cuando considere necesario. El nuevo diseño de mi programa está dividido en dos partes:
+El **diseño correcto** es convertir la **tarea 1** en una **función** o **subrutina**: Es un fragmento de código que realiza una **tarea específica**, y que el programa principal debe invocar cuando considere necesario. El nuevo diseño de mi programa está dividido en **dos partes**:
 
 * **El programa principal**: Es el que se comienza a ejecutar, llama a la función tarea1 al comienzo realiza los calculos pertinentes, vuelve a invocar la tarea1 y termina (punto de salida)
 * **Una subrutina para realizar la tarea 1**
