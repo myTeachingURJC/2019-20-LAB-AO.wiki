@@ -212,7 +212,7 @@ Estas son las **ideas importantes**:
 
 * La **subrutina** tiene un **ÚNICO PUNTO DE ENTRADA**, y un **ÚNICO PUNTO DE SALIDA**.  Por supuesto, igual que ocurre con el programa principal, podría haber varios puntos de salida. Sin embargo, es una **buena práctica de programación** el tener sólo un único puento de salida
 
-* La **subrutina** devuelve el control al punto desde donde fue invocada. Por tanto, existe un mecanismo que debe recordar a qué dirección retornar. ¿Cuál es este mecanismo?
+* La **subrutina** devuelve el control al punto desde donde fue invocada. Por tanto, existe un mecanismo que debe **recordar** a qué dirección **retornar**. ¿Cuál es este mecanismo?
 
 Con este nuevo esquema se **solucionan** los problemas anteriores. Ahora sólo hay un **único código** que ejecuta la tarea 1 (NO está duplicado). El programa principal simplemente lo invoca dos veces, pero no está duplicado en memoria. Si es necesario, el programa principal lo puede **invocar tantas veces como quiera**, sin incrementar apenas el tamaño del programa
 
