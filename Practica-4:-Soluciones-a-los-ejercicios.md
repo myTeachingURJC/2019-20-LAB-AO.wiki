@@ -929,6 +929,109 @@ fin:
 
 #### Ejercicio 8  
 
+La **función cifrar()** tiene dos parámetros, el primero contiene la **dirección de la cadena** a cifrar, y el segundo es el **número K** con el que incrementar cada carácter para cifrarlo. No devuelve ningún valor de retorno. Esta es la subrutina:
+
+```asm
+#-----------------------------------------
+#-- FUNCION void cifrar(*cad, K)
+#-- ENTRADAS:
+#--    * a0: Puntero a la cadena a cifrar
+#--    * a1: Numero a incrementar cada caracter de la cadena en el cifrado
+#-- SALIDAS: Ninguna
+#--------------------------------------------------   
+	
+	.globl cifrar
+	
+	.text 
+	
+	
+cifrar:
+bucle:
+	#-- Leer caracter
+	lb t0, 0(a0)
+	
+	#-- Condicion de finalizacion
+	li t1, '\n'
+	beq t0, t1, fin
+	
+	#-- Sumar K al caracter
+	add t0,t0, a1
+	
+	#-- Almacenar el caracter cifrado
+	sb t0, 0(a0)
+	
+	#-- Apuntar al siguiente caracter
+	addi a0, a0, 1
+	
+	#-- Repetir
+	b bucle
+
+fin:   
+	ret
+```
+
+Este es el **programa principal**:
+
+```asm
+#-- Solución al ejercicio 8
+#-- Cifrar una cadena
+
+	.include "servicios.asm"
+
+	#-- Tamaño máximo de la cadena
+	.eqv MAX 1024
+	
+	#-- Constante a sumar, para cifrar
+	.eqv K   5
+		
+		
+	.data 
+cad:	.space MAX	
+msg1:	.string "Introduce cadena: "
+msg2:	.string "Cadena cifrada: "
+	
+	
+	.text 
+	
+	#-- Imprimir mensaje msg1
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Pedir cadena al usuario
+	la a0, cad
+	li a1, MAX
+	li a7, READ_STRING
+	ecall
+	
+	#-- Almacenar el puntero a la cadena en s0
+	#-- Solo lo podemos almacenar en registros estáticos
+	#-- que son los únicos que está garantizado que mantiene
+	#-- su valor al realizar una llamda a subrutina
+	mv s0, a0
+	
+	#-- Llamar a la funcion cifrar(a0, K)
+	li a1, K
+	jal cifrar
+
+	
+fin:    #-- Hemos terminado
+	#-- Imprimir el mensaje 2
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir la cadena
+	mv a0, s0
+	li a7, PRINT_STRING
+	ecall			
+			
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+#### Ejercicio 9  
 
 
 # Autores
