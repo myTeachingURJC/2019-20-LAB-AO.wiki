@@ -419,7 +419,7 @@ msg2:	.string "\nIntroduce la cantidad: "
 
 La **subrutina len** tiene un **único parámetro de entrada** con la **dirección de memoria** en donde está situada la cadena que queremos calcular su longitud. Por tanto, hay que usar el **registro a0** (y NO podemos usar otro).
 
-La función devuelve como **resultado** la longitud de la cadena. Este valor se debe devolver también por **a0** (y no se puede uar otro registro)
+La función devuelve como **resultado** la longitud de la cadena. Este valor se debe devolver también por **a0** (y no se puede usar otro registro)
 
  Su **punto de entrada** está definido por la **etiqueta len**. Esta es la subrutina, que estará almacenada en su ***propio fichero**
 
@@ -519,6 +519,8 @@ cad:	.space MAX
 	li a7, EXIT
 	ecall
 ```
+
+#### Ejercicio 5  
 
 
 # Autores
