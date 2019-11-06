@@ -308,6 +308,115 @@ msg1:	.string "Introduce el numero de asteriscos: "
 
 #### Ejercicio 3  
 
+Modificamos primero la **subrutina**. En la **definición de la función** el **primer parámetro** es el **carácter** a usar, y el **segundo parámero** es el **número de caracteres** a imprimir. Por tanto, **hay** que usar el **registro a0** para pasar el carácter y el **registro a1** para el número (y es la única asignación posible. Cualquier otra sería incorrecta)
+
+```asm
+#-----------------------------------------------------
+#-- SUBRUTINA LINEA
+#---  * Entradas:
+#---     * a0: Carácter a usar 
+#---     * a1: numero de caracteres a imprimir
+#---  * Salida: Ninguna
+#-----------------------------------------------------
+
+	.include "servicios.asm"
+	
+	.globl linea
+	
+	.text
+
+linea:  #-- PUNTO DE ENTRADA	
+	#--- Estamos dentro de una subrutina
+	#--- usamos SIEMPRE registros temporales
+	#-- t0: contador. Inicializado a 0
+	li t2, 0
+	
+	#-- Meter en t0 el carácter
+	mv t0, a0
+	
+	#-- Meter en t1 la cantidad
+	mv t1, a1
+	
+bucle:
+
+	#-- Si t2 > t1 --> Terminar
+	bge t2, t1, fin
+
+	#-- Imprimir el caracter
+	mv a0, t0
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Incrementar contador de asteriscos
+	addi t2, t2, 1
+	
+	#-- Repetir bucle
+	b bucle
+			
+	
+fin:	
+	#-- Retornar
+	ret
+```
+
+Y este es el nuevo **programa principal**:
+
+```asm
+#-- Solución al ejercicio 2
+
+#-------------------------------------------------------
+#-- PROGRAMA PRINCIPAL
+#-------------------------------------------------------
+
+	.include "servicios.asm"
+	
+	.data
+msg1:   .string "\nIntroduce el caracter: "	
+msg2:	.string "\nIntroduce la cantidad: "
+	
+	.text
+	
+	#-- Imprimir mensaje 1
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Pedir el caracter
+	li a7, READ_CHAR
+	ecall
+	
+	#-- t0 contiene el caracter
+	mv t0, a0
+	
+	#-- Imprimir mensaje 2
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Pedir la cantidad
+	li a7, READ_INT
+	ecall
+	
+	#-- t1 contiee el numero de caracteres a imprimir
+	mv t1, a0
+	
+	
+	
+	#-- Llamar a la funcion linea(car, x)
+	mv a0, t0
+	mv a1, t1
+	jal linea
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+
+#--------------------------------------------------------
+```
+
+#### Ejercicio 4  
+
+
 
 # Autores
 
