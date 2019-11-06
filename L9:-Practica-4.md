@@ -208,7 +208,7 @@ Ahora el **programa principal** realiza una **llamada a la subrutina**. Se ejecu
 
 El **programa principal** realiza el resto de operaciones. Y por último vuelve a **invocar** a la subrutina tarea 1. Cuando termina, le **devuelve el control** al mismo punto desde donde fue invocada
 
-Estas son las ideas importantes:
+Estas son las **ideas importantes**:
 
 * La **subrutina** tiene un **ÚNICO PUNTO DE ENTRADA**, y un **ÚNICO PUNTO DE SALIDA**.  Por supuesto, igual que ocurre con el programa principal, podría haber varios puntos de salida. Sin embargo, es una **buena práctica de programación** el tener sólo un único puento de salida
 
