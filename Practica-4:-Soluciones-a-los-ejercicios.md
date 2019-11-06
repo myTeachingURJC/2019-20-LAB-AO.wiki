@@ -417,6 +417,108 @@ msg2:	.string "\nIntroduce la cantidad: "
 
 #### Ejercicio 4  
 
+La **subrutina len** tiene un **único parámetro de entrada** con la **dirección de memoria** en donde está situada la cadena que queremos calcular su longitud. Por tanto, hay que usar el **registro a0** (y NO podemos usar otro).
+
+La función devuelve como **resultado** la longitud de la cadena. Este valor se debe devolver también por **a0** (y no se puede uar otro registro)
+
+ Su **punto de entrada** está definido por la **etiqueta len**. Esta es la subrutina, que estará almacenada en su ***propio fichero**
+
+```asm
+#-- Subrutina de calculo de la longitud de una cadena
+#-- int len(*cad)
+#-- ENTRADAS:
+#--    * a0: Puntero a la cadena
+#-- SALIDAS:	
+#--    * a0: Longitud de la cadena
+
+	#-- Punto de entrada
+	.globl len
+
+#-- Punto de entrada
+len:
+
+	#-- Inicializar contador de caracteres: t0
+	li t0, 0
+
+bucle:
+	#-- Leer caracter de la cadena (t1)
+	lb t1, 0(a0)
+	
+	#-- Si es '\0' terminar
+	li t2, '\n'
+	beq t1, t2, fin
+
+	#-- Incrementar contador de caracteres
+	addi t0, t0, 1
+	
+	#-- Apuntar al siguiente caracter
+	addi a0, a0, 1
+	
+	#-- Repetir el bucle
+	b bucle
+
+fin:
+
+	#-- Devolver el numero de caracteres
+	mv a0, t0
+
+	#--- Punto de salida
+	ret
+```
+
+Este es el **programa principal** 
+
+```asm
+-- Solución al ejercicio 4
+#-- Programa principal
+
+	.include "servicios.asm"
+	
+	#-- Longitud maxima de la cadena
+	.eqv MAX 1024
+	
+	.data
+	
+msg1:	.string "Introduce una cadena: "
+msg2:   .string "La longitud es: "
+
+	#-- Cadena introducida por el usuario
+cad:	.space MAX
+		
+	.text
+	
+	#-- Imprimir mensaje 1
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Pedir cadena
+	la a0, cad
+	li a1, MAX
+	li a7, READ_STRING
+	ecall
+	
+	#-- a0 contiene el puntero a la cadena
+	#-- Llamar a la función n = len(a0)
+	jal len
+	
+	#-- a0 Contiene la longitud de la cadena. Guardarlo en t0
+	mv t0, a0
+	
+	#-- Imprimir mensaje 2
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir la longitud
+	mv a0, t0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
 
 
 # Autores
