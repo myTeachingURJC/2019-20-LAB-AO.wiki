@@ -191,7 +191,7 @@ Como se trata de un ejemplo muy sencillo, y la tarea 1 tiene muy pocas líneas d
 
 * **No escalable**: ¿Y si ahora fuese necesario ejecutar la tarea 3 veces?. Habría que triplicar su tamaño... Esta solución, no escala. No es general
 
-* **Difícil de mantener**. Si hay que modificar la tarea 1 para que añadir más funcionalidad... hay que hacer en dos sitios. Esto es propenso a errores y es una **mala prácctica de programación**
+* **Difícil de mantener**. Si hay que modificar la tarea 1 para que añadir más funcionalidad... hay que hacer en dos sitios. Esto es propenso a errores y es una **mala práctica de programación**
 
 ### Solución: La tarea 1 es una SUBRUTINA
 
