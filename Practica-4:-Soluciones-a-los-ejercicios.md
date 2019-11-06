@@ -266,8 +266,46 @@ bucle:
 fin:	
 	#-- Retornar
 	ret
-
 ```
+
+El **programa principal** se muestra a continuación, almacenado en otro **fichero separado**. Se pide al usuario la cantidad de caracters, se invoca a la subrutina línea y se termina
+
+```asm
+#-- Solución al ejercicio 2
+
+#-------------------------------------------------------
+#-- PROGRAMA PRINCIPAL
+#-------------------------------------------------------
+
+	.include "servicios.asm"
+	
+	.data
+msg1:	.string "Introduce el numero de asteriscos: "
+	
+	.text
+	
+	#-- Imprimir mensaje 1
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Pedir el numero de asteriscos
+	li a7, READ_INT
+	ecall
+	
+	#-- a0 contiene el numero de asteriscos
+	
+	#-- Llamar a la funcion linea(a0)
+	jal linea
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+
+#--------------------------------------------------------
+```
+
+#### Ejercicio 3  
 
 
 # Autores
