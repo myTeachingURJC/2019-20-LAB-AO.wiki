@@ -204,7 +204,7 @@ El **esquema** es el siguiente:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-05.png)
 
-Ahora el **programa principal** realiza una **llamada a la subrutina**. Se ejecuta la **tarea 1**. Y esta devuelve el control al punto del programa principal desde donde se **invocó**
+Ahora el **programa principal** realiza una **llamada a la subrutina**. Se ejecuta la **tarea 1**. Y esta **devuelve el control** al punto del programa principal desde donde se **invocó**
 
 El **programa principal** realiza el resto de operaciones. Y por último vuelve a **invocar** a la subrutina tarea 1. Cuando termina, le **devuelve el control** al mismo punto desde donde fue invocada
 
