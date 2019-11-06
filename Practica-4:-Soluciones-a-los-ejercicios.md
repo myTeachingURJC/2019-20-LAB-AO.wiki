@@ -20,7 +20,7 @@ Solución a los ejercicios de la [Sesión de laboratorio L9:4-1](https://github.
 
 #### Ejercicio 1
 
-1. La **función** a implementar **NO tiene parámetros** de entrada ni de salida. Su nomblre es *saludar* por lo que usaremos una etiqueta con ese mismo nombre para definir su punto de entrada. Para llamar a la función desde el programa principal usaremos *jal saludar*
+1. La **función** a implementar **NO tiene parámetros** de entrada ni de salida. Su nomblre es *saludar* por lo que usaremos una etiqueta con ese mismo nombre para definir su **punto de entrada**. Para llamar a la función desde el programa principal usaremos *jal saludar*
 
 ```asm
 #-- Solución al ejercicio 1-1
