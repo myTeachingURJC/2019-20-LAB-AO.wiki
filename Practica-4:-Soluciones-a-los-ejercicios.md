@@ -523,6 +523,147 @@ cad:	.space MAX
 
 #### Ejercicio 5  
 
+La función **count()** tiene **dos parámetros de entrada** y uno de salida. El primero (a0) es el puntero a la cadena. El segundo (a1) es el carácter a contar. Sólo se pueden usar esos dos registros. Si cambiamos a0 por a1 estamos violando la especificación que nos ha puesto nuestro jefe de proyecto
+
+El **resultado de la cuenta** se devuelve por **a0** (y sólo se puede devolver por a0). El **punto de entrada** de la subrutina es la  **etiqueta count**
+
+```asm
+#-- Subrutina para contar el numero de veces que aparece un carácter
+#-- int count(*cad, car)
+#-- ENTRADAS:
+#--    * a0: Puntero a la cadena
+#--    * a1: Carácter a contador
+#-- SALIDAS:	
+#--    * a0: Número de veces que aparece el caracter en la cadena
+
+	#-- Punto de entrada
+	.globl count
+
+#-- Punto de entrada
+count:
+
+	#-- Inicializar contador de caracter: t0
+	li t0, 0
+
+bucle:
+	#-- Leer caracter de la cadena (t1)
+	lb t1, 0(a0)
+	
+	#-- Si es '\0' terminar
+	li t2, '\n'
+	beq t1, t2, fin
+
+	#-- Comprobar si el caracter es a1
+	#-- Si NO lo es pasar al siguiente
+	bne t1, a1, next
+	
+	#-- Caracter detectado. Incrementar contador
+	addi t0, t0, 1
+
+next:	
+	#-- Apuntar al siguiente caracter
+	addi a0, a0, 1
+	
+	#-- Repetir el bucle
+	b bucle
+
+fin:
+
+	#-- Devolver el numero de caracteres
+	mv a0, t0
+
+	#--- Punto de salida
+	ret
+```
+
+Ahora en el **programa principal** hay que tener cuidado, porque **podemos violar el convenio del uso de los registros**. En el **registro s0** se guarda la **dirección de la cadena** introducida por el usuario. El convenio de uso de registros **NOS GARANTIZA** que tras la llamada a la **subrutina len**, los **registros s0-s11** mantienen el mismo valor que tenían antes de la llamada.  Esto NO está garantizado para los registros temporales
+
+```asm
+#-- Solución al ejercicio 5
+#-- Programa principal
+#-- Contar el número de caracteres 'a' y 'e' que hay en una frase pedida al usuario
+
+	.include "servicios.asm"
+	
+	#-- Longitud maxima de la cadena
+	.eqv MAX 1024
+	
+	.data
+	
+msg1:	.string "Introduce una cadena: "
+msg2:   .string "Numero de caracteres 'a': "
+msg3:   .string "\nNumero de caracteres 'e': "
+
+	#-- Cadena introducida por el usuario
+cad:	.space MAX
+		
+	.text
+	
+	#-- Imprimir mensaje 1
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Pedir cadena
+	la a0, cad
+	li a1, MAX
+	li a7, READ_STRING
+	ecall
+	
+	#-- Almacenar el puntero a la cadena en s0
+	#-- ¡OJO! ESTO ES MUY IMPORTANTE! Hay que almacenarlo en 
+	#-- cualquiera de los registros estáticos s0-s11...
+	#-- PERO NO PODEMOS USAR LOS TEMPORALES t0-t6
+	mv s0, a0
+	
+	#-- Llamar a la funcion na = count(a0, 'a')
+	li a1, 'a'
+	jal count
+	
+	#-- El convenio de uso de registros especifica que tras la ejecucion
+	#-- de una subrutina, los registros estáticos s0-s11 deben tener
+	#-- el mismo valor que tenian antes de la llamada....
+	#-- Sin embargo el valor de los temporales se debe considerar 
+	#-- perdido. Por eso hemos almacendo el puntero de la cadena en S0
+	
+	#-- a0 Contiene el número de 'a'. Lo guardamos en t0
+	mv t0, a0
+	
+	#-- Imprimir mensaje 2
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir la cantidad
+	mv a0, t0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Llamar a la función na =  count(a0, 'e')
+	mv a0, s0
+	li a1, 'e'
+	jal count
+	
+	#-- a0 Contiene el número de 'e'. Lo guardamos en t0
+	mv t0, a0
+	
+	#-- Imprimir mensaje 3
+	la a0, msg3
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir la cantidad
+	mv a0, t0
+	li a7, PRINT_INT
+	ecall
+	
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+#### Ejercicio 6  
 
 # Autores
 
