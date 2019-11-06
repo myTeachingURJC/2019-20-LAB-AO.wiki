@@ -219,7 +219,7 @@ msg_main:   .string "Comienza el programa principal\n"
 
 #### Ejercicio 2
 
-Empezamos analizando la **subrutina** (función) que nos piden. Su nombre es *línea*, y tiene sólo un **único parámetro de entrada**. Su **punto de entrada** lo definimos con una **etiqueta** que tenga el **nombre de la función**: linea, y como está en un fichero separado, se debe añadir la directiva **.globl linea**, para indicar al ensamblador que *línea* es una etiqueta global, accesible desde otros ficheros
+Empezamos analizando la **subrutina** (función) que nos piden. Su nombre es *línea*, y tiene sólo un **único parámetro de entrada**. Su **punto de entrada** lo definimos con una **etiqueta** que tenga el **nombre de la función**: linea, y como está en un fichero separado, se debe añadir la directiva **.globl linea**, para indicar al ensamblador que *línea* es una **etiqueta global**, accesible desde otros ficheros
 
 Así, la subrutina es esta, almacenada en su propio fichero:
 
