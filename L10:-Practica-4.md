@@ -22,6 +22,7 @@
     * [Usando registros estáticos](#usando-registros-est%C3%A1ticos)  
     * [Usando registros temporales](#usando-registros-temporales)  
 * [Subrutinas intermedias y dirección de retorno](#subrutinas-intermedias-y-direcci%C3%B3n-de-retorno)  
+  * [¿Cómo lo solucionamos?](#c%C3%B3mo-lo-solucionamos)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
