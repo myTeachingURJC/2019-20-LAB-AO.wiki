@@ -49,6 +49,9 @@ Según el **nivel de profundidad** dónde se encuentra cada función, establecem
 * **Subrutina Hoja** (o función Hoja): Es una subrutina que NO invoca a más subrutinas. Por tanto está en su último nivel de profundidad
 * **Subrutina intermedia**: Es una subrutina que **NO** es el programa principal **NI una subrutina hoja**. Se encuentran a partir del nivel 1 y relizan al menos una llamada a otra función (que estará en el nivel 2)
 
+## Registros preservados y NO preservados
+
+TODO
 
 ## TODO
 
