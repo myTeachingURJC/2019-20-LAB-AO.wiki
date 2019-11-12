@@ -79,9 +79,27 @@ addi s0, s0, 1
 #... Por aquí habría más instrucciones
 ```
 
-* **Registros NO preservados**: Las subrutinas pueden alterar su valor. No sabemos qué subrutinas alteran qué registros. Por eso SIEMPRE supondremos que al llamar a una subrutina, estos registros PIERDEN SU VALOR. Y por tanto, tras cada llamada habrá que inicializarlos otra vez
+* **Registros NO preservados**: Las subrutinas pueden **alterar** su valor. No sabemos qué subrutinas alteran qué registros. Por eso **SIEMPRE** supondremos que al llamar a una subrutina, estos registros **PIERDEN SU VALOR**. Y por tanto, tras cada llamada habrá que **inicializarlos** otra vez
 
-Los registros que **NO preservan** su valor son los **temporales**: *t0-t6** y los de **argumentos**: *a0-a7*
+Los registros que **NO preservan** su valor son los **temporales**: *t0-t6* y los de **argumentos**: *a0-a7*
+
+Así, este ejemplo es **TOTALMENTE INCORRECTO**, y **viola el convenio**, aunque llegase a funcionar bien:
+
+```
+#-- Asignar 30 a t0
+li t0, 30
+
+#-- t0 es un registro temporal. No se preserva su valor al 
+#-- llamar a una subrutina
+jal tarea1
+
+#-- ¿cuanto vale t0?: INDEFINIDO. No se puede usar
+#-- Hay que inicializarlo
+
+#-- Si hacemos esto, VIOLAMOS el convenio
+addi t0, t0, 1
+```
+Podría ocurrir que la subrutina tarea1 no usase el registro t0, y por tanto que al ejecutar este programa funcionase perfectamente. Sin embargo, en algún momento, otro ingeniero podría modificar la subrutina tarea1 y usar t0 (porque el convenio se lo permite, lo puede hacer). Entonces dejaría de funcionar este trozo de código (y sería un error difícil de encontrar si es un proyecto grande)
 
 ## TODO
 
