@@ -45,7 +45,7 @@ El **número de niveles** depende del número total de funciones en las que se h
 
 Según el **nivel de profundidad** dónde se encuentra cada función, establecemos la siguiente **clasificación**:
 
-* **Programa principal**: Es el que está en el Nivel 0. Se encarga de invocar al resto de funciones
+* **Programa principal**: Es el que está en el **Nivel 0**. Se encarga de invocar al resto de funciones
 * **Subrutina Hoja** (o función Hoja): Es una subrutina que NO invoca a más subrutinas. Por tanto está en su último nivel de profundidad
 * **Subrutina intermedia**: Es una subrutina que **NO** es el programa principal **NI una subrutina hoja**. Se encuentran a partir del nivel 1 y relizan al menos una llamada a otra función (que estará en el nivel 2)
 
