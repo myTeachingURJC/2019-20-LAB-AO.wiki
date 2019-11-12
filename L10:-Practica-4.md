@@ -426,6 +426,13 @@ tarea1:
 
 ## Subrutinas intermedias y dirección de retorno
 
+Cuando desde el **programa principal** llamamos a una subrutina que está en el **nivel 1**, la dirección de retorno se almacena en el **registro ra**. Esto garantiza que al ejecutar la instrucción ret se vuelve a la siguiente posición desde donde se invocó la subrutina
+
+Pero ¿qué ocurre si desde esta subrutina de **nivel 1** llamamos a su vez a otra de **nivel 2**?
+
+(Dibujo)
+
+
 TODO
 
 ¡Se pierde el valor del registro ra!
