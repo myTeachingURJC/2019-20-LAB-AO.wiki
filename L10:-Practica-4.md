@@ -51,7 +51,36 @@ Según el **nivel de profundidad** dónde se encuentra cada función, establecem
 
 ## Registros preservados y NO preservados
 
-TODO
+La **ABI del RISCV** divide los registros en **dos categorías**, según el **comportamiento** que tienen al **invocar** a las **subrutinas**:
+
+* **Registros preservados**:  Su **valor** debe ser el mismo **ANTES** y **DEPUES** de realizar la **llamada a la subrutina**. Es decir, son registros que está **prohibida su MODIFCACIÓN** en la subrutina. Se pueden usar dentro de la subrutina, pero sin alterar su valor. Antes de usarlos hay que **guardar su valor en memoria**, y **recuperarlo** antes de retornar de la subrutina. Así, el nivel superior los debe ver como si no se hubiesen modificado nunca
+
+Los registros que se **preservan** son los **estáticos**: *s0-s11* y el **puntero de pila**: *sp*
+
+Este fragmento de **código** es **correcto**:
+
+```
+
+#..... Por aquí habría más instrucciones
+
+#-- Inicializar s0 a 30
+li s0, 30
+
+#-- s0 vale 30
+jal tarea1
+
+#-- s0 sigue valiendo 30
+addi s0, s0, 1
+
+#-- Ahora vale 31. Como su valor se ha preservado al llamar a tarea1,
+#-- lo podemos incrementar al retornar
+
+#... Por aquí habría más instrucciones
+```
+
+* **Registros NO preservados**: Las subrutinas pueden alterar su valor. No sabemos qué subrutinas alteran qué registros. Por eso SIEMPRE supondremos que al llamar a una subrutina, estos registros PIERDEN SU VALOR. Y por tanto, tras cada llamada habrá que inicializarlos otra vez
+
+Los registros que **NO preservan** su valor son los **temporales**: *t0-t6** y los de **argumentos**: *a0-a7*
 
 ## TODO
 
