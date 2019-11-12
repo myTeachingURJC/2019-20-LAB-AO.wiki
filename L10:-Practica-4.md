@@ -101,6 +101,70 @@ addi t0, t0, 1
 ```
 Podría ocurrir que la subrutina tarea1 no usase el registro t0, y por tanto que al ejecutar este programa funcionase perfectamente. Sin embargo, en algún momento, otro ingeniero podría modificar la subrutina tarea1 y usar t0 (porque el convenio se lo permite, lo puede hacer). Entonces dejaría de funcionar este trozo de código (y sería un error difícil de encontrar si es un proyecto grande)
 
+## Respetando la ABI RISCV
+
+Debido a la existencia de estos dos grupos de registros: los **estáticos** (cuyo valor se preserva entre llamadas) y los **temporales** (cuyo valor se pierda entre llamadas) hay que tener **cuidado** al usarlos. Dependiendo de la parte del programa en la que estemos trabajando, podremos usar unos registros u otros
+
+### Trabajando en el programa principal
+
+Los **registros estáticos** los podemos usar a **discreción**. Los temporales también, pero teniendo en cuanta que los tenemos que **INICIALIZAR** siempre después de cada llamada a subrutina
+
+#### Usando registros estáticos en el programa principal
+
+En el **programa principal**, al estar en el **nivel 0**, podemos usar los **registros estáticos** s0-s11 como queramos y cuando queramos. Tenemos garantizado que su valor **NO LO CAMBIARÁ** ninguna subrutina
+
+Así, el siguiente programa de **ejemplo** siempre debería escribir en la consola el **valor 25**, independietemente de cómo esté implementada la subrutina tarea1
+
+```asm
+#-- Ejemplo de programa principal 
+#-- que cumple correctamente con el convenio
+#-- de uso de registros de la ABI del RISCV
+
+	.include "servicios.asm"
+	
+	.text
+	
+	li s0, 25
+	
+	#--- Llamar a la tarea1
+	jal tarea1
+	
+	#-- Imprimir el valor de s0
+	#-- Al llamar a tarea1 SU VALOR SE HA PRESERVADO
+	mv a0,s0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+	
+#-----------------------------------------
+#-- Subrutina Tarea 1
+#-- Estaría definida en otro fichero, pero 
+#-- la incluimos aquí por comodidad
+#--------------------------------------------
+
+	.data
+msg1:	.string "Tarea 1\n"
+
+	.text
+	#--- PUnto de entrada de la subrutia
+tarea1:	
+	#-- Imprimir un mensaje
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+
+	#-- Punnto de salida
+	ret	
+```
+
+El **valor de s0** tras retornar de tarea1 **DEBERÁ SER SIEMPRE** 25. Si resulta que tarea1 ha modficiado s0 y su valor cambia, **SE HA VIOLADO EL CONVENIO** del uso de registros. Es un **error grave**
+
+### Trabajando en una subrutina
+
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L9:-Pr%C3%A1ctica-4_2
