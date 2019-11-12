@@ -337,9 +337,91 @@ Los **registros temporales** los usamos para cualquier uso en la subrutina, sin 
 Así, el siguiente ejemplo de **subrutina intermedia**, es **INCORRECTO**. El valor del registro t0 se **pierde** al invocar a la subrutina tarea2
 
 ```asm
+-- Ejemplo de subrutina
+#-- que VIOLA EL CONVENIO de USO de REGISTROS
+#-- ¡¡¡CUIDADO!!
+	.globl tarea1
 
+	.include "servicios.asm"
+			
+	.text
+
+#-----------------------------------------
+#-- Subrutina Tarea 1
+#--------------------------------------------
+
+	.data
+msg1:	.string "Tarea 1\n"
+
+	.text
+	#--- PUnto de entrada de la subrutia
+tarea1:	
+	#-- Imprimir un mensaje
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Inicializar t0 a 25
+	li t0, 25
+	
+	#-- Llamar a tarea 2
+	jal tarea2
+	
+	#-- ¡VIOLACION! NO podemos usar el valor de t0. Hay que  
+	#-- darlo por perdido!
+	addi t0,t0,1
+
+	#-- Punnto de salida
+	ret	
 ```
+La solución es **almacenar t0** en la **pila** antes de llamar a la función tarea2 y al retornar **recuperar** el valor de t0. Ya veremos cómo se hace. Pero la solución comentada sería así:
 
+```asm
+#-- Ejemplo de subrutina
+#-- que respeta el convenio
+#-- No está implementada, es un boceto de
+#-- lo que se debería hacer para no violar
+#-- el convennio
+	.globl tarea1
+
+	.include "servicios.asm"
+			
+	.text
+
+#-----------------------------------------
+#-- Subrutina Tarea 1
+#--------------------------------------------
+
+	.data
+msg1:	.string "Tarea 1\n"
+
+	.text
+	#--- PUnto de entrada de la subrutia
+tarea1:	
+	#-- Imprimir un mensaje
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Inicializar t0 a 25
+	li t0, 25
+	
+	#--- Como necesitaremos t0 tras llamar a la 
+	#--- subrutina, hay que guardar su valor
+	
+	#--- GUARDAR t0 EN LA PILA
+	
+	#-- Llamar a tarea 2
+	jal tarea2
+	
+	#--- RECUPERAR EL VALOR DE t0 de la PILA
+	
+	#-- Ahora ya podemos usar su valor normalente
+	addi t0,t0,1
+
+	#-- Punnto de salida
+	ret	
+```
 
 ## TODO
 
