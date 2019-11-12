@@ -601,6 +601,12 @@ Este **trozo de memoria** asignado a cada subrutina lo podemos visualizar de est
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/niveles-03.png)
 
+Sería una posible implementación. Sin embargo, es un gasto excesivo de memoria el asignar una zona a cada subrutina. Si tenemos muchas subrutinas, necesitaríamos mucha memoria
+
+¿Cómo podríamos asignar memoria a cada subrutiana, pero gastando menos? La solución es usar una **pila**. Las subrutinas que están en el mismo nivel pueden **reutilizan la memoria**, ya que mientras se ejecuta una subrutina, las otras de su nivel no tienen que almacenar nada
+
+En esta figura está representada esta **idea** de un **trozo de memoria** por cada **nivel** de profundidad
+
 TODO
 
 ## La pila
