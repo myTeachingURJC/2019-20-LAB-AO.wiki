@@ -13,6 +13,7 @@
 
 * [Introducción](#introducci%C3%B3n)  
 * [Niveles de profundidad](#niveles-de-profundidad)  
+* [Registros preservados y NO preservados](#registros-preservados-y-no-preservados)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
