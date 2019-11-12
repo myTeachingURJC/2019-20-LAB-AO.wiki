@@ -7,7 +7,11 @@
   * SAM: Miércoles, 13-Nov-2019
   * Teleco: Jueves, 15-Nov-2019  
 * **Objetivos de la sesión**:
-  * TODO
+  * Entender los niveles de profundidad y el encadenamiento de llamadas de subrutinas
+  * Comprender mejor el criterio de uso de los registros (ABI RISCV)
+  * Distinguir la diferencia entre Registros preservados y NO preservados
+  * Saber usar la pila para preservar registros y llamar a subrutinas de cualquier nivel
+  * Practicar, practicar, practicar
   
 ## Contenido
 
