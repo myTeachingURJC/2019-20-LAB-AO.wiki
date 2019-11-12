@@ -1019,7 +1019,7 @@ jal print_int
 #.....
 ```
 
-3. Este es un fragmento de código de un programa principal. ¿Cual es el valor del registro t0 al ejecutarse?
+3. Este es un fragmento de código de un **programa principal**. ¿Cual es el valor del registro t0 al ejecutarse?
 
 ```
 li t0, 5
@@ -1034,7 +1034,7 @@ addi s2, s1, 1
 mv t0, s0
 ```
 
-4. La función tarea1() no tiene ningún parámetro de entrada, ni retorn ningún valor. Este es un fragmento de código de su implementacion
+4. La **función tarea1()** no tiene ningún parámetro de entrada, ni retorna ningún valor. Este es un **fragmento** de código de su implementacion
 
 ```asm
 # -- Punto de entrada
@@ -1046,10 +1046,47 @@ tarea1:
 
 ¿Se está violando el convenio de uso de registros?
 
-5. 
+5. La **función inc(x)** recibe un valor entero y lo devuelve incrementado en una unidad. Este es un fragmento de su implementación. ¿Es correcto?
+
+```asm
+
+#-- Punto de entrada
+inc: 
+
+     #-- Leer el primer argumento
+     mv s0, a0
+
+     #-- Incrementar su valor en una unidad
+     addi s0, s0, 1
+
+     #-- Devolver el valor incrementado por a0
+     mv a0, s0
+     ret
+```
+
+6. Este es el un **fragmento** de la **función par()** que comprueba si el número de caracteres de una cadena es par. Si lo es, llama a la función mensaje_par() que imprime en la consola un mensaje indicando que es par. Luego devuelve por a0 el código 1. ¿Es correcto?
+
+```asm
+#-- Punto de entrada
+par:  
+
+    #.... resto de instrucciones
+
+    #.... es par
+    li t0, 1
+
+    #-- Imprimir mensaje
+    jal mensaje_par
+
+    #-- devolver codigo de retorno (que está en t0)
+    mv a0, t0
+    ret
+```
+
 
 ### Ejercicio 2
 
+TODO: los siguientes programas violan algún convenio. Modifícalos que lo cumplan
 
 ### Ejercicio 3
 
