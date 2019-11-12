@@ -607,7 +607,11 @@ Sería una posible implementación. Sin embargo, es un gasto excesivo de memoria
 
 En esta figura está representada esta **idea** de un **trozo de memoria** por cada **nivel** de profundidad
 
-TODO
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/niveles-04.png)
+
+El **puntero de pila**, SP, apunta siempre a la **cima de la pila**. Se usa como dirección base para el almacenamiento de la subrutina de cada nivel. Así, cuando el programa principal llama a la primera subrutina, esta **decrementa** el puntero de pila y deposita la información que necesita guardar en esa zona. Al llamar al siguiente nivel, este puntero se vuelve a **decrementar** y esa zona es la usada por la subrutina de segundo nivel.
+
+Cuando una subrutina retorna, **incrementa** el puntero de pila para que vuelva a la posición que tenía al invocar a la función. De esta forma, **la memoria se reutiliza** con diferentes subrutinas. Es mucho más eficiente
 
 ## La pila
 
