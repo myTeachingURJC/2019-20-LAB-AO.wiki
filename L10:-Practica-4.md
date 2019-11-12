@@ -624,6 +624,13 @@ La pila se sitúa en las **zonas altas** de la memoria y crece hacia las direcci
 
 Para **gestionar** la pila se usa el **registro sp** (stack pointer, X2). NO SE PUEDE USAR PARA OTRA COSA. Su uso es exclusivo para la pila. El registro sp apunta siempre a la **cima** de la pila: su último elemento introducido
 
+### Creación y liberación de la pila en las subrutinas
+
+Cada vez que una **subrutina** necesita usar la pila, tiene reservar espacio. Esto lo hace **decrementando el registro sp** en el **tamaño en bytes** que se quiere para su pila. Sólo se pueden usar valores **múltiplos de 16 bytes** (4 palabras). Típicamente usaremos pilas de **16 bytes** (4 palabras) ó **32 bytes** (8 palabras)
+
+Así, si hay varias **subrutinas encadenadas**, la pila **crecerá**. Cada zona de la pila es exclusiva de cada subrutina. En este dibujo se muestra el crecimiento de la pila cuando se han **encadenado N subrutinas**
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L09/pila-02.png)
 
 TODO
 
