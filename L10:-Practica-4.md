@@ -240,6 +240,104 @@ Para **no violar** el convenio en este ejemplo que está en el programa principa
 
 ### Trabajando en una subrutina
 
+Cuando **implementamos una subrutina** tenemos que tener cuidado de no violar el convenio. Necesitamos un **mecanismo** para **preservar los registros**: almacenarlos en la memoria para recuperar su valor posteriormente. Este mecanismo lo veremos en detalle más adelante: **la pila**
+
+#### Usando registros estáticos
+
+Dentro de una subrutina **NO PODEMOS** modificar los **registros estáticos**: del *s0* al *s11*. Por tanto, si los queremos usar (o necesitamos usarlos), no tendremos más remedio que **guardar** su valor en memoria.
+
+El siguiente código de la subrutina **tarea1** es **INCORRECTO**, porque está modificando el registro estático s0:
+
+```asm
+#-- Ejemplo de subrutina
+#-- que VIOLA EL CONVENIO  
+#-- de uso de registros de la ABI del RISCV
+#---------¡¡¡¡¡¡CUIDADO!!!!!
+
+	.globl tarea1
+
+	.include "servicios.asm"
+			
+	.text
+
+#-----------------------------------------
+#-- Subrutina Tarea 1
+#--------------------------------------------
+
+	.data
+msg1:	.string "Tarea 1\n"
+
+	.text
+	#--- PUnto de entrada de la subrutia
+tarea1:	
+	#-- Imprimir un mensaje
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- INCORRECTO! NO PODEMOS MODIFICAR
+	#-- NINGUN registro estatico
+	addi s0,s0,1
+
+	#-- Punto de salida
+	ret	
+```
+
+Si necesiamos usar s0 (en este ejemplo no hace falta), hay que guardarlo primero en memoria. La forma exacta de hacerlo será guardándolo en la **pila**. Aquí sólo indicamos en los comentarios lo que habría que hacer:
+
+```asm
+#-- Ejemplo de subrutina
+#-- que respeta el conveniod 
+#-- aunque no está implementada todavía
+#-- Es un boceto
+
+	.globl tarea1
+
+	.include "servicios.asm"
+			
+	.text
+
+#-----------------------------------------
+#-- Subrutina Tarea 1
+#--------------------------------------------
+
+	.data
+msg1:	.string "Tarea 1\n"
+
+	.text
+	#--- PUnto de entrada de la subrutia
+tarea1:	
+	#-- Imprimir un mensaje
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Antes de modificar s0, hay que almacenarlo
+	#-- en la pila:
+	
+	#-- GUARDA S0 EN LA PILA
+	
+	#-- USAR S0. Modifcarlo
+	addi s0,s0,1
+	
+	#-- RECUPERAR s0 de la PILA
+	
+	#-- De esta forma es como si no se hubisese modificado
+
+	#-- Punnto de salida
+	ret	
+```	
+
+#### Usando registros temporales
+
+Los **registros temporales** los usamos para cualquier uso en la subrutina, sin mayor preocupación. Sin embargo, si realizamos una **llamada a subrutia** y tenemos en algún registro temporal un valor que necesitamos más adelante, será necesario guardarlo en la pila, realizar la llamada, y luego recuperarlo de la pila
+
+Así, el siguiente ejemplo de **subrutina intermedia**, es **INCORRECTO**. El valor del registro t0 se **pierde** al invocar a la subrutina tarea2
+
+```asm
+
+```
+
 
 ## TODO
 
