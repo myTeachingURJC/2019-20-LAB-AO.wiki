@@ -986,7 +986,7 @@ Hay que tener un poco de **cuidado** al usar los registros. Por ello hay que **p
 
 ## Actividades NO guiadas
 
-TODO
+Nos acercamos al final del laboratorio. En el **examen** tendréis que hacer programas desde cero que tengan **subrutinas** de varios niveles, **pila** y habrá que **preservar registros**. Para entenderlo bien es necesario **practicar**. Mucho. Haz los ejercicios. Cuantos más mejor
 
 ### Ejercicio 1
 
