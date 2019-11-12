@@ -20,6 +20,7 @@
     * [Usando registros temporales en el programa principal](#usando-registros-temporales-el-programa-principal)  
   * [Trabajando en una subrutina](#trabajando-en-una-subrutina)  
     * [Usando registros estáticos](#usando-registros-est%C3%A1ticos)  
+    * [Usando registros temporales](#usando-registros-temporales)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
