@@ -165,6 +165,12 @@ tarea1:
 
 El **valor de s0** tras retornar de tarea1 **DEBERÁ SER SIEMPRE** 25. Si resulta que tarea1 ha modficiado s0 y su valor cambia, **SE HA VIOLADO EL CONVENIO** del uso de registros. Es un **error grave**
 
+#### Usando registros temporales el programa principal
+
+Los **registros temporales** (t0-t7, a0-a7) los podemos usar para cualquier **cálculo intermedio**. Lo único que tenemos que tener en cuenta es que **tras realizar una llamada a una subrutia**, el valor que contenían hay que **darlo por perdido**. EN TODOS LOS CASOS. Si no lo suponemos así, estamos violando el convenio (y es un error grave)
+
+(Ejemplo)
+
 ### Trabajando en una subrutina
 
 
