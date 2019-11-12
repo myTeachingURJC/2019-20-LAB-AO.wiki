@@ -23,6 +23,7 @@
     * [Usando registros temporales](#usando-registros-temporales)  
 * [Subrutinas intermedias y dirección de retorno](#subrutinas-intermedias-y-direcci%C3%B3n-de-retorno)  
   * [¿Cómo lo solucionamos?](#c%C3%B3mo-lo-solucionamos)  
+* [Subrutinas y memoria](#subrutinas-y-memoria)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
