@@ -990,6 +990,63 @@ Nos acercamos al final del laboratorio. En el **examen** tendréis que hacer pro
 
 ### Ejercicio 1
 
+1. Dentro de un **programa principal** se tiene el siguiente fragmento de código
+
+```asm
+#....
+
+li s0, 30
+li t0, 5
+jal tarea1
+
+mv a0, s0
+mv a1, t0
+
+#....
+```
+* ¿Cuanto valor a0?
+* ¿Cuanto vale a1?
+
+2. Este fragmento de **programa principal** llama a la **función print_int(num)** que imprime el número entero pasado como parámetro en una consola y no retorna ningún valor.  ¿Es correcto? ¿Qué numeros se imprimen en la consola?
+
+```asm
+#....
+
+li a0, 5
+jal print_int
+
+jal print_int 
+#.....
+```
+
+3. Este es un fragmento de código de un programa principal. ¿Cual es el valor del registro t0 al ejecutarse?
+
+```
+li t0, 5
+li s0, 25
+jal tarea1
+
+addi s1, s0, 1
+
+jal tarea2
+
+addi s2, s1, 1
+mv t0, s0
+```
+
+4. La función tarea1() no tiene ningún parámetro de entrada, ni retorn ningún valor. Este es un fragmento de código de su implementacion
+
+```asm
+# -- Punto de entrada
+tarea1: 
+   li t1, s0
+
+#.....aquí habría más código...
+```
+
+¿Se está violando el convenio de uso de registros?
+
+5. 
 
 ### Ejercicio 2
 
