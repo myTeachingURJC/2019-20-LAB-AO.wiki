@@ -652,6 +652,31 @@ addi sp, sp, 16
 ret
 ```
 
+### Almacenamiento de la dirección de retorno
+
+Una vez creada la pila, lo primero que se hace es **almacenar el registro ra**, que contiene la **dirección de retorno** a la subrutina anterior. Antes de terminar la subrutina, se **recupera** este valor y se retorna. Así, el esquema de uso de la pila queda así. Reservamos espacio para 4 palabras:
+
+```asm
+#-- Comienzo subruina
+addi sp, sp, -16
+sw ra, 12(sp) #-- Guardar registro ra en la pila
+.
+#-- Instrucciones de la subrutina
+.
+#-- Fin de la subrutina
+lw ra, 12(sp) #-- Recurperar el registro ra de la pila
+addi sp, sp, 16
+ret
+```
+
+Este es el **aspecto de la pila** de una subrutina de **nivel 1**: tiene espacio para guardar **4 palabras**. En la superior está almacenada la dirección de retorno (registro ra) y el **puntero de pila** apunta a la posición más baja
+
+(dibujo pila de 4)
+
+(Ejemplo de códio y dibujo para una pila de 8 palabras)
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L09/pila-03.png)
+
 TODO
 
 ## TODO
