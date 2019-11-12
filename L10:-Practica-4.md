@@ -423,6 +423,29 @@ tarea1:
 	ret	
 ```
 
+## Subrutinas intermedias y dirección de retorno
+
+TODO
+
+¡Se pierde el valor del registro ra!
+¡Hay que guardarlo!
+
+* Subrutinas intermedias
+* Subrutinas hoja
+
+## Subrutinas y memoria
+
+
+TODO
+Las subrutinnas necesitan acceder a memoria
+ Para preservar los registros, almacenar dirección de retorno, y variables locales
+
+TODO
+
+## La pila
+
+TODO
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L9:-Pr%C3%A1ctica-4_2
