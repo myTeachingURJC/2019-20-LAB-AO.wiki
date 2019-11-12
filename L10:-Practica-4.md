@@ -784,10 +784,201 @@ tarea2:
 
 **Ensamblamos** y **Ejecutamos** el programa paso a paso. Ahora ya finaliza correctamente. Retorna sin problemas al programa principal. Ya no hya bucle infinito
 
+## Ejemplo: Función de impresión de mensaje de error
 
-## TODO
+Partimos de la **función linea(num)** que imprime tantos caracteres **asterisco** (*) como indique su parámetro **num**. Esta función se propuso en el **ejericio 2** de la sesión anterior. La subrutina, guardada en su propio fichero, es esta:
 
-https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L9:-Pr%C3%A1ctica-4_2
+```asm
+#-----------------------------------------------------
+#-- SUBRUTINA LINEA
+#---  * Entrada: a0: numero de asteriscos a imprimir
+#---  * Salida: Ninguna
+#-----------------------------------------------------
+
+	.include "servicios.asm"
+	
+	.globl linea
+	
+	.text
+
+linea:  #-- PUNTO DE ENTRADA	
+	#--- Estamos dentro de una subrutina
+	#--- usamos SIEMPRE registros temporales
+	#-- t0: contador. Inicializado a 0
+	li t0, 0
+	
+	#-- a0 contiene el numero de asteriscos
+	#-- Lo guardamos en t1 para no perderlo
+	mv t1, a0
+	
+bucle:
+
+	#-- Si t0 > t1 --> Terminar
+	bge t0, t1, fin
+
+	#-- Imprimir un asterisco
+	li a0, '*'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Incrementar contador de asteriscos
+	addi t0, t0, 1
+	
+	#-- Repetir bucle
+	b bucle
+			
+	
+fin:	
+	#-- Retornar
+	ret
+```
+
+Definimos la subrutina *void print_error(pcad)** de forma que se **imprima el mensaje** apuntado por su parámetro **pcad**, enmarcado en una línea superior de 40 asteriscos y una línea inferior de también 40 asteriscos. Debe estar en su propio fichero
+
+Por último, el programa principa llama dos veces a la subrutina print_error(), con la cadena "MENSAJE DE ERROR". De esta forma, al ejecutar el programa principal, debe aparecer en la consola lo siguiente:
+
+```
+****************************************
+MENSAJE DE ERROR
+****************************************
+
+****************************************
+MENSAJE DE ERROR
+****************************************
+```
+
+**¿Cómo sería el programa completo?**. Cada parte debe estar en un fichero separado
+
+La subrutina **print_error()** es una **subrutina intermedia**: llama a su vez a otra subrutina. Por tanto, será necesario **crear la pila** para guardar la dirección de retorno. Por el parámetro a0 le pasamos la dirección del mensaje a imprimir. Pero como tenemos que imprimir primero la **línea superior**, hay que usar el registro a0 para indicar a la **función línea** la cantidad de asteriscos a imprimir (que son 40, según me indican en las especificaciones)
+
+Por ello, antes de llamar a linea() es necesario guardar a0 en la pila, o de lo contrario perderíamos su valor. Así, en la pila habrá que guardar la dirección de retorno (ra) y el primer parámetro (a0)
+
+```asm
+#---------------------------------------------
+#-- SUBRUTINA: Print_error(*error)
+#--
+#-- Se imprime el mensaje de error apuntado por el parametro error.
+#-- Tanto antes como despues del mensaje se imprimen dos líneas
+#-- de asteriscos para resaltarlo
+#-- 
+#--   Entrada:
+#--      a0: Puntero al mensaje de error a sacar
+#--
+#--   Salida: Ninguan
+#-----------------------------------------------------  
+
+	.globl print_error
+	
+	.eqv TAM 40
+
+	.include "servicios.asm"
+
+	.text
+	
+	#-- PUnto de entrada
+print_error:	
+
+	#-- Necesitamos crear la pila para guardar la direccion de 
+	#-- retorno (es una subrutina intermedia)
+	addi sp, sp, -16
+	
+	#-- Guardamos la direccion de retorno
+	sw ra, 12(sp)
+	
+	#-- En a0 tenemos el puntero a la cadena a imprimir....
+	#-- Pero primero hay que llamar a la funcion linea
+	#-- pasando como parametro el valor 40 en a0
+	#-- Para no perder lo que hay en a0, lo guardamos
+	#-- en la pila. Por ejemplo en la posicion por debajo de ra
+	sw a0, 8(sp)
+	
+	#-- Imprimir '\n'
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Imprimir una linea de 40 asteriscos
+	#-- linea(40)
+	li a0, TAM
+	jal linea
+	
+	#-- Imprimir '\n'
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Recuperar la direccion del mensaje. La metemos en a0
+	lw a0, 8(sp)
+	
+	#-- Llamamos a PRINT_STRING
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir '\n'
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Imprimir la linea inferior
+	li a0, TAM
+	jal linea
+	
+	#-- Imprimir '\n'
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Recuperar la direccion de retorno
+	lw ra, 12(sp)
+	
+	#-- Recuperar la pila
+	addi sp, sp, 16
+	
+	#-- Punto de salida
+	ret
+```
+
+Por último hacemos el **programa principal**. Hay que llamar **dos veces** a la función print_error(). PERO.... hay que tener cuidado. Uno estaría tentado de hacer esto:
+
+```
+la a0, msg
+jal print_error
+
+jal print_error
+```
+Si embargo es ¡UN ERROR! ¡Estamos violando el convenio! El registro a0 es temporal. Al llamar a print_error() la primera vez, tenemos que dar por PERDIDO el valor de a0, porque es un registro que no preserva su valor al llamar a las subrutinas
+
+Para **preservar su valor**, como estamos en el **programa principal**, podemos usar los **registros estáticos**. Por ejemplo **s0**. Así el programa principal completo será:
+
+```asm
+#-- Programa principal: main
+
+	.include "servicios.asm"
+	
+	.data
+msg:	.string "MENSAJE DE ERROR"
+	
+	
+	.text
+	
+	#-- Cargamos en s0 la direccion de msg
+	#-- Lo hacemos en s0 porque hay que llamar dos veces
+	la s0, msg
+	
+	#-- Llamar a la funcion print_error
+	mv a0, s0
+	jal print_error
+	
+	#-- Llamar a la funcion print_error
+	mv a0, s0
+	jal print_error
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall 
+``` 
+
+Hay que tener un poco de **cuidado** al usar los registros. Por ello hay que **practicar mucho**
 
 ## Actividades NO guiadas
 
