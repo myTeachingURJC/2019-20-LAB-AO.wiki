@@ -633,6 +633,25 @@ Así, si hay varias **subrutinas encadenadas**, la pila **crecerá**. Cada zona 
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L09/pila-02.png)
 
+El **esquema de creación** de la pila será siempre el mismo, aunque el **tamaño** se puede variar: Se decrementa el registro sp al comenzar, y se vuelve a su valor original antes de retornar
+
+Este es un ejemplo en el que se **reserva** espacio para **4 palabras** (16 bytes). Pero se podría utilizar cualquier múltiplo de 16: 32, 48, 64.... según el espacio que necesitemos
+
+```asm
+#-- Comienzo de la subrutina
+addi sp, sp, -16
+.
+.
+. 
+#-- Instrucciones de la subrutina
+.
+.
+.
+#-- Fin de la subrutina
+addi sp, sp, 16
+ret
+```
+
 TODO
 
 ## TODO
