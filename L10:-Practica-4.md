@@ -54,13 +54,13 @@ Según el **nivel de profundidad** dónde se encuentra cada función, establecem
 
 La **ABI del RISCV** divide los registros en **dos categorías**, según el **comportamiento** que tienen al **invocar** a las **subrutinas**:
 
-* **Registros preservados**:  Su **valor** debe ser el mismo **ANTES** y **DEPUES** de realizar la **llamada a la subrutina**. Es decir, son registros que está **prohibida su MODIFCACIÓN** en la subrutina. Se pueden usar dentro de la subrutina, pero sin alterar su valor. Antes de usarlos hay que **guardar su valor en memoria**, y **recuperarlo** antes de retornar de la subrutina. Así, el nivel superior los debe ver como si no se hubiesen modificado nunca
+* **Registros preservados**:  Su **valor** debe ser el mismo **ANTES** y **DEPUÉS** de realizar la **llamada a la subrutina**. Es decir, son registros que está **prohibida su MODIFCACIÓN** en la subrutina. Se pueden usar dentro de la subrutina, pero sin alterar su valor. Antes de usarlos hay que **guardar su valor en memoria**, y **recuperarlo** antes de retornar de la subrutina. Así, el nivel superior los debe ver como si no se hubiesen modificado nunca
 
 Los registros que se **preservan** son los **estáticos**: *s0-s11* y el **puntero de pila**: *sp*
 
 Este fragmento de **código** es **correcto**:
 
-```
+```asm
 
 #..... Por aquí habría más instrucciones
 
