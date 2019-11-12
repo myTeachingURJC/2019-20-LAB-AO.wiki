@@ -434,17 +434,162 @@ Pero ¿qué ocurre si desde esta subrutina de **nivel 1** llamamos a su vez a ot
 
 Ahora es necesario **recordar 2 direcciones de retorno**. Una es la de retorno al **nivel 0** (programa principal), y la otra es la del retorno al **nivel 1**. La subrutina de nivel 2 es una función hoja, que no llama a ninguna otra, por lo que no tiene que recordar nada
 
-Pero como sólo tenemos un registro ra con ese propósito, al guardar la dirección de retorno de la segunda llamada, machacamos el valor de la primera, perdiéndose su valor.
+Pero como sólo tenemos un **registro ra** con ese propósito, al guardar la dirección de retorno de la segunda llamada, **machacamos** el valor de la primera, perdiéndose su valor.
 
 Esto lo podemos probar con el siguiente **ejemplo**, en el que se ha definido un **programa principal** que invoca a **tarea1** y esta a su vez a **tarea 2**. Ninguna función realiza nada, sólo las llamadas y el retorno
 
-TODO
+```asm
+#-- Ejemplo de profundidad 2
+#-- El programa principal llama a tarea1
+#-- Tarea1 llama a tarea 2
+#-- Este programa ES INCORRECTO!
+#-- SE QUEDA EN UN BUCLE INFINITO!
 
-¡Se pierde el valor del registro ra!
-¡Hay que guardarlo!
+	.include "servicios.asm"
+			
+			
+#-------------------------------------------
+#-- PROGRAMA PRINCIPAL
+#-------------------------------------------			
+			
+	.text
+	
+	#-- En t0 ponemos el nivel
+	#-- Estamos en el nivel 0
+	li t0, 0
+	
+	#-- Llamar a tarea1
+	jal tarea1
+	
+	#-- Direccion de retorno al nivel 0
+r0:	
 
-* Subrutinas intermedias
-* Subrutinas hoja
+	#-- Estamos en el nivel 0 otra vez
+	li t0, 0
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+	
+	
+#-----------------------------------------
+#-- Subrutina Tarea1
+#--------------------------------------------
+	.text
+	
+	#--- PUnto de entrada de la subrutia
+tarea1:	
+
+	#-- Estamos en el nivel 1
+	li t0, 1
+
+	#-- Llamar a tarea2
+	jal tarea2
+	
+r1:  #-- Direccion de retorno al nivel 1	
+	
+	#-- Estamos en el nivel 1 otra vez
+	li t0, 1
+	
+	#-- Punto de salida
+	ret	
+	
+#-----------------------------------------------
+#-- Subrutina Tarea2
+#-----------------------------------------------
+tarea2:
+
+	#-- Estamos en el nivel 2
+	li t0, 2
+
+	#-- Punto de salida
+	ret
+```
+Al **ensamblar** y **ejecutar** este programa, vemos que ¡se queda en un **bucle infinito**!. Al realizar la llamada a la segunda subrutina, su dirección de retorno se guarda en ra, **machacando** la anterior, por lo que **NUNCA**¡ retorna al programa principal
+
+### ¿Cómo lo solucionamos?
+
+En todas las **subrutinas INTERMEDIAS** (en las hojas no hace falta) hay que **guardar** el contenido del **registro ra** en la **pila** y recuperlo antes de ejecutar la instrucción RET.
+
+Así, la **plantilla** para que funcione el ejemplo anterior sería así: (no está implementada la solución todavía)
+
+
+```asm
+#-- Ejemplo de profundidad 2
+#-- El programa principal llama a tarea1
+#-- Tarea1 llama a tarea 2
+#-- Este programa es un boceto de la 
+#-- solucion correcta, pero NO está implementada todavía
+
+	.include "servicios.asm"
+			
+			
+#-------------------------------------------
+#-- PROGRAMA PRINCIPAL
+#-------------------------------------------			
+			
+	.text
+	
+	#-- En t0 ponemos el nivel
+	#-- Estamos en el nivel 0
+	li t0, 0
+	
+	#-- Llamar a tarea1
+	jal tarea1
+	
+	#-- Direccion de retorno al nivel 0
+r0:	
+
+	#-- Estamos en el nivel 0 otra vez
+	li t0, 0
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+	
+	
+#-----------------------------------------
+#-- Subrutina Tarea1
+#--------------------------------------------
+	.text
+	
+	#--- PUnto de entrada de la subrutia
+tarea1:	
+
+	#-- Como es una subrutina intermedia
+	#-- tennemos que guardar el regitro RA
+	#-- en la pila para no perder la direccion 
+	#-- de retorno hacia el nivel anterior
+	
+	#---- GUARDAR RA EN LA PILA
+
+	#-- Estamos en el nivel 1
+	li t0, 1
+
+	#-- Llamar a tarea2
+	jal tarea2
+	
+r1:  #-- Direccion de retorno al nivel 1	
+	
+	#-- Estamos en el nivel 1 otra vez
+	li t0, 1
+	
+	#----- RECUPERAR RA DE LA PILA
+	
+	#-- Punto de salida
+	ret	
+	
+#-----------------------------------------------
+#-- Subrutina Tarea2
+#-----------------------------------------------
+tarea2:
+
+	#-- Estamos en el nivel 2
+	li t0, 2
+
+	#-- Punto de salida
+	ret
+```
 
 ## Subrutinas y memoria
 
