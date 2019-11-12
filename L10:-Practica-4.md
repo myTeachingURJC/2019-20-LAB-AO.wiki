@@ -21,6 +21,7 @@
   * [Trabajando en una subrutina](#trabajando-en-una-subrutina)  
     * [Usando registros estáticos](#usando-registros-est%C3%A1ticos)  
     * [Usando registros temporales](#usando-registros-temporales)  
+* [Subrutinas intermedias y dirección de retorno](#subrutinas-intermedias-y-direcci%C3%B3n-de-retorno)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
