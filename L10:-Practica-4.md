@@ -430,7 +430,7 @@ Cuando desde el **programa principal** llamamos a una subrutina que está en el 
 
 Pero ¿qué ocurre si desde esta subrutina de **nivel 1** llamamos a su vez a otra de **nivel 2**?
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/niveles-02.png)
 
 
 TODO
