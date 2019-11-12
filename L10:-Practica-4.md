@@ -85,7 +85,7 @@ Los registros que **NO preservan** su valor son los **temporales**: *t0-t6* y lo
 
 Así, este ejemplo es **TOTALMENTE INCORRECTO**, y **viola el convenio**, aunque llegase a funcionar bien:
 
-```
+```asm
 #-- Asignar 30 a t0
 li t0, 30
 
