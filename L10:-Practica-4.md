@@ -432,6 +432,11 @@ Pero ¿qué ocurre si desde esta subrutina de **nivel 1** llamamos a su vez a ot
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/niveles-02.png)
 
+Ahora es necesario **recordar 2 direcciones de retorno**. Una es la de retorno al **nivel 0** (programa principal), y la otra es la del retorno al **nivel 1**. La subrutina de nivel 2 es una función hoja, que no llama a ninguna otra, por lo que no tiene que recordar nada
+
+Pero como sólo tenemos un registro ra con ese propósito, al guardar la dirección de retorno de la segunda llamada, machacamos el valor de la primera, perdiéndose su valor.
+
+Esto lo podemos probar con el siguiente **ejemplo**, en el que se ha definido un **programa principal** que invoca a **tarea1** y esta a su vez a **tarea 2**. Ninguna función realiza nada, sólo las llamadas y el retorno
 
 TODO
 
