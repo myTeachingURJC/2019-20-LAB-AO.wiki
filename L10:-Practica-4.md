@@ -616,6 +616,15 @@ Cuando una subrutina retorna, **incrementa** el puntero de pila para que vuelva 
 
 ## La pila
 
+La **pila** es una **zona de memoria** disponible para asignar a las **subrutinas**. Cada subrutina tiene **su propia zona de pila** en exclusividad: una zona de memoria sólo para ella, para **almacenar** la **dirección de retorno**,  el contenido de los **registros** que se quieren preservar y las **variables locales**
+
+La pila se sitúa en las **zonas altas** de la memoria y crece hacia las direcciones bajas. Su **tamaño es variable**. Inicialmente es de 0 palabras. Cada vez que una subrutina necesita la pila, crea su zona en ella, incrementando el tamaño. Al terminar de ejecutarse la subrutina se recupera el espacio. Este es el **mapa de memoria**:
+
+(Dibujo)
+
+Para **gestionar** la pila se usa el **registro sp** (stack pointer, X2). NO SE PUEDE USAR PARA OTRA COSA. Su uso es exclusivo para la pila. El registro sp apunta siempre a la **cima** de la pila: su último elemento introducido
+
+
 TODO
 
 ## TODO
