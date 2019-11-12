@@ -18,6 +18,7 @@
   * [Trabajando en el programa principal](#trabajando-en-el-programa-principal)  
     * [Usando registros estáticos en el programa principal](#usando-registros-est%C3%A1ticos-en-el-programa-principal)  
     * [Usando registros temporales en el programa principal](#usando-registros-temporales-el-programa-principal)  
+  * [Trabajando en una subruina](#trabajando-en-una-subrutina)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
