@@ -672,13 +672,26 @@ ret
 
 Este es el **aspecto de la pila** de una subrutina de **nivel 1**: tiene espacio para guardar **4 palabras**. En la superior está almacenada la dirección de retorno (registro ra) y el **puntero de pila** apunta a la posición más baja
 
-(dibujo pila de 4)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/pila-02.png)
 
-(Ejemplo de códio y dibujo para una pila de 8 palabras)
+Si necesitamos una pila de mayor tamaño, usamos unas de **32 bytes**:
+
+```asm
+#-- Comienzo subruina
+addi sp, sp, -32
+sw ra, 28(sp) #-- Guardar registro ra en la pila
+.
+#-- Instrucciones de la subrutina
+.
+#-- Fin de la subrutina
+lw ra, 28(sp) #-- Recurperar el registro ra de la pila
+addi sp, sp, 32
+ret
+```
+
+El mapa de los offset es el siguiente. Ahora tenemos espacio para guardar **8 palabras**
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L09/pila-03.png)
-
-TODO
 
 ## TODO
 
