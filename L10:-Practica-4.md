@@ -595,12 +595,10 @@ tarea2:
 
 ## Subrutinas y memoria
 
+Hemos visto que las **subrutinas** necesitan una **zona de memoria propia** para almacenar la **dirección de retorno**, **preservar los registros** y también para guardar **variables locales**
 
-TODO
-Las subrutinnas necesitan acceder a memoria
- Para preservar los registros, almacenar dirección de retorno, y variables locales
 
-TODO
+
 
 ## La pila
 
