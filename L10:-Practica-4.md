@@ -597,8 +597,11 @@ tarea2:
 
 Hemos visto que las **subrutinas** necesitan una **zona de memoria propia** para almacenar la **dirección de retorno**, **preservar los registros** y también para guardar **variables locales**
 
+Este **trozo de memoria** asignado a cada subrutina lo podemos visualizar de esta forma:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/niveles-03.png)
 
+TODO
 
 ## La pila
 
