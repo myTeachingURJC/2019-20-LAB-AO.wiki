@@ -1263,15 +1263,19 @@ La función **mult2(num)** tiene como **parámetro de entrada** el número que s
 
 ### Ejercicio 7
 
+TODO: ampliar operar(x,y,incx, incy)
 
 ### Ejercicio 8 
 
+TODO: Cuadrado
 
 ### Ejercicio 9
 
+TODO: Concatenar: Añadir prefijo y sufijo
 
 ### Ejercicio 10
 
+TODO: añadir un valor constante a una cadena (cifrar(cad, K)). Cifrar dos cadenas y descifrarlas
 
 # Autores
 
