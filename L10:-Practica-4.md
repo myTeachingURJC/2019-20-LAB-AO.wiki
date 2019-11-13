@@ -1263,7 +1263,11 @@ La función **mult2(num)** tiene como **parámetro de entrada** el número que s
 
 ### Ejercicio 7
 
-TODO: ampliar operar(x,y,incx, incy)
+**Ampliar** el programa anterior para que la función **operar(x,y,incx,incy)** admita ahora **4 argumentos**: las coordenas *x*,*y* y los incrementos de *x* y de *y*. En vez de imprimirse el vector incrementado en una unidad cada componente, debe imprimir (x,y, x+incx, y+incy)
+
+El **programa principal** llamará a la función **operar(x,y,10,100)**, usando los valores constantes 10 y 100 para el incremento de la x y la y respectivamente
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/Ej07-1.gif)
 
 ### Ejercicio 8 
 
