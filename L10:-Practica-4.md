@@ -1021,7 +1021,7 @@ jal print_int
 
 3. Este es un fragmento de código de un **programa principal**. ¿Cual es el valor del registro t0 al ejecutarse?
 
-```
+```asm
 li t0, 5
 li s0, 25
 jal tarea1
@@ -1086,7 +1086,71 @@ par:
 
 ### Ejercicio 2
 
-TODO: los siguientes programas violan algún convenio. Modifícalos que lo cumplan
+En los siguientes **fragmentos de código** se está violando alguno de los convenios. **Escribir** el código necesario para **solucionarlo**, de forma que se cumplan las normas de la ABI RISCV
+
+1. Fragmento de código dentro de un **programa principal**
+
+```asm
+#....
+
+li s0, 30
+li t0, 5
+jal tarea1
+
+mv a0, s0
+mv a1, t0
+
+#....
+```
+
+2. Este fragmento de **programa principal**. La función print_int(num) tiene un parámetro de entrada y ninguno de salida
+
+```asm
+#....
+
+li a0, 5
+jal print_int
+
+jal print_int 
+#.....
+```
+
+3. Fragmento de la **función inc(x)** recibe un valor entero y lo devuelve incrementado en una unidad
+
+```asm
+#-- Punto de entrada
+inc: 
+
+     #-- Leer el primer argumento
+     mv s0, a0
+
+     #-- Incrementar su valor en una unidad
+     addi s0, s0, 1
+
+     #-- Devolver el valor incrementado por a0
+     mv a0, s0
+     ret
+```
+
+4. **Fragmento de la función par()** que comprueba si el número de caracteres de una cadena es par. Si lo es, llama a la función mensaje_par() que imprime en la consola un mensaje indicando que es par. Luego devuelve por a0 el código 1
+ 
+```asm
+
+#-- Punto de entrada
+par:  
+
+    #.... resto de instrucciones
+
+    #.... es par
+    li t0, 1
+
+    #-- Imprimir mensaje
+    jal mensaje_par
+
+    #-- devolver codigo de retorno (que está en t0)
+    mv a0, t0
+    ret
+```
 
 ### Ejercicio 3
 
