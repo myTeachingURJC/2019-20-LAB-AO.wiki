@@ -1251,6 +1251,12 @@ msg2:   .string "\nNumero: "
 
 ### Sesión 10  
 
+Solución a los ejercicios de la [Sesión de laboratorio L10:4-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L10:-Practica-4)
+
+#### Ejercicio 1
+
+TODO
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
