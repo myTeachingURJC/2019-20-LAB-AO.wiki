@@ -50,7 +50,7 @@
 
 ## Introducción
 
-TODO
+Para completar el estudio de las **subrutinas**, necesitamos conocer el **mecanismos** que nos permite realizar llamadas entre subrutinas a **varios niveles**, y no sólo con un nivel, como hemos visto hasta ahora. Además, aparecen problemas al mezclar el **uso de los registros**, definidos en la ABI del RISCV, con las **llamadas a subrutinas**. Para solucionar todos esos problemas necesitamos utilizar **la pila**
 
 ## Niveles de profundidad
 
