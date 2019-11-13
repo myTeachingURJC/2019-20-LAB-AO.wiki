@@ -21,7 +21,8 @@
 [L8: Práctica 3-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L8:-Practica-3): Cadenas II  
 
 ### P4: Subrutinas  
-[L9: Pract 4-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L9:-Practica-4): Subrutinas nivel 1
+[L9: Pract 4-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L9:-Practica-4): Subrutinas nivel 1  
+[L10: Pract 4-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L10:-Practica-4): La pila  
 
 ### P5: Memoria Dinámica  
 ### SOLUCIONES  
