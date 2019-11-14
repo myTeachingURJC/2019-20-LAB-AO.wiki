@@ -450,7 +450,7 @@ El **programa principal** imprime el valor original, llama a la función increme
 	ecall
 	
 	#-- Llamar a la subrutina de incrementar
-	li a0, 2
+	li a0, VALOR
 	jal incrementar
 	
 	#-- Guardar a0 en t0
