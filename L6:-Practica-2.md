@@ -14,6 +14,28 @@
   * Instrucciones para trabajar con **medias palabras**: lh y sh
   * Acceso a los 2 **displays** de 7 segmentos y **teclado** de RARs
   * Directiva **.include**
+
+## Vídeos
+
+* **Fecha**: 2019/Nov/14
+
+### Vídeo 1/3: Cadenas definidas en tiempo de compilación
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 2/3: 
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 3/3: 
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
   
 ## Contenido
 
