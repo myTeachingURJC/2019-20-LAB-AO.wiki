@@ -31,19 +31,19 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/zz6Qbk46yIs/0.jpg)](https://www.youtube.com/watch?v=zz6Qbk46yIs&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=18)
 
-### Vídeo 3/5: 
+### Vídeo 3/5: Manipulando cadenas. Instrucciones lb y sb
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
-### Vídeo 4/5: 
+### Vídeo 4/5: Accediendo a los displays y al teclado hexadecimal
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
-### Vídeo 5/5: 
+### Vídeo 5/5: Medias palabras. Alineamiento. Directiva Include
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
