@@ -1352,7 +1352,7 @@ inc:
 
 En esta función **se ESTÁ VIOLANDO el convenio** de uso de los registros.  El registro s0 debe preservar su valor: El valor que tenga en el punto de entrada debe ser igual al valor que tenga en el punto de salida. Y esto no es así. Al almacenar a0 en s0, estamos modificando el valor de s0
 
-#### Apartado 6
+##### Apartado 6
 
 Este es el **fragmento** de la función par():
 
