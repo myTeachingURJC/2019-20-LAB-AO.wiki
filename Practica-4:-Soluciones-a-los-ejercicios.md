@@ -1833,7 +1833,163 @@ mult2:
 
 #### Ejercicio 6
 
+* **Programa principal**: Como hay que pedir las dos coordenadas al usuario, usando el servicio READ_INT, guardamos a0 en el registro estático s0 (para preservar su valor, que será necesario más adelante, al llamar a la función operar())
 
+```asm
+#---- Programa principal
+
+	.include "servicios.asm"
+	
+	.data
+msg_x:  .string "Coordenada x: "
+msg_y:  .string "Coordenada y: "	
+	
+	.text
+	
+	#----- Pedir la coordenada x
+	la a0,msg_x
+	li a7, PRINT_STRING
+	ecall
+	
+	li a7, READ_INT
+	ecall
+	
+	#-- Guardar cordenada x en s0
+	mv s0, a0
+	
+	#----- Pedir la coordenada y
+	la a0,msg_y
+	li a7, PRINT_STRING
+	ecall
+	
+	li a7, READ_INT
+	ecall
+	
+	#-- Guardar cordenada y en a1
+	mv a1, a0
+	
+	mv a0, s0
+	
+	#--- Llamar a la subrutina operar(x,y)
+	jal operar
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+* **Función print_vec()**: Es una función hoja, por lo que no hace falta guardar su dirección de retorno en la pila. Sin embargo, es necesario **usar la pila** para **guardar el parámetro x**, que viene por **a0**, ya que el registro a0 lo nencesitamos para llamar al servicio de imprimir un carácter. Podemos elegir cualquier de las 4 posiciones libres de la pila: offsets 0, 4, 8 u 12. En este ejemplo hemos usado el 0
+
+```asm
+#-----------------------------------------
+# Subrutina print_vect(x,y)
+#--
+#--  Imprimir el vector (x,y)
+#--
+#-- ENTRADA:
+#     a0: Coordenada x
+#     a1: Coordenada y
+#-- SALIDA: Ninguna
+#--------------------------------------------
+
+	#-- Punto de entrada
+	.globl print_vec
+	
+	.include "servicios.asm"
+	
+	.text
+	
+print_vec:	
+	
+	addi sp, sp, -16
+	
+	#-- Necesitamos guardar a0 en la pila
+	sw a0, 0(sp)
+	
+	li a0, '('
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Imprimir coordenada x
+	lw a0, 0(sp)
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Imprimir la coma
+	li a0, ','
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Imprimir coordenada y
+	mv a0, a1
+	li a7, PRINT_INT
+	ecall
+	
+	li a0, ')'
+	li a7, PRINT_CHAR
+	ecall
+	
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	addi sp, sp, 16
+	ret
+```
+
+* **Función operar()**:  Es una **función intermedia**, por lo que hay que guardar en **la pila** la **dirección de retorno**. Además, tenemos que **guardar** los **registro a0** y **a1** que contienen los parámetros x,y, ya que se realiza una llamada a print_vec() al comienzo, y para cumplir el convenio, sus valores se deben dar por perdidos. Cuando los necesitamos más adelante los leemos de la pila
+
+```asm
+#-----------------------------------------------------
+#-- Subrutina operar(x,y)
+#--
+#-- Imprimir el vector (x,y)
+#-- Imprimir el vector incrementado (x+1, y+1)s
+#--
+#-- ENTRADAS:
+#--  a0: Coordenada x
+#--  a1: Coordenada y 
+#-- SALIDAS: Ninguna
+#----------------------------------------------------
+
+	#-- Punto de entrada
+	.globl operar
+	
+	.text
+operar:	
+
+	#--- Crear pila
+	addi sp, sp, -16
+	
+	#-- Guardar direccion de retorno
+	sw ra, 12(sp)
+	
+	#-- Almacenar a0 y a1 en la pila
+	sw a0, 8(sp)
+	sw a1, 4(sp)
+
+	#-- Imprimir el vector (x,y)
+	jal print_vec
+	
+	#-- Recuperar x,y
+	lw a0, 8(sp)
+	lw a1, 4(sp)
+	
+	#-- Incrementar las coordenadas
+	addi a0, a0, 1
+	addi a1, a1, 1
+	
+	#-- Imprimir el vector incrementado (x+1, y+1)
+	jal print_vec
+
+	#-- Recuperar direccion de retorno
+	lw ra, 12(sp)
+
+	addi sp, sp, 16
+	ret
+```
+
+#### Ejercicio 7
 
 TODO
 
