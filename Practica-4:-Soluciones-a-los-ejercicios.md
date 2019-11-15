@@ -1658,7 +1658,7 @@ print_int:
 	#-- Recueprar pila
 	addi sp, sp, 16
 	ret
-``
+```
 
 #### Ejercicio 5
 
