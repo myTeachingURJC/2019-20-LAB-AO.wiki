@@ -1492,6 +1492,94 @@ par:
 
 #### Ejercicio 3
 
+El **programa principal** es el que nos dan en el enunciado, no hay que realizar **ninguna modificación**. La función tarea2() se implementa en un fichero separado. Como es una **función hoja**, que no realiza llamadas a ninguna otra función, **no hace falta** guardar la **dirección de retorno** en la pila. Y no necesitamos preservar ningún registro, por lo que **no nececitamos pila**:
+
+* **Función tarea2()**
+
+```asm
+#-------------------------
+#-- Subrutina tarea2 
+#-- ENTRADAS: Ninguna
+#-- SALIDAS: Ninguna
+#-------------------------
+
+	#-- Punto de entrada
+	.globl tarea2
+	
+	.include "servicios.asm"
+	
+	.data
+msg:	.string "    Tarea 2\n" 		
+	
+	.text
+	
+tarea2:	
+
+	#-- Imprimir mensaje
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Terminar
+	ret
+```
+
+* **Función tarea1()**
+
+Ahora es una **subrutina intermedia**, que realiza una llamada a la subrutina tarea2(). Ya no es una subrutina Hoja, por lo que necesitaremos **crear la pila** para guardar **la dirección de retorno**
+
+```asm
+#---------------------------------
+#-- Subrutina Tarea 1
+#-- ENTRADAS: Ninguna
+#-- SALIDAS: Ninguna
+#---------------------------------
+
+	#-- Punto de entrada
+	.globl tarea1
+	
+	.include "servicios.asm"
+
+	.data
+msg:	.string "  Tarea 1\n" 	
+			
+	.text
+	
+	
+#-------- Punto de entrada
+tarea1:
+
+	#-- Reservar memoria en la pila
+	addi sp,sp, -16
+	
+	#-- Guardar direccion de retorno
+	sw ra, 12(sp)
+	
+	#-- Imprimir el mensaje
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Llamar a la tarea 2
+	jal tarea2
+	
+	#-- Imprimir el mensaje
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	
+	##-- Recuperar dirección de retorno
+	lw ra, 12(sp)
+	
+	#-- Liberar memoria de la pila
+	addi sp, sp, 16		
+			
+#------- Punto de salida
+	ret
+```
+#### Ejercicio 4
+
 TODO
 
 # Autores
