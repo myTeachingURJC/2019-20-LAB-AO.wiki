@@ -1271,7 +1271,7 @@ mv a1, t0
 #....
 ```
 
-* **¿Cuánto vale a0?**  Nos están pidiendo el valor de a0 tras ejecutarse este fragmento de código. La solución es: **a0 = 30**
+  * **¿Cuánto vale a0?**  Nos están pidiendo el valor de a0 tras ejecutarse este fragmento de código. La solución es: **a0 = 30**
 
 El razonamiento es el siguiente. Primer se asgina el valor 30 al registro s0. Este registro es un **registro estático**. Y por tanto, **preserva** su valor entre llamadas. Es decir, que tras realizar la **llamada  a tarea1** el registro s0 seguirá valiendo 30. Esto me lo garantiza la ABI del RISCV (El valor de s0 SIMEMPRE se preserva)
 
