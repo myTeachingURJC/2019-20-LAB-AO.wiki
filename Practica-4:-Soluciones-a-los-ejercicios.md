@@ -2101,6 +2101,180 @@ operar:
 
 #### Ejercicio 8
 
+* **Programa principal**: Se usan los regitros estáticos s0 y s1 para guardar los valores de carácter a usar y la anchura del cuadrado a dibujar. La función box() tiene 3 parámetros de entrada por lo que hay que usar los registros a0, a1 y a2
+
+```asm
+#---- Programa principal
+
+	.include "servicios.asm"
+	
+	.data
+msg_car: .string "\nCaracter: "
+msg_anch:  .string "\nAnchura: "
+msg_alt:  .string "Altura: "	
+	
+	.text
+	
+	#----- Pedir caracter
+	la a0,msg_car
+	li a7, PRINT_STRING
+	ecall
+	
+	li a7, READ_CHAR
+	ecall
+	
+	#-- Guardar caracter en s0
+	mv s0, a0
+	
+	#----- Pedir la anchura
+	la a0, msg_anch
+	li a7, PRINT_STRING
+	ecall
+	
+	li a7, READ_INT
+	ecall
+	
+	#-- Guardar anchura en s1
+	mv s1, a0
+	
+	
+	#----- Pedir la altura
+	la a0, msg_alt
+	li a7, PRINT_STRING
+	ecall
+	
+	li a7, READ_INT
+	ecall
+	
+	#-- Guardar altura en a2
+	mv a2, a0
+	
+	
+	#--- Llamar a la subrutina box(car, anch, alt)
+	mv a0, s0
+	mv a1, s1
+	jal box
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+* **Función line()**: Es una función hoja, por lo que no hay que guardar la dirección de retorno. Tampoco es necesario presevar el valor de ningún registro, por lo que **no necesitamos usar la pila**
+
+```asm
+#-----------------------------------------
+# Subrutina line(car, long)
+#--
+#--  Imprimir una linea con el caracter car y de longitud long
+#--
+#-- ENTRADA: 
+#     a0: caracter a usar en la linea
+#     a1: Numero de caracteres a usar
+#-- SALIDA: Ninguna
+#--------------------------------------------
+
+	#-- Punto de entrada
+	.globl line
+	
+	.include "servicios.asm"
+	
+	.text
+	
+line:	
+bucle:
+	#-- Quedan caracteres por imprimir?
+	beq a1, zero, fin
+	
+	#-- Si. Imprimir el siguiente caracter
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Queda un caracter menos
+	addi a1, a1, -1
+	
+	#-- Repetir
+	b bucle
+	
+fin:    #-- Imprimir el caracter de new line
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	ret
+```
+
+* **Función box()**: Es una **función intermedia** por lo que tenemos que usar **la pila** para guardar la **dirección de retorno**. Además, necesitamos **guardar en la pila** los registros **a0** y **a1**.  En el bucle principal usamos el **registro s0** como contador, de manera que hay que **guardarlo** también en **la pila**, para que la función principal no "vea" que se ha modificado, y cumplir con el convenio del uso de los registros
+
+```asm
+#-----------------------------------------------------
+#-- Subrutina box(car, anch, alt)
+#--
+#-- Imprimir un rectangulo de caracteres car,
+#-- de anchura anch y altura alt
+#--
+#-- ENTRADAS:
+#--  a0: Caracter a usar para dibujar el rectangulo
+#--  a1: Anchura del rectangulo
+#--  a2: Altura del rectangulo
+#-- SALIDAS: Ninguna
+#----------------------------------------------------
+
+	#-- Punto de entrada
+	.globl box
+	
+	.text
+box:	
+
+	#--- Crear pila
+	addi sp, sp, -16
+	
+	#-- Guardar direccion de retorno
+	sw ra, 12(sp)
+	
+	#-- Guardar parametros en la pila
+	sw a0, 0(sp)
+	sw a1, 4(sp)
+	
+	#-- El registro s0 lo usamos como contador
+	#-- Hay que guardarlo en la pila
+	sw s0, 8(sp)
+	
+	#-- Ahora es seguro modificar s0
+	mv s0, a2
+	
+bucle:
+	#--- Si quedan 0 lineas por imprimir--> terminar	
+	beq s0, zero, fin
+	
+	#-- Recuperar parametros de la pila
+	lw a0, 0(sp) #-- Caracter
+	lw a1, 4(sp) #-- Anchura
+	
+	#-- Imprimir una linea
+	jal line
+	
+	#-- Queda un linea menos por imprimir
+	addi s0, s0, -1
+	
+	#-- Siguiente linea
+	b bucle
+
+fin:
+
+	#-- Restaurar valor de s0
+	lw s0, 8(sp)
+
+	#-- Recuperar direccion de retorno
+	lw ra, 12(sp)
+
+	addi sp, sp, 16
+	ret
+```
+
+#### Ejercicio 9
+
+#### Ejercicio 10
 
 TODO
 
