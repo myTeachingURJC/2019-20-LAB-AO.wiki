@@ -2410,7 +2410,175 @@ fin:
 
 #### Ejercicio 10
 
-TODO
+* **Programa principal**: Se usa el registro s0 para guardar la clave
+
+```asm
+#---- Programa principal
+
+	.include "servicios.asm"
+	.eqv MAX 1024
+	
+	.data
+cadena:   .space MAX
+msg_cadena:  .string "Cadena: "
+msg_clave:  .string "Clave (0-255): "	
+msg_orig:   .string "\nCadena sin cifrar: "
+msg_cifrada: .string "Cadena cifrada: "	
+msg_descifr: .string "Cadena descifrada: "
+	
+	.text
+	
+	#----- Pedir Cadena
+	la a0,msg_cadena
+	li a7, PRINT_STRING
+	ecall
+	
+	la a0, cadena
+	li a1, MAX
+	li a7, READ_STRING
+	ecall
+	
+	#----- Pedir clave
+	la a0, msg_clave
+	li a7, PRINT_STRING
+	ecall
+	
+	li a7, READ_INT
+	ecall
+	
+	#-- Guardar a0 en s0
+	mv s0, a0
+	
+	#-- Imprimir cadena original
+	la a0, msg_orig
+	li a7, PRINT_STRING
+	ecall
+	
+	la a0, cadena
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Cifrar la cadena
+	la a0, cadena
+	mv a1, s0
+	jal cifrar
+	
+	#-- Imprimir cadena cifrada
+	la a0, msg_cifrada
+	li a7, PRINT_STRING
+	ecall
+	
+	la a0, cadena
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Descifrar la cadena
+	la a0, cadena
+	mv a1, s0
+	jal descifrar
+	
+	#-- Imprimir cadena descifrada
+	la a0, msg_descifr
+	li a7, PRINT_STRING
+	ecall
+	
+	la a0, cadena
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+* **Función cifrar()**: Es una función hoja por lo que no necesitamos guardar la dirección de retorno. Además tampoco es necesario preservar el valor de ningún registro, por lo que **NO necesitamos usar la pila**
+
+```asm
+#-----------------------------------------------------
+#-- Funcion: cifrar(pcad, k)
+#--
+#-- Cifrar la cadena apuntada por pcad usando la clave k
+#--
+#-- ENTRADAS:
+#--  a0: Puntero a la cadena
+#--  a1: clave k
+#-- SALIDAS: Ninguna
+#----------------------------------------------------
+
+	#-- Punto de entrada
+	.globl cifrar
+	
+	.text
+cifrar:	
+bucle:
+	#-- Leer caracter
+	lb t0, 0(a0)
+	
+	#-- Si es '\n' hemos terminado
+	li t1, '\n'
+	beq t0, t1, fin
+	
+	#-- Sumar la clave
+	add t0, t0, a1
+	
+	#-- Guardar el caracter cifrado
+	sb t0, 0(a0)
+	
+	#-- Pasar al siguiente caracter
+	addi a0, a0, 1
+	
+	#-- Repetir
+	b bucle
+	
+fin:
+	
+	#-- Terminar
+	ret
+```
+
+* **Función descifrar:** Es una **función intermedia**: hay que guardar en la pila la dirección de retorno. Esta función simplemente multiplica por -1 la clave para obtener -k y usarla para descrifrar el mensaje
+
+```asm
+#-----------------------------------------------------
+#-- Funcion: descifrar(pcad, k)
+#--
+#-- desCifrar la cadena apuntada por pcad usando la clave k
+#-- Para descifrar hay que llamar a la funcio de cifrar con -k
+#--
+#-- ENTRADAS:
+#--  a0: Puntero a la cadena
+#--  a1: clave k
+#-- SALIDAS: Ninguna
+#----------------------------------------------------
+
+	#-- Punto de entrada
+	.globl descifrar
+	
+	.text
+descifrar:	
+
+	#-- Crear la pila
+	addi sp, sp, -16
+	
+	#-- Guardar direccion de retorno
+	sw ra, 12(sp)
+	
+	#-- Multiplicar a1 por -1
+	li t0, -1
+	mul a1, a1,t0
+	
+	#-- Llamar a cifrar
+	jal cifrar
+	
+	#-- Recuperar la direccion de retorno
+	lw ra, 12(sp)
+	
+	#-- Limpiar la pila
+	addi sp, sp, 16
+	
+	#-- Terminar
+	ret
+```
 
 # Autores
 
