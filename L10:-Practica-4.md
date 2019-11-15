@@ -1039,7 +1039,7 @@ mv t0, s0
 ```asm
 # -- Punto de entrada
 tarea1: 
-   li t1, s0
+   mv t1, s0
 
 #.....aquí habría más código...
 ```
