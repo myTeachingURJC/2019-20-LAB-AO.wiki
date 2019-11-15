@@ -1611,6 +1611,55 @@ msg:	.string "Introduce un numero: "
 	ecall
 ```
 
+* **Función print_int()**: Se trata de una función **Hoja**, por lo que **no es necesario** guardar en la pila la **dirección de retorno**. Sin embargo, **sí** que necesitamos **la pila** para guardar el número entero recibido como parámetro en a0, ya que hay que usar el **registro a0** para imprimir la cadena "-->". Luego se recupera el valor de a0 de la pila y se imprime el número entero. Necesitamos una pila mínina: usamos 16 bytes. Podemos elegir cualquiera de las 4 palabras de la pila para guardar el registro: offset 0,4,8 ó 12. En esta solución se ha usado el offset 12
+
+```asm
+#-----------------------------------------
+#-- Subrutina: Print_int(num)
+#-- ENTRADA:
+#--    a0:  Imprimir el numero entero
+#-- SALIDA: Ningua
+#-----------------------------------------
+
+	#-- Punto de entrada
+	.globl print_int
+	
+	.include "servicios.asm"
+	
+	.data
+
+msg:	.string "---> "	
+			
+	.text
+print_int:
+	
+	#-- El parametro a0 lo necesitamos para imprimir la 
+	#-- la cadena "--->"
+	#-- Para no perderlo, hay que guardarlo en la pila
+	
+	#-- Crear pila
+	addi sp, sp, -16
+	
+	#-- Guardar a0 en la pila
+	sw a0, 12(sp)
+	
+	#-- Imprimir el mensaje
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Recuperar a0 de la pila
+	lw a0, 12(sp)
+	
+	#-- Imprimir el numero entero
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Recueprar pila
+	addi sp, sp, 16
+	ret
+``
+
 TODO
 
 # Autores
