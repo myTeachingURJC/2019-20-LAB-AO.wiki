@@ -1326,16 +1326,16 @@ Nos indican que la función tarea1() NO recibe ningún parámetro de entrada ni 
 ```asm
 # -- Punto de entrada
 tarea1: 
-   li t1, s0
+   mv t1, s0
 
 #.....aquí habría más código...
 ```
 
-Se está **VIOLADO** el convenio de uso de registros porque la función tarea1 está leyendo un valor del exterior a través del **registro s0**. Sin embargo, es una función que NO recibe ningún ningún parámetro de entrada. Por el convenio de uso de los registros, para parar argumentos a una función hay que hacerlo exclusivamente a través de los registros a0-a7. NO podemos pasar información a través de S0
+Se está **VIOLADO** el convenio de uso de registros porque la función tarea1 está leyendo un valor del exterior a través del **registro s0**. Sin embargo, es una función que NO recibe ningún ningún parámetro de entrada. Por el convenio de uso de los registros, para **pasar argumentos** a una función hay que hacerlo **exclusivamente** a través de los **registros a0-a7**. NO podemos pasar información a través de S0
 
 ##### Apartado 5
 
-Se defie al **función f = inc(x)**, que toma un valor de entrada y lo devuelve incrementado
+Se define la **función f = inc(x)**, que toma un valor de entrada y lo devuelve incrementado
 
 ```asm
 #-- Punto de entrada
