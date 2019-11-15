@@ -1279,7 +1279,21 @@ Por tanto, al retornar de tarea1, s0 vale 30. Y luego en el programa principal a
 
 * **¿Cuánto vale t0?**. La respuesta es: **ESTE CÓDIGO NO ES VÁLIDO** PORQUE SE ESTÁ VIOLANDO LA ABI DEL RISCV (El convenio de uso de registros). El registro t0 **NO preserva** su valor entre llamadas. Esto quiere decir que tras invocar a la función tarea1, su valor es **INDEFINIDO** (puede tener cualquier valor, según cómo esté implementada la tarea 1). Pero al margen del valor que tenga, tras una llamada a subrutina **NO PODEMOS leer** ningún registro que no preserve su valor. Los podemos usar, pero primero hay que inicializarlos a un valor conocido
 
-2. 
+2. Nos indican que es un **fragmento del programa principal** y que la función print_int admite un parámetro de entrada y ninguno de salida. El valor pasado como parámetro se imprime en la consola
+
+```asm
+#....
+
+li a0, 5
+jal print_int
+
+jal print_int 
+#.....
+```
+
+La solución es que **ESTE PROGRAMA ES INVÁLIDO** porque **VIOLA** el convenio del uso de registros del RISCV en la segunda llamada a print_int.  La primera llamada se hace correctamente. Se pasa el valor 5 como primer argumento y se llama a la función print_int. Por tanto, se imprimirá el "5" en la consola. Hasta aquí todo ok.
+
+Sin embargo, el **registro a0 NO PRESERVA SU VALOR** entre llamadas. Al realizar la primera llamada a0 vale 5, pero la función no retorna ningún valor (que según el convenio ser haría por a0) por lo que el valor real de a0 puede ser cualquiera (depende de cómo esté implementada la función print_int). Es decir, su valor es INDEFINIDO. Y por tanto, estamos invocando (la segunda vez) a una función en la que le pasamos un parámetro INDEFINIDO.  Es un código inválido porque es obligatorio que a0 tenga un valor conocido antes de llamar a print_int
 
 TODO
 
