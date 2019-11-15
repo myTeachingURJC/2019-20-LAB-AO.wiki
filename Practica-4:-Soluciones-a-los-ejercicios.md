@@ -1256,6 +1256,31 @@ Solución a los ejercicios de la [Sesión de laboratorio L10:4-2](https://github
 
 #### Ejercicio 1
 
+1. Tenemos un fragmento de código del **Programa principal**. Este dato es muy importante. Como es un fragmento de código, no sabemos qué hay al principio ni qué hay al final. Tampoco sabemos qué hace la función tarea1 (ni qué registros usa)
+
+```asm
+#....
+
+li s0, 30
+li t0, 5
+jal tarea1
+
+mv a0, s0
+mv a1, t0
+
+#....
+```
+
+* ¿Cuánto vale a0?  Nos están pidiendo el valor de a0 tras ejecutarse este fragmento de código. La solución es: **a0 = 30**
+
+El razonamiento es el siguiente. Primer se asgina el valor 30 al registro s0. Este registro es un **registro estático**. Y por tanto, **preserva** su valor entre llamadas. Es decir, que tras realizar la **llamada  a tarea1** el registro s0 seguirá valiendo 30. Esto me lo garantiza la ABI del RISCV (El valor de s0 SIMEMPRE se preserva)
+
+Por tanto, al retornar de tarea1, s0 vale 30. Y luego en el programa principal asignamos 30 al registro a0
+
+* ¿Cuánto vale t0?. La respuesta es: **ESTE CÓDIGO NO ES VÁLIDO** PORQUE SE ESTÁ VIOLANDO LA ABI DEL RISCV (El convenio de uso de registros). El registro t0 **NO preserva** su valor entre llamadas. Esto quiere decir que tras invocar a la función tarea1, su valor es **INDEFINIDO** (puede tener cualquier valor, según cómo esté implementada la tarea 1). Pero al margen del valor que tenga, tras una llamada a subrutina **NO PODEMOS leer** ningún registro que no preserve su valor. Los podemos usar, pero primero hay que inicializarlos a un valor conocido
+
+2. 
+
 TODO
 
 # Autores
