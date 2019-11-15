@@ -2276,6 +2276,138 @@ fin:
 
 #### Ejercicio 9
 
+* **Programa principal**: 
+
+```asm
+#---- Programa principal
+
+	.include "servicios.asm"
+	.eqv MAX 1024
+	
+	.data
+prefijo:  .space MAX
+cadena:   .space MAX
+sufijo:   .space MAX
+msg_prefijo: .string "Prefijo: "
+msg_cadena:  .string "Cadena: "
+msg_sufijo:  .string "Sufijo: "		
+	
+	.text
+	
+	#----- Pedir Cadena
+	la a0,msg_cadena
+	li a7, PRINT_STRING
+	ecall
+	
+	la a0, cadena
+	li a1, MAX
+	li a7, READ_STRING
+	ecall
+	
+	#----- Pedir prefijo
+	la a0,msg_prefijo
+	li a7, PRINT_STRING
+	ecall
+	
+	la a0, prefijo
+	li a1, MAX
+	li a7, READ_STRING
+	ecall
+	
+	
+	#----- Pedir sufijo
+	la a0,msg_sufijo
+	li a7, PRINT_STRING
+	ecall
+	
+	la a0, sufijo
+	li a1, MAX
+	li a7, READ_STRING
+	ecall
+	
+	#-- Concatear la cadena al prefijo
+	la a0, prefijo
+	la a1, cadena
+	jal concat
+	
+	#-- Concatenar el sufijo
+	la a0, prefijo
+	la a1, sufijo
+	jal concat
+	
+	#-- Imprimir salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Imprimir la cadena completa
+	la a0, prefijo
+	li a7, PRINT_STRING
+	ecall 
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+* **Función concat()**: Es una **función hoja** por lo que **no necesitamos** guardar la **dirección de retorno**. Tampoco tenemos que preservar ningún registro, por lo que **no es necesario usar la pila**
+
+```asm
+#-----------------------------------------------------
+#-- Funcion: concat(pcad1, pcad2)
+#--
+#-- Concatenar la cadena 2 a la 1
+#--
+#-- ENTRADAS:
+#--  a0: Puntero a la cadena 1
+#--  a1: Puntero a la cadena 2
+#-- SALIDAS: Ninguna
+#----------------------------------------------------
+
+	#-- Punto de entrada
+	.globl concat
+	
+	.text
+concat:	
+
+	#--Ir al final de la cadena 1
+	
+bucle:	
+	li t1, '\n'
+	lb t0, 0(a0)
+	
+	#-- Si llegamos al caracter '\n' hemos terminado
+	beq t0, t1, copiar
+	
+	#-- Apuntar al siguiente caracter
+	addi a0, a0, 1
+	
+	#-- Repetir
+	b bucle
+	
+	#-- Copiar la cadena 2 a continuacion de la 1
+copiar:	
+	#-- Leer caracter de cadena 2
+	lb t1, 0(a1)
+	
+	#-- Copiarlo en la cadena 1
+	sb t1, 0(a0)
+	
+	#-- Si es el caracter \0 terminar
+	beq t1, zero, fin
+	
+	#-- Incrementar los punteros
+	addi a0, a0, 1
+	addi a1, a1, 1
+	
+	#-- Repetir
+	b copiar
+	
+fin:
+	#-- Terminar
+	ret
+```
+
 #### Ejercicio 10
 
 TODO
