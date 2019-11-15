@@ -1992,6 +1992,116 @@ operar:
 
 #### Ejercicio 7
 
+* **Programa principal**: El programa principal es igual, pero ahora debe invocar a la función operar pasándole 4 argumentos. A través del **registro a2** pasamos el incremento de x, y a través de **a3** el incremento de y
+
+```asm
+#---- Programa principal
+
+	.include "servicios.asm"
+	
+	.data
+msg_x:  .string "Coordenada x: "
+msg_y:  .string "Coordenada y: "	
+	
+	.text
+	
+	#----- Pedir la coordenada x
+	la a0,msg_x
+	li a7, PRINT_STRING
+	ecall
+	
+	li a7, READ_INT
+	ecall
+	
+	#-- Guardar cordenada x en s0
+	mv s0, a0
+	
+	#----- Pedir la coordenada y
+	la a0,msg_y
+	li a7, PRINT_STRING
+	ecall
+	
+	li a7, READ_INT
+	ecall
+	
+	#-- Guardar cordenada y en a1
+	mv a1, a0
+	
+	mv a0, s0
+	
+	#--- Llamar a la subrutina operar(x,y, 10, 100)
+	li a2, 10
+	li a3, 100
+	jal operar
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+* **Función: operar()**: Se trata de una **función intermedia**, por lo que habrá que guardar la **dirección de retorno** en la pila. Además, es necesario **guardar sus cuadro argumentos**: a0, a1, a2, y a3 para **no perderlos** al llamar a print_vec (Sus valores NO se preservan). Por ello, necesitamos crear **una pila con espacio para 5 palabras**: la dirección de retorno más los cuatro parámetros. Como el espacio reservado en la pila tiene que ser múltiplo de 16 bytes, pasamos a una pila de **32 bytes** (8 palabras). Ahora la **dirección de retorno** se almacena en el **offset 28**, y el resto de parámetros en los offsets que queramos. En esta implementación se han elegido 0,4,8 y 12 para los registros a0,a1,a2 y a3 respectivamente
+
+```asm
+#-----------------------------------------------------
+#-- Subrutina operar(x,y, xinc, yinc)
+#--
+#-- Imprimir el vector (x,y)
+#-- Imprimir el vector incrementado (x+xinc, y+yinc)
+#--
+#-- ENTRADAS:
+#--  a0: Coordenada x
+#--  a1: Coordenada y 
+#--  a2: Incremento de x
+#--  a3: Incremento de y
+#-- SALIDAS: Ninguna
+#----------------------------------------------------
+
+	#-- Punto de entrada
+	.globl operar
+	
+	.text
+operar:	
+
+	#--- Crear pila
+	addi sp, sp, -32
+	
+	#-- Guardar direccion de retorno
+	sw ra, 28(sp)
+	
+	#-- Almacenar los 4 parametros en la pila
+	sw a0, 0(sp)
+	sw a1, 4(sp)
+	sw a2, 8(sp)
+	sw a3, 12(sp)
+
+	#-- Imprimir el vector (x,y)
+	jal print_vec
+	
+	#-- Recuperar x,y, xinc, yinc
+	lw a0, 0(sp)
+	lw a1, 4(sp)
+	lw a2, 8(sp)
+	lw a3, 12(sp)
+	
+	#-- Incrementar las coordenadas
+	add a0, a0, a2
+	add a1, a1, a3
+	
+	#-- Imprimir el vector incrementado (x+1, y+1)
+	jal print_vec
+
+	#-- Recuperar direccion de retorno
+	lw ra, 28(sp)
+
+	addi sp, sp, 32
+	ret
+```
+
+* **Función print_vec()**: Esta función es igual que en el ejercicio 6. No hace falta modificarla
+
+#### Ejercicio 8
+
+
 TODO
 
 # Autores
