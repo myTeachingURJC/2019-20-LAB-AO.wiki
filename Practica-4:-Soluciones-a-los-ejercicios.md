@@ -1256,7 +1256,8 @@ Solución a los ejercicios de la [Sesión de laboratorio L10:4-2](https://github
 
 #### Ejercicio 1
 
-1. Tenemos un fragmento de código del **Programa principal**. Este dato es muy importante. Como es un fragmento de código, no sabemos qué hay al principio ni qué hay al final. Tampoco sabemos qué hace la función tarea1 (ni qué registros usa)
+##### Apartado 1
+Tenemos un fragmento de código del **Programa principal**. Este dato es muy importante. Como es un fragmento de código, no sabemos qué hay al principio ni qué hay al final. Tampoco sabemos qué hace la función tarea1 (ni qué registros usa)
 
 ```asm
 #....
@@ -1279,7 +1280,8 @@ Por tanto, al retornar de tarea1, s0 vale 30. Y luego en el programa principal a
 
 * **¿Cuánto vale t0?**. La respuesta es: **ESTE CÓDIGO NO ES VÁLIDO** PORQUE SE ESTÁ VIOLANDO LA ABI DEL RISCV (El convenio de uso de registros). El registro t0 **NO preserva** su valor entre llamadas. Esto quiere decir que tras invocar a la función tarea1, su valor es **INDEFINIDO** (puede tener cualquier valor, según cómo esté implementada la tarea 1). Pero al margen del valor que tenga, tras una llamada a subrutina **NO PODEMOS leer** ningún registro que no preserve su valor. Los podemos usar, pero primero hay que inicializarlos a un valor conocido
 
-2. Nos indican que es un **fragmento del programa principal** y que la función print_int admite un parámetro de entrada y ninguno de salida. El valor pasado como parámetro se imprime en la consola
+##### Apartado 2
+Nos indican que es un **fragmento del programa principal** y que la función print_int admite un parámetro de entrada y ninguno de salida. El valor pasado como parámetro se imprime en la consola
 
 ```asm
 #....
@@ -1295,7 +1297,9 @@ La solución es que **ESTE PROGRAMA ES INVÁLIDO** porque **VIOLA** el convenio 
 
 Sin embargo, el **registro a0 NO PRESERVA SU VALOR** entre llamadas. Al realizar la primera llamada a0 vale 5, pero la función no retorna ningún valor (que según el convenio ser haría por a0) por lo que el valor real de a0 puede ser cualquiera (depende de cómo esté implementada la función print_int). Es decir, su valor es INDEFINIDO. Y por tanto, estamos invocando (la segunda vez) a una función en la que le pasamos un parámetro INDEFINIDO.  Es un código inválido porque es obligatorio que a0 tenga un valor conocido antes de llamar a print_int
 
-3. Este es otro fragmento de un **programa principal**
+##### Apartado 3
+
+Este es otro fragmento de un **programa principal**
 
 ```asm
 li t0, 5
@@ -1311,8 +1315,68 @@ mv t0, s0
 ```
 * **¿Cuanto vale el registro t0 al ejecutarse?** La solución es t0 = 25
 
-De un vistazo rápido vemos que el **registro s0** se inicializa al principio al **valor 25**. Al ser un **registro estático**, se preserva su valor entre llamadas. Y además no hay ninguna otra instrucción este fragmento de código que  lo modifique. Por lo que en la última línea se asigna s0 al registro t0. Por lo que t0 contiene 25
+De un vistazo rápido vemos que el **registro s0** se inicializa al principio al **valor 25**. Al ser un **registro estático**, se preserva su valor entre llamadas. Y además no hay ninguna otra instrucción este fragmento de código que  lo modifique. Por lo que en la última línea se asigna s0 al registro t0. Así, t0 contiene 25
 
+##### Apartado 4
+
+Nos indican que la función tarea1() NO recibe ningún parámetro de entrada ni tiene ninguno de salida
+
+```asm
+# -- Punto de entrada
+tarea1: 
+   li t1, s0
+
+#.....aquí habría más código...
+```
+
+Se está **VIOLADO** el convenio de uso de registros porque la función tarea1 está leyendo un valor del exterior a través del **registro s0**. Sin embargo, es una función que NO recibe ningún ningún parámetro de entrada. Por el convenio de uso de los registros, para parar argumentos a una función hay que hacerlo exclusivamente a través de los registros a0-a7. NO podemos pasar información a través de S0
+
+#### Apartado 5
+
+Se defie al **función f = inc(x)**, que toma un valor de entrada y lo devuelve incrementado
+
+```asm
+#-- Punto de entrada
+inc: 
+
+     #-- Leer el primer argumento
+     mv s0, a0
+
+     #-- Incrementar su valor en una unidad
+     addi s0, s0, 1
+
+     #-- Devolver el valor incrementado por a0
+     mv a0, s0
+     ret
+```
+
+En esta función **se ESTÁ VIOLANDO el convenio** de uso de los registros.  El registro s0 debe preservar su valor: El valor que tenga en el punto de entrada debe ser igual al valor que tenga en el punto de salida. Y esto no es así. Al almacenar a0 en s0, estamos modificando el valor de s0
+
+#### Apartado 6
+
+Este es el **fragmento** de la función par():
+
+```asm
+#-- Punto de entrada
+par:  
+
+    #.... resto de instrucciones
+
+    #.... es par
+    li t0, 1
+
+    #-- Imprimir mensaje
+    jal mensaje_par
+
+    #-- devolver codigo de retorno (que está en t0)
+    mv a0, t0
+    ret
+```
+
+Se está VIOLANDO el convenio de uso de registros. Tras llamarse a la función mensaje_par() el valor del registro t0 es INDEFINIDO. No podemos leer t0 para asignarlo a a0. Antes hay que inicializarlo a un valor conocido.
+
+
+#### Ejercicio 2
 
 TODO
 
