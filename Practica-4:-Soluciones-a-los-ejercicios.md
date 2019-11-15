@@ -1379,6 +1379,118 @@ Se está VIOLANDO el convenio de uso de registros. Tras llamarse a la función m
 
 #### Ejercicio 2
 
+##### Apartado 1
+
+El problema está con el **registro t0**, que **NO preserva** su valor al realizar la llamada a tarea1. Como estamos en el **programa principal**, la solución más sencilla es utilizar un registro que SÍ preserve su valor, como por ejemplo el **s1**. Así, si **sustituimos t0 por s1**, ya no se viola el convenio
+
+```asm
+#....
+
+li s0, 30
+li s1, 5
+jal tarea1
+
+mv a0, s0
+mv a1, s1
+
+#....
+```
+
+##### Apartado 2
+
+El **registro a0** hay que usarlo como argumento en ambas llamadas a print_int. Una solución es guardar a0 en s0, que preserva su valor, y luego volver a asignárselo a a0 antes de llamar a **print_int()** la segunda vez. Podemos asignar cualquier valor a s0 ya que estamos en el programa principal
+
+```asm
+#....
+
+li a0, 5
+mv s0, a0
+jal print_int
+
+mv a0,s0
+jal print_int 
+#.....
+```
+
+##### Apartado 3
+
+La solución más sencilla es NO usar el registro s0, para no violar el convenio. Podemos usar directamente el registro a0 para incrementarlo y devolver su valor
+
+```asm
+#-- Punto de entrada
+inc: 
+
+     #-- Incrementar su valor en una unidad
+     addi a0, a0, 1
+
+     ret
+```
+
+Si por alguna razón necesitásemos utilizar el **registro s0**, el código anterior sería válido, pero antes hay que **guardar s0 en la pila**, y luego **recuperarlo** al final:
+
+```asm
+#-- Punto de entrada
+inc: 
+
+     #-- Reservar espacio para la pila
+     addi sp, sp, 16
+
+     #-- Almacenar s0 en la pila
+     sw s0, 0(sp)
+
+     #-- Leer el primer argumento
+     mv s0, a0
+
+     #-- Incrementar su valor en una unidad
+     addi s0, s0, 1
+
+     #-- Devolver el valor incrementado por a0
+     mv a0, s0
+
+     #-- Recuperar s0 de la pila
+     lw s0, 0(sp)
+     
+     #-- Liberar espacio de la pila
+     addi sp, sp, 16
+     ret
+```
+
+##### Apartado 4
+
+Para preservar el valor de t0 al realizar la llamada a mensaje_par() hay que guardarlo en la pila, y luego recuperar. Así que en el comienzo de la subrutina reservamos espacio para la pila y al final lo recuperamos
+
+```asm
+#-- Punto de entrada
+par:  
+
+    #-- Reservar espacio en la pila
+    addi sp, sp, 16
+
+    #.... resto de instrucciones
+
+    #.... es par
+    li t0, 1
+
+    #-- Guardar t0 en la pila
+    sw t0, 0(sp)
+
+    #-- Imprimir mensaje
+    jal mensaje_par
+
+    #--- Recuperar t0 de la pila
+    lw t0, 0(sp)
+
+    #-- devolver codigo de retorno (que está en t0)
+    mv a0, t0
+
+    #--- Liberar espacio de la pila
+    addi sp, sp, 16
+
+    ret
+```
+
+#### Ejercicio 3
+
 TODO
 
 # Autores
