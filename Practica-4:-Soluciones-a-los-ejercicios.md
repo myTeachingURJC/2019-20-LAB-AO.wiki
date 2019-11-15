@@ -1663,6 +1663,175 @@ print_int:
 
 #### Ejercicio 5
 
+En total este proyecto consta de **4 partes**, situadas cada una en un **fichero separado**: Programa principal, y las funciones operar(), print_int() y mult2()
+
+* **Programa principal**: Hay meter el número entero en a0 y llamar a la función operar()
+
+```asm
+#---------- Programa pricipal
+
+	.include "servicios.asm"
+	
+	.data
+msg:	.string "Introduce un numero: "	
+	
+	.text
+	
+	#-- Imprimir cadena
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Pedir numero al usuario
+	li a7, READ_INT
+	ecall
+	
+	#-- a0 contiene el numero
+	#-- Llamar a operar(a0)
+	jal operar
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+* **Función print_int()**: La función print_int() es similar a la del ejercicio 4, pero hay que imprimir un carácter de salto de línea (\n) al final:
+
+```asm
+#-----------------------------------------
+#-- Subrutina: Print_int(num)
+#-- ENTRADA:
+#--    a0:  Imprimir el numero entero
+#-- SALIDA: Ningua
+#-----------------------------------------
+
+	#-- Punto de entrada
+	.globl print_int
+	
+	.include "servicios.asm"
+	
+	.data
+
+msg:	.string "---> "	
+			
+	.text
+print_int:
+	
+	#-- El parametro a0 lo necesitamos para imprimir la 
+	#-- la cadena "--->"
+	#-- Para no perderlo, hay que guardarlo en la pila
+	
+	#-- Crear pila
+	addi sp, sp, -16
+	
+	#-- Guardar a0 en la pila
+	sw a0, 12(sp)
+	
+	#-- Imprimir el mensaje
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Recuperar a0 de la pila
+	lw a0, 12(sp)
+	
+	#-- Imprimri el numero entero
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Imprimir un \n
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Recueprar pila
+	addi sp, sp, 16
+	ret
+```
+
+* **Función operar()**. Al tratarse de una **función intermedia**, que a su vez llama a otras, tenemos que almacenar la **dirección de retorno** en la **pila**. Además, como se llama primero a la función print_int() con el parámetro a0, tenemos que **guardarlo en la pila**, porque lo necesitamos más adelante para llamar a mult2() y nuevamente a print_int(). Elegimos por ejemplo la palabra que está debajo de ra, que tiene offset 8, pero podríamos almacenarlo en cualquiera de las otras: offset 0, 4 u 8
+
+```asm
+#-----------------------------------
+#--- Subrutina operar(num)
+#--- ENTRADAS: 
+#--    * a0: Numero entero
+#--  SALIDAS:  Ninguna
+#-----------------------------------
+
+	#-- Punto de entrada
+	.globl operar
+	
+	.text
+operar:	
+
+	#-- Crear la pila
+	addi sp, sp, -16
+	
+	#-- Guardar direccion de retorno
+	sw ra, 12(sp)
+
+	#-- Hay que guardar el numero en la pila
+	#-- tras el jal lo hemos perdido
+	#-- (El reg. a0 NO preservar su valor)
+	sw a0, 8(sp)
+
+	#-- Imprimir el numero
+	jal print_int
+	
+	#-- Recuperar el numero de la pila
+	lw a0, 8(sp)
+	
+	#-- Multiplicar por dos
+	#-- a0 = mult2(a0)
+	jal mult2
+	
+	#-- Imprimir el numero multiplicado por dos
+	#-- En a0 ya tenemos el numero multiplicado por dos
+	#-- porque nos lo ha devuelto la funcion mult2
+	jal print_int
+	
+	#-- Recuperar el numero otra vez de la pila
+	lw a0, 8(sp)
+	
+	#-- Volver a imprimirlo
+	jal print_int
+	
+	#-- Recuperar direccion de retorno
+	lw ra, 12(sp)
+	
+	#-- Recuperar la pila
+	addi sp, sp, 16
+	
+	ret
+```
+
+* **Función mult2()**: Se trata de una **función hoja**, por lo que NO hay que guardar la dirección de retorno. Tampoco es necesario preservar el valor de ningún registro por lo que **la pila no es necesaria**. La función de multiplicar por dos se ha implementado con una suma: 2 * x = x + x. Pero también valdría la instrucción de multiplicación. Eso a voluntadad del programador
+
+```asm
+#----------------------------------------------
+#-- Subrutina mult2(num)
+#--   Multiplicar el numero por dos
+#-- ENTRADA: 
+#--    * a0: numero a multiplicar por dos
+#-- SALIDA:
+#--    * a0: Numero multiplicado por dos
+#-------------------------------------------------
+
+
+	#-- Punto de entrada
+	.globl mult2
+	
+	.text
+mult2:
+	#-- Multiplicar por dos num es calcular num + num
+	add a0, a0, a0
+	
+	ret
+```
+
+#### Ejercicio 6
+
 
 
 TODO
