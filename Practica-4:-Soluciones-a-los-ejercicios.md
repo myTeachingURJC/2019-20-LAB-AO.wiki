@@ -1295,6 +1295,25 @@ La solución es que **ESTE PROGRAMA ES INVÁLIDO** porque **VIOLA** el convenio 
 
 Sin embargo, el **registro a0 NO PRESERVA SU VALOR** entre llamadas. Al realizar la primera llamada a0 vale 5, pero la función no retorna ningún valor (que según el convenio ser haría por a0) por lo que el valor real de a0 puede ser cualquiera (depende de cómo esté implementada la función print_int). Es decir, su valor es INDEFINIDO. Y por tanto, estamos invocando (la segunda vez) a una función en la que le pasamos un parámetro INDEFINIDO.  Es un código inválido porque es obligatorio que a0 tenga un valor conocido antes de llamar a print_int
 
+3. Este es otro fragmento de un **programa principal**
+
+```asm
+li t0, 5
+li s0, 25
+jal tarea1
+
+addi s1, s0, 1
+
+jal tarea2
+
+addi s2, s1, 1
+mv t0, s0
+```
+* **¿Cuanto vale el registro t0 al ejecutarse?** La solución es t0 = 25
+
+De un vistazo rápido vemos que el **registro s0** se inicializa al principio al **valor 25**. Al ser un **registro estático**, se preserva su valor entre llamadas. Y además no hay ninguna otra instrucción este fragmento de código que  lo modifique. Por lo que en la última línea se asigna s0 al registro t0. Por lo que t0 contiene 25
+
+
 TODO
 
 # Autores
