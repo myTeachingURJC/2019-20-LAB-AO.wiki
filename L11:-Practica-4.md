@@ -55,7 +55,7 @@ Por último, la función fact2() llamará a la **función fact1()**:
 fact2() = 2 * fact1()
 ```
 
-La función fact1() devolverá 1, ya que el factorial de 1 es 1. Si representamos los niveles de profundidad tenemos lo siguiente:
+La función fact1() devolverá 1, ya que el factorial de 1 es 1. Si representamos los **niveles de profundidad** tenemos lo siguiente:
 
 
 
