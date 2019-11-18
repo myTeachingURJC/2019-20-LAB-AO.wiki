@@ -286,6 +286,173 @@ Al **ensamblar** y **ejecutar** el programa (hay 4 ficheros en total), en la **c
 
 ## Factorial de 3 con subrutina recursiva
 
+El cálculo del factorial lo podemos simplificar mucho usando una **subrutina recursiva**. Ahora sólo hay una función: fact(), que tiene un argumento de entrada y retorna un valor de salida. El prototipo de la función es:
+
+* **int fact(int n)**
+
+Esta función **se llama a sí misma para realizar el cálculo**, pero en como si la hubiésemos implementado con varias subrutinas encadenadas, como en el ejemplo anterior. Dentro de ella hay que distinguir **dos casos**:
+
+* Si el **n es 1**, entonces la función simplemente deberá devolver el factorial de 1, que es 1
+* Si el **n es mayor a 1**, entonces deverá devolver el producto de n por el resultado de calcular fact(n-1): n * fact(n-1)
+
+Puesto que la función recibe por **a0** el número n, y tiene que llamar a una subruina con n-1, será necesario **guardar el valor n** en la **pila**, para no perderlo, y respetar el convenio
+
+Exactametne igual que en el ejemplo anterior, para calcular fact(3) se realizan **dos llamadas** a subrutinas. Una para calcular fact(2) y la última a fact(1)
+
+* **Función fact(n)**
+
+```asm
+#-----------------------------------------------------
+#-- Subrutina fact(n)
+#-- Calcula el factorial de n, de forma recursiva
+#-- ENTRADAS:
+#--   a0: n
+#-- DEVUELVE:
+#--   a0: n * fact(a0-1)
+#----------------------------------------------------
+
+	.include "servicios.asm"
+	
+	.globl fact
+	
+	.data
+msg:	.string "\n> Factorial "
+	
+	.text
+fact:
+
+	#-- En las funciones recursivas hay que comprobar
+	#-- primero en que nivel estamos: ¿El ultimo? ¿Intermedio?
+	
+	#-- Si a0 > 1 no estamos en el nivel más profundo
+	li t0, 1
+	bgt a0, t0, fact_rec 
+	
+	#-- Estamos en el nivel mas profundo
+	#-- Es una subrutina Hoja
+	#-- No hace falta guardar direccion de retorno en la pila
+	
+	#-- Imprimir mensaje
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- El factorial de 1 es 1
+	li a0, 1
+	
+	#-- Imprimir a0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Ir al punto de salida
+	b fin
+
+
+	#--- Estamos en un nivel intermedio
+fact_rec:
+
+	#-- Hay que crear la pila para guardar la direccion de retorno
+	addi sp, sp, -16
+	
+	#-- Guardar direccion de retorno
+	sw ra, 12(sp)
+
+	#-- Guardar n en la pila
+	sw a0, 8(sp)
+	
+	#-- Calcular fact(n-1)
+	addi a0, a0, -1
+	jal fact
+	
+	#-- a0 = fact(n-1)
+	#-- Recuperar n
+	lw t0, 8(sp)
+	
+	#-- Calcular a0 = n * fact(n-1)
+	mul a0, t0, a0
+	
+	#-- Guardar el resultado en la pila
+	sw a0, 4(sp)
+	
+	#-- Imprimir mensajes
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir n: Recuperar n de la pila
+	lw a0, 8(sp)
+	li a7, PRINT_INT
+	ecall
+	
+	#-- REcuperar el resultado de la pila
+	lw a0, 4(sp)
+
+	#-- Recuperar direccion de retorno
+	lw ra, 12(sp)
+
+	addi sp, sp, 16
+	#-- Punto de salida
+fin:
+	#-- Terminar	
+	ret
+```
+
+* **Programa principal**:
+
+```asm
+#-----------------------------------------------------------------
+#-- Programa principal: Calculo del factorial de un numero N 
+#-----------------------------------------------------------------
+
+	.include "servicios.asm"
+	
+	#-- Numero del que queremos calcular el factorial
+	.eqv N 10
+
+	.data
+msg1:   .string "\n\nFactorial de "	
+msg2:   .string ": "
+	
+	.text 
+	
+	#-- Llamar a fact(N)
+	li a0, N
+	jal fact
+	
+	#-- En a0 esta el resultado
+	#-- Guardarlo en s0
+	mv s0, a0
+	
+	#-- Imprimir mensaje 1
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir N
+	li a0, N
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Imprimir mensaje 2
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir el resultado
+	mv a0, s0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Imprimir \n
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
 TODO
 
 ## TODO
