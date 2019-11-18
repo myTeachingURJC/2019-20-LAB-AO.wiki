@@ -364,28 +364,28 @@ fact_rec:
 	addi a0, a0, -1
 	jal fact
 	
+r1:     #-- Direccion de retorno
+        #-- (Para depurar)
+	
 	#-- a0 = fact(n-1)
 	#-- Recuperar n
 	lw t0, 8(sp)
 	
-	#-- Calcular a0 = n * fact(n-1)
-	mul a0, t0, a0
-	
-	#-- Guardar el resultado en la pila
-	sw a0, 4(sp)
+	#-- Calcular t0 = n * fact(n-1)
+	mul t1, t0, a0
 	
 	#-- Imprimir mensajes
 	la a0, msg
 	li a7, PRINT_STRING
 	ecall
 	
-	#-- Imprimir n: Recuperar n de la pila
-	lw a0, 8(sp)
+	#-- Imprimir n
+	mv a0, t0
 	li a7, PRINT_INT
 	ecall
 	
-	#-- REcuperar el resultado de la pila
-	lw a0, 4(sp)
+	#-- Colocar en a0 el resultado a devolver
+	mv a0, t1
 
 	#-- Recuperar direccion de retorno
 	lw ra, 12(sp)
@@ -419,6 +419,9 @@ msg2:   .string ": "
 	li a0, N
 	jal fact
 	
+r0:	#-- Direccion de retorno al principal
+        #-- (para depurar)
+	
 	#-- En a0 esta el resultado
 	#-- Guardarlo en s0
 	mv s0, a0
@@ -451,9 +454,12 @@ msg2:   .string ": "
 	#-- Terminar
 	li a7, EXIT
 	ecall
+
 ```
 
 TODO
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L11/rec-02.png)
 
 ## TODO
 
