@@ -454,12 +454,15 @@ r0:	#-- Direccion de retorno al principal
 	#-- Terminar
 	li a7, EXIT
 	ecall
-
 ```
 
-TODO
+Cuando se **ejecuta** para **N=3**, el comportamiento es exactamente igual que en el ejemplo anterior. En los niveles 1 y 2 se crea **pila** para almacenar las **direcciones de retorno** a los niveles 0 y 1 respectivamente, así como los **argumentos** recibidos: 3 y 2
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L11/rec-02.png)
+
+En la **consola** podemos ver lo que ha ocurrido. Si nos fijamos en la **ventana del segmento de datos**, si cambiamos la dirección a la de la pila, podemos ver **todos los elementos** que se han **almacenado en ella**: las dos direcciones de retorno y los argumentos
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L11/rec-01.png)
 
 ## TODO
 
