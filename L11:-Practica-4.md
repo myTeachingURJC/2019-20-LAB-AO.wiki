@@ -407,7 +407,7 @@ fin:
 	.include "servicios.asm"
 	
 	#-- Numero del que queremos calcular el factorial
-	.eqv N 10
+	.eqv N 3
 
 	.data
 msg1:   .string "\n\nFactorial de "	
