@@ -471,7 +471,7 @@ La única forma de dominar la recursividad es practicarla. Haz los ejercicios. P
 
 ### Ejercicio 1
 
-**Escribe** un programa principal que calcule la **longitud de una cadena** introducida por el usuario y la imprima en la consola. Debe llamar a la **función len(pcad)** que recibe como argumento de entrada un puntero a la cadena y devuelve su longitud. Esta función se debe implementar de forma **recursiva**, siguiendo el siguiente algoritmo escrito en pseudocódigo python:
+**Escribe** un programa principal que calcule la **longitud de una cadena** introducida por el usuario y la imprima en la consola. Debe llamar a la **función len(pcad)** que recibe como argumento de entrada un puntero a la cadena y devuelve su longitud. Esta función se debe implementar de forma **recursiva**, siguiendo **este algoritmo** escrito en pseudocódigo python:
 
 
 ```python
