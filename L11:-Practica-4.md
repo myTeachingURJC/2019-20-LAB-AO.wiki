@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L11/Portada/Portada.png)
 
 # Sesión Laboratorio 11: Práctica 4-3
 
