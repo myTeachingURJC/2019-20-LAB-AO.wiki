@@ -30,7 +30,13 @@
 
 ## Introducción
 
-TODO
+Las [funciones recursivas](https://es.wikipedia.org/wiki/Funci%C3%B3n_recursiva) son las que se llaman a sí mismas para realizar un cálculo. El ejemplo clásico es el cálculo del **factorial** de un número. Si **fact(n)** es la función que calcula el factorial del número n, sabemos que esta función se define de esta forma:
+
+```
+fact(n) = n * fact(n-1), con n>0 y fact(1) = 1
+```
+
+Estas funciones las implementamos en el RISC-V usando **subrutinas**. Son un caso particular de las **subrutinas encadenadas** que vimos en la sesión anterior, por lo que tendremos que usar la **pila** para guardar las **direcciones de retorno** y los **registros** que se pasan como argumentos
 
 ## TODO
 
