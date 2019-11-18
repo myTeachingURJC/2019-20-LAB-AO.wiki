@@ -104,7 +104,7 @@ fact1:
 
 * **Función fact2()**
 
-Se calcula el **factorial de 2** multiplicando 2 por el resultado de llamar a fact1():  2 * fact(1). En esta función necesitamos crear la pila para guardar la dirección de retorno
+Se calcula el **factorial de 2** multiplicando 2 por el resultado de llamar a fact1():  2 * fact(1). En esta función necesitamos crear la pila para guardar la dirección de retorno. También se imprime un mensaje para saber por donde va la ejecución
 
 ```asm
 #----------------------------------------------------
@@ -159,7 +159,129 @@ fact2:
 	ret
 ```
 
-TODO
+* **Función fact3()**
+
+Igual que fact2(), pero calculando el producto de 3 * fact2(). También es necesaria la pila para guardar la dirección de retorno
+
+```asm
+#----------------------------------------------------
+#-- Subrutina que calcula el factorial del 3
+#-- ENTRADAS:
+#--   Ninguna
+#-- SALIDAS:
+#--   Devuelve 6
+#----------------------------------------------------
+
+	.include "servicios.asm"
+
+	#-- Punto de entrada
+	.globl fact3
+	
+	.data
+msg:	.string "\n> Fact3: "
+	
+	.text
+	
+fact3:
+
+	#-- Necesitamos pila para guardar
+	#-- la direccion de retorno
+	addi sp, sp, -16
+	sw ra, 12(sp)
+
+	#-- Calcular el factorial de 2
+	jal fact2
+	
+	#-- Calcular 3 * fact2
+	li t0, 3
+	mul t1, a0, t0 
+	
+	
+	#-- Imprimir mensaje
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Recuperar a0
+	mv a0, t1
+	
+	#-- Imprimir el valor de factorial
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Recuperar direccion de retorno
+	lw ra, 12(sp)
+	addi sp, sp, 16
+	
+	ret
+```
+
+* **Programa principal**
+
+Se llama a fact3() para calcular el factorial. Luego se imprime el resultado
+
+```asm
+#----------------------------------------------------------
+#-- PROGRAMA PRINCIPAL
+#--
+#--  Calculo del factorial de 3, llamando a subrutinas
+#-- de niveles inferiores
+#----------------------------------------------------------
+
+	.include "servicios.asm"
+	
+	#-- Constante. Queremos calcular el factorial de N
+	.eqv N 3
+	
+	.data
+msg1:	.string "\n\nFactorial de "	
+msg2:   .string ": "
+		
+	.text 
+	
+	
+	#-- Calcular el factorial
+	jal fact3
+	
+	#-- a0 contiene el factorial de 3 
+	#-- Lo guardamos en s0 para no perderlo
+	mv s0, a0
+	
+	#-- Imprimir mensaje:
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir N
+	li a0, N 
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Fin del mensaje
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Recuperar a0
+	mv a0, s0
+	
+	#-- Imprimir el resultado
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Imprimir \n
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+Al **ensamblar** y **ejecutar** el programa (hay 4 ficheros en total), en la **consola** veremos lo siguiente:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L11/niveles-02.png)
 
 ## TODO
 
