@@ -38,6 +38,28 @@ fact(n) = n * fact(n-1), con n>=2 y fact(1) = 1
 
 Estas funciones las implementamos en el RISC-V usando **subrutinas**. Son un caso particular de las **subrutinas encadenadas** que vimos en la sesión anterior, por lo que tendremos que usar la **pila** para guardar las **direcciones de retorno** y los **registros** que se pasan como argumentos
 
+## Factorial de 3 con subrutinas encadenadas
+
+Antes de aprender a hacer **subrutinas recursivas** en ensamblador vamor a hacer un ejemplo del **cálculo del factorial de 3** usando **subrutinas encadenadas**. Así, el programa principal llamará a la **función fact3()** que calcula el factorial de 3. No tiene ningún parámetro de entrada, y devolverá 6
+
+La función fact3(), a su vez, llamará a la **función fact2()** que tiene los mismos parámetros que fact3() pero devuelve el factorial de 2:
+
+```
+fact3() = 3 * fact2()
+```
+
+Por último, la función fact2() llamará a la **función fact1()**:
+
+```
+fact2() = 2 * fact1()
+```
+
+La función fact1() devolverá 1, ya que el factorial de 1 es 1. Si representamos los niveles de profundidad tenemos lo siguiente:
+
+
+
+TODO
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L10:-Pr%C3%A1ctica-4_3
