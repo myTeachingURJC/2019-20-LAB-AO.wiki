@@ -487,6 +487,7 @@ Donde cad([1:) es la cadena sin el primer carácter
 ### Ejercicio 2
 
 
+
 ### Ejercicio 3
 
 
