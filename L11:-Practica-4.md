@@ -57,7 +57,50 @@ fact2() = 2 * fact1()
 
 La función fact1() devolverá 1, ya que el factorial de 1 es 1. Si representamos los **niveles de profundidad** tenemos lo siguiente:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L11/niveles-01.png)
 
+En todos los niveles excepto el último se **multiplica un número constante** por lo que devuelve la **función de nivel inferior**. En el último caso sólo se devuelve la constante 1
+
+Haremos que cada función **imprima un mensaje** para comprobar que se están ejecutando. 
+
+* **Función fact1()**
+
+La **función fact1()** es la última (hoja), y no llama a ninguna otra, por lo que **no será necesario crear una pila** para guardar su **dirección de retorno**. La dirección de retorno está en ra
+
+```asm
+#----------------------------------------------------
+#-- Subrutina que calcula el factorial del 1
+#-- ENTRADAS:
+#--   Ninguna
+#-- SALIDAS:
+#--   Devuelve 1
+#----------------------------------------------------
+
+	.include "servicios.asm"
+
+	#-- Punto de entrada
+	.globl fact1
+	
+	.data
+msg:	.string "\n> Fact1: 1"
+	
+	.text
+	
+fact1:
+
+	#-- NO necesitamos pila
+	#-- La direccion de retorno está en ra
+	
+	#-- Imprimir mensaje
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+
+	#-- Devolver 1
+	li a0, 1	
+	ret
+
+```
 
 TODO
 
