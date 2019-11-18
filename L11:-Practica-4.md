@@ -463,14 +463,11 @@ En la **consola** podemos ver lo que ha ocurrido. Si nos fijamos en la **ventana
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L11/rec-01.png)
 
-## TODO
-
-https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L10:-Pr%C3%A1ctica-4_3
-
-
 ## Actividades NO guiadas
 
-TODO
+Los **programas recursivos** hay que tratarlos igual si fuesen llamadas a subrutina a funciones diferentes, que están en niveles inferiores. Hay que aplicar el mismo convenio de uso de los registros. La única diferencia es que se llama a una función con el mismo nombre. Pero no hay que olvidar que es una **llamada a una subrutina en el nivel inferior**, aunque tenga el mismo nombre.
+
+La única forma de dominar la recursividad es practicarla. Haz los ejercicios. Practica
 
 ### Ejercicio 1
 
