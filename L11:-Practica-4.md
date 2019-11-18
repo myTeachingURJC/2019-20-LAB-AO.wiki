@@ -486,7 +486,18 @@ Donde cad([1:) es la cadena sin el primer carácter
 
 ### Ejercicio 2
 
+**Escribe** un programa principal que pida al usuario una cadena y la imprima del revés. Ej. Si el usuario introduce "Hola", se imprimirá "aloH". El programa principal llamará a la función print_reverse(pcad) que tiene como parámetro de entrada el puntero a la cadena a imprimir al revés. No devuelve ningún valor
 
+La función print_reverse(pcad) se debe implementar de manera recursiva, siguiendo este algoritmo, dado en pseudocódigo python
+
+```python
+def printn_reverse(cad):
+  if (cad == “”):
+    return
+   else:
+     print reverse(cad[1:])
+     print(cad[0])
+```
 
 ### Ejercicio 3
 
@@ -499,16 +510,7 @@ elemento (donde n >= 0) en la secuencia:
 • En otro caso, F(n) = F(n - 1) + F(n - 2) (caso recursivo)
 El programa principal pedirá al usuario el número (n) con el que se llamará a la
 subrutina de cálculo del valor de ese término
-3. Escribe la subrutina reverse, que toma una cadena y la imprime en la consola
-al revés. Ej. Si se introduce “Hola”, se deberá escribir “aloH”. La subrutina lo
-debe hacer de manera recursiva. El pseudo código en python es así:
-1def rev(cad):
-if (cad == “”):
-return
-else:
-rev(cad[1:])
-print(cad[0])
-El programa principal debe pedir al usuario la cadena, y llamar a la subrutina rev()
+
 
 ### Ejercicio 5
 
