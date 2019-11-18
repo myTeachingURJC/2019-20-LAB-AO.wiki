@@ -471,20 +471,27 @@ La única forma de dominar la recursividad es practicarla. Haz los ejercicios. P
 
 ### Ejercicio 1
 
+**Escribe** un programa principal que calcule la **longitud de una cadena** introducida por el usuario y la imprima en la consola. Debe llamar a la **función len(pcad)** que recibe como argumento de entrada un puntero a la cadena y devuelve su longitud. Esta función se debe implementar de forma **recursiva**, siguiendo el siguiente algoritmo escrito en pseudocódigo python:
 
 
-
-TODO
-
-Subrutina len recursiva. Escribe una subrutina que calcule el tamaño de una
-cadena en memoria usando recursividad. El programa principal pedirá la
-cadena al usuario y llamará a esta función para calcular su longitud. El
-pseudocódigo en python de esta función sería:
+```python
 def len(cad):
-if (cad[0] == “”):
-return 0
-else:
-return len(cad[1:]) + 1
+  if (cad[0] == "\n"):
+    return 0
+  else:
+    return len(cad[1:]) + 1
+```
+
+Donde cad([1:) es la cadena sin el primer carácter
+
+### Ejercicio 2
+
+
+### Ejercicio 3
+
+
+### Ejercicio 4
+
 2. Cálculo de la secuencia de Fibonacci de forma recursiva. sea F(n) el n-ésimo
 elemento (donde n >= 0) en la secuencia:
 • Si n < 2, entonces F(n) = 1 (caso base)
@@ -501,15 +508,6 @@ else:
 rev(cad[1:])
 print(cad[0])
 El programa principal debe pedir al usuario la cadena, y llamar a la subrutina rev()
-
-### Ejercicio 2
-
-
-### Ejercicio 3
-
-
-### Ejercicio 4
-
 
 ### Ejercicio 5
 
