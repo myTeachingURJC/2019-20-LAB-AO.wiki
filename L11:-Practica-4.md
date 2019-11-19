@@ -567,7 +567,9 @@ función cifrar(cad1, cad2, K):
       Almacenar en cad2[0] el valor de cad1[0] + K (caracter cifrado)
       llamar a cifrar(cad1[1:], cad[1:], K) para cifrar las subcadenas
 ```
+En esta **animación** se muestra en **funcionamiento**:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L11/Ej05-1.gif)
 
 ### Ejercicio 6
 
