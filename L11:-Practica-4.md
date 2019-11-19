@@ -548,9 +548,25 @@ En esta **animación** se muestra en funcionamiento:
 
 ### Ejercicio 5
 
-Cifrar
+**Escribir** un programa principal para cifrar y descifrar una cadena introducida por el usuario. Primero se pide la cadena, luego la clave y se llama a la función cifrar(pcad1, pcad2, K) para cifrarla. Se imprime la cadena cifrada, se descifra llamando a la función cifrar con el parémtro -K y se imprime
 
+En total debe haber 3 cadenas definidas en tiempo de ejecución:
 
+* cad1: Contiene la cadena inicial introducida por el usuario
+* cad2: Contiene la cadena cifrada
+* cad3: Contiene la cadena descifrada a partir de cad2. Si todo ha ido bien, debe ser igual que la cadena cad1
+
+La **función cifrar(pcad1, pcad2, K)** tiene 3 parámetros de entrada. El primero es el puntero a la cadena origen. El segundo es el puntero a la cadena destino, donde almacenar la cadena cifrada. El tercer paráemtro es la clave: es el número que se suma a todos los caracteres para cifrarlos. Esta función NO devuelve ningún valor de retorno. Se debe implementar usando el siguiente **algoritmo RECURSIVO**, descrito mediante este pseudocódigo:
+
+```
+función cifrar(cad1, cad2, K): 
+    Si el primer elemento de cad1 es '\n':
+      Almacenar en cad2[0] '\n' y en cad2[1] '\0'
+      Terminar
+    Si no:
+      Almacenar en cad2[0] el valor de cad1[0] + K (caracter cifrado)
+      llamar a cifrar(cad1[1:], cad[1:], K) para cifrar las subcadenas
+```
 
 
 ### Ejercicio 6
