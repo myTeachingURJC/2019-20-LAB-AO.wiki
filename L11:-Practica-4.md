@@ -615,7 +615,62 @@ Así, por ejempplo, si se introduce n=10, el resultado deberá ser 55
 
 ### Ejercicio 8 
 
-Evaluar: 1+3+4+5+6+7+2+3+2+0
+El objetivo es hacer un **programa principal** para evaluar expresiones que sean **sumas** de números de **un único dígito** (para hacerlo más sencillo), como por ejemplo esta:
+
+```
+1+3+4+5+6+7+2+3+2+0
+```
+
+Se detectarán errores sencillos: Si donde debería haber un dígito hay otra cosa: se notificará un error. Si donde debería haber un simbolo '+' hay otra cosa, también se notificará el error
+
+Primero crearemos la **función is_digit(car)**, que comprueba si car es un número decimal de un dígito: '0'-'9'. La función devuelve 2 parámetros: El primer es el valor entero (car - '0') y el segundo será 0 si car es un dígito y 1 en caso de error
+
+```python
+def is_digit(car): 
+  if car < '0' or car > '9': 
+    return (0, 1) 
+  else: 
+    return (car - '0', 0) 
+```
+
+Para evaluar la expresión usaremos la **función evaluar(pcad)**, que tiene como parámetro un **puntero a la expresión** y devuelve dos parámetros: El primero con el valor de la expresión, si no ha habido errores, y el segundo indicando si ha habido error: 1 indica error, y 0 indica que todo ok
+
+La **función evaluar(pcad)** se deberá implementar usando un **algoritmo recursivo**, siguiente este pseudocódigo:
+
+```python
+def evaluar(cad): 
+   #-- Leer el primer digito 
+   val1, err = is_digit(cad[0]) 
+
+   #-- Comprobar si hay error 
+   if err: 
+      return 0,1 
+
+   #-- Comprobar si es el ultimo numero 
+   if cad[1] == '\n': 
+     return val1, 0
+ 
+   #-- Comprobar si tras el numero hay un + 
+   if cad[1] != '+': 
+     return 0,1 
+
+    #-- Calcular la subexpresion 
+    val, err = evaluar(cad[2:]) 
+
+    #-- Si hay error retornar
+    if err: 
+       return 0,1
+ 
+    #-- Devolver la suma del primer digito + la subexpresion 
+    return val1 + val, 0 
+```
+
+Asi, por ejemplo, si se prueba con la siguiente expresión:
+
+```asm
+expr:	.string "1+5+3+4+5+8+9+0+1+0+0+0+0+0+0+0\n"
+```
+El programa principal imprimirá en la pantalla el valor: 36
 
 ### Ejercicio 9
 
