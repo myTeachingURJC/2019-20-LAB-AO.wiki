@@ -674,7 +674,24 @@ El programa principal imprimirá en la pantalla el valor: 36
 
 ### Ejercicio 9
 
-Contador recursivo: ascendente
+Queremos programar un **contador ascendente**, que vaya desde 1 hasta 9 en el **display de 7 segmentos** derecho (que se encuentra mapeado en la dirección 0xFFFF0010). Para ello necesitamos crear la **función print_display(n)** a la que se le pasa el número entero a mostrar en el display (0 - 9). No devuelve nada
+
+Para implementar esta función usar una **tabla de bytes** en memoria, con los valores a enviar para encender los segmentos correspondientes a los dígitos 0 - 9. El primer byte contiene el valor para el dígito 0, el siguiente para el 1, etc...  Si *n* es el número a mostrar, y *base* es la dirección del primer elemento de esta tabla, en **base + n** se encuentra el valor para representar el dígito n. Basta con hacer la suma y leer el valor de esa dirección
+
+La función **contar_up(n)** realiza la cuenta hasta el número n. Tiene un parámetro de entrada, n, que indica el número al que llegar y no devuelve nada. La cuenta actual se imprimirá tanto en la **consola** como en el display de 7 segmentos. Se implementará usando un **algoritmo recursivo**, cuyo pseudocódigo es:
+
+```python
+def contar_up(n): 
+    if n > 1: 
+       #-- Realizar la cuenta hasta n-1
+       contar_up(n-1) 
+
+    #-- Mostrar la cuenta actual      
+    print(n) 
+    print_display(n) 
+```
+
+El **programa principal** inicializa el display a 0 llamando a la función **display_print(0)**, luego llamará a **contar_up(9)** y terminará
 
 ### Ejercicio 10
 
