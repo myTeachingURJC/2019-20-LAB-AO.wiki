@@ -467,7 +467,7 @@ En la **consola** podemos ver lo que ha ocurrido. Si nos fijamos en la **ventana
 
 Los **programas recursivos** hay que tratarlos igual si fuesen llamadas a subrutina a funciones diferentes, que están en **niveles inferiores**. Hay que aplicar el mismo convenio de uso de los registros. La única diferencia es que se llama a una función con el mismo nombre. Pero no hay que olvidar que es una **llamada a una subrutina en el nivel inferior**, aunque tenga el mismo nombre.
 
-La única forma de dominar la recursividad es practicarla. Haz los ejercicios. Practica
+La única forma de dominar la recursividad es practicarla. Haz los ejercicios. Practica. Si dominas esto, dominas todo lo que hemos hecho hasta ahora
 
 ### Ejercicio 1
 
