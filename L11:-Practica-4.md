@@ -577,7 +577,27 @@ En esta **animación** se muestra en **funcionamiento**:
 
 ### Ejercicio 6
 
-Calculo del maximo....
+**Escribe** un programa principal que calcule el valor máximo de una serie de bytes almacenados en memoria de forma consecutiva. En el programa principal se define esta serie en tiempo de compilación usando la directiva .byte. El último byte de la serie debe ser el 0, que indica el final. Por ejemplo:
+
+```asm
+num:    5,8,112,30,42,0
+```
+
+El programa principal llama a la función maximo(pdatos) a la que le pasa un puntero al primer byte de la serie. Esta función devuelve el máximo. El programa principal lo imprimirá en la consola
+
+La función maximo(pdatos) se debe implementar usando el siguiente **algoritmo RECURSIVO**, descrito mediante este pseudocódigo en python:
+
+```python
+def maximo(pdat): 
+    if pdat[0]==0: 
+      return 0 
+    else: 
+      m = maximo(pdat[1:]) 
+      if pdat[0] > m: 
+        return pdat[0] 
+      else: 
+        return m                              
+```
 
 ### Ejercicio 7
 
