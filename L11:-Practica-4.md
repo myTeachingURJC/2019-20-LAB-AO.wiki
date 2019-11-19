@@ -601,14 +601,17 @@ def maximo(pdat):
 
 ### Ejercicio 7
 
+**Escribe** un **programa principal** que pida al usuario el **número del término de Fibonacci** (n) a calcular y que imprima su valor. Para ello deberá llamar a la **función Fibo(n)**, que tiene un argumento con el término a calcular y devuelve su valor.  Esta función se debe implementar siguiente este **algoritmo recursivo**, descrito en pseudocódigo python:
 
-2. Cálculo de la secuencia de Fibonacci de forma recursiva. sea F(n) el n-ésimo
-elemento (donde n >= 0) en la secuencia:
-• Si n < 2, entonces F(n) = 1 (caso base)
-• En otro caso, F(n) = F(n - 1) + F(n - 2) (caso recursivo)
-El programa principal pedirá al usuario el número (n) con el que se llamará a la
-subrutina de cálculo del valor de ese término
+```python
+def fibo(n): 
+  if n <=2: 
+    return 1 
+  else: 
+    return fibo(n-1) + fibo(n-2) 
+```
 
+Así, por ejempplo, si se introduce n=10, el resultado deberá ser 55
 
 ### Ejercicio 8 
 
