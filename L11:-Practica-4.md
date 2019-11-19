@@ -503,7 +503,7 @@ def printn_reverse(cad):
 
 **Escribir** un **programa principal** que pida al usuario una cadena y luego un carácter. Se debe imprimir el número de esos caracteres que hay en la cadena.  Para ello el programa principal deberá llamar a la **función int count_char(pcad, car)**, cuyo primer argumento es un puntero a la cadena y el segundo es el carácter a contar. La función devuelve el número esos caracteres que hay en la cadena
 
-La función int count_char(pcad, car) se debe implementar usando el siguiente **algoritmo RECURSIVO**, descrito usando este pseudocódigo en python:
+La función int count_char(pcad, car) se debe implementar usando el siguiente **algoritmo RECURSIVO**, descrito mediante este pseudocódigo en python:
 
 ```python
 def count_char(cad, car):
@@ -524,6 +524,30 @@ En esta **animación** se muestra en funcionamiento:
 
 ### Ejercicio 4
 
+**Escribe** un **programa principal** que pida al usuario un número, como cadena de caracteres, que lo convierta a su correspondiente número entero y que lo imprima. Se supondrá que el usuario sólo introduce los caracteres '0'-'9', de forma que NO hay que gestionar errores
+
+El programa principal deberá llamar a la función conv(pcad) que realiza la conversión. Esta función devuelve 2 parámetros de salida. El primero es el número convertido. Y el segundo es el peso del dígito de mayor peso: 1, 10, 100, 1000, etc... Como parámetro de entrada tiene el puntero a la cadena
+
+La **función conv(pcad)** se debe implementar usando el siguiente **algoritmo RECURSIVO**, descrito mediante este pseudocódigo en python:
+
+```python
+def conv(cad): 
+    if cad=="": 
+       return 0,0 
+    n,p = conv(cad[1:]) 
+    dig = ord(cad[0]) - ord('0') 
+    if p == 0: 
+      return dig, 1 
+    else: 
+      return dig*p*10+n, p*10 
+```
+En esta **animación** se muestra en funcionamiento:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L11/Ej04-1.gif)
+
+
+### Ejercicio 5
+
 2. Cálculo de la secuencia de Fibonacci de forma recursiva. sea F(n) el n-ésimo
 elemento (donde n >= 0) en la secuencia:
 • Si n < 2, entonces F(n) = 1 (caso base)
@@ -531,13 +555,13 @@ elemento (donde n >= 0) en la secuencia:
 El programa principal pedirá al usuario el número (n) con el que se llamará a la
 subrutina de cálculo del valor de ese término
 
-
-### Ejercicio 5
-
 ### Ejercicio 6
 
+Calculo del maximo....
 
 ### Ejercicio 7
+
+Evaluar: 1+3+4+5+6+7+2+3+2+0
 
 
 ### Ejercicio 8 
