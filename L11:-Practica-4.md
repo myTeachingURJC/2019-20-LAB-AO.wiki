@@ -548,12 +548,10 @@ En esta **animación** se muestra en funcionamiento:
 
 ### Ejercicio 5
 
-2. Cálculo de la secuencia de Fibonacci de forma recursiva. sea F(n) el n-ésimo
-elemento (donde n >= 0) en la secuencia:
-• Si n < 2, entonces F(n) = 1 (caso base)
-• En otro caso, F(n) = F(n - 1) + F(n - 2) (caso recursivo)
-El programa principal pedirá al usuario el número (n) con el que se llamará a la
-subrutina de cálculo del valor de ese término
+Cifrar
+
+
+
 
 ### Ejercicio 6
 
@@ -561,16 +559,26 @@ Calculo del maximo....
 
 ### Ejercicio 7
 
-Evaluar: 1+3+4+5+6+7+2+3+2+0
+
+2. Cálculo de la secuencia de Fibonacci de forma recursiva. sea F(n) el n-ésimo
+elemento (donde n >= 0) en la secuencia:
+• Si n < 2, entonces F(n) = 1 (caso base)
+• En otro caso, F(n) = F(n - 1) + F(n - 2) (caso recursivo)
+El programa principal pedirá al usuario el número (n) con el que se llamará a la
+subrutina de cálculo del valor de ese término
 
 
 ### Ejercicio 8 
 
+Evaluar: 1+3+4+5+6+7+2+3+2+0
 
 ### Ejercicio 9
 
+Contador recursivo: ascendente
 
 ### Ejercicio 10
+
+Contador recursivo: descendente
 
 # Autores
 
