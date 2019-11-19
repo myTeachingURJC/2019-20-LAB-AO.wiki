@@ -501,6 +501,26 @@ def printn_reverse(cad):
 
 ### Ejercicio 3
 
+**Escribir** un **programa principal** que pida al usuario una cadena y luego un carácter. Se debe imprimir el número de esos caracteres que hay en la cadena.  Para ello el programa principal deberá llamar a la **función int count_char(pcad, car)**, cuyo primer argumento es un puntero a la cadena y el segundo es el carácter a contar. La función devuelve el número esos caracteres que hay en la cadena
+
+La función int count_char(pcad, car) se debe implementar usando el siguiente **algoritmo RECURSIVO**, descrito usando este pseudocódigo en python:
+
+```python
+def count_char(cad, car):
+  if (cad==""):
+    return 0
+  else:
+    #-- Contar los caracteres de la subcadena
+    count = count_char(cad[1:], car)
+    #-- Sumar uno si el primer caracter es el pedido   
+    if cad[0]==car:
+      count += 1
+    return count
+```
+
+En esta **animación** se muestra en funcionamiento:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L11/Ej03-1.gif)
 
 ### Ejercicio 4
 
