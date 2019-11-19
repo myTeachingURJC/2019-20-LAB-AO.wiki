@@ -463,6 +463,10 @@ En la **consola** podemos ver lo que ha ocurrido. Si nos fijamos en la **ventana
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L11/rec-01.png)
 
+## TODO
+
+* Recursividad con las cadenas: Una cadena es una estructura recursiva: porque una cadena tiene subcadenas dentro.Por tanto se puede pensar en ella de manera recursiva
+
 ## Actividades NO guiadas
 
 Los **programas recursivos** hay que tratarlos igual si fuesen llamadas a subrutina a funciones diferentes, que están en **niveles inferiores**. Hay que aplicar el mismo convenio de uso de los registros. La única diferencia es que se llama a una función con el mismo nombre. Pero no hay que olvidar que es una **llamada a una subrutina en el nivel inferior**, aunque tenga el mismo nombre.
