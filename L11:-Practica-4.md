@@ -695,7 +695,13 @@ El **programa principal** inicializa el display a 0 llamando a la función **dis
 
 ### Ejercicio 10
 
-Contador recursivo: descendente
+Queremos hacer ahora una **cuenta descendente**, desde 9 hasta 1, **modificando el programa del ejercicio 9**. La función para realizar la cuenta descendente la hace ahora la **función count_down(n)**, donde n indica el número desde el que comienza la cuenta. Esta función se debe implementar también de forma **recursiva**.
+
+Su **algoritmo recursivo** es muy parecido al ascendente, pero con algún cambio. Piensa primero cómo sería el pseudo-código. Una vez que tengas claro cómo sería, programa la función en ensamblador
+
+La **función count_down(n)** muestra la cuenta actual en el display de 7 segmentos llamando a la misma función **print_display(n)** del ejercicio anterior
+
+El **programa principal** llama a count_down(9) y termina
 
 # Autores
 
