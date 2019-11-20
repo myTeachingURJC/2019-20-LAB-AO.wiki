@@ -526,6 +526,8 @@ def len(cad):
 
 Donde cad([1:) es la cadena sin el primer carácter
 
+La **subrutina len()** debe estar en un **fichero separado**
+
 ### Ejercicio 2
 
 **Escribe** un programa principal que pida al usuario una cadena y la imprima del revés. Ej. Si el usuario introduce "Hola", se imprimirá "aloH". El programa principal llamará a la función print_reverse(pcad) que tiene como parámetro de entrada el puntero a la cadena a imprimir al revés. No devuelve ningún valor
