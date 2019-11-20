@@ -662,6 +662,8 @@ def fibo(n):
 
 Así, por ejempplo, si se introduce n=10, el resultado deberá ser 55
 
+La **subrutina fibo()** debe estar en un fichero separado
+
 ### Ejercicio 8 
 
 El objetivo es hacer un **programa principal** para evaluar expresiones que sean **sumas** de números de **un único dígito** (para hacerlo más sencillo), como por ejemplo esta:
