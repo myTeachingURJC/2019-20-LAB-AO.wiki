@@ -618,6 +618,8 @@ En esta **animación** se muestra en **funcionamiento**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L11/Ej05-1.gif)
 
+La **subrutina cifrar()** debe estar en un **fichero separado**
+
 ### Ejercicio 6
 
 **Escribe** un programa principal que calcule el valor máximo de una serie de bytes almacenados en memoria de forma consecutiva. En el programa principal se define esta serie en tiempo de compilación usando la directiva .byte. El último byte de la serie debe ser el 0, que indica el final. Por ejemplo:
