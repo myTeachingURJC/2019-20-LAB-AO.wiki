@@ -721,7 +721,7 @@ Asi, por ejemplo, si se prueba con la siguiente expresión:
 ```asm
 expr:	.string "1+5+3+4+5+8+9+0+1+0+0+0+0+0+0+0\n"
 ```
-El programa principal imprimirá en la pantalla el valor: 36
+El **programa principal** imprimirá en la pantalla el valor: 36. Todas las funciones se harán en ficheros separados
 
 ### Ejercicio 9
 
