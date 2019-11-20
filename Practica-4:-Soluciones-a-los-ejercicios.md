@@ -31,6 +31,7 @@
     * [Ejercicio 1](#ejercicio-1-2)  
     * [Ejercicio 2](#ejercicio-2-2)  
     * [Ejercicio 3](#ejercicio-3-2)  
+    * [Ejercicio 4](#ejercicio-4-2)  
     * TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
