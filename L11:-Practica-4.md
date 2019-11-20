@@ -530,9 +530,9 @@ La **subrutina len()** debe estar en un **fichero separado**
 
 ### Ejercicio 2
 
-**Escribe** un programa principal que pida al usuario una cadena y la imprima del revés. Ej. Si el usuario introduce "Hola", se imprimirá "aloH". El programa principal llamará a la función print_reverse(pcad) que tiene como parámetro de entrada el puntero a la cadena a imprimir al revés. No devuelve ningún valor
+**Escribe** un **programa principal** que pida al usuario una cadena y **la imprima del revés**. Ej. Si el usuario introduce "Hola", se imprimirá "aloH". El programa principal llamará a la **función print_reverse(pcad)** que tiene como parámetro de entrada el puntero a la cadena a imprimir al revés. No devuelve ningún valor
 
-La función print_reverse(pcad) se debe implementar de manera recursiva, siguiendo este algoritmo, dado en pseudocódigo python
+La función print_reverse(pcad) se debe implementar de manera **recursiva**, siguiendo este algoritmo, dado en pseudocódigo python
 
 ```python
 def printn_reverse(cad):
@@ -542,6 +542,8 @@ def printn_reverse(cad):
      print reverse(cad[1:])
      print(cad[0])
 ```
+
+La **subrutina print_reverse()** debe estar en un **fichero separado**
 
 ### Ejercicio 3
 
