@@ -2588,6 +2588,118 @@ Solución a los ejercicios de la [Sesión de laboratorio L11:4-3](https://github
 
 #### Ejercicio 1
 
+* **Programa principal**. Es igual que el resto de programas principales. No se tiene que hacer nada especial por el hecho de llamar a una función recursiva. La longitud de la cadena se almacena en el registro s0
+
+```asm
+#--- Programa principal
+#--- Imprimir la longitud de una cadena introducida por el usuario
+#--- Se debe llamar a la funcion len(), que es recursiva
+
+	.include "servicios.asm"
+	
+	.eqv MAX 1024
+	
+	.data
+	
+cad:	.space MAX
+msg:	.string "Longitud de la cadena: "
+	
+	.text
+	
+	#-- Pedir cadena 
+	la a0, cad
+	li a1, MAX
+	li a7, READ_STRING
+	ecall
+	
+	#-- Calcular su longitud
+	#-- a0 = len(pcad)
+	jal len
+	
+	#-- Guardar la longitud en s0
+	mv s0, a0
+	
+	#---- Imprimir mensaje
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir la longitud
+	mv a0, s0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+* **Función len(pcad)**: Cuando se alcanza el nivel mayor de profundidad, simplemente hay que retornar el valor 0, por lo que no hace falta almacenar la dirección de retorno. Sin embargo en el caso general, donde sí hay recursividad, utilizamos la pila para guardar la dirección de retorno al nivel superior
+
+La función tiene **un único punto de salida**. No hace falta que sea así, pero es una **buena práctica de programación**
+
+```asm
+#------------------------------------------
+#-- Subrutina len()
+#-- Calcular la longitud de una cadena 
+#-- El final de la cadena se determina por el caracter \n
+#-- (usando un algoritmo recursivo)
+#-- ENTRADAS:
+#--   a0: Puntero a la cadena
+#-- SALIDAS:
+#-    a0: Longitud de la cadena
+#-------------------------------------------
+
+	.globl len
+	
+len:
+	
+	#-- Leer primer caracter de la cadena
+	lb t0, 0(a0)
+	
+	#-- Comprobar si es el ultimo caracter
+	li t1, '\n'
+	bne t0, t1, len_rec
+	
+	#-- Es el último carácter
+	#-- La longitud es 0
+	li a0, 0
+	
+	#-- Ir al punto de salida
+	b fin
+	
+	#-- No es el ultimo caracter
+	#-- La longitud será 1 + longitud de la cadena 
+	#-- menos el caracter inicial
+len_rec:	
+
+	#-- Crear la pila para almacenar la direccion de retorno
+	addi sp, sp, -16
+
+	#-- Guardar la direccion de retorno
+	sw ra, 12(sp)	
+
+	#-- Incrementar el puntero
+	addi a0, a0, 1
+	
+	#-- Calcular la longitud de la nueva cadena
+	jal len
+	
+	#-- La longitud será a0 + 1
+	addi a0, a0, 1
+
+	#-- REcuperar la direccion de retorno
+	lw ra, 12(sp)
+
+	#-- Recuperar la pila
+	addi sp, sp, 16
+	#-- Punto de salida
+fin:
+	ret
+```
+
+#### Ejercicio 2
+
 TODO
 
 
