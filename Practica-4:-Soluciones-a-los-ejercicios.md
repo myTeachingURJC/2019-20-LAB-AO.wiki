@@ -2702,6 +2702,111 @@ fin:
 
 #### Ejercicio 2
 
+* **Programa principal**: 
+
+```asm
+#--- Programa principal
+#-- Pedir al usuario una cadena e imprimirla del revés
+#-- Ej: Hola --> aloH
+
+	.include "servicios.asm"
+	
+	.eqv MAX 1024
+	
+	.data
+	
+cad:	.space MAX	
+msg1:	.string "Introduce una cadena: "
+	
+	.text
+	
+	#-- Imprimri mensaje 1
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall 
+	
+	#-- Pedir cadena al usuario
+	la a0, cad
+	li a1, MAX
+	li a7, READ_STRING
+	ecall
+	
+	#-- Llamar a la funcion reverse
+	jal print_reverse
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+* **Función print_reverse()**:
+
+```asm
+#-------------------------------------------------
+#--- Subrutina Reverse(pcad)
+#--- Imprimimr la cadena al revés
+#--- El algoritmo es recursivo
+#-- ENTRADAS:
+#--    a0: Punter a la cadena a dar la vuelta
+#-- SALIDAS:
+#--    Ninguna
+#--------------------------------------------------
+
+	.include "servicios.asm"
+
+	#-- Punto de entrada	
+	.globl print_reverse
+	
+	.text 
+
+print_reverse:
+		
+	#-- Leer primer caracter
+	lb t0, 0(a0)
+	
+	#-- Comprobar si es el ultimo (\n)
+	li t1, '\n'
+	bne t1, t0, reverse_rec
+	
+	#-- Es el último: retornar
+	b fin
+	
+	
+	#-- No es el ultimo caracter
+reverse_rec:	
+
+	#-- Reservar memoria en la pila
+	addi sp, sp, -16
+	
+	#-- Guardar dir. de retorno
+	sw ra, 12(sp)
+
+	#-- Guardar el primer caracter en la pila
+	sw t0, 0(sp)
+
+	#-- Apuntar al siguiente caracter
+	addi a0, a0, 1
+	
+	#-- Imprimir al revés la cadena restante
+	jal print_reverse
+	
+	#-- Imprimir el primer caracter al final
+	lw a0, 0(sp)
+	li a7, PRINT_CHAR
+	ecall
+	
+
+	#-- Recuperar dir. de retorno
+	lw ra, 12(sp)
+
+	addi sp, sp, 16
+	#-- Punto de salida	
+fin:	
+	ret
+```
+
+#### Ejercicio 3
+
 TODO
 
 
