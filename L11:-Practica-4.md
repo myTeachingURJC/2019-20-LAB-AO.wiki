@@ -646,6 +646,8 @@ def maximo(pdat):
         return m                              
 ```
 
+La **subrutina maximo()** debe estar en un fichero separado
+
 ### Ejercicio 7
 
 **Escribe** un **programa principal** que pida al usuario el **número del término de Fibonacci** (n) a calcular y que imprima su valor. Para ello deberá llamar a la **función Fibo(n)**, que tiene un argumento con el término a calcular y devuelve su valor.  Esta función se debe implementar siguiente este **algoritmo recursivo**, descrito en pseudocódigo python:
