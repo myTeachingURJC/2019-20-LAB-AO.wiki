@@ -3368,6 +3368,116 @@ fin:
 
 #### Ejercicio 7
 
+* **Programa principal**:
+
+```asm
+#------- Programa principal
+#-- Calculo de la secuencia de Fibonacci
+
+	.include "servicios.asm"
+	
+	.data	
+msg1:	.string "Introduce el término de Fibonacci a calcular (>0): "	
+msg2:   .string "Resultado: "	
+	.text
+	
+	#-- Imprimir mensaje 1
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall 
+	
+	#-- Pedir termino a calcular
+	li a7, READ_INT
+	ecall
+	
+	#-- Llamar a fibo(n)
+	jal fibo
+	
+	#-- Meter n en s0
+	mv s0, a0
+	
+	#-- Imprimir mensaje 2
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir el resultado
+	mv a0, s0
+	li a7, PRINT_INT
+	ecall
+	
+	li a7, EXIT
+	ecall
+```
+
+* **Función Fibo()**:
+
+```asm
+#------------------
+#-- Subrutina fibo(n)
+
+	#-- Punto de entrada
+	.globl fibo
+
+
+	.text
+fibo:	
+
+	#--- Si n <=2 se devuelve 1
+	li t0,2
+	bgt a0,t0, fibo_rec
+	
+	#-- Devolver 1
+	li a0, 1
+	b fin
+	
+fibo_rec:
+	#-- Reservar espacio pila
+	addi sp, sp, -16
+	
+	#-- Guardar direccion de retorno
+	sw ra, 12(sp)
+	
+	#-- Guardar n en la pila
+	sw a0, 0(sp)
+	
+	addi a0, a0, -1
+	
+	#-- Llamar a fibo(n-1)
+	jal fibo
+	
+	#-- a0 contiene fibo(n-1)
+	#-- guardarlo en la pila
+	sw a0, 4(sp)
+	
+	#-- Recuerar n
+	lw a0, 0(sp)
+	
+	addi a0, a0, -2
+	
+	#-- Llamar a fibo(n-2)
+	jal fibo
+	
+	#-- a0 contiene fibo(n-2)
+	
+	#-- Recuperar fibo(n-1)
+	lw t0, 4(sp)
+	
+	#-- a0 = fibo(n-1) + fibo(n-2)
+	add a0, t0, a0
+	
+	#-- Recuperer direcciond de retorno
+	lw ra, 12(sp)
+	
+	addi sp, sp, 16
+	#-- Punto de salida	  
+fin:
+	ret
+```
+
+#### Ejercicio 8
+
+
 TODO
 
 
