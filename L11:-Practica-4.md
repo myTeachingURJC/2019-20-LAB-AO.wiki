@@ -39,6 +39,8 @@ La **recursividad** nos permite modelar patrones que se **repiten** a **diferent
 
 También pueden ser **estructurales**: estructuras similares dentro de una estructura, como por ejemplo las muñecas rusas.  O las cadenas de caracteres: dentro de una cadena de caracteres podemos tomar una subcadena, que también será una cadena de caracteres
 
+En informática la recursividad se utiliza un montón, especialmente en el area de **compiladores**. Cuando escribimos el **código fuente** de un programa, hay **muchas estructuras que se repiten** a diferentes niveles: En un **bloque** puede haber una sentencia if, que tiene en su interior otro **bloque** puede contener a su vez otras sentencias if...  Estos patrones de estructuras recurrentes se modelan de manera muy natural con **funciones recursivas**
+
 Aprenderemos los **mecanimos** que tenemos a **nivel de procesador** para implementar la **recursividad**
 
 ## Funciones recursivas
@@ -477,9 +479,12 @@ En la **consola** podemos ver lo que ha ocurrido. Si nos fijamos en la **ventana
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L11/rec-01.png)
 
+## Recursividad en cadenas
+
 ## TODO
 
-* Recursividad con las cadenas: Una cadena es una estructura recursiva: porque una cadena tiene subcadenas dentro.Por tanto se puede pensar en ella de manera recursiva
+* Recursividad en secuencias de numeros
+con las cadenas: Una cadena es una estructura recursiva: porque una cadena tiene subcadenas dentro.Por tanto se puede pensar en ella de manera recursiva
 
 ## Actividades NO guiadas
 
