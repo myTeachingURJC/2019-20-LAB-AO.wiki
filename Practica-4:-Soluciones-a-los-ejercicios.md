@@ -3703,8 +3703,151 @@ terminar:
 * **Programa principal**
 
 ```asm
+#--- Programa principal
+#-- Contador recursivo
+#-- Mostrar una cuenta desde 1 hasta 9 en la consola y en el display de 7 segmentos
+
+	.include "servicios.asm"
+	
+	.text
+	
+	#-- Poner el contador a 0
+	li a0, 0
+	jal print_display
+	
+	#-- Contar hasta 10
+	li a0, 9
+	jal contar_up
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
 ```
 
+* **Función print_display()**
+
+```asm
+#------------------------------------------------------
+#-- Subrutina para mostrar un digito '0'-'9' en el 
+#-- display de 7 segmentos
+#-- ENTRADAS:
+#--   a0: Numero a mostrar
+#-- DEVUELVE:
+#--   nada
+#------------------------------------------------------
+
+	#-- Punto de entrada
+	.globl print_display
+	
+	#-- Direccion en memoria del display derecho
+	.eqv DISP 0xFFFF0010
+	
+	.data
+	
+	#-- Tabla con los valores a envair
+	#-- para mostrar los numeros 0 - 9
+	#-- en el display de 7 segmentos
+tabla:	.byte 0x3F  #-- Digito 0
+	.byte 0x06  #-- Digito 1
+	.byte 0x5B  #-- Digito 2
+	.byte 0x4F  #-- Digito 3
+	.byte 0x66  #-- Digito 4
+	.byte 0x6D  #-- Digito 5
+	.byte 0x7D  #-- Digito 6
+	.byte 0x07  #-- Digito 7
+	.byte 0x7F  #-- Digito 8
+	.byte 0x6F  #-- Digito 9
+	
+	.text
+	
+print_display:	
+
+	#-- Puntero base a la tabla de conversion
+	la t0, tabla
+	
+	#-- Obtener direccion del digito: t0 + a0
+	add t1, t0, a0
+	
+	#-- Leer el valor
+	lb t2, 0(t1)
+	
+	#-- Meter en a0 la direccion base del display
+	li a0, DISP
+	
+	#-- Escribirlo en la direccion del display de 7 segmentos
+	sb t2, 0(a0)
+	
+	ret
+```
+
+* **Función contar_up()**:
+
+```asm
+#---------------------------------------------------------------------------------------
+#-- Subrutina contar-up(n)
+#-- Contar desde 1 hasta n, usando un algoritmo recursivo
+#-- La cuenta actual se saca por la consola y por el display de 7 segmentos derecho
+#-- (Para poder verlo, poner la velocidad de simulación a 30 instr/sec)
+#--
+#-- ENTRADAS:
+#--  a0:  Numero hasta el que contar
+#-- SALIDAS:
+#--  Ninguna
+#---------------------------------------------------------------------------------------
+
+
+	.globl contar_up
+	
+	.include "servicios.asm"
+	
+	.text
+contar_up:
+	#-- Crear la pila
+	addi sp, sp, -16
+	
+	#-- Guardar direccion de retorno
+	sw ra, 12(sp)
+
+	#-- Si la cuenta es hasta 1
+	li t0, 1
+	bne a0, t0, contar_rec
+	
+	#-- Terminar. No mas llamadas recursivas
+	b fin
+	
+	
+contar_rec:
+
+	#-- Guardar a0 en la pila
+	sw a0, 0(sp)
+
+	#-- Contar hasta n-1
+	addi a0, a0, -1
+	
+	jal contar_up
+	
+	#-- Recuperar a0 de la pila
+	lw a0, 0(sp)
+	
+fin:	
+
+	#-- Imprimir numero actual
+	#-- En la consola
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Sacar número actual en el display de 7 segmentos derecho
+	jal print_display
+	
+	#-- Recuperar la direccion de retorno
+	lw ra, 12(sp)
+	
+	#-- Liberar la pila
+	addi sp, sp, 16
+
+	ret
+```
+#### Ejercicio 10
 
 TODO
 
