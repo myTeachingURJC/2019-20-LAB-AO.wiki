@@ -3478,6 +3478,232 @@ fin:
 
 #### Ejercicio 8
 
+* **Programa principal**
+
+```asm
+#------ Programa principal
+#-- Evalucacion de una suma de números de un solo dígito
+#------------------------------------------------------------
+
+	.include "servicios.asm"
+	
+	.data
+	
+msg1: 	.string "Expresion: "
+
+	#-- Cadena a evaluar (el resultado es 36)
+expr:	.string "1+5+3+4+5+8+9+0+1+0+0+0+0+0+0+0\n"
+
+msg2:	.string "Resultado: "
+		
+msg_error: .string "ERROR en la expresion"		
+		
+	.text
+
+	#-- Llamar a la funcion de evaluacion
+	la a0, expr
+	jal evaluar
+	
+	#-- Comprobar si la expresion es correcta
+	bne a1,zero, error
+	
+	#-- El resultado esta en a0
+	#-- Guardarlo en s0
+	mv s0, a0
+	
+	#-- Imprimir el mensaje 1
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir la expresion
+	la a0, expr
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir mensaje 2
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir el resultado
+	mv a0, s0
+	li a7, PRINT_INT
+	ecall
+	
+	b fin
+	
+	#-- Error en la expresion
+error:	#-- Imprimir mensaje error
+	la a0, msg_error
+	li a7, PRINT_STRING
+	ecall
+
+fin:	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+* **Función is_digit()**:
+
+```asm
+#----------------------------------------------------------
+#---- Subrutina: is_digit(char)
+#---- Determina si el caracter es un dígito '0'-'9'
+#----
+#---- ENTRADA:
+#--     * a0: Carácter a evaluar
+#--   SALIDA:
+#--     * a0:  El digito convertido (si era un digito ok)
+#--     * a1:  0--> Es un digito ok
+#--            1 --> No es un digito
+#---------------------------------------------------------
+
+	#-- Punto de entrada
+	.globl is_digit
+	
+	.text
+	
+is_digit:	
+
+	#--- Comprobar si es un digito correcto
+	li t0, '9'
+	bgt a0, t0, error #-- a0 > '9' ---> Error
+	li t0, '0'
+	blt a0, t0, error  #-- a0 < '0' --> Error
+	
+	#-- Es un dígito correcto
+	#-- Pasarlo a entero
+	#-- a0 = a0 - '0'
+	sub a0, a0, t0
+	
+	#-- Conversion ok
+	li a1, 0
+	
+	#-- Terminar
+	b fin
+
+error:
+	li a0, 0
+	li a1, 1
+
+fin:		
+	ret
+```
+* **Función evaluar()**
+
+```asm
+#----------------------------------
+#-- Subrutina evaluar(pcad)
+#--
+#-- Evaluar una expresion compuesta por sumas de números de 1 dígito  
+#-- Se hace de forma recursiva
+#-- 
+#-- ENTRADAS:
+#--    a0: Puntero a la cadena
+#--
+#-- SALIDAS:
+#--    a0: Valor calculado
+#--    a1: 
+#--        1: Hay un error en la expresión
+#--        0: Expresion evaluada ok
+#------------------------------------------
+
+	.globl evaluar
+
+	.text
+	
+evaluar:
+
+	#-- Crear pila
+	addi sp, sp, -16
+	
+	#-- Guardar direccion de retorno
+	sw ra, 12(sp)
+
+	#-- Leer primer caracter
+	lb t0, 0(a0)
+	
+	#-- Leer operacion
+	lb t1, 1(a0)
+	
+	#-- Guardar operacion en la pila
+	sw t1,4(sp)
+	
+	#-- Actualizar puntero para apuntar al siguiente digito
+	addi a0, a0, 2
+	
+	#-- Guardar puntero en la pila
+	sw a0, 0(sp)
+	
+	#-- a0 = primer digito
+	mv a0, t0
+	
+	#-- Comprobar si es un digito
+	jal is_digit
+	
+	#-- Guardar digito convertido
+	sw a0, 8(sp)
+	
+	#-- Si a1 es distinto de cero, hay un error
+	bne a1,zero, error
+	
+	#--Recuperar operacion
+	lw t0, 4(sp)
+	
+	#-- Si la operacion es '\n', hay que devolver el valor del digito
+	li t1, '\n'
+	beq t0, t1, last_digit
+	
+	#-- Comprobar si la operaccion es valida
+	li t1, '+'
+	bne t0, t1, error
+	
+	#-- Evaluar la expresion
+	lw a0, 0(sp)
+	jal evaluar
+	
+	#-- Recuperar digito convertido
+	lw t0, 8(sp)
+	
+	#-- Sumar la expresion más el digito
+	add a0, a0,t0
+	
+	#-- conversion ok
+	li a1,0
+	
+	b terminar
+
+last_digit:
+	#-- Recuperar digito convertido
+	lw a0, 8(sp)	
+	li a1, 0
+	b terminar
+		
+				
+	#-- Devolver a1 = 1 para indicar error
+error:	li a0, 0
+	li a1, 1	
+
+			
+terminar:									
+	#-- Recueprar direccion de retorno
+	lw ra, 12(sp)
+	
+	#-- Liberar la pila
+	addi sp, sp, 16
+	
+	ret
+```
+
+#### Ejercicio 9
+
+* **Programa principal**
+
+```asm
+```
+
 
 TODO
 
