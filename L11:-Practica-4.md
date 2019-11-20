@@ -481,6 +481,10 @@ En la **consola** podemos ver lo que ha ocurrido. Si nos fijamos en la **ventana
 
 ## Recursividad en cadenas
 
+Las **cadenas de caracteres** que estamos utilizando las definimos como **secuencias de caracteres** que terminan con el carácter **'\0'**.  Bien, dentro de cualquier cadena de caracteres encontramos a su vez **más cadenas de caracteres**. Es por tanto un ejemplo de estructura en la que podemos aplicar **funciones recursivas**.
+
+Por ejemplo, si tenemos la **cadena** "Hola", en su interior encontramos la **cadena** "ola", que a su vez tiene la **cadena** "la", que a su vez tiene la cadena "a"
+
 ## TODO
 
 * Recursividad en secuencias de numeros
