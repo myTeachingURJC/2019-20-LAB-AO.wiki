@@ -2808,6 +2808,156 @@ fin:
 
 #### Ejercicio 3
 
+* **Programa principal**
+
+```asm
+#---- Programa principal
+#---- Contar el numero de caracteres de una cadena
+#---- Se pide una cadena al usuario
+#---- se pide el caracter a contar
+#---- se imprime la cantidad de ese caracter en la cadena
+
+	.include "servicios.asm"
+
+	.eqv MAX 1024
+
+	.data
+msg1:	.string "Introduce cadena: "
+msg2:   .string "Introduce caracter a contar: "	
+msg3:   .string "\nCaracteres encontrados: "
+cad:	.space MAX
+			
+	.text
+	
+	#-- Imprimir mensaje 1
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Pedir cadena
+	la a0, cad
+	li a1, MAX
+	li a7, READ_STRING
+	ecall
+	
+	#-- Imprimir mensaje 2
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Pedir caracter
+	li a7, READ_CHAR
+	ecall
+	
+	#-- llamar a la funcion count_char (pcad, char)
+	mv a1, a0
+	la a0, cad
+	jal count_char
+	
+	#-- a0 contiene el resultado
+	#-- Guardar a0 en s0
+	mv s0, a0
+	
+	#-- Imprimir mensaje 3
+	la a0, msg3
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir cantidad de caracteres encontrados
+	mv a0, s0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+* **Función count_char()**:
+
+```asm
+#------------------------------------------
+#-- Funcion count_char(pcad, char)
+#-- 
+#-- Contar la cantidad de caracteres que hay en la cadena
+#-- USANDO UN ALGORITMO RECURSIVO
+#--
+#-- ENTRADAS:
+#--   a0: Puntero a la cadena
+#--   a1: Caracter a encontrar
+#-- SALIDA:
+#--   a0: La cantidad de caracteres que hay
+#--------------------------------------------
+
+	#-- Punto de entrada
+	.globl count_char
+
+	.text
+	
+count_char:
+
+	
+	#-- Leer el primer caracter
+	lb t0, 0(a0)
+	
+	#--bSi es \n se devuelve 0
+	li t1, '\n'
+	bne t0,t1, count_char_rec
+	
+	#-- Es el ultimo caracter
+	#-- Devolver 0
+	li a0, 0
+	b fin
+
+count_char_rec:
+
+	#-- Reservar espacio para la pila
+	addi sp, sp, -16
+	
+	#-- Guardar la direccion de retorno
+	sw ra, 12(sp)
+
+	#-- Guardar el primer caracter en la pila
+	sw t0, 0(sp)
+	
+	#-- Guardar el caracter a contar en la pila
+	sw a1, 4(sp)
+	
+	#-- Contar la cantidad de caracteres en la subcadena
+	addi a0, a0, 1
+	jal count_char
+	
+	#-- a0 contiene el numero de caracteres en la subcadena
+	#-- Si el primer caracter es igual al caracter a contar, 
+	#-- lo incrementamos en una unidad
+	lw t0, 0(sp)
+	lw a1, 4(sp)
+	
+	beq t0,a1, encontrado 
+	
+	#-- El primer caracter no es el buscado
+	#-- En a0 esta el numero de caracteres encontrdos en la subcadena
+	
+	b terminar
+
+encontrado:
+	#-- Incrementar a0 en una unidad: un caracter mas encontrado
+	addi a0, a0, 1
+
+
+terminar:
+	#-- Recuperar la direccion de retorno
+	lw ra, 12(sp)
+	addi sp, sp, 16
+	#-- PUnto de salida
+fin: 
+	ret
+```
+
+#### Ejercicio 4
+
+
+
 TODO
 
 
