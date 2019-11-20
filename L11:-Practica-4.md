@@ -742,7 +742,7 @@ def contar_up(n):
     print_display(n) 
 ```
 
-El **programa principal** inicializa el display a 0 llamando a la función **display_print(0)**, luego llamará a **contar_up(9)** y terminará
+El **programa principal** inicializa el display a 0 llamando a la función **display_print(0)**, luego llamará a **contar_up(9)** y terminará. Todas las funcniones se implementarán en ficheros separados
 
 ### Ejercicio 10
 
@@ -752,7 +752,7 @@ Su **algoritmo recursivo** es muy parecido al ascendente, pero con algún cambio
 
 La **función count_down(n)** muestra la cuenta actual en el display de 7 segmentos llamando a la misma función **print_display(n)** del ejercicio anterior
 
-El **programa principal** llama a count_down(9) y termina
+El **programa principal** llama a count_down(9) y termina. Todas las funcniones se implementarán en ficheros separados
 
 # Autores
 
