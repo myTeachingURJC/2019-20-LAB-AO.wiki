@@ -3100,6 +3100,160 @@ fin:
 
 #### Ejercicio 5
 
+* **Programa principal**:
+
+```asm
+#-------- PROGRAMA PRINCIPAL --------------------
+
+	.include "servicios.asm"
+	
+	.eqv MAX 1024
+	.eqv K 5
+	
+	
+	.data
+msg1:	.string "Introduce una cadena: "
+msg2:   .string "Introduce la clave (0-255): "
+msg3:   .string "Cadena cifrada: "
+msg4:   .string "Cadena descifrada: "
+
+cad1:	.space MAX
+cad2:	.space MAX
+cad3:   .space MAX
+	
+	.text
+	
+	#-- Imprimir mensaje 1
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Pedir cadena inicial
+	la a0, cad1
+	li a1, MAX
+	li a7, READ_STRING
+	ecall
+	
+	#-- Imprimir mensaje 2
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Pedir la clave
+	li a7, READ_INT
+	ecall
+	
+	#-- Guardar la clave en s0
+	mv s0, a0
+	
+	#--- Cifrar la cadena y depositarla en cad2
+	la a0, cad1
+	la a1, cad2
+	mv a2, s0
+	jal cifrar
+	
+	#-- Imprimir mensaje
+	la a0, msg3
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir la cadena cifrada
+	la a0, cad2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Descifrar la cadena
+	la a0, cad2
+	la a1, cad3
+	#-- a2 = -K
+	li t0, -1
+	mul a2, s0, t0
+	jal cifrar
+	
+	#-- Imprimir mensaje 4
+	la a0, msg4
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir la cadena descifrada
+	la a0, cad3
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+* **Función cifrar()**
+
+```asm
+#--------------------------------------------------
+#-- Subrutina cifrar(pcad1, pcad2, K)
+#-- Cifrar la cadena cad1 y almacenarla en cad2
+#--
+#-- ENTRADA:
+#--   a0: Puntero a la cadena origen
+#--   a1: Puntero a la cadena destino
+#--   a2: Clave
+#--
+#--  SALIDA:
+#--   Ninguna
+#------------------------------------------------------
+
+	.globl cifrar
+
+	.text
+cifrar:
+
+	#-- Leer el caracter inicial
+	lb t0, 0(a0)
+	
+	#-- Si es igual a '\n' hemos terminado
+	li t1, '\n'
+	bne t0, t1, cifrar_rec
+	
+	#-- Almacena en la cadena destino \n
+	#-- y finalizarla con el \0
+	sb t0, 0(a1)
+	sb zero, 1(a1)
+	
+	#-- Terminar
+	b fin
+	
+cifrar_rec:
+
+	#-- Guardar espacio para la pila
+	addi sp, sp, -16
+	
+	#-- Guardar direccion de retorno
+	sw ra, 12(sp)
+
+	#-- Cifrar el primer caracter
+	add t0, t0, a2
+	
+	#-- Almacenarlo en la cadena destino
+	sb t0, 0(a1)
+
+	#-- Apuntar a las subcadenas
+	addi a0,a0, 1
+	addi a1,a1, 1
+	
+	#-- Cifrar las subcadenas
+	jal cifrar
+
+	#-- Recuperar direccion de retorno
+	lw ra, 12(sp)
+
+	#-- Liberar espacio de la pila
+	addi sp, sp, 16
+	#-- Punto de salida	
+fin:			
+	ret
+```
+
+#### Ejercicio 6
+
 TODO
 
 
