@@ -570,7 +570,7 @@ En esta **animación** se muestra en funcionamiento:
 
 ### Ejercicio 4
 
-**Escribe** un **programa principal** que pida al usuario un número, como cadena de caracteres, que lo convierta a su correspondiente número entero y que lo imprima. Se supondrá que el usuario sólo introduce los caracteres '0'-'9', de forma que NO hay que gestionar errores
+**Escribe** un **programa principal** que pida al usuario un número, como cadena de caracteres, que lo convierta a su correspondiente número entero y que lo imprima. Se supondrá que el usuario sólo introduce los caracteres '0'-'9', de forma que **NO hay que gestionar errores**
 
 El programa principal deberá llamar a la función conv(pcad) que realiza la conversión. Esta función devuelve 2 parámetros de salida. El primero es el número convertido. Y el segundo es el peso del dígito de mayor peso: 1, 10, 100, 1000, etc... Como parámetro de entrada tiene el puntero a la cadena
 
@@ -591,6 +591,7 @@ En esta **animación** se muestra en funcionamiento:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L11/Ej04-1.gif)
 
+La **subrutina conv()** debe estar en un **fichero separado**
 
 ### Ejercicio 5
 
