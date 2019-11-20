@@ -49,7 +49,7 @@ Las [funciones recursivas](https://es.wikipedia.org/wiki/Funci%C3%B3n_recursiva)
 fact(n) = n * fact(n-1), con n>=2 y fact(1) = 1
 ```
 
-¡Utilizamos la propia función fact() para definir el comportamiento de la función fact()!
+¡Utilizamos la propia **función fact()** para **definir** el comportamiento de la **función fact()**!
 
 Estas funciones las implementamos en el RISC-V usando **subrutinas**. Son un caso particular de las **subrutinas encadenadas** que vimos en la sesión anterior, por lo que tendremos que usar la **pila** para guardar las **direcciones de retorno** y los **registros** que se pasan como argumentos
 
