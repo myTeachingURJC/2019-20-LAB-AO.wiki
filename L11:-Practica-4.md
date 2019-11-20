@@ -33,13 +33,11 @@
 
 ## Introducción
 
-La **recursividad** nos permite modelar patrones que se **repiten** a **diferentes niveles** 
+La **recursividad** nos permite modelar patrones que se **repiten** a **diferentes niveles**. Estos patrones pueden ser **funcionales**, en los que se define cómo funciona algo usando la propia función. Por ejemplo la función factorial: Para calcular el factorial de n, debes multiplicar n por el factorial de n-1
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L11/munecas-rusas.png)
 
-Estos patrones pueden ser **funcionales**, en los que se define cómo funciona algo usando la propia función. Por ejemplo la función factorial: Para calcular el factorial de n, debes multiplicar n por el factorial de n-1
-
-Los patrones también pueden ser **estructurales**: estructuras similares dentro de una estructura.  Por ejemplo, dentro de una cadena de caracteres podemos tomar una subcadena, que también será una cadena de caracteres
+También pueden ser **estructurales**: estructuras similares dentro de una estructura, como por ejemplo las muñecas rusas.  O las cadenas de caracteres: dentro de una cadena de caracteres podemos tomar una subcadena, que también será una cadena de caracteres
 
 Aprenderemos los **mecanimos** que tenemos a **nivel de procesador** para implementar la **recursividad**
 
