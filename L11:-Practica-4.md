@@ -761,6 +761,7 @@ El **programa principal** llama a count_down(9) y termina
 
 # Enlaces
 
+* [Hackaday SuperCon Badge](https://hackaday.com/2019/11/04/gigantic-fpga-in-a-game-boy-form-factor-2019-supercon-badge-is-a-hardware-siren-song/): Dos RISC-V en una FPGA libre  
 * [Documentación de la ABI del RISCV](https://github.com/riscv/riscv-elf-psabi-doc/blob/master/riscv-elf.md)
 * [Simulador RARS, en github](https://github.com/TheThirdOne/rars)
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
