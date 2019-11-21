@@ -42,11 +42,11 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/uRHSJ0-wsGE/0.jpg)](https://www.youtube.com/watch?v=uRHSJ0-wsGE&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=25)
 
-### Vídeo 5/6: Saltos condicionales. Tomando decisiones (IF)
+### Vídeo 5/6: Saltos condicionales. Tomando de decisiones (IF)
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=tjZXmdXUod8&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=26)
 
 ### Vídeo 6/6: Bucles (FOR)
 
