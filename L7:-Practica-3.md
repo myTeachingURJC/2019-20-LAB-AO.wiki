@@ -18,37 +18,37 @@
 
 * **Fecha**: 2019/Nov/21
 
-### Vídeo 1/5: Introducción. Toma de decisiones en los procesadores
+### Vídeo 1/6: Introducción. Toma de decisiones en los procesadores
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/jK_KjICpAG8/0.jpg)](https://www.youtube.com/watch?v=jK_KjICpAG8&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=22)
 
-### Vídeo 2/5: Saltos incondicionales hacia adelante
+### Vídeo 2/6: Saltos incondicionales hacia adelante
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/RjooJ7liAAo/0.jpg)](https://www.youtube.com/watch?v=RjooJ7liAAo&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=23)
 
-### Vídeo 3/5: Instrucción b / jal
+### Vídeo 3/6: Instrucción b / jal
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/XVe2UqcJ5O0/0.jpg)](https://www.youtube.com/watch?v=XVe2UqcJ5O0&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=24)
 
-### Vídeo 4/5: Salto incondicional hacia atrás
+### Vídeo 4/6: Salto incondicional hacia atrás
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/uRHSJ0-wsGE/0.jpg)](https://www.youtube.com/watch?v=uRHSJ0-wsGE&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=25)
 
-### Vídeo 5/5: TODO
+### Vídeo 5/6: Saltos condicionales. Tomando decisiones (IF)
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
-### Vídeo 6/5: TODO
+### Vídeo 6/6: Bucles (FOR)
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
