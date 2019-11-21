@@ -13,6 +13,41 @@
     * Hacer bucles que terminen cuando se cumple una condición
     * Comparar valores en los registros
   * Practicar. Practicar. Practicar
+
+## Vídeos
+
+* **Fecha**: 2019/Nov/21
+
+### Vídeo 1/5: Introducción. Toma de decisiones en los procesadores
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/jK_KjICpAG8/0.jpg)](https://www.youtube.com/watch?v=jK_KjICpAG8&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=22)
+
+### Vídeo 2/5: TODO
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 3/5: TODO
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 4/5: TODO
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 5/5: TODO
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
   
 ## Contenido
 
