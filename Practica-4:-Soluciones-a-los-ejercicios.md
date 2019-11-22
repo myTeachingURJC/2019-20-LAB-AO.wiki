@@ -1451,7 +1451,7 @@ Si por alguna razón necesitásemos utilizar el **registro s0**, el código ante
 inc: 
 
      #-- Reservar espacio para la pila
-     addi sp, sp, 16
+     addi sp, sp, -16
 
      #-- Almacenar s0 en la pila
      sw s0, 0(sp)
@@ -1482,7 +1482,7 @@ Para preservar el valor de t0 al realizar la llamada a mensaje_par() hay que gua
 par:  
 
     #-- Reservar espacio en la pila
-    addi sp, sp, 16
+    addi sp, sp, -16
 
     #.... resto de instrucciones
 
@@ -2783,7 +2783,7 @@ print_reverse:
 reverse_rec:	
 
 	#-- Reservar memoria en la pila
-	addi sp, sp, -16
+	 addi sp, sp, -16
 	
 	#-- Guardar dir. de retorno
 	sw ra, 12(sp)
@@ -3228,7 +3228,7 @@ cifrar:
 cifrar_rec:
 
 	#-- Guardar espacio para la pila
-	addi sp, sp, -16
+ 	addi sp, sp, -16
 	
 	#-- Guardar direccion de retorno
 	sw ra, 12(sp)
@@ -3435,7 +3435,7 @@ fibo:
 	
 fibo_rec:
 	#-- Reservar espacio pila
-	addi sp, sp, -16
+	 addi sp, sp, -16
 	
 	#-- Guardar direccion de retorno
 	sw ra, 12(sp)
