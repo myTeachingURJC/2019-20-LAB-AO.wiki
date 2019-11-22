@@ -389,7 +389,7 @@ r1:     #-- Direccion de retorno
 	#-- Recuperar n
 	lw t0, 8(sp)
 	
-	#-- Calcular t0 = n * fact(n-1)
+	#-- Calcular t1 = n * fact(n-1)
 	mul t1, t0, a0
 	
 	#-- Imprimir mensajes
