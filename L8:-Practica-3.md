@@ -147,16 +147,16 @@ Los **códigos ASCII** asociados los caracteres '0' al '9' se muestran en esta *
 
 | Carácter | Código ASCII | Código ASCII (hex) |
 |----------|--------------|--------------------|
-|    0     |  48          |  0x30              |
-|    1     |  49          |  0x31              |
-|    2     |  50          |  0x32              |
-|    3     |  51          |  0x33              |
-|    4     |  52          |  0x34              |
-|    5     |  53          |  0x35              |
-|    6     |  54          |  0x36              |
-|    7     |  55          |  0x37              |
-|    8     |  56          |  0x38              |
-|    9     |  57          |  0x39              |
+|    '0'   |  48          |  0x30              |
+|    '1'   |  49          |  0x31              |
+|    '2'   |  50          |  0x32              |
+|    '3'   |  51          |  0x33              |
+|    '4'   |  52          |  0x34              |
+|    '5'   |  53          |  0x35              |
+|    '6'   |  54          |  0x36              |
+|    '7'   |  55          |  0x37              |
+|    '8'   |  56          |  0x38              |
+|    '9'   |  57          |  0x39              |
 
 En este ejemplo cargamos en el registro t0 el carácter '2' y en el registro t1 el número 2, y luego llamamos al servicio PRINT_INT para sacar por consola sus valores, y comprobar que efectivamente **'2' y 2 SON DIFERENTES**
 
