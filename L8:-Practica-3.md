@@ -10,6 +10,34 @@
   * Instrucción de multiplicación: mul
   * Practicar con la manipulación de cadenas
   * Aplicar todos los conceptos aprendidos hasta el momento
+
+## Vídeos
+
+* **Fecha**: 2019/Nov/26
+
+### Vídeo 1/6: Interpretación como caracteres ASCII
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 2/6: TODO
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 3/6: TODO
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 4/6: TODO
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
   
 ## Contenido
 
