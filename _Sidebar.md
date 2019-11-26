@@ -18,7 +18,7 @@
 
 ### P3: Bucles y Saltos condicionales  
 [L7: Práct 3-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L7:-Practica-3): Bucles y saltos:heavy_check_mark:  
-[L8: Práctica 3-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L8:-Practica-3): Cadenas II  
+[L8: Práct 3-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L8:-Practica-3): Cadenas II:heavy_check_mark:   
 
 ### P4: Subrutinas  
 [L9: Pract 4-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L9:-Practica-4): Subrutinas nivel 1  
