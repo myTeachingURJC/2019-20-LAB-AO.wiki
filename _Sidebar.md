@@ -25,7 +25,11 @@
 [L10: Pract 4-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L10:-Practica-4): La pila  
 [L11: Pract 4-3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L11:-Practica-4): Recursividad
 
-### P5: Memoria Dinámica  
+### P5: Memoria Dinámica 
+
+### Ejercicios de examen
+* Simulacro examen. 26/27-Nov-2019
+ 
 ### SOLUCIONES  
 [Práctica 1: Sesiones 1,2 y 3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/SOLUCIONES-a-los-ejercicios)  
 [Práctica 2: Sesiones 4, 5 y 6](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-2:-Soluciones-a-los-ejercicios)  
