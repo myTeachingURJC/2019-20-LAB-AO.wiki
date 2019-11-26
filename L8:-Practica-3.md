@@ -15,29 +15,24 @@
 
 * **Fecha**: 2019/Nov/26
 
-### Vídeo 1/6: Interpretación como caracteres ASCII
+### Vídeo 1/3: Interpretación como caracteres ASCII
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/YB32Dkiw6Gk/0.jpg)](https://www.youtube.com/watch?v=YB32Dkiw6Gk&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=28)
 
-### Vídeo 2/6: TODO
+### Vídeo 2/3: Conversión de cadenas a números
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
-### Vídeo 3/6: TODO
+### Vídeo 3/3: TODO
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
-### Vídeo 4/6: TODO
-
-Haz click en la imagen para ver el **vídeo en Youtube**
-
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
   
 ## Contenido
 
