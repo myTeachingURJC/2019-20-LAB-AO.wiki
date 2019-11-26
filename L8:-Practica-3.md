@@ -15,19 +15,25 @@
 
 * **Fecha**: 2019/Nov/26
 
-### Vídeo 1/3: Interpretación como caracteres ASCII
+### Vídeo 1/4: Interpretación como caracteres ASCII
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/YB32Dkiw6Gk/0.jpg)](https://www.youtube.com/watch?v=YB32Dkiw6Gk&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=28)
 
-### Vídeo 2/3: Conversión de cadenas a números
+### Vídeo 2/4: Conversión de cadenas a números
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/prhINos9WX0/0.jpg)](https://www.youtube.com/watch?v=prhINos9WX0&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=29)
 
-### Vídeo 3/3: TODO
+### Vídeo 3/4: Manipulación de cadenas
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/8cjMRvz9o80/0.jpg)](https://www.youtube.com/watch?v=8cjMRvz9o80&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=30)
+
+### Vídeo 4/4: Detectando palíndromos
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
