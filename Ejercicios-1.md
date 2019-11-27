@@ -14,7 +14,7 @@
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
-## Introducción
+## Enunciado
 
 # Autores
 
