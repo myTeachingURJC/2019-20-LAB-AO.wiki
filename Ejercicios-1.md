@@ -8,13 +8,15 @@
   
 ## Contenido
 
-* [Introducción](#introducci%C3%B3n)  
+* [Enunciado](#enunciado)  
 * TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
 ## Enunciado
+
+TODO
 
 # Autores
 
