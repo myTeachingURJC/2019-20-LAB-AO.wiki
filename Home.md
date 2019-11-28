@@ -23,6 +23,16 @@ La asignatura de **arquitectura de computadores** se imparte en diferentes grado
 * **Práctica 4**: Llamada a subrutinas. Pila. Recursividad
 * **Práctica 5**: Memoria dinámica. Listas
 
+# VIDEOS
+
+Además de los contenidos en la wiki, se han publicado [una serie de vídeos de apoyo](https://www.youtube.com/watch?v=GYvBAHdkRwk&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx) en Youtube
+
+Este es el primero. Haz click en la imagen para verlo
+
+### Simulando el "Hola Mundo" con el RARs
+
+[![Click to see the youtube video](http://img.youtube.com/vi/GYvBAHdkRwk/0.jpg)](https://www.youtube.com/watch?v=GYvBAHdkRwk&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx)
+
 # Profesores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
