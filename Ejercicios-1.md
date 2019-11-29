@@ -9,9 +9,10 @@
 ## Contenido
 
 * [Enunciado](#enunciado)  
-  * [Análisis general](#an%C3%A1lisis-general)
-  * TODO
-* [Solución comentada](#soluci%C3%B3n-comentada)
+* [Solución comentada](#soluci%C3%B3n-comentada) 
+  * [Análisis general](#an%C3%A1lisis-general)   
+  * [Programa principal: Primera iteración](#programa-principal-primera-iteraci%C3%B3n)  
+* TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
