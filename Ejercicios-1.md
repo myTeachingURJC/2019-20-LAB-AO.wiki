@@ -12,6 +12,7 @@
 * [Solución comentada](#soluci%C3%B3n-comentada) 
   * [Análisis general](#an%C3%A1lisis-general)   
   * [Programa principal: Primera iteración](#programa-principal-primera-iteraci%C3%B3n)  
+  * [Función upper](#funci%C3%B3n-upper)  
 * TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
