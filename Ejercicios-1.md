@@ -42,7 +42,7 @@ Leyendo el enunciado, lo primero que hace el programa principal es pedir una cad
    .eqv MAX  100
 ```
 
-En el **segmento de datos** reservamos el espacio para esta cadena origen:
+En el **segmento de datos** reservamos el **espacio** para esta **cadena origen**:
 
 ```asm
 src_cad:    .space MAX
