@@ -16,7 +16,7 @@
   * [Función copiar()](#funci%C3%B3n-copiar)  
   * [Función procesar()](#funci%C3%B3n-procesar)
   * [Programa principal](#programa-principal-final)
-* TODO
+* [Solución](#soluci%C3%B3n)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
