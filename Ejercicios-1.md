@@ -54,6 +54,79 @@ Además necesitaremos **espacio** para almacenar la **cadena procesada**. La cad
 dst_cad:    .space MAX
 ```
 
+Tenemos que pedir la cadena al usuario, imprimir la cadena procesasa, luego la original y finalmente terminar. Es decier, que tendremos que invocar a los servicios **READ_STRING**, **PRINT_STRING** y **EXIT** del **sistema operativo**. En el examen tenemos que hacer el programa desde cero, por lo que no disponemos del fichero sercicios.asm. Bueno, no es problema. Sí que tenemos acceso a la documentación del RARs, donde están los códigos de los servicios. Los  miramos y nos creamos las constantes para acceder a ellos:
+
+```asm
+#-- Servicios del S.O
+	.eqv PRINT_STRING 4
+	.eqv READ_STRING  8
+	.eqv EXIT         10
+```
+
+Con toda esta información ya tenemos una **primera plantilla** de nuestro programa principal, que luego que habrá que modificar para adaptar a los detalles de la llamada a la función de procesar
+
+```asm
+#--- Programa principal
+
+	#-- Servicios del S.O
+	.eqv PRINT_STRING 4
+	.eqv READ_STRING  8
+	.eqv EXIT         10
+	.eqv MAX  100
+
+	.data
+	
+msg1:	.string "\nIntroduce una cadena: "
+msg2:   .string "\nCadena procesada: "
+msg3:   .string "\nCadena original : "
+
+	#-- Espacio para cadena original
+src_cad:    .space MAX
+
+	#-- Espacio para cadena destino
+dst_cad:    .space MAX
+
+	.text
+	
+	#-- Imprimir mensaje 1
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Pedir cadena al usuario
+	la a0, src_cad
+	li a1, MAX
+	li a7, READ_STRING
+	ecall
+	
+	#-- Llamar a procesar
+        #-- POR IMPLEMENTAR
+
+	#-- Imprimir mensaje 2
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+		
+	#-- Imprimir cadena procesada
+	la a0, dst_cad
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir mensaje 3
+	la a0, msg3
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir cadena original
+	la a0, src_cad
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
 
 # Autores
 
