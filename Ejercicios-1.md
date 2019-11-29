@@ -493,12 +493,226 @@ dst_cad:    .space MAX
 
 ## Solución
 
+Los cuatro ficheros pedidos son los siguientes:
+
 * **Fichero main.s**
+
+```asm
+#--- Programa principal
+
+	#-- Servicios del S.O
+	.eqv PRINT_STRING 4
+	.eqv READ_STRING  8
+	.eqv EXIT         10
+	.eqv MAX  100
+
+	.data
+	
+msg1:	.string "\nIntroduce una cadena: "
+msg2:   .string "\nCadena procesada: "
+msg3:   .string "\nCadena original : "
+
+	#-- Espacio para cadena original
+src_cad:    .space MAX
+
+	#-- Espacio para cadena destino
+dst_cad:    .space MAX
+
+	.text
+	
+	#-- Imprimir mensaje 1
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Pedir cadena al usuario
+	la a0, src_cad
+	li a1, MAX
+	li a7, READ_STRING
+	ecall
+	
+	#-- Llamar a procesar
+	la a0, src_cad
+	la a1, dst_cad
+	jal procesar
+
+	#-- Imprimir mensaje 2
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+		
+	#-- Imprimir cadena procesada
+	la a0, dst_cad
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir mensaje 3
+	la a0, msg3
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir cadena original
+	la a0, src_cad
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
 * **Fichero procesar.s**
+
+```asm
+#---------------------------------------------------------------------------
+#-- Subrutina procesar
+#--
+#-- ENTRADAS:
+#--  a0: Puntero a cadena origen
+#--  a1: Puntero a cadena destino
+#--
+#-- SALIDAS:
+#---  Ninguna
+#----------------------------------------------------------------------------
+
+	.globl procesar
+	
+	.text
+	
+procesar:
+
+        #-- Es una subrutina intermedia. Necesitamos crear
+        #-- la pila para guardar la direccion de retorno
+        addi sp, sp, -16
+        
+        #-- Guardar la direccion de retorno
+        sw ra, 12(sp)
+        
+        #-- Guardar en la pila a1,  
+        #-- con la direccion destinno, porque la necesitaremos despues
+        sw a1, 0(sp)  #-- Direccion destino
+        
+        #-- llamar a copiar
+        jal copiar
+
+        #-- Recuperar la direccion destino en a0
+        lw a0, 0(sp)
+        
+        #-- Llamar a upper
+        jal upper
+        
+        #-- Recuperar la direccion de retorno
+        lw ra, 12(sp)
+        
+        #-- Liberaer la pila
+        addi sp, sp, 16
+
+	ret
+```
+
 * **Fichero upper.s**
+
+```asm
+#--------------------------------------
+#--- SUBRUTINA upper
+#---
+#--- ENTRADA:
+#---   a0:  Puntero a la cadena
+#---
+#--- SALIDA:
+#--    No devuelve nada
+#--------------------------------------
+
+	.globl upper
+	
+	.text
+	
+upper:
+	#-- Es una funcion hoja: No llama a otras
+	#-- no necesitamos crear pila
+
+bucle:
+
+	#-- a0 apunta a la cadena
+	
+	#-- Leer caracter actual
+	lb t0, 0(a0)
+	
+	#-- Si es cero se termina
+	beq t0, zero, fin
+	
+	#-- Si el caracter es mennor que 'a': no se toca
+	li t1, 'a'
+	blt t0, t1, next
+	
+	#-- Si el caracter es mayor que 'z': no se toca
+	li t1, 'z'
+	bgt t0, t1, next
+	
+	#-- Es un caracter entre 'a' y 'z': pasarlo a mayusculas
+	addi t0, t0, -32
+	
+	#-- Almacenarlo
+	sb t0, 0(a0)
+	
+next:
+	#-- Apuntar al siguiente caracter
+	addi a0, a0, 1
+	
+	b bucle
+	
+fin:
+	#-- PUnto de salida
+	ret
+```
+
 * **Fichero copiar.s**
 
-TODO
+```asm
+#--------------------------------------
+#-- SUBRUTINA copiar()
+#--
+#-- ENTRADAS:
+#--    a0: Puntero cadena origen
+#--    a1: Puntero cadena destino
+#--
+#-- DEVUELVE: Nada
+#--------------------------------------
+
+	.globl copiar
+	
+	.text
+	
+copiar:	
+
+	#--- Es una funcion Hoja: No realiza ninguna llamada a otra subrutina
+	#-- No hace falta crear la pila
+
+bucle:
+
+	#--- Leer caracter actual
+	lb t0, 0(a0)
+	
+	#-- Si es \0, terminar
+	beq t0, zero, fin
+	
+	#-- Copiar el caracter a la cadena destino
+	sb t0, 0(a1)
+	
+	#-- Incrementar los punteros
+	addi a0, a0, 1
+	addi a1, a1, 1
+	
+	#-- Repetir
+	b bucle
+	
+	
+fin:
+	#-- Copiar el \0 al final de la cadena destino
+	sb zero, 0(a1)
+	
+	ret
+```
 
 # Autores
 
