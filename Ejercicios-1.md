@@ -163,6 +163,173 @@ upper:
        ret
 ```
 
+Ahora ya podemos **implementar la funcion upper()**. En el enunciado no nos dan ningún algoritmo para su implementación, por lo que lo **elegimos nosotros**. Implementamos el que queramos. Los más fáciles son los aloritmos iterativos: recorreremos la cadena leyendo los caracteres. Si están en el intervalo 'a'-'z' les **restamos 32** para convertirlos a mayúsculas y en caso contrario los dejamos como están. Una función muy parecida ya la hicimos en los ejercicios. Su **implementación completa** es:
+
+```asm
+#--------------------------------------
+#--- SUBRUTINA upper
+#---
+#--- ENTRADA:
+#---   a0:  Puntero a la cadena
+#---
+#--- SALIDA:
+#--    No devuelve nada
+#--------------------------------------
+
+	.globl upper
+	
+	.text
+	
+upper:
+	#-- Es una funcion hoja: No llama a otras
+	#-- no necesitamos crear pila
+
+bucle:
+
+	#-- a0 apunta a la cadena
+	
+	#-- Leer caracter actual
+	lb t0, 0(a0)
+	
+	#-- Si es cero se termina
+	beq t0, zero, fin
+	
+	#-- Si el caracter es mennor que 'a': no se toca
+	li t1, 'a'
+	blt t0, t1, next
+	
+	#-- Si el caracter es mayor que 'z': no se toca
+	li t1, 'z'
+	bgt t0, t1, next
+	
+	#-- Es un caracter entre 'a' y 'z': pasarlo a mayusculas
+	addi t0, t0, -32
+	
+	#-- Almacenarlo
+	sb t0, 0(a0)
+	
+next:
+	#-- Apuntar al siguiente caracter
+	addi a0, a0, 1
+	
+	b bucle
+	
+fin:
+	#-- PUnto de salida
+	ret
+```
+
+Mientras la implementamos, hay que probarla. Para ello modificamos el programa principal **temporalmente**. Por ejemplo, al principio creamos el código para pasarle una cadena (definida en tiempo de compilación, por ejemplo) e imprimir el resultado, para asegurarnos que funciona correctamente
+
+## Función copiar()
+
+Para implementar la **función copiar()**, seguimos **los primeros pasos**. Primero nos aseguramos de entender perfectamente los **argumentos** de esta función, para no violar la especificación. Hay dos argumentos, el primero es un puntero a la cadena original, y el segundo el puntero a la zona de memoria donde copiar la cadena. No hay ningún parámetro de retorno
+
+Por tanto, según nos dice el **convenio del ABI** del risc-v, usaremos el **registro a0** para el primer parámetro: el puntero a la **cadena origen**, y el **registro a1** para el puntero a la **cadena destino**. **¡¡EN ESE ORDEN!!**. Cualquier otro uso de los registos violaría la especificación
+
+La pantilla de nuestra función quedaría así:
+
+```asm
+#--------------------------------------
+#-- SUBRUTINA copiar()
+#--
+#-- ENTRADAS:
+#--    a0: Puntero cadena origen
+#--    a1: Puntero cadena destino
+#--
+#-- DEVUELVE: Nada
+#--------------------------------------
+
+	.globl copiar
+	
+	.text
+	
+copiar:	
+
+       #--- Es una funcion Hoja: No realiza ninguna llamada a otra subrutina
+       #-- No hace falta crear la pila
+
+       #-- Implementacion de la funcion
+       #-- Por hacer....
+
+       #-- Punto de salida
+       ret
+```
+
+Ya sólo nos queda implementar la función de copiar. Como tampoco nos especifican el algoritmo, podemos usar el que nosotros queramos. Por ejemplo uno iterativo. Esto ya lo hemos hecho en los ejercicios, por lo que no daré más explicaciones. Sólo un recordatorio: **¡al copiar la cadena también hay que copiar el '\0' final!**
+
+```asm
+#--------------------------------------
+#-- SUBRUTINA copiar()
+#--
+#-- ENTRADAS:
+#--    a0: Puntero cadena origen
+#--    a1: Puntero cadena destino
+#--
+#-- DEVUELVE: Nada
+#--------------------------------------
+
+	.globl copiar
+	
+	.text
+	
+copiar:	
+
+	#--- Es una funcion Hoja: No realiza ninguna llamada a otra subrutina
+	#-- No hace falta crear la pila
+
+bucle:
+
+	#--- Leer caracter actual
+	lb t0, 0(a0)
+	
+	#-- Si es \0, terminar
+	beq t0, zero, fin
+	
+	#-- Copiar el caracter a la cadena destino
+	sb t0, 0(a1)
+	
+	#-- Incrementar los punteros
+	addi a0, a0, 1
+	addi a1, a1, 1
+	
+	#-- Repetir
+	b bucle
+	
+	
+fin:
+	#-- Copiar el \0 al final de la cadena destino
+	sb zero, 0(a1)
+	
+	ret
+```
+
+Para probarlo usamos **temporalmente** el **programa principal**. Eliminamos lo que habíamos hecho para probar la función upper() y colocamos un nuevo código para **probar la función de copia**. Por ejemplo que pida a al usuario una cadena, que la copie, y que se impriman tanto la copia como la original
+
+La llamada a copiar debe ser así:
+
+```asm
+la a0, src_cad  #-- direccion de la cadena fuente
+la a1, dst_cad  #-- direccion de la cadena destina
+jal copiar
+```
+### Función procesar()
+
+TODO
+
+### Programa principal final
+
+TODO
+
+## Solución
+
+* **Fichero main.s**
+* **Fichero procesar.s**
+* **Fichero upper.s**
+* **Fichero copiar.s**
+
+TODO
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
