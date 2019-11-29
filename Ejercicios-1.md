@@ -132,7 +132,7 @@ Antes de implementar la función *upper()**, hay que **entender muy bien sus par
 
 El enunciado nos dice que la función upper() tiene **un único parámetro**, que es el puntero a la dirección de la cadena a convertir a mayúsculas. Siguiendo el **convenio de la ABI del RISC-v**, este parámetro habrá que pasárselo por el **registro a0** (¡¡y sólo por ese!!!. Si se pasa por otro registro, se viola el convenio, y esto es algo también MUY GRAVE)
 
-Ahora que lo entendemos, nos hacemos una plantilla de upper().  Su punto de entrada será el nombre de la función: upper, por lo que lo usaremos como etiqueta (y la haremos global porque está
+Ahora que lo entendemos, nos hacemos una **plantilla de upper()**.  Su punto de entrada será el nombre de la función: upper, por lo que lo usaremos como etiqueta (y la haremos global porque está
 
 ```asm
 #--------------------------------------
