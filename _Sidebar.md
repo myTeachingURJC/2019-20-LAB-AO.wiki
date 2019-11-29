@@ -28,7 +28,8 @@
 ### P5: Memoria Dinámica 
 
 ### Ejercicios de examen
-* Simulacro examen. 26/27-Nov-2019
+
+[Simulacro examen 1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Ejercicios-1)
  
 ### SOLUCIONES  
 [Práctica 1: Sesiones 1,2 y 3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/SOLUCIONES-a-los-ejercicios)  
