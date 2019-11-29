@@ -13,6 +13,7 @@
   * [Análisis general](#an%C3%A1lisis-general)   
   * [Programa principal: Primera iteración](#programa-principal-primera-iteraci%C3%B3n)  
   * [Función upper](#funci%C3%B3n-upper)  
+  * [Función copiar](#funci%C3%B3n-copiar)  
 * TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
