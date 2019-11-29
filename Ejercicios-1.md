@@ -22,13 +22,22 @@
 
 Antes de empezar a escribir código, hay que pensar sobre el problema, y entender y procesar toda la información que se nos da. En total se nos pide que codifiquemos 4 partes: un **programa principal** y **3 subrutinas**
 
+### Análisis general
+
 Haciendo un primer análisis, vemos que hay **dos niveles** de llamadas a subrutina. El programa principal llama a la función *procesar()*, y ésta a su vez a las funciones *copiar()* y *upper()*, en ese orden. En este **diagrama** lo vemos representado
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-11-26-Simulacro/niveles-01.png)
 
 Las funciones copiar() y upper() son funciones hoja. Por tanto, NO es necesario almacenar la dirección de retorno al nivel superior, ya que se encuentra guardada en el registro ra. En principio no necesitamos crear la pila en ellas, salvo que en su implementación la necesitásemos para algo
 
-Sin embargo la función **procesar()** es una **función intermedia**: realiza llamadas a subrutinas de niveles inferiores. Es **obligatorio** el uso de la pila en este caso, para **guardar la dirección de retorno**. A lo mejor necesitamos la pila para algo más, pero al menos hay que crearla para guardar la dirección de retorno. Por ello, usamos la pila mínima, de 16 bytes
+Sin embargo la función **procesar()** es una **función intermedia**: realiza llamadas a subrutinas de niveles inferiores. Es **obligatorio** el uso de la pila en este caso, para **guardar la dirección de retorno**. A lo mejor necesitamos la pila para algo más, pero al menos hay que crearla para guardar la dirección de retorno. Por ello, usamos la **pila mínima**, de **16 bytes**
+
+### Programa principal. Primera iteración
+
+Lo siguiente es hacernos una idea del **programa principal**. Todavía no lo podemos implementar completamente, porque no tenemos implementada la función *procesar()*, pero sí podemos entenderlo y dejar establecido un esquema. Además, nos servirá para probar temporalmente las funciones *upper()* y *copiar()*, antes de llamarlas desde *procesar()*
+
+
+
 
 
 # Autores
