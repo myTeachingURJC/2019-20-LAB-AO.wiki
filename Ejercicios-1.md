@@ -126,7 +126,40 @@ dst_cad:    .space MAX
 	li a7, EXIT
 	ecall
 ```
+### Función upper()
 
+Antes de implementar la función *upper()**, hay que **entender muy bien sus parámetros** de entrada y salida. Un error en ellos significaría que estamos **violando las especificaciones**, que es lo peor que nos puede ocurrir. En ingeniería, **las especificaciones son sagradas**. No se pueden violar
+
+El enunciado nos dice que la función upper() tiene **un único parámetro**, que es el puntero a la dirección de la cadena a convertir a mayúsculas. Siguiendo el **convenio de la ABI del RISC-v**, este parámetro habrá que pasárselo por el **registro a0** (¡¡y sólo por ese!!!. Si se pasa por otro registro, se viola el convenio, y esto es algo también MUY GRAVE)
+
+Ahora que lo entendemos, nos hacemos una plantilla de upper().  Su punto de entrada será el nombre de la función: upper, por lo que lo usaremos como etiqueta (y la haremos global porque está
+
+```asm
+#--------------------------------------
+#--- SUBRUTINA upper
+#---
+#--- ENTRADA:
+#---   a0:  Puntero a la cadena
+#---
+#--- SALIDA:
+#--    No devuelve nada
+#--------------------------------------
+
+	.globl upper
+	
+	.text
+	
+       #--- Punto de entrada
+upper:
+       #-- No es necesario crear pila, porque es una funcion hoja
+       #-- y por tanto no hay que guardar la direccion de retorno 
+
+       #-- Implementacion de la funcion
+       #-- Por hacer....
+
+       #-- Punto de salida
+       ret
+```
 
 # Autores
 
