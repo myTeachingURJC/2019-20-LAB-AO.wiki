@@ -227,7 +227,7 @@ Mientras la implementamos, hay que probarla. Para ello modificamos el programa p
 
 ## Función copiar()
 
-Para implementar la **función copiar()**, seguimos **los primeros pasos**. Primero nos aseguramos de entender perfectamente los **argumentos** de esta función, para no violar la especificación. Hay dos argumentos, el primero es un puntero a la cadena original, y el segundo el puntero a la zona de memoria donde copiar la cadena. No hay ningún parámetro de retorno
+Para implementar la **función copiar()** seguimos **los mismos primeros pasos**. Primero nos aseguramos de entender perfectamente los **argumentos** de esta función, para no violar la especificación. Hay dos argumentos, el primero es un puntero a la cadena original, y el segundo el puntero a la zona de memoria donde copiar la cadena. No hay ningún parámetro de retorno
 
 Por tanto, según nos dice el **convenio del ABI** del risc-v, usaremos el **registro a0** para el primer parámetro: el puntero a la **cadena origen**, y el **registro a1** para el puntero a la **cadena destino**. **¡¡EN ESE ORDEN!!**. Cualquier otro uso de los registos violaría la especificación
 
@@ -319,11 +319,176 @@ jal copiar
 ```
 ### Función procesar()
 
-TODO
+Hacemos un análisis similar como en el caso de las funciones anteriores. La **función procesar()** tiene **dos argumentos**, el puntero a la cadena fuente y el puntero a la cadena destino, que se tienen que pasar por los **registros a0** y **a1**
+
+Además, como es una función intermedia, debemos **usar la pila** para almacenar la **dirección de retorno**. Usamos la pila mínima, que es de 16 bytes. Por tanto, **la plantilla** de esta función sería:
+
+
+```asm
+#---------------------------------------------------------------------------
+#-- Subrutina procesar
+#--
+#-- ENTRADAS:
+#--  a0: Puntero a cadena origen
+#--  a1: Puntero a cadena destino
+#--
+#-- SALIDAS:
+#---  Ninguna
+#----------------------------------------------------------------------------
+
+	.globl procesar
+	
+	.text
+	
+procesar:
+
+        #-- Es una subrutina intermedia. Necesitamos crear
+        #-- la pila para guardar la direccion de retorno
+        addi sp, sp, -16
+        
+        #-- Guardar la direccion de retorno
+        sw ra, 12(sp)
+        
+        #-- Implementacion de la funcion
+        #-- Por hacer...
+        
+        #-- Recuperar la direccion de retorno
+        lw ra, 12(sp)
+        
+        #-- Liberar la pila
+        addi sp, sp, 16
+
+        #-- Punto de salida
+	ret
+```
+
+La f**unción procesar()** copia la cadena fuente en la dirección destino y la pasa a mayúsculas. Para ello tenemos que invocar a las funciones copiar() y upper(). El **pseudocódigo** sería el siguiente:
+
+```python
+def procesar(src, dst):
+  copiar(src, dst)
+  upper(dst)
+```
+
+La única precaución que hay que tener al implementarla es que encesitamos **preservar el valor de la cadena destino**. Al tenerlo en el registro a1 y llamar a la función de copiar, perdemos su valor. Por ello, es preciso **guardarlo en la pila** y **recuperarlo** tras la llamada a *copiar*
+
+Esta sería  la **implementación final**:
+
+
+```asm
+#---------------------------------------------------------------------------
+#-- Subrutina procesar
+#--
+#-- ENTRADAS:
+#--  a0: Puntero a cadena origen
+#--  a1: Puntero a cadena destino
+#--
+#-- SALIDAS:
+#---  Ninguna
+#----------------------------------------------------------------------------
+
+	.globl procesar
+	
+	.text
+	
+procesar:
+
+        #-- Es una subrutina intermedia. Necesitamos crear
+        #-- la pila para guardar la direccion de retorno
+        addi sp, sp, -16
+        
+        #-- Guardar la direccion de retorno
+        sw ra, 12(sp)
+        
+        #-- Guardar en la pila a1,  
+        #-- con la direccion destino, porque la necesitaremos despues
+        sw a1, 0(sp)  #-- Direccion destino
+        
+        #-- llamar a copiar
+        jal copiar
+
+        #-- Recuperar la direccion destino en a0
+        lw a0, 0(sp)
+        
+        #-- Llamar a upper
+        jal upper
+        
+        #-- Recuperar la direccion de retorno
+        lw ra, 12(sp)
+        
+        #-- Liberaer la pila
+        addi sp, sp, 16
+
+	ret
+```
 
 ### Programa principal final
 
-TODO
+Para terminar, completamos el **programa principal**. Sólo hay que **llamar a la función procesar()** con los valores correctos de sus parámetros:
+
+```asm
+#--- Programa principal
+
+	#-- Servicios del S.O
+	.eqv PRINT_STRING 4
+	.eqv READ_STRING  8
+	.eqv EXIT         10
+	.eqv MAX  100
+
+	.data
+	
+msg1:	.string "\nIntroduce una cadena: "
+msg2:   .string "\nCadena procesada: "
+msg3:   .string "\nCadena original : "
+
+	#-- Espacio para cadena original
+src_cad:    .space MAX
+
+	#-- Espacio para cadena destino
+dst_cad:    .space MAX
+
+	.text
+	
+	#-- Imprimir mensaje 1
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Pedir cadena al usuario
+	la a0, src_cad
+	li a1, MAX
+	li a7, READ_STRING
+	ecall
+	
+	#-- Llamar a procesar
+	la a0, src_cad
+	la a1, dst_cad
+	jal procesar
+
+	#-- Imprimir mensaje 2
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+		
+	#-- Imprimir cadena procesada
+	la a0, dst_cad
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir mensaje 3
+	la a0, msg3
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir cadena original
+	la a0, src_cad
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
 
 ## Solución
 
