@@ -12,9 +12,9 @@
 * [Solución comentada](#soluci%C3%B3n-comentada) 
   * [Análisis general](#an%C3%A1lisis-general)   
   * [Programa principal: Primera iteración](#programa-principal-primera-iteraci%C3%B3n)  
-  * [Función upper](#funci%C3%B3n-upper)  
-  * [Función copiar](#funci%C3%B3n-copiar)  
-  * [Función procesar](#funci%C3%B3n-procesar)
+  * [Función upper()](#funci%C3%B3n-upper)  
+  * [Función copiar()](#funci%C3%B3n-copiar)  
+  * [Función procesar()](#funci%C3%B3n-procesar)
 * TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
