@@ -20,7 +20,12 @@
 
 ## Solución comentada
 
-TODO
+Antes de empezar a escribir código, hay que pensar sobre el problema, y entender y procesar toda la información que se nos da. En total se nos pide que codifiquemos 4 partes: un **programa principal** y **3 subrutinas**
+
+Haciendo un primer análisis, vemos que hay **dos niveles** de llamadas a subrutina. El programa principal llama a la función *procesar()*, y ésta a su vez a las funciones *copiar()* y *upper()*, en ese orden. En este diagrama lo vemos representado
+
+(Dibujo)
+
 
 # Autores
 
