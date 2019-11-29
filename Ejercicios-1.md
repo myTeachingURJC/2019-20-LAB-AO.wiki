@@ -48,6 +48,12 @@ En el **segmento de datos** reservamos el **espacio** para esta **cadena origen*
 src_cad:    .space MAX
 ```
 
+Además necesitaremos **espacio** para almacenar la **cadena procesada**. La cadena original se copiará a otra zona de la memoria y se pasará a mayúsculas. La cadena procesada tiene la misma longitud que la original, por lo que reservamos el mismo espacio: MAX
+
+```asm
+dst_cad:    .space MAX
+```
+
 
 # Autores
 
