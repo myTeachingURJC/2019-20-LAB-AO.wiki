@@ -34,10 +34,19 @@ Sin embargo la función **procesar()** es una **función intermedia**: realiza l
 
 ### Programa principal. Primera iteración
 
-Lo siguiente es hacernos una idea del **programa principal**. Todavía no lo podemos implementar completamente, porque no tenemos implementada la función *procesar()*, pero sí podemos entenderlo y dejar establecido un esquema. Además, nos servirá para probar temporalmente las funciones *upper()* y *copiar()*, antes de llamarlas desde *procesar()*
+Lo siguiente es hacernos una idea del **programa principal**. Todavía no lo podemos implementar completamente, porque no tenemos implementada la función *procesar()*, pero sí podemos entenderlo y dejar establecida una plantilla. Además, nos servirá para probar temporalmente las funciones *upper()* y *copiar()*, antes de llamarlas desde *procesar()*
 
+Leyendo el enunciado, lo primero que hace el programa principal es pedir una cadena al usuario. Será nuestra **cadena origen**. Esta es una cadena definida en tiempo de ejecución. Tendremos que reservar memoria para almacenarla. **¿Cuánto reservamos?**. En la especificación (enunciado) no nos lo han dado, por tanto lo tendremos que dimensionar nosotros. Usaremos la constante MAX. Damos por ejemplo el valor 100 (pero también valdría 50, 1024...)
 
+```asm
+   .eqv MAX  100
+```
 
+En el **segmento de datos** reservamos el espacio para esta cadena origen:
+
+```asm
+src_cad:    .space MAX
+```
 
 
 # Autores
