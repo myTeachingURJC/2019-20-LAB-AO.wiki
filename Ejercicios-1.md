@@ -309,7 +309,7 @@ fin:
 
 Para probarlo usamos **temporalmente** el **programa principal**. Eliminamos lo que habíamos hecho para probar la función upper() y colocamos un nuevo código para **probar la función de copia**. Por ejemplo que pida a al usuario una cadena, que la copie, y que se impriman tanto la copia como la original
 
-La llamada a copiar debe ser así:
+La **llamada a copiar** debe ser así:
 
 ```asm
 la a0, src_cad  #-- direccion de la cadena fuente
