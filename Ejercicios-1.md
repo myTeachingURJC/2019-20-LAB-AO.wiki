@@ -9,12 +9,16 @@
 ## Contenido
 
 * [Enunciado](#enunciado)  
-* TODO
+* []()
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
 ## Enunciado
+
+* Aquí está disponible el [Enunciado en PDF](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-11-26-Simulacro/2019-11-Enunciado.pdf)
+
+## Solución comentada
 
 TODO
 
