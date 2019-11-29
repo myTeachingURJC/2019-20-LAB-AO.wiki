@@ -24,7 +24,7 @@ Antes de empezar a escribir código, hay que pensar sobre el problema, y entende
 
 Haciendo un primer análisis, vemos que hay **dos niveles** de llamadas a subrutina. El programa principal llama a la función *procesar()*, y ésta a su vez a las funciones *copiar()* y *upper()*, en ese orden. En este **diagrama** lo vemos representado
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-11-26-Simulacro/niveles-01.png)
 
 
 # Autores
