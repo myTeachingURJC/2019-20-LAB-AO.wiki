@@ -25,7 +25,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/L2GwH3bHCnw/0.jpg)](https://www.youtube.com/watch?v=L2GwH3bHCnw&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=32)
 
-### Vídeo 2/x: TODO
+### Vídeo 2/x: Registro ra: Dirección de retorno
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
