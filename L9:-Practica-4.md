@@ -14,7 +14,30 @@
   * Aprender a pasar parámetros en el programa principal y la subrutina
   * Conocer el convenio de uso de registros
   * Practicar, practicar, practicar
-  
+
+## Vídeos
+
+* **Fecha**: 2019/Nov/30
+ 
+### Vídeo 1/x: Subrutinas: Instrucciones jal y ret
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 2/x: TODO
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 3/x: TODO
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+ 
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)  
