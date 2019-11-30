@@ -31,7 +31,19 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
-### Vídeo 3/x: TODO
+### Vídeo 3/x: Paso de parámetros
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 4/x: Convenio de uso de los registros
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 5/x: Separación de las subrutinas en ficheros independientes
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
