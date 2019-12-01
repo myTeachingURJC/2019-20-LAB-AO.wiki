@@ -19,31 +19,37 @@
 
 * **Fecha**: 2019/Nov/30
  
-### Vídeo 1/5: Subrutinas: Instrucciones jal y ret
+### Vídeo 1/6: Subrutinas: Instrucciones jal y ret
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/L2GwH3bHCnw/0.jpg)](https://www.youtube.com/watch?v=L2GwH3bHCnw&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=32)
 
-### Vídeo 2/5: Registro ra: Dirección de retorno
+### Vídeo 2/6: Registro ra: Dirección de retorno
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/X8V_KvMTITc/0.jpg)](https://www.youtube.com/watch?v=X8V_KvMTITc&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=33)
 
-### Vídeo 3/5: Paso de parámetros
+### Vídeo 3/6: Instrucciones jal y jalr
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
-### Vídeo 4/5: Convenio de uso de los registros
+### Vídeo 4/6: Paso de parámetros
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
-### Vídeo 5/5: Separación de las subrutinas en ficheros independientes
+### Vídeo 5/6: Convenio de uso de los registros
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 6/6: Separación de las subrutinas en ficheros independientes
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
