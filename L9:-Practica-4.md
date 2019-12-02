@@ -41,15 +41,15 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/CD3b_QfbGLg/0.jpg)](https://www.youtube.com/watch?v=CD3b_QfbGLg&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=35)
 
-### Vídeo 5/6: Convenio de uso de los registros
+### Vídeo 5/6: Separación de las subrutinas en ficheros independientes
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
-### Vídeo 6/6: Separación de las subrutinas en ficheros independientes
+### Vídeo 6/6: Convenio de uso de los registros
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
