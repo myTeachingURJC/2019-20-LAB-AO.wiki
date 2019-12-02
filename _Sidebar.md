@@ -21,7 +21,7 @@
 [L8: Práct 3-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L8:-Practica-3): Cadenas II:heavy_check_mark:   
 
 ### P4: Subrutinas  
-[L9: Pract 4-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L9:-Practica-4): Subrut nivel-1:heavy_check_mark: 
+[L9: Pract 4-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L9:-Practica-4): Subrut. Nivel-1:heavy_check_mark: 
 [L10: Pract 4-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L10:-Practica-4): La pila  
 [L11: Pract 4-3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L11:-Practica-4): Recursividad
 
