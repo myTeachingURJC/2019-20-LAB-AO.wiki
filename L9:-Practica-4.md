@@ -53,7 +53,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/FjR1XFhvBqE/0.jpg)](https://www.youtube.com/watch?v=FjR1XFhvBqE&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=37)
 
  
 ## Contenido
