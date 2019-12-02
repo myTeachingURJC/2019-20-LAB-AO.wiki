@@ -47,7 +47,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/B4o47WSSKKc/0.jpg)](https://www.youtube.com/watch?v=B4o47WSSKKc&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=36)
 
 ### Vídeo 6/6: Convenio de uso de los registros
 
