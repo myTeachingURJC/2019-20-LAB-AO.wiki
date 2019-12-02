@@ -35,7 +35,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/B6FID2BiU1o/0.jpg)](https://www.youtube.com/watch?v=B6FID2BiU1o&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=34)
 
 ### Vídeo 4/6: Paso de parámetros
 
