@@ -12,6 +12,40 @@
   * Distinguir la diferencia entre **Registros preservados** y **NO preservados**
   * Saber usar **la pila** para preservar registros y llamar a subrutinas de cualquier nivel
   * Practicar, practicar, practicar
+
+## Vídeos
+
+* **Fecha**: 2019/Dic/05
+ 
+### Vídeo 1/5: Subrutinas multinivel
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 2/5: Preservando registros
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 3/5: Solución: La pila
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 4/5: Usando la pila
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 5/5: Convenio de uso de la pila
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
   
 ## Contenido
 
