@@ -29,7 +29,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/ArNVqfQGdG8/0.jpg)](https://www.youtube.com/watch?v=ArNVqfQGdG8&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=39)
 
-### Vídeo 3/5: Solución: La pila
+### Vídeo 3/5: La pila
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
