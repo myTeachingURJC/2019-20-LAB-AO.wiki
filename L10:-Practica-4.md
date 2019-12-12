@@ -39,9 +39,9 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/PjkfmtEZShI/0.jpg)](https://www.youtube.com/watch?v=PjkfmtEZShI&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=41)
 
-### Vídeo 5/5: Convenio de uso de la pila
+### Vídeo 5/5: Otro ejemplo de uso de la pila
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
