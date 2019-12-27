@@ -15,11 +15,11 @@
 
 * **Fecha**: 2019/Dic/27
  
-### Vídeo 1/5: Sobre la recursividad
+### Vídeo 1/5: Algoritmos y recursividad
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/Alew5T0f2mM/0.jpg)](https://www.youtube.com/watch?v=Alew5T0f2mM&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=43)
 
 ### Vídeo 2/5: Factorial, mediante subrutinas anidadas
 
