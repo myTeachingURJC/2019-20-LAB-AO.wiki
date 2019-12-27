@@ -10,6 +10,39 @@
   * Comprender los mecanismos para implementar funciones recursivas
   * Aprender a implementar funciones recursivas
   * Practicar, practicar, practicar
+
+## Vídeos
+
+* **Fecha**: 2019/Dic/27
+ 
+### Vídeo 1/5: Sobre la recursividad
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 2/5: Factorial, mediante subrutinas anidadas
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 3/5: Factorial, mediante subrutinas recursivas
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 4/5: Recursividad en cadenas
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 5/5: Ejercicio recursivo resuelto
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
   
 ## Contenido
 
