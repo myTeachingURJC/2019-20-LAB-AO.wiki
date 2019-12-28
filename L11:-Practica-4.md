@@ -525,7 +525,7 @@ Por ejemplo, si tenemos la **cadena** "Hola", en su interior encontramos la **ca
 
 Puesto que para acceder a una cadena usamos el **puntero a su primer carácter**, basta con incrementar este puntero en una unidad para seleccionar la siguiente subcadena
 
-Como las cadenas son **estructuras recursivas**, podemos definir funciones recursivas que trabajen con ellas. Así por ejemplo, para calcular **la longitud de la cadena**, basta con **sumar 1** a la **longitud de su primera subcadena **(aquella que se obtiene al incrementar su puntero en una unidad)
+Como las cadenas son **estructuras recursivas**, podemos definir funciones recursivas que trabajen con ellas. Así por ejemplo, para calcular **la longitud de la cadena**, basta con **sumar 1** a la **longitud de su primera subcadena** (aquella que se obtiene al incrementar su puntero en una unidad)
 
 En el **lenguaje python**, si cad es una cadena, cad[1:] representa la subcadena formada por todos los caracteres menos el primero. La función recursiva para calcular la longitud de una cadena se puede definir así:
 
@@ -538,7 +538,7 @@ def len(cad):
 ```
 Usamos la propia función len() para impelmentar la función len()
 
-La **parte recursiva** representa el **caso general**: en el **patrón que se repite** en los diferentes niveles. Siempre hay un **caso particular**, **final**, que es diferente al general, donde la r**ecursividad deja de existir**. En el ejemplo de la longitud de la cadena es la **cadena nula: '\0'**. En ella ya no hay otra sub-cadena dentro. Por eso **NO es recursiva**. Hay que definir el valor de su longitud, que es 0
+La **parte recursiva** representa el **caso general**: en el **patrón que se repite** en los diferentes niveles. Siempre hay un **caso particular**, **final**, que es diferente al general, donde la **recursividad deja de existir**. En el ejemplo de la longitud de la cadena es la **cadena nula: '\0'**. En ella ya no hay otra sub-cadena dentro. Por eso **NO es recursiva**. Hay que definir el valor de su longitud, que es 0
 
 ## Actividades NO guiadas
 
