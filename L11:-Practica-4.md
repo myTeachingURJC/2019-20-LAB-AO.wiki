@@ -38,11 +38,11 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/N3QRGri929s/0.jpg)](https://www.youtube.com/watch?v=N3QRGri929s&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=46)
 
-### Vídeo 5/5: Ejercicio recursivo resuelto
+### Vídeo 5/5: Ejercicio recursivo resuelto: Longitud de una cadena
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/p498HDo3rL4/0.jpg)](https://www.youtube.com/watch?v=p498HDo3rL4&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=47)
   
 ## Contenido
 
