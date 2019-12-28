@@ -30,7 +30,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 ### Vídeo 3/5: Factorial, mediante subrutinas recursivas
 Haz click en la imagen para ver el **vídeo en Youtube**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/dSaJt7-6RmY/0.jpg)](https://www.youtube.com/watch?v=dSaJt7-6RmY&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=45)
 
 ### Vídeo 4/5: Recursividad en cadenas
 
