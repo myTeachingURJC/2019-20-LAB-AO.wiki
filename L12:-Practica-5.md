@@ -51,7 +51,9 @@ El montículo, en el simulador RARs, se encuentra situado a partir de la **direc
 
 ## Reserva dinámica de memoria
 
-Para **utilizar** la memoria disponible en el montículo se la tenemos que pedir al **sistema operativo**. Esta operación se conoce como **reserva de memoria**. La realizamos invocando el **servicio 9** del **sistema operativo**. Le pasamos como parámetro el **número de bytes** que queremos reservar, por **a0**, y devuelve la **dirección** de la zona asignada, también por a0. Este puntero siempre será **múltiplo de 4**, por lo que siempre se nos reservarán un número entero de palabras. Así, si le solicitamos que nos reserve 1 byte, en realidad nos reserva una palabra (4 bytes)
+Para **utilizar** la memoria disponible en el montículo se la tenemos que pedir al **sistema operativo**. Esta operación se conoce como **reserva de memoria**. La realizamos invocando el **servicio 9** del **sistema operativo**. Le pasamos como parámetro el **número de bytes** que queremos reservar, por **a0**, y devuelve la **dirección** de la zona asignada, también por a0
+
+Este puntero siempre será **múltiplo de 4**, por lo que siempre se nos reservarán **un número entero de palabras**. Así, si le solicitamos que nos reserve 1 byte, en realidad nos reserva una palabra (4 bytes)
 
 ### Ejemplo 1: Reserva de una palabra
 
