@@ -10,7 +10,19 @@
 
 * **Fecha**: 2019/Dic/29
  
-### Vídeo 1/x: TODO
+### Vídeo 1/3: Montículo y reserva de memoria
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/HmxxrgsbpkM/0.jpg)](https://www.youtube.com/watch?v=HmxxrgsbpkM&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=48)
+
+### Vídeo 2/3: TODO
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 3/3: TODO
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
