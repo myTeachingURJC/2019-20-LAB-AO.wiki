@@ -115,6 +115,7 @@ El servicio de reserva de memoria se denomina **SBRK**. A partir de ahora defini
 
 Como segundo ejemplo, reservaremos **dos bloques de 10 bytes**, almacenaremos **dos palabras** en cada bloque y veremos cómo quedan en **memoria**
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/reserva-03.png)
 
 ## TODO
 
