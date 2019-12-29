@@ -20,6 +20,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 * [Introducción](#introducci%C3%B3n)  
 * [El montículo (Heap)](#el-mont%C3%ADculo-heap)  
+* [Reserva dinámica de memoria](#reserva-din%C3%A1mica-de-memoria)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
