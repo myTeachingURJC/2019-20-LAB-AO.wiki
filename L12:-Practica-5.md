@@ -166,6 +166,10 @@ Así es como queda el **HEAP** al ejecutar el programa
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L11/src/heap-01.svg)
 
+### Liberando la memoria reservada
+
+Lo mismo que reservamos memoria para almacenar datos, también se puede **liberar esta memori**a para que el sistema oeprativa se la pueda asignar a otros procesos. Sin embargo, el sistema operativo del simulador RARs **NO dispone** de esta opción todavía. Así que en los ejemplos que hagamos **NO liberaremos la memoria**, aunque en **las aplicaciones reales sí que hay que hacerlo**
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L11:-Pr%C3%A1ctica-5
