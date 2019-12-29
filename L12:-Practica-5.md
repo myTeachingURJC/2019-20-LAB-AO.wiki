@@ -37,7 +37,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 ## Introducción
 
-TODO
+Los programas utilizan **estructuras de datos** para implementar los **algoritmos** para realizan los cálculos. Mediante la **memoria dinámica** podemos crear estas estructuras, y hacer que vayan **creciendo dinámicamente**, según el programa lo vaya necesitando. Aprenderemos cómo utilizar la memoria dinámica en el RISC-V y veremos **ejemplos** de cómo implementar la estructura de datos más sencilla: la **lista enlazada**
 
 ## TODO
 
