@@ -89,7 +89,7 @@ En nuestro primer **ejemplo** reservaremos una **palabra** (4 bytes) y almacenar
 
 Lo **ejecutamos** y observamos los **registros**. La dirección asignada la vemos en **a0**. Es la **0x10040000**, justamente la primer dirección del montículo. En la parte inferior, en la **ventana de visualización** de los datos seleccionamos el **Heap** y comprobamos que se ha almacenado en la primera posición el valor **0xCACABACA**
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L11/dinamica-01.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/reserva-02.png)
 
 ## TODO
 
