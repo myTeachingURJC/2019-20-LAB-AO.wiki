@@ -26,9 +26,8 @@
 [L11: Pract 4-3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L11:-Practica-4): Recursividad :heavy_check_mark:
 
 ### P5: Memoria Dinámica 
-* Compiladores  
-* Estructuras de datos
-* Memoria dinámica
+[L12](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L12:-Practica-5). Heap. Listas  
+* Lenguaje C  
 
 
 ### Ejercicios de examen
