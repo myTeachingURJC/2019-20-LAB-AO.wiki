@@ -110,6 +110,11 @@ El servicio de reserva de memoria se denomina **SBRK**. A partir de ahora defini
 	.eqv READ_CHAR    12
 ```
 
+### Ejemplo 2: Reserva de dos bloques de 10 bytes
+
+Como segundo ejemplo, reservaremos **dos bloques de 10 bytes**, almacenaremos **dos palabras** en cada bloque y veremos cómo quedan en **memoria**
+
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L11:-Pr%C3%A1ctica-5
