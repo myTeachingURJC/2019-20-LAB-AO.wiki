@@ -156,6 +156,8 @@ Como segundo ejemplo, reservaremos **dos bloques de 10 bytes**, almacenaremos **
 
 ```
 
+Lo **ejecutamos** y miramos lo que se ha almacenado en el **Heap**
+
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/reserva-03.png)
 
 ## TODO
