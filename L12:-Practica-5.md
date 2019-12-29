@@ -60,6 +60,35 @@ El puntero devuelto es **múltiplo de 4**, por lo que siempre se nos reservarán
 
 ### Ejemplo 1: Reserva de una palabra
 
+En nuestro primer **ejemplo** reservaremos una **palabra** (4 bytes) y almacenaremos el valor **0xCACABACA**. El programa es el siguiente:
+
+```asm
+#-- Ejemplo de reserva de una palabra
+	
+	.include "servicios.asm"
+	
+	.text
+
+	#-- Reserva de 1 palabra (4 bytes)
+	li a0, 4
+	li a7, 9   #-- Servicio Sbrk
+	ecall
+	
+	#-- En a0 tenemos el puntero a la zona de 
+	#-- memoria asignada
+	
+	#-- Guardamos una palabra de prueba
+	#-- en esa dirección
+	li t0, 0xCACABACA
+	sw t0, 0(a0)
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L11:-Pr%C3%A1ctica-5
