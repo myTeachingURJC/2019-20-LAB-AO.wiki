@@ -39,6 +39,14 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 Los programas utilizan **estructuras de datos** para implementar los **algoritmos** para realizan los cálculos. Mediante la **memoria dinámica** podemos crear estas estructuras, y hacer que vayan **creciendo dinámicamente**, según el programa lo vaya necesitando. Aprenderemos cómo utilizar la memoria dinámica en el RISC-V y veremos **ejemplos** de cómo implementar la estructura de datos más sencilla: la **lista enlazada**
 
+## El montículo (Heap)
+
+El **montículo** es la zona de la memoria destinada a la **reserva dinámica**. Es una zona que **crece hacia arriba** (hacia direcciones altas) y al igual que la pila, va variando su tamaño. El **mapa de memoria** que incluye todas las zonas que ya conocemos es este 
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L11/src/mapa-memoria.svg?sanitize=true)
+
+El montículo, en el simulador RARs, se encuentra situado a partir de la dirección 0x1004000. Es una zona de memoria que **controla el sistema operativo**, y por tanto tenemos que usar una **llamada al sistema** para reservar la memoria dinámica que queramos usar
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L11:-Pr%C3%A1ctica-5
