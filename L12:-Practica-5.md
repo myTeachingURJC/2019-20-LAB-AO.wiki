@@ -23,6 +23,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 * [Reserva dinámica de memoria](#reserva-din%C3%A1mica-de-memoria)  
   * [Ejemplo 1: Reserva de una palabra](#ejemplo-1-reserva-de-una-palabra)  
   * [Ejemplo 2: Reserva de dos bloques de 10 bytes](#ejemplo-2-reserva-de-dos-bloques-de-10-bytes)  
+  * [Liberando la memoria reservada](#liberando-la-memoria-reservada)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
