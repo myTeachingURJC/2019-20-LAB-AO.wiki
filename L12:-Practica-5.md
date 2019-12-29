@@ -44,9 +44,9 @@ Los programas utilizan **estructuras de datos** para implementar los **algoritmo
 
 El **montículo** es la zona de la memoria destinada a la **reserva dinámica**. Es una zona que **crece hacia arriba** (hacia direcciones altas) y al igual que la pila, va variando su tamaño. El **mapa de memoria** que incluye todas las zonas que ya conocemos es este 
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L11/src/mapa-memoria.svg?sanitize=true)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/monticulo-01.png)
 
-El montículo, en el simulador RARs, se encuentra situado a partir de la dirección 0x1004000. Es una zona de memoria que **controla el sistema operativo**, y por tanto tenemos que usar una **llamada al sistema** para reservar la memoria dinámica que queramos usar
+El montículo, en el simulador RARs, se encuentra situado a partir de la **dirección 0x1004000**. Es una zona de memoria que **controla el sistema operativo**, y por tanto tenemos que usar una **llamada al sistema** para reservar la **memoria dinámica** que queramos usar
 
 ## TODO
 
