@@ -387,6 +387,14 @@ Como ejemplo, creamos una **lista con 3 nodos**, cuyos datos serán 1, 2 y 3. Ba
 	ecall
 ```
 
+(Pantallazo)  
+
+(Dibujo cómo queda en memoria)
+
+(Dibujo: creación consecutiva)
+
+### Imprimiendo la lista
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L11:-Pr%C3%A1ctica-5
