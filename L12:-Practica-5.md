@@ -193,7 +193,7 @@ En este apartado vamos a ver todos los **conceptos generales** comunes a **todas
 
 ### Creando bloques
 
-Ya sabemos reservar bloques de memoria. Lo representamos de la siguiente manera:
+Ya sabemos **reservar bloques de memoria**. Lo representamos de la siguiente manera:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-01.png)
 
