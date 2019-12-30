@@ -409,6 +409,73 @@ En este dibujo se muestra el **Heap**, y cómo la lista creada está **mapeada**
 
 ### Imprimiendo la lista
 
+Para **imprimir los valores** almacenados en la lista, hay que **visitar todos los nodos**, empezando por el apuntado por **puntero de acceso**. Esta operación se denomina **recorrer la lista**
+
+Como ejemplo, vamos a **imprimir la lista** creado en los apartados anteriores, que contiene los números 1, 2 y 3. Lo haremos usando un **algoritmo iterativo** y uno **recursivo**
+
+#### Algoritmo iterativo
+
+Para recorrer la lista utilizaremos un **puntero índice** que irá apuntando a los nodos de la lista de forma secuencia. Este puntero inicialmente será igual al **puntero de acceso**
+
+Si este **puntero es NULL**, entonces hemos **terminado** de recorrer la lista. De lo contrario, se trata de un nodo. Leemos el **número** contenido en este nodo y lo **imprimimos**. A continuación leemos el **puntero al siguiente nodo** (campo NEXT) y se lo asignamos a nuestro puntero índice
+
+La función para imprimir la lista es **print(**), y como argumento se le pasa el **puntero de acceso**
+
+El **código** es el siguiente:
+
+```asm
+#--------------------------------------
+#-- Subrutina: Imprimir el contenido de una lista enlazada
+#-- 
+#-- ENTRADA: 
+#--   a0: Puntero al primer elemento de la lista
+#--
+#-- SALIDA: Ninguna
+#------------------------------------------------------------
+
+	.include "servicios.asm"
+	
+	.globl print
+	
+	#---- Informacion sobre el nodo
+	.eqv NEXT 0  #-- Offset del campo NEXT
+	.eqv NUM 4   #-- Offset del campo NUM
+	
+	.text
+print:	
+	#-- Usamos t0 para recorer la lista
+	mv t0, a0
+
+next:	
+	#-- Comprobar si hemos llegado al final
+	#-- Si el puntero es NULL, terminamos
+	beq t0, zero, fin
+
+	#-----Hay nodo: Imprimir su valor
+	#-- Leer numero
+	lw a0, NUM(t0)
+	
+	#-- Imprimirlo en la consola
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Imprimir un salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Actualizar t0 para apuntar al siguiente nodo
+	#-- t0 = t0->next
+	lw t0, NEXT(t0)
+	
+	#-- Repetir
+	b next
+	
+fin:	
+	#-- Terminar
+	ret
+``` 
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L11:-Pr%C3%A1ctica-5
