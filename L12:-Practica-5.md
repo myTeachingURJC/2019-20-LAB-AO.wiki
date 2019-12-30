@@ -220,6 +220,8 @@ Ahora los bloques se dice que están **enlazados**. Son por tanto parte de la **
 
 También vemos que el nodo 2 está **referenciado** dos veces. Está apuntado por el nodo 1 y por el registro a0
 
+Si ahora usamos el registro a0 para otra cosa, perdemos una referencia, y la estructura de datos que nos queda la representamos de esta forma
+
 
 
 ## TODO
