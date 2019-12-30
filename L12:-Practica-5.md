@@ -209,6 +209,10 @@ Por ello, si ahora **queremos crear otro bloque**, tendremos que **guardar** el 
  
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-03.png)
 
+## Enlazando bloques
+
+
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L11:-Pr%C3%A1ctica-5
