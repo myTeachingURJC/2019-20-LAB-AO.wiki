@@ -38,6 +38,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [Liberando la memoria reservada](#liberando-la-memoria-reservada)  
 * [Estructuras de datos](#estructuras-de-datos)  
   * [Creando bloques](#creando-bloques)
+  * [Enlazando bloques](#enlazando-bloques)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
@@ -210,6 +211,7 @@ Por ello, si ahora **queremos crear otro bloque**, tendremos que **guardar** el 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-03.png)
 
 ## Enlazando bloques
+
 
 
 
