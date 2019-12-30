@@ -212,6 +212,11 @@ Por ello, si ahora **queremos crear otro bloque**, tendremos que **guardar** el 
 
 ## Enlazando bloques
 
+Estos bloques de memoria los podemos **enlazar entre sí**, de forma que un **bloque contenga la dirección de otro bloque**. En el ejemplo que estamos haciendo, si **almacenamos a0** en la **primera palabra** del bloque 1, hacemos que el bloque 1 apunte al 2. Esto lo conseguimos con la instrucción:  *sw a0, 0(s0)*
+
+
+
+
 
 
 
