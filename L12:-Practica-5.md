@@ -194,7 +194,7 @@ Ya sabemos reservar bloques de memoria. Lo representamos de la siguiente manera:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-01.png)
 
-El sistema operativo nos devuelve la **dirección del bloque reservado** en a0. Es un **puntero** a ese bloque. Lo representamos mediante una **flecha** que sale del registro a0 y llega a la base del bloque: es la dirección de la **primera palabra** almacenada en el bloque
+El sistema operativo nos devuelve la **dirección del bloque reservado** en a0. Es un **puntero** a ese bloque. Lo representamos mediante una **flecha** que sale del registro a0 y llega a la base del bloque: es la dirección de la **primera palabra** del bloque
 
  
 
