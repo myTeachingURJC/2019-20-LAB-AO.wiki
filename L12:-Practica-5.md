@@ -186,7 +186,7 @@ Lo mismo que reservamos memoria para almacenar datos, también se puede **libera
 
 ## Estructuras de datos
 
-
+La **memoria dinámica** la usamos para construir **estructuras de datos**, cuyo **tamaño es variable** con la ejecución del programa. Ejemplo de estructuras de datos son las [listas](https://es.wikipedia.org/wiki/Lista_enlazada), [colas](https://es.wikipedia.org/wiki/Cola_(inform%C3%A1tica)), [pilas](https://es.wikipedia.org/wiki/Pila_(inform%C3%A1tica)), [árboles](https://es.wikipedia.org/wiki/%C3%81rbol_(inform%C3%A1tica)), etc.
 
 ## TODO
 
