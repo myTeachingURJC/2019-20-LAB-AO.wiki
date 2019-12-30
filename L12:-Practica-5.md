@@ -188,6 +188,16 @@ Lo mismo que reservamos memoria para almacenar datos, también se puede **libera
 
 La **memoria dinámica** la usamos para construir **estructuras de datos**, cuyo **tamaño es variable** con la ejecución del programa. Ejemplo de estructuras de datos son las [listas](https://es.wikipedia.org/wiki/Lista_enlazada), [colas](https://es.wikipedia.org/wiki/Cola_(inform%C3%A1tica)), [pilas](https://es.wikipedia.org/wiki/Pila_(inform%C3%A1tica)), [árboles](https://es.wikipedia.org/wiki/%C3%81rbol_(inform%C3%A1tica)), etc.
 
+En este apartado vamos a ver todos los **conceptos generales** comunes a **todas las estructuras de datos**, y en el siguiente lo aplicaremos a una estructura concreta: la lista enlazada
+
+Ya sabemos reservar bloques de memoria. Lo representamos de la siguiente manera:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-01.png)
+
+El sistema operativo nos devuelve la **dirección del bloque reservado** en a0. Es un **puntero** a ese bloque. Lo representamos mediante una **flecha** que sale del registro a0 y llega a la base del bloque: es la dirección de la **primera palabra** almacenada en el bloque
+
+ 
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L11:-Pr%C3%A1ctica-5
