@@ -512,6 +512,8 @@ Ahora lo **ejecutamos**. Vemos que se imprime en la consola, en orden inverso. C
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/lista-08.png)
 
+#### Algoritmo recursivo
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L11:-Pr%C3%A1ctica-5
