@@ -240,9 +240,14 @@ Una de las **estructuras básicas** es la [lista enlazada](https://es.wikipedia.
 
 En una lista **todos los nodos son iguales**: tienen el **mismo tamaño** y la **misma estructura**. Cada nodo tiene **dos campos**: uno con **datos** y otro con un **puntero al siguiente nodo**
 
-Los elementos de la lista se denominan **nodos** y en ellos hay un campo que **apunta** hacia el **siguiente nodo**. Este es un ejemplo de una **representación** de una lista simplemente enlazada, de **3 nodos**
+Este es un ejemplo de una **representación** de una lista simplemente enlazada, de **3 nodos**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/lista-01.png)
+
+El nodo 3 es el último. Esto lo indicamos almacenando el **valor 0** en su puntero al siguiente campo. A este valor 0 lo llamamos **NULL**. Decimos que un **puntero está a NULL** cuando no está apuntando a ningún nodo. Gráficamente lo indicamos con el **símbolo** de **conexión a tierra**
+
+Accedemos al **primer elemento** de la lista mediante un **puntero de acceso**. A partir de acceder al primer nodo, ya podemos saltar a los siguientes nodos y leer información de ellos o modificarlos
+
 
 
 ## TODO
