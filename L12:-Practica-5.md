@@ -226,6 +226,10 @@ Si ahora usamos el registro a0 para otra cosa, perdemos una referencia, y la est
 
 **Todos los nodos están referenciados**. Para acceder al nodo 1 hay que usar el registro s0. Y para acceder al nodo 2 la primera palabra del nodo 1
 
+### Creando estructuras complejas
+
+
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L11:-Pr%C3%A1ctica-5
