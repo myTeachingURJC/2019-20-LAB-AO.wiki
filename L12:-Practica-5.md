@@ -233,6 +233,7 @@ Si ahora usamos el registro a0 para otra cosa, perdemos una referencia, y la est
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-06.png)
 
+## Listas enlazadas
 
 ## TODO
 
