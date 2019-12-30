@@ -359,7 +359,32 @@ El **nodo creado** lo representamos así:
 
 Como ejemplo, creamos una **lista con 3 nodos**, cuyos datos serán 1, 2 y 3. Basta con **llamar tres veces** consecutivas a la **función de crear nodo**, pasándolole como argumento del **campo NEXT** el puntero al nodo anteriormente creado, y como argumento para el **campo NUM** los números 1, 2 y 3 respectivamente
 
+```asm
+#-- Ejemplo de creación de una lista enlazada
+#-- de tres nodos, inicializada con los valores
+#-- 1,2 y 3
 
+	.include "servicios.asm"
+
+	.text
+	
+
+	#-- Crear un nodo nuevo, inicializa a 1
+	mv a0, zero
+	li a1, 1
+	jal create		
+		
+	#-- Crear otro nodo, inicializado a 2
+	li a1, 2
+	jal create
+	
+	#-- Crear otro nodo, inicializado a 3
+	li a1, 3
+	jal create
+	
+	li a7, EXIT
+	ecall
+```
 
 ## TODO
 
