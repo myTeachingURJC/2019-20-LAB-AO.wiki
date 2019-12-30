@@ -198,8 +198,13 @@ El sistema operativo nos devuelve la **dirección del bloque reservado** en a0. 
 
 Es muy importante **NO perder nunca el puntero a ese bloque**. Si lo perdemos, no tendremos ninguna manera de acceder a él, dado que el sistema operativo nos lo ha asignado y la dirección donde está no la hemos elegido nosotros: no la conocemos
 
+Por ello, si ahora **queremos crear otro bloque**, tendremos que **guardar** el puntero del bloque, que tenemos ahora en a0, en otro registro o en otra posición de memoria. Por ejemplo, vamos a guardarlo en s0. Esto lo representamos gráficamente así:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-02.png)
+
+**Tenemos dos punteros**, que apuntan al **mismo bloque**. Ahora ya podemos reservar un **nuevo bloque** cuya dirección se guardará en a0. Como lo hemos copiado previamente, no lo perdemos. Ahora tenemos dos bloques con su dos punteros para acceder a ellos
  
+
 
 ## TODO
 
