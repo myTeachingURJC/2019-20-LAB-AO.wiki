@@ -41,6 +41,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [Enlazando bloques](#enlazando-bloques)
   * [Creando estructuras complejas](#creando-estructuras-complejas)  
 * [Listas enlazadas](#listas-enlazadas)  
+  * [Ejemplo: Lista de números enteros](#ejemplo-lista-de-n%C3%BAmeros-enteros)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
