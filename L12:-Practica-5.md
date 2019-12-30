@@ -190,6 +190,8 @@ La **memoria dinámica** la usamos para construir **estructuras de datos**, cuyo
 
 En este apartado vamos a ver todos los **conceptos generales** comunes a **todas las estructuras de datos**, y en el siguiente lo aplicaremos a una estructura concreta: la lista enlazada
 
+### Creando bloques
+
 Ya sabemos reservar bloques de memoria. Lo representamos de la siguiente manera:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-01.png)
