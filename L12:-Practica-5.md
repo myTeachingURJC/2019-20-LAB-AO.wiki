@@ -43,8 +43,8 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 * [Listas enlazadas](#listas-enlazadas)  
   * [Ejemplo: Lista de números enteros](#ejemplo-lista-de-n%C3%BAmeros-enteros)  
   * [Creando un nodo](#creando-un-nodo)  
-  * [Creando la lista](#creando-la-lista)
-* TODO
+  * [Creando la lista](#creando-la-lista)  
+  * [Imprimiendo la lista](#imprimiendo-la-lista)  
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
