@@ -37,6 +37,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [Ejemplo 2: Reserva de dos bloques de 10 bytes](#ejemplo-2-reserva-de-dos-bloques-de-10-bytes)  
   * [Liberando la memoria reservada](#liberando-la-memoria-reservada)  
 * [Estructuras de datos](#estructuras-de-datos)  
+  * [Creando bloques](#creando-bloques)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
