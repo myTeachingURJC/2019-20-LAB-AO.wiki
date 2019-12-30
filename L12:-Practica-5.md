@@ -253,6 +253,11 @@ Accedemos al **primer elemento** de la lista mediante un **puntero de acceso**. 
 
 Para practicar vamos a trabajar con una **lista de número enteros**. Los nodos tienen **dos palabras** (8 bytes). La situada en la dirección más baja es el **puntero al siguiente nodo**. Este campo lo llamaremos **NEXT**. La siguiente palabra, situada en el **offset 4**, contendrá el número entero. Este campo lo llamamos **NUM**
 
+Esta es la **estructura de los nodos**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/lista-02.png)
+
+TODO
 
 ## TODO
 
