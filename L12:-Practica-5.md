@@ -327,7 +327,29 @@ create:
 	#-- En a0 se devuelve el puntero al nuevo nodo
 	ret
 ```
+Para probar la **subrutina create()** y comprobar que funciona bien, usamos este **programa principal**, que crea un **nodo** con un **1** en el **campo NUM** y un **0** en **NEXT**
 
+```asm
+#-- Prueba de la creación de un nodo
+
+	.include "servicios.asm"
+
+	.text
+	
+	#-- Crear un nodo con NUM=1, NEXT=0
+	mv a0, zero
+	li a1, 1
+	jal create
+	
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+Lo **ejecutamos**, seleccionamos la visualización del **HEAP** y comprobamos que primero hay almacenado un 0 y luego un 1
+
+(Screenshot)
 
 TODO
 
