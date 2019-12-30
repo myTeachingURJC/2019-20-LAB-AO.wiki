@@ -238,7 +238,12 @@ Si ahora usamos el registro a0 para otra cosa, perdemos una referencia, y la est
 
 Una de las **estructuras básicas** es la [lista enlazada](https://es.wikipedia.org/wiki/Lista_enlazada). Usaremos una **lista simplemente enlazada** para aprender cómo implementarla en el ensamblador del RISC-V
 
-En estas listos **todos los nodos son iguales**: tienen el **mismo tamaño** y la **misma estructura**. Cada nodo tiene **dos campos**: uno con **datos** y otro con un **puntero al siguiente nodo**
+En una lista **todos los nodos son iguales**: tienen el **mismo tamaño** y la **misma estructura**. Cada nodo tiene **dos campos**: uno con **datos** y otro con un **puntero al siguiente nodo**
+
+Los elementos de la lista se denominan **nodos** y en ellos hay un campo que **apunta** hacia el **siguiente nodo**. Este es un ejemplo de una **representación** de una lista simplemente enlazada, de **3 nodos**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/lista-01.png)
+
 
 ## TODO
 
