@@ -257,6 +257,10 @@ Esta es la **estructura de los nodos**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/lista-02.png)
 
+Este es el aspecto que tiene la lista cuando hemos introducido los valores 1, 2 y 3:
+
+(Dibujo)
+
 TODO
 
 ## TODO
