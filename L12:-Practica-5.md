@@ -349,7 +349,9 @@ Para probar la **subrutina create()** y comprobar que funciona bien, usamos este
 
 Lo **ejecutamos**, seleccionamos la visualización del **HEAP** y comprobamos que primero hay almacenado un 0 y luego un 1
 
-(Screenshot)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/lista-04.png)
+
+El **nodo creado** lo representamos así:
 
 TODO
 
