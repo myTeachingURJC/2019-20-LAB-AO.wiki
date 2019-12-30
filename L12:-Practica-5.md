@@ -10,19 +10,31 @@
 
 * **Fecha**: 2019/Dic/29
  
-### Vídeo 1/3: Montículo y reserva de memoria
+### Vídeo 1/5: Montículo y reserva de memoria
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/HmxxrgsbpkM/0.jpg)](https://www.youtube.com/watch?v=HmxxrgsbpkM&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=48)
 
-### Vídeo 2/3: Estructuras de datos
+### Vídeo 2/5: Estructuras de datos
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/Be_KfKUn3KM/0.jpg)](https://www.youtube.com/watch?v=Be_KfKUn3KM&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=49)
 
-### Vídeo 3/3: TODO
+### Vídeo 3/5: Listas enlazadas
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/4DnPxY-VNvc/0.jpg)](https://www.youtube.com/watch?v=4DnPxY-VNvc&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=50)
+
+### Vídeo 4/5: Recorriendo una lista de manera iterativa
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Vídeo 5/5: Recorriendo una lista de manera recursiva
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
