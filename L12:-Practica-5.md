@@ -248,6 +248,10 @@ En todos los nodos hay un campo que contiene el **enlace al siguiente nodo**: es
 
 Accedemos al **primer elemento** de la lista mediante un **puntero de acceso**. A partir de acceder al primer nodo, ya podemos saltar a los siguientes nodos y leer información de ellos o modificarlos
 
+### Ejemplo: Lista de números enteros
+
+
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L11:-Pr%C3%A1ctica-5
