@@ -477,6 +477,41 @@ fin:
 	ret
 ``` 
 
+Para probarlo ampliamos el **programa principal** que ya teníamos, para llamar a la **función print** una vez creada la lista:
+
+```asm
+#-- Ejemplo de creación de una lista enlazada
+#-- Luego se imprime
+
+	.include "servicios.asm"
+
+	.text
+	
+	#-- Crear un nodo nuevo, inicializa a 1
+	mv a0, zero
+	li a1, 1
+	jal create		
+		
+	#-- Crear otro nodo, inicializado a 2
+	li a1, 2
+	jal create
+	
+	#-- Crear otro nodo, inicializado a 3
+	li a1, 3
+	jal create
+	
+	#-- Imprimir la lista
+	#-- Se pasa por a0 el puntero a la lista
+	jal print
+
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+Ahora lo **ejecutamos**. Vemos que se imprime en la consola, en orden inverso. Claro, es por el orden en el que hemos creado la lista (por la izquierda)
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/lista-08.png)
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L11:-Pr%C3%A1ctica-5
