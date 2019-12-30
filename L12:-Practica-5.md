@@ -222,7 +222,7 @@ También vemos que el nodo 2 está **referenciado** dos veces. Está apuntado po
 
 Si ahora usamos el registro a0 para otra cosa, perdemos una referencia, y la estructura de datos que nos queda la representamos de esta forma
 
-![https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-05.png]
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-05.png)
 
 **Todos los nodos están referenciados**. Para acceder al nodo 1 hay que usar el registro s0. Y para acceder al nodo 2 la primera palabra del nodo 1
 
