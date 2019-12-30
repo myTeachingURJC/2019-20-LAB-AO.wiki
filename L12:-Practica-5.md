@@ -353,7 +353,13 @@ Lo **ejecutamos**, seleccionamos la visualización del **HEAP** y comprobamos qu
 
 El **nodo creado** lo representamos así:
 
-TODO
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/lista-05.png)
+
+### Creando la lista
+
+Como ejemplo, creamos una **lista con 3 nodos**, cuyos datos serán 1, 2 y 3. Basta con **llamar tres veces** consecutivas a la **función de crear nodo**, pasándolole como argumento del **campo NEXT** el puntero al nodo anteriormente creado, y como argumento para el **campo NUM** los números 1, 2 y 3 respectivamente
+
+
 
 ## TODO
 
