@@ -257,9 +257,9 @@ Esta es la **estructura de los nodos**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/lista-02.png)
 
-Este es el aspecto que tiene la lista cuando hemos introducido los valores 1, 2 y 3:
+Este es el aspecto que tiene la lista cuando hemos introducido los **valores 1, 2** y **3**:
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/lista-03.png)
 
 Para que sea más fácil su implementación, **esta lista crece hacia la izquierda**, de forma que el primer número introducido en realidad es el último en la lista, y el último introducido está en el primer nodo
 
