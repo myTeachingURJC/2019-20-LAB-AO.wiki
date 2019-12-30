@@ -263,6 +263,8 @@ Este es el aspecto que tiene la lista cuando hemos introducido los **valores 1, 
 
 Para que sea más fácil su implementación, **esta lista crece hacia la izquierda**, de forma que el primer número introducido en realidad es el último en la lista, y el último introducido está en el primer nodo
 
+### Creando un nodo
+
 TODO
 
 ## TODO
