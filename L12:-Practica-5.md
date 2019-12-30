@@ -229,6 +229,9 @@ Si ahora usamos el registro a0 para otra cosa, perdemos una referencia, y la est
 
 ### Creando estructuras complejas
 
+**Combinando** estas dos acciones simples: **creación** de un bloque y **enlazado**, construimos estrucutras de datos mucho **más complejas**. En el caso más **general**, los nodos puedes ser todos diferentes entre sí, y estar enlazados con muchos otros nodos (no sólo con uno)
+
+
 
 
 ## TODO
