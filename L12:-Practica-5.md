@@ -391,11 +391,9 @@ Lo **ejecutamos**. Vemos en el HEAP cómo efectivamente están los **3 nodos**. 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/lista-06.png)
 
+En este dibujo se muestra el **Heap**, y cómo la lista creada está **mapeada** en él
 
-
-(Dibujo cómo queda en memoria)
-
-(Dibujo: creación consecutiva)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/lista-07.png)
 
 ### Imprimiendo la lista
 
