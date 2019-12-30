@@ -279,7 +279,7 @@ La **información del nodo** la definimos en **constantes**: su tamaño y el off
 
 De esta forma el **acceso a los campos** es más sencillo y **menos propenso a errores**. Así, Por ejemplo, para **leer el número** almacenado hay que utilizar esta instrucción:
 
-```
+```asm
   lw t0, NUM(a0)
 ```
 
