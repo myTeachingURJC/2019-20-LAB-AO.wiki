@@ -266,6 +266,69 @@ Para que sea más fácil su implementación, **esta lista crece hacia la izquier
 
 ### Creando un nodo
 
+Empezamos creando la **subrutina create()** para crear un nodo e inicializarlo. La subrutina recibe los valores de los campos NEXT y NUM por los registros **a0** y **a1** respectivamente y reserva **8 bytes** de memoria. **Almacena** los valores de los campos y devuelve por **a0** el puntero al nuevo nodo
+
+La **información del nodo** la definimos en **constantes**: su tamaño y el offset de cada uno de los campos:
+
+```asm
+#---- Informacion sobre el nodo
+  .eqv TAM 8   #-- Tamaño del nodo
+  .eqv NEXT 0  #-- Offset del campo NEXT
+  .eqv NUM 4   #-- Offset del campo NUM
+```
+
+De esta forma el **acceso a los campos** es más sencillo y **menos propenso a errores**. Así, Por ejemplo, para **leer el número** almacenado hay que utilizar esta instrucción:
+
+```
+  lw t0, NUM(a0)
+```
+
+La **subrutina completa** es la siguiente:
+
+```asm
+#-- de la lista
+#-- ENTRADAS: 
+#--    a0: puntero al siguiente nodo
+#--    a1: Numero a almacenar en ese nodo
+#--
+#-- SALIDAS:
+#--    a0: Puntero al nodo creado
+#-----------------------------------------------------
+
+	.include "servicios.asm"
+	
+	.globl create
+	
+	#---- Informacion sobre el nodo
+	.eqv TAM 8   #-- Tamaño del nodo
+	.eqv NEXT 0  #-- Offset del campo NEXT
+	.eqv NUM 4   #-- Offset del campo NUM
+	
+	.text 
+	
+create:
+
+	#-- Guardar los argumentos pasados en t0 y t1 respectivamente
+	mv t0, a0
+	mv t1, a1
+
+	#-- Crear un nodo nuevo
+	li a0, TAM
+	li a7, SBRK
+	ecall
+	
+	#-- a0 apunta al nuevo nodo
+	
+	#-- Inicializar los campos a los valores t0 y t1 (pasados como parametros)
+	sw t0, NEXT(a0)
+	sw t1, NUM(a0)
+
+	#-- Terminar
+	#-- En a0 se devuelve el puntero al nuevo nodo
+	ret
+```
+
+
 TODO
 
 ## TODO
