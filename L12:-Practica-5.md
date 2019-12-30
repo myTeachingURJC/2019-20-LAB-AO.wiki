@@ -40,6 +40,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [Creando bloques](#creando-bloques)
   * [Enlazando bloques](#enlazando-bloques)
   * [Creando estructuras complejas](#creando-estructuras-complejas)  
+* [Listas enlazadas](#listas-enlazadas)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
