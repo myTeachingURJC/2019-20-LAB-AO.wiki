@@ -202,9 +202,9 @@ Por ello, si ahora **queremos crear otro bloque**, tendremos que **guardar** el 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-02.png)
 
-**Tenemos dos punteros**, que apuntan al **mismo bloque**. Ahora ya podemos reservar un **nuevo bloque** cuya dirección se guardará en a0. Como lo hemos copiado previamente, no lo perdemos. Ahora tenemos dos bloques con su dos punteros para acceder a ellos
+**Tenemos dos punteros**, que apuntan al **mismo bloque**. Ahora ya podemos reservar un **nuevo bloque** cuya dirección se guardará en a0. Como lo hemos copiado previamente, no lo perdemos. Ahora tenemos **dos bloques** con su **dos punteros** para acceder a ellos
  
-
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-03.png)
 
 ## TODO
 
