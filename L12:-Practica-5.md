@@ -387,7 +387,11 @@ Como ejemplo, creamos una **lista con 3 nodos**, cuyos datos serán 1, 2 y 3. Ba
 	ecall
 ```
 
-(Pantallazo)  
+Lo **ejecutamos**. Vemos en el HEAP cómo efectivamente están los **3 nodos**. El primer campo de cada nodo contiene la **dirección del siguiente nodo**, salvo el primero que contiene **0**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/lista-06.png)
+
+
 
 (Dibujo cómo queda en memoria)
 
