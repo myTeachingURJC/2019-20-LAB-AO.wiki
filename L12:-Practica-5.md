@@ -621,20 +621,27 @@ TODO: Función recursiva para calcular al longitud de la lista de números
 
 ### Ejercicio 5
 
-
+TODO: Iterativo: Calcular la suma de los números de la lista
 
 ### Ejercicio 6
 
+TODO: REcursivo: Calcular la suma de los números de la lista
+
 ### Ejercicio 7
 
+TODO: Lista de cadenas: almacenar la lista de cadenas. Imprimrla de forma iterativa
 
 ### Ejercicio 8 
 
+TODO: Idem: imprimirla de forma recursiva
 
 ### Ejercicio 9
 
+TODO: Lista de caracteres. Imprimirla de forma iterativa
+
 ### Ejercicio 10
 
+TODO: Lista de caracteres. Encontrar caracter e imprimir la lista desde ese caracter hacia adelante
 
 # Autores
 
