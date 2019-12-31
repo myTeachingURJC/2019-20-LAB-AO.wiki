@@ -523,7 +523,7 @@ En el ejemplo que estamos haciendo, según el **puntero de acceso** a la lista u
 
 El **algoritmo** que implementaremos para **imprimir la lista** de forma **recursiva** es el siguiente:
 
-```asm
+```python
 def print_list(l):
    #-- Es una lista vacia?
    if len(l) == 0:  
