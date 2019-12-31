@@ -515,6 +515,10 @@ Ahora lo **ejecutamos**. Vemos que se imprime en la consola, en orden inverso. C
 
 #### Algoritmo recursivo
 
+Las **listas**, al igual que sucecía con las cadenas, son **elementos recursivos**. Dentro de ellas encontramos otras listas. Hay un patrón estructural que se repite a varios niveles. Por ello podemos utilizar también algoritmos recursivos
+
+
+
 ## TODO
 
 https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L11:-Pr%C3%A1ctica-5
