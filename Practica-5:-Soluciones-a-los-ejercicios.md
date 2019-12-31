@@ -146,6 +146,117 @@ fin:
 
 #### Ejercicio 3  
 
+Esta es la implementación de la **función len()**, usando un algoritmo iterativo:
+
+```asm
+#------- Calcular la longitud de una lista 
+#---- Algoritmo iterativo
+#--- SUBRUTINA len
+#--   ENTRADAS: 
+#--     a0: Puntero de acceso a la lista
+#--
+#--   DEVUELVE:
+#--     a0: Número de nodos en la lista
+#----------------------------------------------
+	
+	.globl len
+	
+	#-- Informacion sobre la lista
+	.eqv NUM 4
+	.eqv NEXT 0
+	
+len:
+	#-- Usamos t0 como contador
+	li t0, 0
+	
+next:
+	#-- Si a0 es NULL, terminar
+	beq a0, zero, fin
+	
+	#-- Es un nodo. INcrementar el contador
+	addi t0, t0, 1
+	
+	#-- Apuntar al siguiente nodo
+	lw a0, NEXT(a0)
+	
+	#-- Repetir
+	b next
+	
+fin:
+
+	#-- Devolver en a0 la longitud
+	mv a0, t0
+
+	ret
+```
+
+y este es el **programa principal** modificado:
+
+```asm
+#-- Solución al ejericico 3
+#-- Programa principal
+
+	.include "servicios.asm"
+
+	.data
+msg:	.string "Introduce numeros enteros positivos:\n"	
+msg2:   .string "\nNumero de elementos de la LISTA: "
+			
+	.text
+	
+	#-- Usamos s0 como puntero de acceso a la lista
+	#-- Inicialmente es NULL
+	li s0, 0
+	
+	#-- Imprimir mensaje
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Pedir números hasta que se introduzca uno negativo
+next:	
+	#-- Pedir Numero entero
+	li a7, READ_INT
+	ecall
+	
+	#-- Si el a0 < 0, finalizar la introduccion de numeros
+	blt a0, zero, fin
+	
+	#-- Guardar el numero en la lista
+	mv a1, a0
+	mv a0, s0
+	jal create
+	
+	#-- Guardamos en s0 la cabeza de la lista
+	mv s0, a0
+	
+	#-- repetir
+	b next
+	
+fin:
+	
+	#-- Calcular el numero de elementos de la lista
+	mv a0, s0
+	jal len
+	
+	#-- Guardar la longitud en t0
+	mv t0, a0
+	
+	#----- Mensaje 2
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall 
+	
+	#-- Imprimir su longitud
+	mv a0, t0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
 
 #### Ejercicio 4  
 
