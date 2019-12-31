@@ -690,11 +690,24 @@ Programa la subrutina **add()** para añadir un **número** al **final de la lis
 3
 ```
 
-### Ejercicio 8 
+### Ejercicio 8
 
-TODO: función append-recursiva
+Implementar la **función append()** usando este **algoritmo recursivo**, descrito en pseudo-código python:
+
+```python
+def append_list(l,n):
+   #-- Si es el ultimo elemento
+   if l.next == 0:
+     #-- Crear nodo y enlazarlo
+     #-- con la lista
+     l.next = Crete(0, n)
+   else:
+      #-- Añadir el elemento en la sublista
+      append_list(l[1:],n)
+```
 
 ### Ejercicio 9
+
 TODO: Lista de cadenas: almacenar la lista de cadenas. Imprimrla de forma iterativa
 
 
