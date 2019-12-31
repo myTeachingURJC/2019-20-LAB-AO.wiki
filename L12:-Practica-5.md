@@ -607,7 +607,9 @@ La única manera de **dominar** algo, y de comprender perfectamente todos los de
 
 ### Ejercicio 1
 
-TODO: Pedir núm. eros enteros positivos al usuario al usuario, e ir guardándolos en una lista. Se termina cuando el usuario introduce cualquier número negativo. Una vez finalizada la entrada, se imprimirá la lista en la consola
+Escribe un **programa principal** para pedir al usuario que introduzca **números enteros positivos**. Cada número introducido se añadirá a la **lista de números** Cuando se introduzca un **número negativo** se termina la fase de entrada de datos y se **imprime la lista**
+
+Reutilizar las funciones creadas en la sesión: **create()** y **print()**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/Download/Ej-01-1.gif)
 
