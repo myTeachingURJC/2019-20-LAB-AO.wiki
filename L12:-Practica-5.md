@@ -609,6 +609,8 @@ La única manera de **dominar** algo, y de comprender perfectamente todos los de
 
 TODO: Pedir núm. eros enteros positivos al usuario al usuario, e ir guardándolos en una lista. Se termina cuando el usuario introduce cualquier número negativo. Una vez finalizada la entrada, se imprimirá la lista en la consola
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/Download/Ej-01-1.gif)
+
 ### Ejercicio 2
 TODO: Print-recursivo que imprima al revés
 
