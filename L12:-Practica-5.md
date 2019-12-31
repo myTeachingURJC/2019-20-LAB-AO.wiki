@@ -682,20 +682,26 @@ Utilizar el **mismo programa principal** que en el ejercicio 5
 
 ### Ejercicio 7
 
-TODO: Lista de cadenas: almacenar la lista de cadenas. Imprimrla de forma iterativa
+Programa la subrutina **add()** para añadir un **número** al **final de la lista**. Tiene como entrada **dos argumentos**: la lista y el número a añadir al final de la lista. El **programa principal** deberá crear un nodo con el número 1 (usando la función create()) y a continuación insertar los números 2 y 3. Luego se llamará a print() para **imprimir la lista**. En la consola aparecerá:
+
+```
+1
+2
+3
+```
 
 ### Ejercicio 8 
 
 TODO: Idem: imprimirla de forma recursiva
 
 ### Ejercicio 9
+TODO: Lista de cadenas: almacenar la lista de cadenas. Imprimrla de forma iterativa
 
-TODO: Lista de caracteres. Imprimirla de forma iterativa
 
 ### Ejercicio 10
 
 TODO: Lista de caracteres. Encontrar caracter e imprimir la lista desde ese caracter hacia adelante
-
+TODO: Lista de caracteres. Imprimirla de forma iterativa
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
