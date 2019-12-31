@@ -647,7 +647,17 @@ Escribir la **función len()** que calcule la **longitud de una lista**, usando 
 
 ### Ejercicio 4
 
-TODO: Función recursiva para calcular al longitud de la lista de números
+Implementar la **función len()** para calcular la longitud de una lista usando este **algoritmo recursivo**:
+
+```asm
+def len_list(l):
+   if len(l) == 0:
+      return 0
+   else:
+      return 1 + len_list(l[1:])
+```
+
+Utilizar el **mismo programa principal** que en el ejercicio 4
 
 ### Ejercicio 5
 
