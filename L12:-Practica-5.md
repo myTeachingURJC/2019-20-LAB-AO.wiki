@@ -661,7 +661,9 @@ Utilizar el **mismo programa principal** que en el ejercicio 4
 
 ### Ejercicio 5
 
-TODO: Iterativo: Calcular la suma de los números de la lista
+Implementar la **función sum()** que realiza la suma de todos los elementos de la lista, mediante un **algoritmo iterativo**. Se le pasa como argumento el puntero a la lista y devuelve su suma.  Utilizar el **programa principal** del ejercicio 1 para introducir la lista
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/Ej-05-1.gif)
 
 ### Ejercicio 6
 
