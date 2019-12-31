@@ -640,7 +640,10 @@ En esta **animación** se muestra en funcionamiento. Los números impresos salen
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/Ej-02-1.gif)
 
 ### Ejercicio 3
-TODO: Función iterativa para calcular la longitud de la lista de números
+
+Escribir la **función len()** que calcule la **longitud de una lista**, usando un **algoritmo iterativo**. Tiene como **argumento de entrada** el puntero a la lista, y devuelve el número nodos que tiene. **Modificar** el programa principal del ejercicio 1 para que pida al usuario la lista de número, que llame a la funcion len() y que imprima la longitud de la lista
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/Ej-03-1.gif)
 
 ### Ejercicio 4
 
