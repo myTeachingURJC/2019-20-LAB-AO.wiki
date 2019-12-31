@@ -614,7 +614,30 @@ Reutilizar las funciones creadas en la sesión: **create()** y **print()**
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/Download/Ej-01-1.gif)
 
 ### Ejercicio 2
-TODO: Print-recursivo que imprima al revés
+
+Utilizar el programa principal del ejercicio 1. Crear una nueva función print() que imprime al **lista en sentido inverso**, usando este **algoritmo recursivo**:
+
+```python
+def print_inv(l):
+   #-- Es una lista vacia?
+   if len(l) == 0:  
+     #-- Si: terminar
+     return
+
+   #-- No es una lista vaica
+   else:
+     #-- Imprimir la sublista en orden inverso
+     print_inv(l[1:])
+   
+     #-- Imprimir el valor del primer nodo
+     print(l[0])
+
+     return
+```
+
+En esta **animación** se muestra en funcionamiento. Los números impresos salen en el mismo orden en que fueron introducidos
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/Ej-02-1.gif)
 
 ### Ejercicio 3
 TODO: Función iterativa para calcular la longitud de la lista de números
