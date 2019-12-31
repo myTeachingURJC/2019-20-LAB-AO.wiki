@@ -27,8 +27,8 @@
 
 ### P5: Memoria Dinámica 
 [L12: Pract 5-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L12:-Practica-5). Heap. Listas  
-* Lenguaje C  
 
+DESPEDIDA
 
 ### Ejercicios de examen
 
