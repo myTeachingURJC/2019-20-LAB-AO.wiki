@@ -603,19 +603,25 @@ El **programa principal** es el **mismo** que el que hemos usado con el algoritm
 
 ## Actividades NO guiadas
 
-TODO
+La única manera de dominar algo, y de comprender perfectamente todos los detalles es practicando. No hay más secretos que practicar, y practicar, y pensar, y equivocarse, y pensar en porqué no funciona y probar cómo arreglarlo
 
 ### Ejercicio 1
 
+TODO: Pedir números enteros positivos al usuario al usuario, e ir guardándolos en una lista. Se termina cuando el usuario introduce cualquier número negativo. Una vez finalizada la entrada, se imprimirá la lista en la consola
 
 ### Ejercicio 2
+TODO: Print-recursivo que imprima al revés
 
 ### Ejercicio 3
-
+TODO: Función iterativa para calcular la longitud de la lista de números
 
 ### Ejercicio 4
 
+TODO: Función recursiva para calcular al longitud de la lista de números
+
 ### Ejercicio 5
+
+
 
 ### Ejercicio 6
 
