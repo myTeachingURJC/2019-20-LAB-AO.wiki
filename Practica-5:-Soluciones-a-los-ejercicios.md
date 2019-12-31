@@ -306,6 +306,120 @@ fin:
 
 #### Ejercicio 5  
 
+Implementación de la **función sum()** con **algoritmo iterativo**
+
+```asm
+#------- Calcular la suma de todos los elementos de la lista
+#---- Algoritmo iterativo
+#--- SUBRUTINA sum
+#--   ENTRADAS: 
+#--     a0: Puntero de acceso a la lista
+#--
+#--   DEVUELVE:
+#--     a0: Suma de sus elementos
+#----------------------------------------------
+	
+	.globl sum
+	
+	#-- Informacion sobre la lista
+	.eqv NUM 4
+	.eqv NEXT 0
+	
+sum:
+	#-- Usamos t0 como acumulador de la suma
+	li t0, 0
+	
+next:
+	#-- Si a0 es NULL, terminar
+	beq a0, zero, fin
+	
+	#-- Es un nodo. Leer su valor
+	lw t1, NUM(a0)
+	
+	#-- Sumarlo al acumulador
+	add t0, t0, t1
+	
+	#-- Apuntar al siguiente nodo
+	lw a0, NEXT(a0)
+	
+	#-- Repetir
+	b next
+	
+fin:
+
+	#-- Devolver en a0 la suma total
+	mv a0, t0
+
+	ret
+```
+
+Este es el **programa principal**:
+
+```asm
+#-- Solución al ejericico 5
+#-- Programa principal
+
+	.include "servicios.asm"
+
+	.data
+msg:	.string "Introduce numeros enteros positivos:\n"	
+msg2:   .string "\nSuma de los elementos: "
+			
+	.text
+	
+	#-- Usamos s0 como puntero de acceso a la lista
+	#-- Inicialmente es NULL
+	li s0, 0
+	
+	#-- Imprimir mensaje
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Pedir números hasta que se introduzca uno negativo
+next:	
+	#-- Pedir Numero entero
+	li a7, READ_INT
+	ecall
+	
+	#-- Si el a0 < 0, finalizar la introduccion de numeros
+	blt a0, zero, fin
+	
+	#-- Guardar el numero en la lista
+	mv a1, a0
+	mv a0, s0
+	jal create
+	
+	#-- Guardamos en s0 la cabeza de la lista
+	mv s0, a0
+	
+	#-- repetir
+	b next
+	
+fin:
+	
+	#-- Calcular la suma de los elementos
+	#-- de la lista
+	mv a0, s0
+	jal sum
+	
+	#-- Guardar el resultado en t0
+	mv t0, a0
+	
+	#----- Mensaje 2
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall 
+	
+	#-- Imprimir resultado
+	mv a0, t0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
 
 #### Ejercicio 6  
 
