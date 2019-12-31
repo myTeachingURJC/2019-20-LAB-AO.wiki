@@ -667,7 +667,18 @@ Implementar la **función sum()** que realiza la suma de todos los elementos de 
 
 ### Ejercicio 6
 
-TODO: REcursivo: Calcular la suma de los números de la lista
+Implementar la **función sum()** para calcular la longitud de una lista usando este **algoritmo recursivo**:
+
+```asm
+def sum_list(l):
+   if len(l) == 0:
+      return 0
+   else:
+      return l[0] + sum_list(l[1:])
+```
+
+Utilizar el **mismo programa principal** que en el ejercicio 5
+
 
 ### Ejercicio 7
 
