@@ -692,7 +692,7 @@ Programa la subrutina **add()** para añadir un **número** al **final de la lis
 
 ### Ejercicio 8 
 
-TODO: Idem: imprimirla de forma recursiva
+TODO: función append-recursiva
 
 ### Ejercicio 9
 TODO: Lista de cadenas: almacenar la lista de cadenas. Imprimrla de forma iterativa
