@@ -515,13 +515,91 @@ Ahora lo **ejecutamos**. Vemos que se imprime en la consola, en orden inverso. C
 
 #### Algoritmo recursivo
 
-Las **listas**, al igual que sucecía con las cadenas, son **elementos recursivos**. Dentro de ellas encontramos otras listas. Hay un patrón estructural que se repite a varios niveles. Por ello podemos utilizar también algoritmos recursivos
+Las **listas**, al igual que sucecía con las cadenas, son **elementos recursivos**. Dentro de ellas encontramos otras listas. Hay un patrón estructural que se repite en varios niveles. Por ello podemos utilizar también **algoritmos recursivos**
 
+En el ejemplo que estamos haciendo, según el **puntero de acceso** a la lista usado, tendremos una lista de tres elementos, de dos, de uno o una lista vacía. Estas sublistas están contenidas en la lista original
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/lista-09.png)
 
-## TODO
+El **algoritmo** que implementaremos para **imprimir la lista** de forma **recursiva** es el siguiente:
 
-https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L11:-Pr%C3%A1ctica-5
+```asm
+def print_list(l):
+   #-- Es una lista vacia?
+   if len(l) == 0:  
+     #-- Si: terminar
+     return
+
+   #-- No es una lista vaica
+   else:
+     #-- Imprimir el valor
+     print(l[0])
+
+     #-- Imprimir la sublista
+     print_list(l[1:])
+     return
+```
+
+Y esta es su **implementación** en ensamblador
+
+```asm
+#--------------------------------------
+#-- Subrutina: Imprimir el contenido de una lista enlazada
+#-- Se imprime usando un algoritmo recursivo
+#-- 
+#-- ENTRADA: 
+#--   a0: Puntero a la lista a imprimir
+#--
+#-- SALIDA: Ninguna
+#------------------------------------------------------------
+
+	.include "servicios.asm"
+	
+	.globl print
+	
+	#---- Informacion sobre el nodo
+	.eqv NEXT 0  #-- Offset del campo NEXT
+	.eqv NUM 4   #-- Offset del campo NUM
+	
+	.text
+print:	
+
+	#-- Si es una lista vacia, terminar
+	beq a0, zero, fin
+
+	#-- No es una lista vacia
+	#-- Crear la pila para guardar la direccion de retorno
+	addi sp,sp,-16
+	sw ra, 12(sp)
+	
+	#-- Usamos t0 para acceder al nodo
+	mv t0, a0
+	
+	#-- Imprimir el valor del nodo
+	lw a0, NUM(t0)
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Imprimir '\n'
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Obtener el puntero al siguiente nodo
+	lw a0, NEXT(t0)
+	
+	#-- Imprimir la sublista
+	jal print
+	
+	lw ra, 12(sp)
+	addi sp,sp,16
+	
+fin:	
+	#-- Terminar
+	ret
+```
+
+El **programa principal** es el **mismo** que el que hemos usado con el algoritmo iterativo
 
 ## Actividades NO guiadas
 
