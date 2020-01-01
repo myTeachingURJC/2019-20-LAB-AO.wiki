@@ -1,5 +1,9 @@
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Portada/portada.png)
 
+|
+Este curso está refenciado en el [índice de materiales educativos](https://riscv.org/educational-materials/) de la [Fundación RISCV](https://riscv.org/) |
+|---|
+
 # Información
 
 La asignatura de **arquitectura de computadores** de la [ETSIT-URJC](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion) se imparte en diferentes grados. El material es común para todas ellas
@@ -17,9 +21,6 @@ La asignatura de **arquitectura de computadores** de la [ETSIT-URJC](https://www
 * **Vídeos**: 53
 * **Ejercicios propuestos y resueltos**: 120
 
-----
-Este curso está refenciado en el [índice de materiales educativos](https://riscv.org/educational-materials/) de la [Fundación RISCV](https://riscv.org/)
-----
 
 # Cómo hacer este curso
 
