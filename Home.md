@@ -25,7 +25,7 @@ Antes de pasar a la siguiente sesión, intenta hacer los **ejercicios propuestos
 
 Para los estudiantes de la [URJC](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion) las clases serán en vivo y en directo, y este material lo usaremos de apoyo
 
-Pero el curso está pensado para que cualquier persona de habla hispana, en cualquier parte del mundo, lo pueda hacer a su pripio ritmo
+Pero el curso está pensado para que **cualquier persona de habla hispana** lo pueda seguir, desde cualquier parte del mundo,  a su propio ritmo
 
 # Contenidos
 
