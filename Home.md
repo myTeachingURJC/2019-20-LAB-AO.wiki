@@ -56,6 +56,26 @@ Este es el primero. Haz click en la imagen para verlo
 
 * "The RISC-V Reader: An Open Architecture Atlas", David Patterson and Andrew Waterman. 2017. Disponible para descarga on-line: [Descarga libro](http://riscvbook.com/)
 
+# Curso libre, hecho con herramientas libres
+
+Todo el contenido de este curso: programas, imágenes, texto... está publicado con una **licencia libre**. En el repositorio encontrarás los **ficheros fuente** de todas las **figuras** (formato SVG), así como todos los **ficheros** con el código de los ejemplos y los ejercicios
+
+**Este material lo puedes usar con cualquier propósito**, sin necesidad de pedir permiso
+
+Estas son las **herramientas** que se han usado para la **preparación del curso**. Todas ellas son **libres**:
+
+* Sistema Operativo Ubuntu 18.04  
+* Creación de figuras: [Inkscape 0.92](https://inkscape.org/es/)
+* Retoque y procesamientos de imágenes: [Gimp 2.8](http://www.gimp.org.es/)
+* Capturas de pantalla: [Flameshot 0.5.1](https://flameshot.js.org/#/)
+* Gifs animados: [Peek 1.4.0](https://github.com/phw/peek)
+* Captura de vídeo del escritorio: [Kazam 1.4.5](https://launchpad.net/kazam)
+* Captura de vídeo con la webcam: [Guvcview 2.0.5](https://github.com/limhyon/guvcview)
+* Simulador para RISCV: [RARS 1.3-1.4](https://github.com/TheThirdOne/rars)
+* Herramientas visual de síntesis en FPGAs Lires: [Icestudio 0.5.1](https://icestudio.io/)
+* Placa FPGA para sintetizar el RISCv: [Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki)
+* PicoRISC-v para sintetizar en FPGAs libres: [RISCV-FPGA](https://github.com/Obijuan/RISC-V-FPGA)
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
