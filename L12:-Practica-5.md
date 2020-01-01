@@ -732,7 +732,12 @@ En esta **animación** se muestra el programa en funcionamiento
 
 ### Ejercicio 10
 
+Crear un **programa principal**, usando la lista del ejericicio 9, para pedir al usuario **nombres de personas** que se **almacenarán en la lista**. El usuario puede introducir todos los nombres que quiera. Finalizará cuando introduzca una **cadena nula** (Pulsando ENTER sin introducir ningún nombre).  El programa **imprimirá** la lista creada llamando a print()
+
+Un ejemplo de ejecución se muestra en esta **animación**:
+
 TODO
+
 
 # Autores
 
