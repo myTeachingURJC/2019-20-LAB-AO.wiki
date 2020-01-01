@@ -58,7 +58,7 @@ Este es el primero. Haz click en la imagen para verlo
 
 # Curso libre, hecho con herramientas libres
 
-Todo el contenido de este curso: programas, imágenes, texto... está publicado con una **licencia libre**. En el repositorio encontrarás los **ficheros fuente** de todas las **figuras** (formato SVG), así como todos los **ficheros** con el código de los ejemplos y los ejercicios
+Todo el contenido de este curso: programas, imágenes, texto... está publicado con una **licencia libre**. En el [repositorio](https://github.com/myTeachingURJC/2019-20-LAB-AO/tree/master/wiki) encontrarás los **ficheros fuente** de todas las **figuras** (formato SVG), así como todos los **ficheros** con el código de los ejemplos y los ejercicios
 
 **Este material lo puedes usar con cualquier propósito**, sin necesidad de pedir permiso
 
