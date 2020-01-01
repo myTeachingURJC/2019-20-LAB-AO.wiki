@@ -14,6 +14,8 @@ La asignatura de **arquitectura de computadores** se imparte en diferentes grado
   * [Ingeniería de Telecomunicación + Administración y Dirección de Empresas](https://www.urjc.es/estudios/doble-grado/1005-ingenieria-en-sistemas-de-telecomunicacion-administracion-y-direccion-de-empresas). 4º curso. 1er cuatrimestre (Q1). 6 créditos. L3.208
   * [Ingeniería en Tecnologías de la Telecomunicación + Ingeniería Aeroespacial en Aeronavegación](https://www.urjc.es/estudios/doble-grado/693-ingenieria-en-tecnologias-de-la-telecomunicacion-ingenieria-aeroespacial-en-aeronavegacion)
 * **Descripción**: Comprender la estructura, funcionamiento y diseño de los computadores, así como su programación a nivel de sistemas. Utilizaremos la arquitectura más moderna: [RISC-V](https://es.wikipedia.org/wiki/RISC-V)
+* **Vídeos**: 53
+* **Ejercicios propuestos y resueltos**: 120
 
 # Cómo hacer este curso
 
