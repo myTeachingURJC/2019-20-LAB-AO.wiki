@@ -37,11 +37,11 @@ Pero el curso está pensado para que **cualquier persona de habla hispana** lo p
 
 # VIDEOS
 
-Además de los contenidos en la wiki, se han publicado [una serie de vídeos de apoyo](https://www.youtube.com/watch?v=GYvBAHdkRwk&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx) en Youtube
+Además de los contenidos en la wiki, hay una colección de [53 vídeos de apoyo](https://www.youtube.com/watch?v=GYvBAHdkRwk&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx) en Youtube
 
 Este es el primero. Haz click en la imagen para verlo
 
-### Vídeo 1: Simulando el "Hola Mundo" con el RARs
+### Vídeo 1/53: Simulando el "Hola Mundo" con el RARs
 
 [![Click to see the youtube video](http://img.youtube.com/vi/GYvBAHdkRwk/0.jpg)](https://www.youtube.com/watch?v=GYvBAHdkRwk&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx)
 
