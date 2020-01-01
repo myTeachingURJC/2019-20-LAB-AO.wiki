@@ -671,9 +671,183 @@ El **programa principal** es el mismo que el del ejercicio 8
 
 #### Ejercicio 9  
 
+Implementación de la **función create_str()**:
+
+```asm
+#-- Crear un nodo inicializado con una cadena 
+#-- pedida al usuario. Se inicializa el campo NEXT 
+#-- con el valor pasado
+#--
+#--  ENTRADAS:
+#--     a0: Puntero a almacenar al campo next
+#--
+#--  SALIDAS:
+#--     a0: Puntero al nuevo nodo creado
+#--------------------------------------------------------
+
+	.include "servicios.asm"
+	
+	.globl create_str
+	
+	#-- Informacion del nodo
+	.eqv NEXT 0
+	.eqv STR  4
+	
+	 #-- Tamaño del nodo: 20 bytes para la cadena y 4 para el puntero
+	.eqv TAM  24 
+	.eqv MAX_STR 20  #-- Tamaño de la cadena
+	
+	.text
+	
+	
+create_str:	
+	
+	#-- a0 Contiene se debe guardar en NEXT
+	#-- Lo movemos a a1 para no perderlo
+	mv a1, a0
+	
+	#-- Crear un nodo nuevo
+	li a0, TAM
+	li a7, SBRK
+	ecall 
+	
+	#-- a0 contiene el puntero al nodo
+	#-- Lo movemos a t0 para no perderlo
+	mv t0, a0
+	
+	#-- Inicializar los campos
+	sw a1, NEXT(t0)
+	sw zero, STR(t0)
+	
+        #-- a0 apunta al campo str
+	addi a0,t0,STR
+	
+	#-- Pedir cadena al usuario y guardarla en 
+	#-- el campo STR
+	li a1, MAX_STR
+	li a7, READ_STRING
+	ecall
+	
+	#-- Devolver el puntero al nodo creadd
+	mv a0, t0
+	
+	ret
+```
+
+* Implementación de la **función print()**:
+
+```asm
+#---------------------------------------
+#-- Subrutina para imprimir todas las cadenas
+#-- contenidas en los nodos de la lista
+#--
+#--  ENTRADAS:  
+#--    a0: Puntero a la lista
+#--
+#--  SALIDAS:
+#--    Ninguna
+#-----------------------------------------------
+
+	.include "servicios.asm"
+	
+	.globl print
+	
+	#-- Informacion del nodo
+	.eqv NEXT 0
+	.eqv STR  4
+	
+	.text
+	
+print:
+
+	#-- Usamos t0 para recorrer la lista
+	mv t0, a0
+
+next:
+	#-- Si el puntero es NULL, terminamos
+	beq t0, zero, fin
+
+	
+	#-- a0 apunta al campo 	
+	addi a0, t0, STR
+	
+	#-- Imprimir la cadena del campo STR
+	li a7, PRINT_STRING
+	ecall 
+	
+	#-- Apuntar al siguiente nodo
+	lw t0, NEXT(t0)
+	
+	#-- Repetir
+	b next
+	
+fin:
+	ret
+```
+
+* **Programa principal**:
+
+```asm
+#-- Solución al ejercicio 9
+#-- Programa principal
+
+	.include "servicios.asm"
+	
+	
+	#-- Informacion del nodo
+	.eqv NEXT 0
+	.eqv STR  4
+	
+	 #-- Tamaño del nodo: 20 bytes para la cadena y 4 para el puntero
+	.eqv TAM  24 
+	.eqv MAX_STR 20  #-- Tamaño de la cadena
+	
+	.data
+msg:	.string "\nIntroduce dos cadenas:\n"
+msg2:   .string "\nContenido de la LISTA:\n"
+	
+	.text
+	
+	#-- Pedir dos cadenas al usuario
+	#-- Imprimir mensaje 1
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Crear el primer nodo
+	li a0, 0
+	jal create_str
+	
+	
+	#-- a0 contiene el puntero al nodo, inicializado
+	#-- con NEXT = 0
+	#-- STR = Cadena introducida por el usuario
+	
+	#-- Crear el segundo nodo
+	jal create_str
+	
+	mv t0, a0
+	
+	#-- Imprimir mensaje 2
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	
+	mv a0, t0
+	
+	#-- Imprimir la lista
+	jal print
+	
+	
+	li a7, EXIT
+	ecall 
+```
+
 
 #### Ejercicio 10  
 
+TODO
 
 # Autores
 
