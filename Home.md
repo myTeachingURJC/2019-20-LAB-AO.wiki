@@ -2,7 +2,7 @@
 
 # Información
 
-La asignatura de **arquitectura de computadores** se imparte en diferentes grados. El material es común para todas ellas
+La asignatura de **arquitectura de computadores** de la [ETSIT-URJC](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion) se imparte en diferentes grados. El material es común para todas ellas
 
 * **Grados**:
   * [Ingeniería de Sistemas Audiovisuales y Multimedia](https://www.urjc.es/estudios/grado/637-ingenieria-en-sistemas-audiovisuales-y-multimedia). 4º curso. 1er cuatrimestre (Q1). 6 créditos. Laboratorio: L3.209
