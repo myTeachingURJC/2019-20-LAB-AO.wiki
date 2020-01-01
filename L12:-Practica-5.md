@@ -727,13 +727,13 @@ Así, el **tamaño** de cada nodo será de 24 bytes: 4 bytes para el campo NEXT 
 
 En esta **animación** se muestra el programa en funcionamiento
 
-
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/Ej-09-1.gif)
 
 
 ### Ejercicio 10
 
-TODO: Lista de caracteres. Encontrar caracter e imprimir la lista desde ese caracter hacia adelante
-TODO: Lista de caracteres. Imprimirla de forma iterativa
+TODO
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
