@@ -4,7 +4,9 @@
 
 * **Tiempo**: 2h
 * **Objetivos de la sesión**:
-  * TODO
+  * Aprender a reservar memoria
+  * Entender la base de las estructuras de datos
+  * Saber programar listas enlazadas
 
 ## Vídeos
 
