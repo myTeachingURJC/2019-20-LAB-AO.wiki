@@ -4,7 +4,7 @@
 
 ## Sesiones de Prácticas
 
-### P1: Simulador RARs :heavy_check_mark:
+### P1: Simulador RARs 
 
 [L1: Práctica 1-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1). RARs    
 [L2: Práctica 1-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-Practica-1). Ensamblador  
@@ -12,17 +12,17 @@
 
 ### P2: E/S mapeada. Llamadas al sistema  
 
-[L4: Pract 2-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L4:-Practica-2). E/S mapeada:heavy_check_mark:  
-[L5: Práctica 2-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L5:-Practica-2): Inst. ecall:heavy_check_mark:  
+[L4: Pract 2-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L4:-Practica-2). E/S mapeada  
+[L5: Práctica 2-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L5:-Practica-2): Inst. ecall  
 [L6: Prác 2-3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L6:-Practica-2): Cadenas  
 
 ### P3: Bucles y Saltos condicionales  
-[L7: Práct 3-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L7:-Practica-3): Bucles y saltos:heavy_check_mark:  
+[L7: Práct 3-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L7:-Practica-3): Bucles y saltos  
 [L8: Práct 3-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L8:-Practica-3): Cadenas II  
 
 ### P4: Subrutinas  
 [L9: Pract 4-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L9:-Practica-4): Subrut. Nivel-1 
-[L10: Pract 4-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L10:-Practica-4): La pila:heavy_check_mark:   
+[L10: Pract 4-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L10:-Practica-4): La pila   
 [L11: Pract 4-3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L11:-Practica-4): Recursividad 
 
 ### P5: Memoria Dinámica 
