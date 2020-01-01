@@ -736,7 +736,7 @@ Crear un **programa principal**, usando la lista del ejericicio 9, para pedir al
 
 Un ejemplo de ejecución se muestra en esta **animación**:
 
-TODO
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/Ej-10-1.gif)
 
 
 # Autores
