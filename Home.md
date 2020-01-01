@@ -17,6 +17,10 @@ La asignatura de **arquitectura de computadores** de la [ETSIT-URJC](https://www
 * **Vídeos**: 53
 * **Ejercicios propuestos y resueltos**: 120
 
+----
+Este curso está refenciado en el [índice de materiales educativos](https://riscv.org/educational-materials/) de la [Fundación RISCV](https://riscv.org/)
+----
+
 # Cómo hacer este curso
 
 Este es un curso **totalmente práctico**. Para realizarlo necesitarás un **ordenador** (con cualquier sistema operativo) y el [simulador RARs](https://github.com/TheThirdOne/rars)
