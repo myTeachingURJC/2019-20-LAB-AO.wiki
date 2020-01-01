@@ -15,6 +15,18 @@ La asignatura de **arquitectura de computadores** se imparte en diferentes grado
   * [Ingeniería en Tecnologías de la Telecomunicación + Ingeniería Aeroespacial en Aeronavegación](https://www.urjc.es/estudios/doble-grado/693-ingenieria-en-tecnologias-de-la-telecomunicacion-ingenieria-aeroespacial-en-aeronavegacion)
 * **Descripción**: Comprender la estructura, funcionamiento y diseño de los computadores, así como su programación a nivel de sistemas. Utilizaremos la arquitectura más moderna: [RISC-V](https://es.wikipedia.org/wiki/RISC-V)
 
+# Cómo hacer este curso
+
+Este es un curso **totalmente práctico**. Para realizarlo necesitarás un **ordenador** (con cualquier sistema operativo) y el [simulador RARs](https://github.com/TheThirdOne/rars)
+
+El curso lo debes seguir de manera **secuencial**, empezando por la [sesión 1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1). Los conceptos se introducen de forma práctica, uno tras otro. En cada nueva sesión aparecen conceptos que se apoyan en los anteriores
+
+Antes de pasar a la siguiente sesión, intenta hacer los **ejercicios propuestos**. En el apartado de soluciones encuentrarás las soluciones, comentadas. Pero recuerda, para dominar algo y comprenderlo perfectamente hay que practicarlo. Y mucho. Haz los ejercicios
+
+Para los estudiantes de la [URJC](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion) las clases serán en vivo y en directo, y este material lo usaremos de apoyo
+
+Pero el curso está pensado para que cualquier persona de habla hispana, en cualquier parte del mundo, lo pueda hacer a su pripio ritmo
+
 # Contenidos
 
 * **Práctica 1**: El simulador RARS. Ensamblador. Segmento de código. Segmento de dato. Variables
