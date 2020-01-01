@@ -710,7 +710,24 @@ def append_list(l,n):
 
 ### Ejercicio 9
 
-TODO: Lista de cadenas: almacenar la lista de cadenas. Imprimrla de forma iterativa
+Queremos trabajar con cadenas en vez de con números enteros. Para ello necesitamos crear una lista enlazada que contenga cadenas. Cada nodo tiene la siguiente estructura:
+
+* **Campo STR**: Contiene una cadena de caracteres como máximo. El offset del campo STR es 4
+* **Campo NEXT**: Puntero al siguiente nodo. El offset del campo NEXT es 0
+
+Así, el **tamaño** de cada nodo será de 24 bytes: 4 bytes para el campo NEXT (1 palabra>) y 20 bytes para el campo STR (5 palabras)
+
+**Se pide**:
+
+* Escribir el código de la **subrutina create_str()** para crear un **nodo** de esta lista. Tiene **un parámetro de entrada** que es el **campo NEXT** a asignar al nodo creado. En el **campo STR** se guarda la cadena introducida por el usuario, llamando al **servicio READ_STRING**. La función create_str() no imprime ninguna cadena en la consola, sólo se queda esperando a que el usuario introduzca la cadena. Se devuelve el puntero al nodo creado
+
+* Escribir el código de la **función print()** que imprime todas las cadenas contenidas en la lista. Como parámetro se le pasa el puntero a la lista, y no devuelve nada
+
+* Escribir un **programa principal** de prueba, que cree **dos nodos** enlazados de esta lista, llamando dos veces consecutivas a **create_str()**, y luego llamando a **print()** para imprimir la lista creada. La lista de dos nodos creada crece hacia la izquierda (igual que en la lista de números enteros usada en esta sesión)
+
+En esta **animación** se muestra el programa en funcionamiento
+
+
 
 
 ### Ejercicio 10
