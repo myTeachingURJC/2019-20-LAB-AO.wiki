@@ -25,14 +25,11 @@
 
 ## Solución comentada
 
-
-
-
-
+TODO
 
 ## Solución
 
-Los cuatro ficheros pedidos son los siguientes:
+Los **cuatro ficheros** pedidos son los siguientes:
 
 * **Fichero len.s**
 
