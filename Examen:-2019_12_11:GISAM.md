@@ -4,7 +4,7 @@
 
 * **Tiempo**: 2h 
 * **Objetivo**:
-  *  Resolver el problema de examen de la convocatoria ordinadira con fecha 2019/Dic/11
+  *  Resolver el problema de examen de la convocatoria ordinadira de GISAM, con fecha 2019/Dic/11
   
 ## Contenido
 
