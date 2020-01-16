@@ -32,7 +32,8 @@
 
 ### Ejercicios de examen
 
-[Simulacro examen 1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Ejercicios-1)
+[Simulacro examen 1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Ejercicios-1)  
+[GISAM. Ordinario. 2019-Dic-11](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-2019_12_11:GISAM)  
  
 ### SOLUCIONES  
 [Práctica 1: Sesiones 1,2 y 3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/SOLUCIONES-a-los-ejercicios)  
