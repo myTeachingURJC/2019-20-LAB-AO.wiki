@@ -1,4 +1,4 @@
-![]()
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-12-11-Examen-practicas-ASA2/Portada/Portada.png)
 
 # Examen convocatoria ordinaria: 2019-12-11. GISAM
 
