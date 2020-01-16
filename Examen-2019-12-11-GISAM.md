@@ -1,6 +1,6 @@
 ![]()
 
-# Examen convocatoria ordinaria: 2020-12-11. GISAM
+# Examen convocatoria ordinaria: 2019-12-11. GISAM
 
 * **Tiempo**: 2h 
 * **Objetivo**:
