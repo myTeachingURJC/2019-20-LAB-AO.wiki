@@ -4,6 +4,7 @@
 
 * **Tiempo**: 2h
 * **Fechas**: 
+  * Robótica: Viernes, 21-Febrero-2020
   * SAM: Miércoles, 02-Octubre-2019
   * Teleco: Viernes,04-Octubre-2019  
 * **Objetivos de la sesión**: 
