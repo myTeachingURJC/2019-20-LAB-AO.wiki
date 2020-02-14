@@ -172,7 +172,7 @@ A partir de ahora, para mover contenido entre los registros, usaremos sempre la 
 
 ### ¿Por qué hay pseudo-instrucciones?
 
-Uno de los **criterios de diseño del RISC-V** es el de tener el **menos número posible de instrucciones**. Al tener pocas instrucciones, el procesador se puede implementar usando una **menor superficie de silicio**, por lo que en cada oblea cabrán más procesadores, y el **precio bajará**
+Uno de los **criterios de diseño del RISC-V** es el de tener el **menor número posible de instrucciones**. Al tener pocas instrucciones, el procesador se puede implementar usando una **menor superficie de silicio**, por lo que en cada oblea cabrán más procesadores, y el **precio bajará**
 
 El RISC-V consigue disminuir el número de instrucciones mediante dos enfoques:
 
