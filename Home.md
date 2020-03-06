@@ -34,16 +34,6 @@ Para los estudiantes de la [URJC](https://www.urjc.es/universidad/facultades/esc
 
 Pero el curso está pensado para que **cualquier persona de habla hispana** lo pueda seguir, desde cualquier parte del mundo,  a su propio ritmo
 
-# Contenidos
-
-* **Práctica 1**: El simulador RARS. Ensamblador. Segmento de código. Segmento de dato. Variables
-  * [L1: Rars. Toma de contacto. Hola mundo. Instrucción addi](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1)
-    * [Vídeo 1](https://www.youtube.com/watch?v=GYvBAHdkRwk&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx)
-* **Práctica 2**: Entrada/Salida. Llamadas al sistema.
-* **Práctica 3**: Bucles. Saltos condicionales
-* **Práctica 4**: Llamada a subrutinas. Pila. Recursividad
-* **Práctica 5**: Memoria dinámica. Listas
-
 # VIDEOS
 
 Además de los contenidos en la wiki, hay una colección de [53 vídeos de apoyo](https://www.youtube.com/watch?v=GYvBAHdkRwk&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx) en Youtube
@@ -57,6 +47,16 @@ Este es el primero. Haz click en la imagen para verlo
 ### Vídeo 53/53: Despedida. Motivaciones del curso. Se puede usar como vídeo de introducción :-)
 
 [![Click to see the youtube video](http://img.youtube.com/vi/_rgiGgKmmjo/0.jpg)](https://www.youtube.com/watch?v=_rgiGgKmmjo&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=53)
+
+# Contenidos
+
+* **Práctica 1**: El simulador RARS. Ensamblador. Segmento de código. Segmento de dato. Variables
+  * [L1: Rars. Toma de contacto. Hola mundo. Instrucción addi](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1)
+    * [Vídeo 1](https://www.youtube.com/watch?v=GYvBAHdkRwk&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx)
+* **Práctica 2**: Entrada/Salida. Llamadas al sistema.
+* **Práctica 3**: Bucles. Saltos condicionales
+* **Práctica 4**: Llamada a subrutinas. Pila. Recursividad
+* **Práctica 5**: Memoria dinámica. Listas
 
 
 # Profesores
