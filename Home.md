@@ -51,7 +51,7 @@ Este es el primero. Haz click en la imagen para verlo
 # Contenidos
 
 * **Práctica 1**: El simulador RARS. Ensamblador. Segmento de código. Segmento de dato. Variables
-  * [L1: Rars]((https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1)): Toma de contacto. Hola mundo. Instrucción addi]
+  * [L1: Rars](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1): Toma de contacto. Hola mundo. Instrucción addi]
     * [Vídeo 1](https://www.youtube.com/watch?v=GYvBAHdkRwk&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx)
 * **Práctica 2**: Entrada/Salida. Llamadas al sistema.
 * **Práctica 3**: Bucles. Saltos condicionales
