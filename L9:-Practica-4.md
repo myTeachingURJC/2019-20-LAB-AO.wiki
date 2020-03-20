@@ -772,7 +772,7 @@ msg_saludo: .string "Hola!\n"
 	ecall
 	#-----------------------------------------
 ```
-2. **Modificar** la implementación para que el **programa principal** se encuentre en un fichero: *Ej1-main1.s* y la **función saludar** en otro: *saludar.s*. Ejecutarlo y comprobar que el funcionamiento es igual. Ambos ficheros tiene que tener las direcivas **.text** y **.data** para indicar al ensamblador qué es **código** y qué son **datos** (dato que ambas partes tienen tanto código como datos) 
+2. **Modificar** la implementación para que el **programa principal** se encuentre en un fichero: *Ej1-main1.s* y la **función saludar** en otro: *saludar.s*. Ejecutarlo y comprobar que el funcionamiento es igual. Ambos ficheros tiene que tener las direcivas **.text** y **.data** para indicar al ensamblador qué es **código** y qué son **datos** (dado que ambas partes tienen tanto código como datos) 
 
 3. **Modificar** el programa principal para que **llame a la función saludar 2 veces** y nos aparezca el saludo dos veces por tanto (no usar bucle, sino simplemente llamar a la función dos veces seguidas)
 
