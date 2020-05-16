@@ -486,7 +486,7 @@ add x5, x4, x3  #-- x5 = x4 + x3
 * **Asignar** al registro **x7** el valor del registro **x6**
 
 ```asm
-add x7, x6, x0  #-- x6 = x5 + 0 = x5
+add x7, x6, x0  #-- x7 = x6 + 0 = x6
 ```
 
 * **Incrementar** el registro **x8** en las unidades que indica **x3**
