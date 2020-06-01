@@ -35,6 +35,7 @@
 [Simulacro examen 1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Ejercicios-1)  
 [GISAM. Ordinario. 2019-Dic-11](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-2019_12_11:GISAM)  
 [TELECO. Ordinario. 2019-Dic-13](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-2019_12_13:Teleco)  
+[Robótica. Ordinario. 2020-Jun-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-2020_06_01:Rob%C3%B3tica)  
  
 ### SOLUCIONES  
 [Práctica 1: Sesiones 1,2 y 3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/SOLUCIONES-a-los-ejercicios)  
