@@ -18,270 +18,327 @@
 
 ## Enunciado
 
-* Aquí está disponible el [Enunciado en PDF](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-12-11-Examen-practicas-ASA2/2019-12-exam1-Enunciado.pdf)
-* **Animación** con un **ejemplo** del funcionamiento del programa:
-
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-12-11-Examen-practicas-ASA2/Enunciado.gif)
+* Aquí está disponible el [Enunciado en PDF](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2020-07-03-Examen-Practicas-GISAM/2020-07-03-exam-Enunciado.pdf)
+* [Plantillas entregadas](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2020-07-03-Examen-Practicas-GISAM/Plantilla.zip)
 
 ## Solución comentada
 
-TODO
+PENDIENTE
 
 ## Solución
 
 Los **cuatro ficheros** pedidos son los siguientes:
 
-* **Fichero len.s**
+* **Fichero mult.s**
 
 ```asm
-#------------------------------------------------------------------
-#- SUBRUTINA: len(cad)
-#-- Calcular la longitud de una cadena
-#-- Como final de cadena se usa \0 y \n
-#-- ENTRADAS:
-#--    a0: Puntero a la cadena
-#-- SALIDAS:
-#--    a0: Longitud de la cadena
-#------------------------------------------------------------------
 
-	.globl len
-	
 	.text
 	
-len:
-
-	#-- Es una subrutina hoja: no hace falta guardar la direccion de retorno
-	#-- en la pila (ya está en ra)
+	.globl mult
 	
-	#-- Usamos t0 como contador de caracteres
+	
+# -----------------------------------------------------
+# --- Funcion mult(a,b): Calcular a * b
+# -- Entradas:
+#--  a0: Primero operando  
+#--  a1: Segundo operando
+#-- Salidas
+#--   a0: a*b
+#-------------------------------------------------------  	
+mult:
+
+	#-- Se trata de una funcion hoja, por lo que no es necesario
+	#-- crear la pila para almacenar la direccion de retorno
+	
+	# -- El resultado de la multiplicacion se calcula
+	# -- en el registro temporal t0
 	li t0, 0
 	
-bucle:
-	#-- Leer el caracter
-	lb t1, 0(a0)
+	# -- Se utiliza un bucle para realizar a0 veces la operación
+	# -- t0 = t0 + a1
+bucle:	
+	#--- Si a0 = 0, terminar
+	beq a0, zero, fin
 	
-	#-- Si es 0 terminar
-	beq t1, zero, fin
+	# -- Calcular t0 = t0 + a1
+	add t0, t0, a1
 	
-	#-- Si es '\n', terminar
-	li t2, '\n'
-	beq t1, t2, fin
+	#-- Decremebtar a0
+	addi a0, a0, -1
 	
-	#-- Es un caracter diferente de 0 y '\n'
-	#-- Incrementar el contador de caracteres
-	addi t0, t0, 1
-	
-	#-- Apuntar al siguiente caracter
-	addi a0, a0, 1
-	
-	#-- Repetir
 	b bucle
-
-fin:
-	#-- Devolver la longitud de la cadena por a0
-	mv a0, t0
-
-	ret
-```
-
-* **Fichero reverse.s**
-
-```asm
-#-------------------------------------------------------
-#--  SUBRUTINA: Reverse(cad)
-#--  
-#--  ENTRADA:
-#--   a0: Puntero a la cadena a imprimir al reves
-#--
-#--  SALIDAS:
-#--   Ninguna
-#-------------------------------------------------------
-
-	.eqv PRINT_CHAR 11
-
-	.globl reverse
-
-	.text
-	
-reverse:  
-
-	#-- Ultimo nivel: Si la cadena es "'\n'" o "" 
-	lb t0, 0(a0)      ### DEBUG: REVERSE
-	beq t0, zero, terminar
-	
-	li t1, '\n'
-	beq t0, t1, terminar
-	
-	#------- Algoritmo recursivo
-	
-	#-- Es necesario crear la pila
-	addi sp, sp, -16
-	
-	#-- Guardar la direccion de retonro
-	sw ra, 12(sp)
-
-
-	#-- Guardar el puntero a la cadena actual, para no
-	#-- perderlo al llamar a reverse
-	sw a0, 8(sp)
-
-	#-- Obtener la subcadena
-	addi a0, a0, 1
-	
-	#-- Imprimir la subcadena al reves
-	jal reverse
-	
-
-	#-- Recuperar puntero de la pila
-	lw a0, 8(sp)
 		
-	#-- Imprimir el primer caracter
-	lb a0, 0(a0)
-	li a7, PRINT_CHAR
-	ecall
-
-	#-- Recuperar la direccion de retorno
-	lw ra, 12(sp)
-	
-	#-- Liberar la pila
-	addi sp, sp, 16
-
-	b fin
-
-	#-- Ultimo nivel
-terminar:
-        #-- Aqui llega en el ultimo nivel
-        #-- ESta es una instruccion nula, que se usa para poner un breakpoint
-        #-- y saber el valor del sp en este último nivel
-        addi zero, zero, 0  #--- ULTIMO NIVEL
-        #-- El valor del sp es: 0x7fffefac
-fin:
-	#-- Imprimir la cadena 
-
+fin:	
+	#-- Devolver el resultado
+	mv a0, t0
 	ret
 ```
 
-* **Fichero procesar.s**
+* **Fichero test_mult.s**
 
 ```asm
-#-------------------------------------------------------------------------
-#-- SUBRUTINA: Procesar(cad)
-#--
-#-- Imprimir a longitud de la cadena y la cadena al revés
-#-- Para obtener la longitud se invoca a la funcion len()
-#-- Para imprimir del revés se llama a la función reverse()
-#--
-#--  ENTRADAS:
-#--    a0: Puntero a la cadena a procesar
-#--
-#--  SALIDAS:
-#--    Ninguna
-#------------------------------------------------------------------------
+##---------------------------------------------
+#  Programa de prueba de la multiplicacion  
+#----------------------------------------------
 
-	.globl procesar
-
-	.eqv PRINT_STRING  4
-	.eqv PRINT_INT     1
+	# -- Servicio de Exit del S.O
+	.eqv EXIT        10 
+	.eqv PRINT_STRING 4 
+	.eqv PRINT_INT    1
+	.eqv READ_INT     5
+	.eqv PRINT_CHAR   11
 
 	.data
-msg1:   .string "\nLongitud cadena: "
-msg2:   .string "\nCadena invertida: "
+
+msg1:   .string "Introduce un numero entero no negativo: "
+msg2:   .string " * "
+msg3:   .string " = "
+
 	.text
 	
-procesar:
+	# -- Pedir un numero al usuario
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall 
+	
+	li a7, READ_INT
+	ecall
+	
+	#-- Almacenar el numero en s0
+	mv s0, a0
+	
+	#-- Bucle para calcular la tabla de multiplicar
+	#-- Se usa el registro s1 como contador (0...10)
+	li s1, 0
+	
+bucle:	
+	#--- Imprimir el mensaje del calculo: "Digito" * "numero" = "Resultado"
+	#-- Imprimir el numero del usuario
+	mv a0, s0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Imprimir la cadeba " * "
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprmir el contador
+	mv a0, s1
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Imprimir el igual
+	la a0, msg3
+	li a7, PRINT_STRING
+	ecall
+	
+	# -- Realizar la multiplicacion s0 * s1
+	mv a0, s0
+	mv a1, s1
+	jal mult
+	
+	mv t0, a0
+	
+	# ------ Imprimir el resultado
+	# -- Resultado
+	mv a0, t0
+	li a7, PRINT_INT
+	ecall
+	
+	# --- Imprimir un salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#--- Incrementar el contador
+	addi s1, s1, 1
+	
+	# -- Si s1 es menor a 11, repetir 
+	li t0, 11
+	blt s1, t0, bucle 
+	
+	# -- La tabla está completa
+	
+	# -- Terminar
+	li a7, EXIT
+	ecall
+```
 
-	#-- Es una funcion intermedia
-	#-- Hay que crear la pila para guardar la direccion de retorno
+* **Fichero exp.s**
+
+```asm
+
+	.text 
+	
+	.globl exp
+
+# ---------------------------------------------
+# - Funcion exp(a, n): Calcula a elevado a n 	
+# * ENTRADAS
+#   a0: base (>=0)
+#   a1: Exponente (>0)
+# * SALIDAS:
+#   a0: Devuelve el resultado (a elevado a n)
+#----------------------------------------------
+			
+exp:
+
+	#-- Se trata de una funcion intermdia, que llama a otra función
+	#-- Por tanto debemos crear la pila para guardar la direcion de retorno
 	addi sp, sp, -16
-
+	
 	#-- Guardar la direccion de retorno
 	sw ra, 12(sp)
 	
-	#-- Almacenar la direccion de la cadena para no perderla
-	sw a0, 8(sp)
-    	
-    	#---- Imprimir mensaje 1
-    	la a0, msg1
-    	li a7, PRINT_STRING
-    	ecall
-    	
-    	#------ Calcular la longitud de la cadena, llamandando a la funcion len()
-    	lw a0, 8(sp)
-    	jal len
-    	
-    	#-- Imprimir la longitud
-    	li a7, PRINT_INT
-    	ecall
-    	
-    	#--- Imprimir mensaje 2
-    	la a0, msg2
-    	li a7, PRINT_STRING
-    	ecall
-    	
-    	#-- Recuperar el puntero de la cadena
-    	lw a0, 8(sp)
-    	
-    	#-- Imprimir la cadena invertida
-    	jal reverse
-
-	#-- Recuperar la direccion de retorno
-	lw ra, 12(sp)
+	#-- El registro s0 lo usamos para almacenar la base
+	#-- El registro s1 para el exponenete
+	#-- Para NO violar el convenio, tenemos que guardarlos en la pila 
+	#-- ya que deben tener su valor original al terminar
+	sw s0, 8(sp) 
+	sw s1, 4(sp)
 	
-	#-- Liberar la pila
-	addi sp, sp, 16
+	#-- El calculo intermedio lo guardamos en s2, por lo que
+	#-- hay que preservar s2 primero en la pila
+	sw s2, 0(sp)
+	
+	mv s0, a0  #-- Mover la base a s0
+	mv s1, a1  #-- Mover el exponente a s1 
+	
+	
+	#-- El resultado de los calculos intermedios lo guardamos
+	#-- en s2, Inicialmente s2 = 1
+	li s2, 1
+	
+	#-- Bucle que realiza el cálculo
+bucle:	
+		
+	# -- Calcular base * s2 (Multiplicar la base por el resultado parcial)
+	mv a0, s0 #-- Base
+	mv a1, s2 #-- Resultado parcial
+	jal mult
+	
+	#-- El resultado lo guardamos en s2
+	mv s2, a0 
+	
+	#-- Decrementar el exponente (que lo usamos de contador)
+	addi s1, s1, -1
+	
+	#-- Cuando sea 0 hemos terminado
+	bgt s1, zero, bucle
+	
+	
+	#-- Hemos terminado
+	#-- El resultado se devuelve por a0
+	mv a0, s2
+	
+	#-- Recuperar los registros estáticos de la pila 
+	lw s0, 8(sp)
+	lw s1, 4(sp)
+	lw s2, 0(sp)
 
+        #- Recuperar la direccion de retorno
+        lw ra, 12(sp)
+        
+	# -- Recuperar la pila
+	addi sp, sp, 16
 	ret
 ```
 
-* Fichero: **main.s**
+* Fichero: **test_exp.s**
 
 ```asm
-#----- PROGRAMA PRINCIPAL
+##---------------------------------------------
+#  Programa de prueba de la multiplicacion  
+#----------------------------------------------
 
-         #-- Servicios del sistema operativo
-         .eqv EXIT          10
-         .eqv PRINT_STRING  4
-         .eqv READ_STRING   8
-         .eqv MAX 100
-    
-         .data
-msg1:    .string "\n\nIntroduce cadena: "        
-cad:     .space MAX
-        
-    .text
+	# -- Servicio de Exit del S.O
+	.eqv EXIT        10 
+	.eqv PRINT_STRING 4 
+	.eqv PRINT_INT    1
+	.eqv READ_INT     5
+	.eqv PRINT_CHAR   11
 
-    #-- Repetir el bucle hasta que se introduzca la cadena nula "\n"
-    #-- (Pulsar enter sin introducir nada)
-    
-bucle:        
-    #-- Imprimir mensaje 1
-    la a0, msg1
-    li a7, PRINT_STRING
-    ecall 
-    
-    #-- Pedir cadena al usuario
-    la a0, cad
-    li a1, MAX
-    li a7, READ_STRING
-    ecall
-    
-    #-- Si el primer caracter es '\n' terminar
-    lb t0, 0(a0)
-    li t1, '\n'
-    beq t0, t1, fin 
-    
-    #-- Llamar a la funcion de procesar
-    la a0, cad
-    jal procesar
-            
-    #-- Repetir
-    b bucle
-    
-fin:    
-    
-    #--- Terminar
-    li a7, EXIT
-    ecall
+	.data
+
+msg1:   .string "Introduce la base (no negativo): "
+msg2:   .string " ^ "
+msg3:   .string " = "
+
+	.text
+	
+	li a0, 2
+	li a1, 2
+	jal exp
+	
+	# -- Pedir un numero al usuario
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall 
+	
+	li a7, READ_INT
+	ecall
+	
+	#-- Almacenar el numero en s0
+	mv s0, a0
+	
+	#-- Bucle para calcular la tabla de potencias
+	#-- Se usa el registro s1 como contador (1...10)
+	li s1, 1
+	
+bucle:	
+	#--- Imprimir el mensaje del calculo: "base" ^ "exp" = "Resultado"
+	#-- Imprimir la base
+	mv a0, s0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Imprimir la cadeba " elevado a "
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprmir el contador (exponente)
+	mv a0, s1
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Imprimir el igual
+	la a0, msg3
+	li a7, PRINT_STRING
+	ecall
+	
+	# -- Realizar la operacion s0 elevaod a s1
+	mv a0, s0
+	mv a1, s1
+	jal exp
+	
+	mv t0, a0
+	
+	# ------ Imprimir el resultado
+	# -- Resultado
+	mv a0, t0
+	li a7, PRINT_INT
+	ecall
+	
+	# --- Imprimiir un salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#--- Incrementar el contador
+	addi s1, s1, 1
+	
+	# -- Si s1 es menor a 11, repetir 
+	li t0, 11
+	blt s1, t0, bucle 
+	
+	# -- La tabla está completa
+	
+	# -- Terminar
+	li a7, EXIT
+	ecall
 ```
 
 # Autores
