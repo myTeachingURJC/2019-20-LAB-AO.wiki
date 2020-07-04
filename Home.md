@@ -52,7 +52,7 @@ Este es el primero. Haz click en la imagen para verlo
 * **Práctica 1**: El simulador RARS. Ensamblador. Segmento de código. Segmento de dato. Variables
   * [Sesión L1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1): Toma de contacto con el simulador RARs. Programa Hola mundo. Instrucción addi
     * [Vídeo 1](https://www.youtube.com/watch?v=GYvBAHdkRwk&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx). Hola Mundo
-    * TODO
+    * [Vídeo 2](https://www.youtube.com/watch?v=79YWqV1Mi0s&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=2). Nuestro primer programa. Instrucción addi
 * **Práctica 2**: Entrada/Salida. Llamadas al sistema.
 * **Práctica 3**: Bucles. Saltos condicionales
 * **Práctica 4**: Llamada a subrutinas. Pila. Recursividad
