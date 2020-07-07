@@ -30,6 +30,10 @@ Los **cuatro ficheros** pedidos son los siguientes:
 
 * **Fichero division.s**
 
+Por especificaciones del enunciado, el RISC-V del proyecto que nos ha pendido **no tiene Unidad de División hardware**, esto significa que **NO TIENE INSTRUCCION DIV**.  Por eso nuestro jefe de proyecto nos pide que implementemos la división de dos números mediante software, usando el algoritmo de restas sucesivas
+
+Si usas la **instrucción DIV** estás **violando la especificación**: Por un lado porque nos piden implementar la división por software, y por otro lado porque si usas div entonces NO estás siguiente el algoritmo que nos han dado, sino que estás implementando una cosa que te has inventado tu, y no lo que te ha pedido tu jefe de proyecto
+
 ```asm
 #-- Programa para hacer la división por software
 
