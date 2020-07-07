@@ -28,391 +28,282 @@ TODO
 
 Los **cuatro ficheros** pedidos son los siguientes:
 
-* **Fichero atoi.s**
+* **Fichero division.s**
 
 ```asm
-#------------------------------------------------------------------------------------
-#-- Subrutina atoi1(char): Convertir el caracter a su numero correspondiente
-#--
-#-- Si el caracter es un digito válido ('0' - '9') se devuelve su valor
-#-- Si el caracter no es valido se devuelve -1
-#--
-#--  ENTRADAS:
-#--   a0: Caracter
-#--
-#-- SALIDA:
-#---  a0: Digito convertido a numero ó -1 si no es un digito correcto
-#------------------------------------------------------------------------------------
+#-- Programa para hacer la división por software
 
-	#-- Punto de entrada
-	.globl atoi1
-	
-	#-- Código de error
-	.eqv ERROR -1
-	
-	.text
-	
-atoi1:
-	#--- Es una función Hoja: No necesitamos almacenar la 
-	#-- direccion de retorno al nivel superior
-	
-	#-- Tampoco necesitamos preservar el valor de ningún registro
-	#-- Por tanto no creamos pila
+  .globl division
 
-        #--- Por a0 os llega el parametro de entrada
-        #--- El carácter a convertir
-        #-- Comprobamos primero si es un dígito correcto
-        #-- Si a0 < '0' ó a0 > '9', es un digito incorrecto, y hay 
-        #-- que devolver -1
-        
-	#-- Si a0 < '0' se retorna error
-	li t1, '0'
-	blt a0, t1, error	
+  .text
 	
-	#-- Si a0 > '9' se retorna error
-	li t1, '9'
-	bgt a0, t1, error
+# -----------------------------------------------------
+# - Funcion division(a,b): Calcular a / b y el resto 
+# - Entradas:
+# -   a0: Dividendo (a)
+# -   a1: Divisor (b)
+# - Salidas
+#-    a0: cociente
+#-    a1: Resto
+#------------------------------------------------------
+division: 
 	
-	#-- Es un digito valido. Convertirlo a numero
-	#-- Para ello hay que restar '0'
-	li t1, '0'
-	sub a0, a0, t1
+	# -- Inicializar cociente y resto a 0
+	li t0, 0  #-- Cociente
+	li t1, 0  #-- Resto
 	
-	#-- En a0 está el numero convertido (0 - 9)
-	b ok
-
-error:
-	li a0, ERROR
-
-ok:
+bucle:	
+	# -- Comprobar si Dividendo < Divisor (a0 < a1)
+	blt a0, a1, fin  #-- Si: hemos terminado
+	
+	#-- El divisor es mayor o igual que dividendo
+	#-- Calcular el resto r = a - b
+	sub t1, a0, a1  #-- t1 = a0 - a1
+	
+	#-- El resto es el nuevo dividendo
+	mv a0, t1
+	
+	#-- Incrementar el cociente
+	addi t0, t0, 1
+	
+	# -- Siguiente iteracion
+	b bucle
+	
+	
+fin:
+	#-- Devolver el cociente y el resto
+	mv a0, t0  #-- Cociente
+	mv a1, t1  #-- Resto	
+	
 	ret
 
 ```
 
-* **Fichero evaluar.s**
+* **Programa test-division.s**
 
 ```asm
-#----------------------------------------------------
-#-- SUBRUTINA int evaluar(cad)
-#--
-#--  Evaluar la cadena, que debe estar compuesta por números
-#--  de un solo digito y el caracter + de la suma
-#--
-#--  Ejemplo de cadenas correctas: "1+2", "1+2+3+4+5+5", "9+0+0+1+2+3"
-#--
-#--  ENTRADAS:
-#--    a0: PUntero a la cadena con la expresion
-#--
-#-- SALIDAS:
-#--    a0: Valor de la expresion
-#--        -1 en caso de error
-#----------------------------------------------------
-
-	#-- Punto de entrada
-	.globl evaluar
-
-	#-- Código de error
-	#-- Es valido tanto para lo que devuelve atoi
-	#-- como para lo que devuelve evaluar
-	.eqv ERROR -1
-
-	.text
-	
-evaluar:
-
-	#-- Es una funcion intermedia (recursiva) por lo que necesitaremos la pila para
-	#-- almacenar la direccion de retorno
-	#-- Además, la necesitamos para preservar el valor de algunos registros, ya que
-	#-- hay llamadas a subrutinas
-
-	#--- Crear la pila
-	addi sp, sp, -16
-
-	#-- Guardar la direccion de retorno
-	sw ra, 12(sp)
-
-	#-- Guardar la direccion del primer caracter,
-	#-- para no perderlo a0 para no perderlo (puntero al primer caracter)
-	sw a0, 0(sp)
-
-	#-- Leer el primer caracter. Es el operando 1 (op1)
-	lb t0, 0(a0)
-	
-	#--  if cad=="\n":
-        #--    return -1
-	li t1, '\n'
-	beq t0, t1, error
-	
-	#-- Convertir el primer digito a numero (op1)
-        #-- op1 = atoi(cad[0])
-	mv a0, t0
-	jal atoi1
-	
-	#-- Si la conversion falla, se devuelve error
-  	#-- if op1 == -1:
-        #     return -1
-	li t0, ERROR
-	beq a0, t0, error
-	
-	#-- El primer digito es un numero ok
-	#-- Lo preservamos en la pila
-	sb a0, 4(sp)
-	
-	#-- Si el siguiente carácter es “\n”, la expresion 
-        #-- tiene solo un digito: devolvermos su valor
-        #  if cad[1]=="\n":
-        #    return op1;
-	
-	lw a1, 0(sp)  #-- Recuperar puntero a la expresion
-	lb t0, 1(a1)  #-- Leer el segundo caracter
-	
-	#-- Si es \n, devolver el numero
-	li t1, '\n'
-	beq t0, t1, fin_op1
-	
-	#-- Si el segundo carácter NO es '+', se devuelve error
-        #  if cad[1]!='+':
-        #    return -1  #-- Error
-	li t1, '+'
-	bne t0, t1, error
-	
-	#-- Evaluar la expresion contenida en la subcadena desde el 
-        #-- tercer carácter hasta el final, llamando a evaluar(recursivo)
-        #-- op2 = evaluar(cad[2:])
-	addi a0, a1, 2
-	
-	#-- Llamar a evaluar
-	jal evaluar
-	
-	#-- si op2 es -1 ha habido un error
-	# if op2 == -1:
-        #   return -1
-	li t0, ERROR
-	beq a0, t0, error
-	
-	#-- Evaluar la suma del primer digito más el valor de la subcadena
-        #  return op1 + op2 
-	
-	#-- Metemos en a1 el op1, que estaba en la pila
-	lb a1, 4(sp)
-	
-	#-- Hacemos la suma de op1 + op2
-	#-- a0 = a0 + a1
-	add a0, a0, a1
-	b fin
-
-	#-- Retornar el operando 1 (que ya esta en a0)
-fin_op1:	
-	b fin
-			
-        #-- Retornar el codigo de error
-error: 
-	li a0, ERROR
-	b fin
-	
-fin:
-
-	#-- Recueprar la direcciond e retorno
-	lw ra, 12(sp)
-
-	#-- Liberar la pila
-	addi sp, sp, 16
-	
-	ret	
-```
-
-* **Fichero procesar.s**
-
-```asm
-#-------------------------------------------
-#-- Funcion int procesar()
-#--
-#-- Pedir cadena al usuario, evaluarla, imprimir el resultado y retornar, devolviendo el valor calculado
-#-- Si el usuario introduce la cadena nula, se termina con codigo de error -2
-#-- Si hay un error al evaluar, se imprime mensaje de error y se devuelve código -1
-#-- 
-#-- ENTRADAS:
-#--   Ninguna
-#--
-#-- SALIDAS:
-#--  * Si la cadena introducida por el usuario es nula, se retorna el código -2
-#--  * Si la evaluacion da un error, se retorna -1
-#--  * En caso contrario se devuelve el valor calculado
-#-------------------------------------------------------------------
-
-         #-- Codigos de los servicios del Sistema operativo
-	.eqv EXIT         10
+	.eqv EXIT 10
 	.eqv PRINT_STRING 4
-	.eqv READ_STRING  8
-	.eqv PRINT_INT    1
-	
-	#-- Codigos de retorno
-	.eqv TERMINAR -2
-	.eqv ERROR    -1
-	
-	 #-- Valor máximo de la cadena
-	.eqv MAX 100
+	.eqv READ_INT 5
+	.eqv PRINT_INT 1
 
-	 #-- Punto de entrada
-	.globl procesar
-	
-	
 	.data
-	
-	#-- Cadena que se pide al usuario, con la expresion a evaluar
-msg1:   .string "\n\nIntroduce expresion a calcular: "
-msg2:   .string "Resultado: "
-msg_err: .string "Error!\n"
-exp:	.space MAX
-	
-	
-	.text
-	
-procesar:
 
-	#-- Es una funcion intermedia. Necesitamos crear la pila
-	#-- para guardar la direccion de retorno
-	addi sp, sp, -16
-	
-	#-- Guardar la direccion de retorno
-	sw ra, 12(sp)
+msg1:   .string "\nIntroduce Dividendo: "
+msg2:   .string "Introduce Divisor: "
+msg3:   .string "Resultado:\n  Cociente: "
+msg4:   .string "\n  Resto: "
 
-	#--- Imprimir mensaje 1
+	.text 
+	
+bucle:	
+	
+	#-- Imprimir mensaje  
 	la a0, msg1
 	li a7, PRINT_STRING
 	ecall
 	
-	#-- Pedir cadena
-	la a0, exp
-	li a1, MAX
-	li a7, READ_STRING
+	#-- Pedir dividendo al usuario
+	li a7, READ_INT	
 	ecall
 	
-	#-- Comprobar si es la cadena vacia
-	lb t0, 0(a0)
-	li t1, '\n'
-	beq t0, t1, cad_nula
+	#-- Si es -1 terminamos
+	li t0, -1
+	beq a0, t0, fin
 	
-	#-- Llamar a evaluar
-	jal evaluar
+	#-- Guardar el dividendo en s0
+	mv s0, a0
 	
-	#-- comprobar si la hay error o no
-	li t0, ERROR
-	beq a0, t0, error
-	
-	#-- Todo ok. a0 contiene el valor de la evaluacion
-	mv t0, a0
-	
-	#-- Imprimir mensaje 2
+	#-- Imprimir mensaje
 	la a0, msg2
 	li a7, PRINT_STRING
 	ecall
 	
-	#-- Imprimir resultado de la evaluacion
-	mv a0, t0
-	li a7, PRINT_INT
+	#-- Pedir divisor al usuario
+	li a7, READ_INT
 	ecall
 	
-	#-- a0 contiene el valor evaluado
-	#-- Retornar
-	b fin
+	#-- Guardar divisor en s1
+	mv s1, a0
 	
+	#-- Hacer la division
+	mv a0, s0
+	mv a1, s1
+	jal division
 	
-	#-- Error de evaluacion
-error:
-	la a0, msg_err
+	#-- Guardar los resultados en s0 y s1
+	mv s0, a0
+	mv s1, a1
+	
+	#-- Mostrar resultado
+	la a0, msg3
 	li a7, PRINT_STRING
 	ecall 
 	
-	#-- MEter en a0 el codigo de error
-        li a0, ERROR
-	b fin
+	#-- Imprimir cociente
+	mv a0, s0
+	li a7,	PRINT_INT
+	ecall 
 	
-	#-- Terminar indicando codigo de retorno de cadena nula	
-cad_nula:	
-
-	li a0, TERMINAR
+	#-- Imprimir el resto
+	la a0,msg4
+	li a7, PRINT_STRING
+	ecall
+	
+	mv a0, s1
+	li a7, PRINT_INT
+	ecall 
+	
+	b bucle
 	
 fin:	
-	#-- Recuperar la direccion de retorno
-	lw ra, 12(sp)
 	
-	#-- Liberar la pila
-	addi sp, sp, 16
+	li a7, EXIT
+	ecall 
+```
+
+* **Fichero divisible.s**
+
+```asm
+	.globl divisible 
+	
+	.text
+
+#---------------------------------
+#-- Funcion para determinar si un numero es divisible entre otro o no  
+#-- Entradas:
+#--   a0: Primer numero (a)  
+#--   a1: Segundo numero (n) (n<=a)
+#-- Salidas:
+#--   a0: Devuelve 1 si a/n es una división exacta (resto 0)
+#--       Devuelve 0 si a NO es divisible entre n
+#------------------------------------------------------------------------
+
+divisible:
+
+	#-- Se traa de una funcion intermedia, 
+	#-- que llama a division por lo que es necesario 
+	#-- crear la pila para guarlar la direccion de retorno
+	addi sp,sp,-16
+	
+	#-- Guardar direccion de retorno
+	sw ra, 12(sp)
+	
+	#-- Para saber si a es divisible entre n llamamos a division
+	#-- NO hace falta guardar nada en la pila porque en este caso
+	#-- los parámetros de divisible y division coinciden. Asi que
+	#-- llamamos a division directamente
+	
+	jal division
+	
+	#-- En a1 tenemos el resto
+	#-- Si el resto es 0, es divisible, por lo que hay que
+	#-- devolver 1. 
+	#-- Si el resto es distinto de 0 NO es divisible, y devolvemos 0
+	beq a1, zero, es_divisible
+	
+	#-- El resto es distinto de zero
+	li a0, 0  #-- No es divisible
+	b fin
+	
+
+es_divisible:
+	#-- El resto es cero
+	li a0, 1  #-- Es divisible
+			
+fin:
+	#-- Recuperar direccion de retorno
+	lw ra, 12(sp)
+	addi sp,sp, 16
+
 	ret
 ```
 
-* **Fichero main.s**
+* **Fichero test-divisible.s**
 
 ```asm
-#------------------------------------------------------------------------------
-#--- Programa principal
-#------------------------------------------------------------------------------
 
-	#-- Codigos de los servicios del Sistema operativo
-	.eqv EXIT         10
+	.eqv EXIT 10
 	.eqv PRINT_STRING 4
-	.eqv READ_STRING  8
-	.eqv PRINT_INT    1
+	.eqv PRINT_CHAR 11
+	.eqv READ_INT 5
+	.eqv PRINT_INT 1
+	.eqv N_INI 100
+	.eqv N_FIN 105
+
 	
-	#-- Codigos de retorno
-	.eqv TERMINAR -2
-	.eqv ERROR    -1
-	
-	#-- Longitud maxima de la expresion
-	.eqv MAX 100
 
 	.data
+msg1:   .string "\nDivisores de "
+msg2:   .string "Divisores:\n"
 
-msg1:	 .string "EVALUACION DE EXPRESIONES\n"
-msg2:    .string "\nEvaluaciones ok: "
-
-exp:	 .space MAX
 
 	.text
-	
 
-	#-- Imprimir mensaje 1
+	#-- S0 contiene el numero a comprobar
+	li s0, N_INI
+	
+next_num: 	
+	
+	#-- Imprimir mensaje  
 	la a0, msg1
 	li a7, PRINT_STRING
 	ecall
 	
-	#-- Contador de expresiones evaluadas correctamente evaluadas
-	li s0, 0
-
-bucle:		
-	#-- Llamar a procesar
-	jal procesar
-	
-	#-- a0 contiene el codigo de retorno
-	#-- Si se recibe el codigo TERMINAR
-	#-- se sale del bucle
-	li t0, TERMINAR
-	beq a0, t0, fin
-	
-	#-- Comprobar si se ha evaluado correctamente o no
-	li t1, ERROR
-	beq a0, t1, bucle
-	
-	#-- Se ha evaluado ok. Incrementamos el contador
-	addi s0, s0, 1
-	
-	#-- Repetir 
-	b bucle	
-	
-fin:
-
-	#--- Imprimir mensaje 2
-	la a0, msg2
-	li a7, PRINT_STRING
-	ecall
-	
-	#-- Imprimir el contador de evaluaciones ok
+	#-- Imprimir numero a comprobar
 	mv a0, s0
 	li a7, PRINT_INT
-	ecall
+	ecall 
 	
-	#-- Terminar
+	#-- En s1 tenemos los divisores
+	li s1, 0
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall 
+	
+bucle:	
+
+	#-- Incrementar divisor
+	addi s1, s1, 1
+
+	#-- Comprobar si es divisible entre s1
+	mv a0, s0
+	mv a1, s1
+	jal divisible
+	
+	#-- a0 nos indica si es o no divisible
+	#-- Si no divisible, pasa al proximo divisor
+	beq a0, zero, bucle
+	
+	#-- Imprimir el divisor
+	mv a0, s1
+	li a7, PRINT_INT
+	ecall 
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall 
+	
+	#-- Es el divisor menor numero? Si: pasar al siguiente divisor
+	blt s1,s0, bucle
+	
+	#-- El divisor es igual al numero:
+	#-- Hemos terminado con este numero
+	
+	
+	#-- Comprobar el siguiente numero
+	addi s0, s0, 1
+	
+	#-- Si es <= que el maximo, repetimos
+	li t0, N_FIN
+	ble s0, t0, next_num
+	
+	#-- Hemos terminado
+	
+fin2:
 	li a7, EXIT
 	ecall
 ```
