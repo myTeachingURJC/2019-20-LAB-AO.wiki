@@ -55,7 +55,9 @@ Este es el primero. Haz click en la imagen para verlo
     * [Vídeo 2](https://www.youtube.com/watch?v=79YWqV1Mi0s&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=2). Nuestro primer programa. Instrucción addi
   * [Sesión L2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-Practica-1): Comprender cómo funciona el procesador. Toma de contacto con el Mapa de memoria. Programas para evaluar expresiones
     * [Vídeo 3](https://www.youtube.com/watch?v=UrEDtPgc9IQ&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=3). Funcionamiento del procesador. Código máquina. Lenguaje ensamblador
-    * TODO
+    * [Vídeo 4](https://www.youtube.com/watch?v=afZiZNOeblg&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=4). Mapa de memoria. Segmento de código
+    * [Vídeo 5](https://www.youtube.com/watch?v=Osy6J0tb4p8&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=5). Etiquetas. Instrucción add
+    * [Vídeo 6](https://www.youtube.com/watch?v=w4NZ_917M7g&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=6). Instrucción sub. Evaluación de expresiones
 * **Práctica 2**: Entrada/Salida. Llamadas al sistema.
 * **Práctica 3**: Bucles. Saltos condicionales
 * **Práctica 4**: Llamada a subrutinas. Pila. Recursividad
