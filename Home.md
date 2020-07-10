@@ -58,7 +58,11 @@ Este es el primero. Haz click en la imagen para verlo
     * [Vídeo 4](https://www.youtube.com/watch?v=afZiZNOeblg&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=4). Mapa de memoria. Segmento de código
     * [Vídeo 5](https://www.youtube.com/watch?v=Osy6J0tb4p8&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=5). Etiquetas. Instrucción add
     * [Vídeo 6](https://www.youtube.com/watch?v=w4NZ_917M7g&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=6). Instrucción sub. Evaluación de expresiones
-  * [Sesión L3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L3:-Practica-1): Manejo de variables. Segmento de datos. Pseudoinstrucciones. Acceso a memoria
+  * [Sesión L3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L3:-Practica-1): Manejo de variables. Segmento de datos. pseudoinstrucciones. Acceso a memoria
+    * [Vídeo 7](https://www.youtube.com/watch?v=nXg0Ny_Gfps&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=7). Pseudo-instrucciones
+    * [Vídeo 8](https://www.youtube.com/watch?v=oRwV7LH5_DY&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=8). Segmento de datos
+    * [Vídeo 9](https://www.youtube.com/watch?v=ABmkAWlp50A&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=9). Accediendo a una variable: Instrucciones load y store
+    * [Vídeo 10](https://www.youtube.com/watch?v=SVJxCLUQ8pM&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=10). Accediendo a varias variables
 * **Práctica 2**: Entrada/Salida. Llamadas al sistema.
 * **Práctica 3**: Bucles. Saltos condicionales
 * **Práctica 4**: Llamada a subrutinas. Pila. Recursividad
