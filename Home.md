@@ -64,6 +64,9 @@ Este es el primero. Haz click en la imagen para verlo
     * [Vídeo 9](https://www.youtube.com/watch?v=ABmkAWlp50A&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=9). Accediendo a una variable: Instrucciones load y store
     * [Vídeo 10](https://www.youtube.com/watch?v=SVJxCLUQ8pM&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=10). Accediendo a varias variables
 * **Práctica 2**: Entrada/Salida. Llamadas al sistema.
+   * [Sesión L4](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L4:-Practica-2): Definición de constantes. E/S mapeada y display de 7 segmentos
+     * Vídeo 11
+   (TODO)
 * **Práctica 3**: Bucles. Saltos condicionales
 * **Práctica 4**: Llamada a subrutinas. Pila. Recursividad
 * **Práctica 5**: Memoria dinámica. Listas
