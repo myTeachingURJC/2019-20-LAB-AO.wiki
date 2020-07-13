@@ -154,6 +154,7 @@ next:
 	.globl usersuma10
 	
 	.eqv PRINT_STRING 4
+        .eqv READ_INT 5
 	
 	
 	.data
