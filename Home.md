@@ -108,10 +108,9 @@ Este es el primero. Haz click en la imagen para verlo
   * [Sesión 11](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L11:-Practica-4). Recursividad. Funciones recursivas. Mecanismos de implementación de funciones recursivas
     * [Vídeo 43](https://www.youtube.com/watch?v=Alew5T0f2mM&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=43). Algoritmos y recursividad
     * [Vídeo 44](https://www.youtube.com/watch?v=Al1bG1ksXn0&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=44). Factorial, mediante subrutinas anidadas
-    * [Vídeo 45](https://www.youtube.com/watch?v=dSaJt7-6RmY&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=45). 
-
-
-   (TODO)
+    * [Vídeo 45](https://www.youtube.com/watch?v=dSaJt7-6RmY&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=45). Factorial, mediante subrutinas anidadas
+    * [Vídeo 46](https://www.youtube.com/watch?v=N3QRGri929s&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=46). Recursividad en cadenas
+    * [Vídeo 47](https://www.youtube.com/watch?v=p498HDo3rL4&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=47). Ejercicio recursivo resuelto: longitud de una cadena
 * **Práctica 5**: Memoria dinámica. Listas
 
 
