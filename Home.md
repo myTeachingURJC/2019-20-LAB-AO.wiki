@@ -87,10 +87,12 @@ Este es el primero. Haz click en la imagen para verlo
     * [Vídeo 26](https://www.youtube.com/watch?v=tjZXmdXUod8&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=26). Saltos condicionales. Decisiones
     * [Vídeo 27](https://www.youtube.com/watch?v=OHwupl1qHWM&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=27). Bucles (FOR)
   * [Sesión L8](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L8:-Practica-3). Instrucción mul. Manipulación de cadenas. Practicar
-
-
-   (TODO)
+    * [Vídeo 28](https://www.youtube.com/watch?v=YB32Dkiw6Gk&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=28).  Interpretación como caracteres ASCII
+    * [Vídeo 29](https://www.youtube.com/watch?v=prhINos9WX0&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=29). Conversión de cadenas a números
+    * [Vídeo 30](https://www.youtube.com/watch?v=8cjMRvz9o80&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=30). Manipulación de cadenas
+    * [Vídeo 31](https://www.youtube.com/watch?v=LG8F6yHD4TA&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=31). Detectando palíndromos
 * **Práctica 4**: Llamada a subrutinas. Pila. Recursividad
+   (TODO)
 * **Práctica 5**: Memoria dinámica. Listas
 
 
