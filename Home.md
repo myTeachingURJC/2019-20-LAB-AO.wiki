@@ -72,7 +72,12 @@ Este es el primero. Haz click en la imagen para verlo
      * [Vídeo 14](https://www.youtube.com/watch?v=OqnOqmtiOPQ&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=14). Registros de la ABI RISC-V
      * [Vídeo 15](https://www.youtube.com/watch?v=LMha8pZSTgQ&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=15).  Instrucción ECALL
      * [Vídeo 16](https://www.youtube.com/watch?v=DTW-UA-Uz7Y&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=16). llamadas al sistema PrintInt, ReadInt y PrintChar
-
+   * [Sesión L6](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L6:-Practica-2). Definir y almacenar cadenas. Servicios PrintString y ReadString. Instrucciones lb, sb, lh, sh. Usando el display de 7 segmentos y el teclado. Directiva .include
+     * [Vídeo 17](https://www.youtube.com/watch?v=IOU9LSsJEks&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=17). Cadenas definidas en tiempo de compilación
+     * [Vídeo 18](https://www.youtube.com/watch?v=zz6Qbk46yIs&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=18). Cadenas definidas en tiempo de EJECUCIÓN
+     * [Vídeo 19](https://www.youtube.com/watch?v=7Ox0O-owZ5k&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=19). Manipulando cadenas. Instrucciones lb y sb
+     * [Vídeo 20](https://www.youtube.com/watch?v=Ti2QhoC_Vn4&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=20). Accediendo a los displays y al teclado hexadecimal
+     * [Vídeo 21](https://www.youtube.com/watch?v=AWx2UyaBEuQ&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=21). Medias palabras. Alineamiento. Directiva Include
 
    (TODO)
 * **Práctica 3**: Bucles. Saltos condicionales
