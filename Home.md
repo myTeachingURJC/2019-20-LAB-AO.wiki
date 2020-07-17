@@ -79,6 +79,8 @@ Este es el primero. Haz click en la imagen para verlo
      * [Vídeo 20](https://www.youtube.com/watch?v=Ti2QhoC_Vn4&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=20). Accediendo a los displays y al teclado hexadecimal
      * [Vídeo 21](https://www.youtube.com/watch?v=AWx2UyaBEuQ&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=21). Medias palabras. Alineamiento. Directiva Include
 * **Práctica 3**: Bucles. Saltos condicionales
+  * [Sesión L7](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L7:-Practica-3). Saltos. Toma de decisiones. Bucles. Comparaciones  
+    * [Vídeo 22](https://www.youtube.com/watch?v=jK_KjICpAG8&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=22). Toma de decisiones en procesadores
 
    (TODO)
 * **Práctica 4**: Llamada a subrutinas. Pila. Recursividad
