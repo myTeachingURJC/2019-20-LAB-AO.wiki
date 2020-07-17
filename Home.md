@@ -81,6 +81,13 @@ Este es el primero. Haz click en la imagen para verlo
 * **Práctica 3**: Bucles. Saltos condicionales
   * [Sesión L7](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L7:-Practica-3). Saltos. Toma de decisiones. Bucles. Comparaciones  
     * [Vídeo 22](https://www.youtube.com/watch?v=jK_KjICpAG8&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=22). Toma de decisiones en procesadores
+    * [Vídeo 23](https://www.youtube.com/watch?v=RjooJ7liAAo&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=23). Saltos incondicionales hacia adelante
+    * [Vídeo 24](https://www.youtube.com/watch?v=XVe2UqcJ5O0&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=24). Instrucción b / jal
+    * [Vídeo 25](https://www.youtube.com/watch?v=uRHSJ0-wsGE&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=25). Saltos incondicionales hacia atrás
+    * [Vídeo 26](https://www.youtube.com/watch?v=tjZXmdXUod8&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=26). Saltos condicionales. Decisiones
+    * [Vídeo 27](https://www.youtube.com/watch?v=OHwupl1qHWM&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=27). Bucles (FOR)
+  * [Sesión L8](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L8:-Practica-3). Instrucción mul. Manipulación de cadenas. Practicar
+
 
    (TODO)
 * **Práctica 4**: Llamada a subrutinas. Pila. Recursividad
