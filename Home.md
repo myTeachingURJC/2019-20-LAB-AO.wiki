@@ -92,6 +92,14 @@ Este es el primero. Haz click en la imagen para verlo
     * [Vídeo 30](https://www.youtube.com/watch?v=8cjMRvz9o80&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=30). Manipulación de cadenas
     * [Vídeo 31](https://www.youtube.com/watch?v=LG8F6yHD4TA&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=31). Detectando palíndromos
 * **Práctica 4**: Llamada a subrutinas. Pila. Recursividad
+  * [Sesión 9](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L9:-Practica-4). Programa principal/subrutinas. Mecanismo jal/ret. Separación en ficheros. Paso de parámetros. Convenio uso de registros
+    * [Vídeo 32](https://www.youtube.com/watch?v=L2GwH3bHCnw&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=32). Subrutinas. Instrucciones JAL y RET
+    * [Vídeo 33](https://www.youtube.com/watch?v=X8V_KvMTITc&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=33). Registro ra: Dirección de retorno
+    * [Vídeo 34](https://www.youtube.com/watch?v=B6FID2BiU1o&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=34).  Instrucciones jal y jalr
+    * [Vídeo 35](https://www.youtube.com/watch?v=CD3b_QfbGLg&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=35). Paso de parámetros
+    * [Vídeo 36](https://www.youtube.com/watch?v=B4o47WSSKKc&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=36). Separación de las subrutinas en ficheros independientes
+    * [Vídeo 37](https://www.youtube.com/watch?v=FjR1XFhvBqE&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=37). Convenio de uso de registros
+
    (TODO)
 * **Práctica 5**: Memoria dinámica. Listas
 
