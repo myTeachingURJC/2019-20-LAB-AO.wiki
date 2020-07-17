@@ -112,6 +112,13 @@ Este es el primero. Haz click en la imagen para verlo
     * [Vídeo 46](https://www.youtube.com/watch?v=N3QRGri929s&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=46). Recursividad en cadenas
     * [Vídeo 47](https://www.youtube.com/watch?v=p498HDo3rL4&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=47). Ejercicio recursivo resuelto: longitud de una cadena
 * **Práctica 5**: Memoria dinámica. Listas
+  * [Sesión 12](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L12:-Practica-5). Reseva de memoria. Estructuras de datos. Listas enlazadas
+    * [Vídeo 48](https://www.youtube.com/watch?v=HmxxrgsbpkM&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=48). Montículo y reserva de memoria
+    * [Vídeo 49](https://www.youtube.com/watch?v=Be_KfKUn3KM&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=49). Estructuras de datos
+    * [Vídeo 50](https://www.youtube.com/watch?v=4DnPxY-VNvc&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=50). Listas enlazadas
+    * [Vídeo 51](https://www.youtube.com/watch?v=OFvH20ttNnw&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=51). Recorriendo una lista de manera iterativa
+    * [Vídeo 52](https://www.youtube.com/watch?v=y1wQK9fEXYI&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=52). Recorriendo una lista de manera recursiva
+* [Vídeo 53: DESPEDIDA](https://www.youtube.com/watch?v=_rgiGgKmmjo&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=53)
 
 
 # Profesores
