@@ -106,6 +106,9 @@ Este es el primero. Haz click en la imagen para verlo
     * [Vídeo 41](https://www.youtube.com/watch?v=PjkfmtEZShI&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=41). Usando la pila
     * [Vídeo 42](https://www.youtube.com/watch?v=MEi4oX1qeWs&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=42). Otro ejemplo de uso de la pila
   * [Sesión 11](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L11:-Practica-4). Recursividad. Funciones recursivas. Mecanismos de implementación de funciones recursivas
+    * [Vídeo 43](https://www.youtube.com/watch?v=Alew5T0f2mM&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=43). Algoritmos y recursividad
+    * [Vídeo 44](https://www.youtube.com/watch?v=Al1bG1ksXn0&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=44). Factorial, mediante subrutinas anidadas
+    * [Vídeo 45](https://www.youtube.com/watch?v=dSaJt7-6RmY&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=45). 
 
 
    (TODO)
