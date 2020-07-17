@@ -99,6 +99,14 @@ Este es el primero. Haz click en la imagen para verlo
     * [Vídeo 35](https://www.youtube.com/watch?v=CD3b_QfbGLg&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=35). Paso de parámetros
     * [Vídeo 36](https://www.youtube.com/watch?v=B4o47WSSKKc&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=36). Separación de las subrutinas en ficheros independientes
     * [Vídeo 37](https://www.youtube.com/watch?v=FjR1XFhvBqE&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=37). Convenio de uso de registros
+  * [Sesión 10](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L10:-Practica-4). Niveles de profundidad. Encadenamiento de llamadas a subrutinas. ABI RISC-V. Registros preservados y NO preservados. Uso de la pila
+    * [Vídeo 38](https://www.youtube.com/watch?v=kypN1-3_moU&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=38). Subrutinas multinivel
+    * [Vídeo 39](https://www.youtube.com/watch?v=ArNVqfQGdG8&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=39). Preservando registros
+    * [Vídeo 40](https://www.youtube.com/watch?v=_Ab2dJzO4q4&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=40). La pila
+    * [Vídeo 41](https://www.youtube.com/watch?v=PjkfmtEZShI&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=41). Usando la pila
+    * [Vídeo 42](https://www.youtube.com/watch?v=MEi4oX1qeWs&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=42). Otro ejemplo de uso de la pila
+  * [Sesión 11](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L11:-Practica-4). Recursividad. Funciones recursivas. Mecanismos de implementación de funciones recursivas
+
 
    (TODO)
 * **Práctica 5**: Memoria dinámica. Listas
