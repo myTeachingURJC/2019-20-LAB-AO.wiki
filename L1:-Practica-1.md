@@ -134,14 +134,14 @@ También lo podemos arrancar desde el **terminal de Linux**. Sólo hay que escri
 
 #### Instalando RARs en el ordenador de mi casa
 
-Las **últimas versiones** del RARs las puedes descargar desde esta [página de github](https://github.com/TheThirdOne/rars/releases). Al día de hoy, en el laboratorio tenemos instalada la versión 1.1, sin embargo ya van por la **1.3.1**. Vamos a instalarla para probar
+Las **últimas versiones** del RARs las puedes descargar desde esta [página de github](https://github.com/TheThirdOne/rars/releases). Los vídeos y pantallazos de este curso se hicieron con la versión 1.1. Sin embargo ya van por la **versión 1.5**, que es la que instalaremos y utilizaremos nosotros
 
 El RARs está programado en **Java**, y se ejecuta en la **máquina virtual de java**, por lo que el **archivo ejecutable** es el mismo para todas las plataformas: linux, Mac o Windows. 
 
 Los **pasos** para la instalación son:
 
-1. Descargar el rars: [rars1_3_1.jar](https://github.com/TheThirdOne/rars/releases/download/v1.3.1/rars1_3_1.jar)
-2. Instalar JAVA
+1. Descargar el rars: [rars1_5.jar](https://github.com/TheThirdOne/rars/releases/download/v1.5/rars1_5.jar)
+2. Instalar JAVA. Aunque es muy probable que en tu ordenador ya lo tengas instalado
 3. Arrancar RARs
 
 ##### Instalación en Ubuntu 18.04
