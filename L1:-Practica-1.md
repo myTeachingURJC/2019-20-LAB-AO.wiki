@@ -31,7 +31,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
     * [Arrancando el simulador](#arrancando-el-simulador)
       * [Arrancando RARs desde el terminal de Linux](#arrancando-rars-desde-el-terminal-de-linux)
       * [Instalando RARs en el ordenador de mi casa](#instalando-rars-en-el-ordenador-de-mi-casa)
-        * [Instalación en ubuntu 18.04](#instalaci%C3%B3n-en-ubuntu-1804)
+        * [Instalación en ubuntu 20.04](#instalaci%C3%B3n-en-ubuntu-2004)
         * [Instalación en windows 10](#instalaci%C3%B3n-en-windows-10)
   * [Probando el hola mundo](#probando-el-hola-mundo)
     * [Reto 1: Modificar el texto a imprimir](#reto-1-modificar-el-texto-a-imprimir)
@@ -144,7 +144,7 @@ Los **pasos** para la instalación son:
 2. Instalar JAVA. Aunque es muy probable que en tu ordenador ya lo tengas instalado
 3. Arrancar RARs
 
-##### Instalación en Ubuntu 18.04
+##### Instalación en Ubuntu 20.04
 
 * Instala **Java 10**. Desde un terminal ejecuta:
 
