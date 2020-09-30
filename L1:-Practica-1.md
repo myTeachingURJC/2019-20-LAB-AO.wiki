@@ -2,19 +2,13 @@
 
 # Sesión Laboratorio 1: Práctica 1-1
 
-* **Tiempo**: 2h
-* **Fechas**: 
-  * Robótica: Viernes, 31-Enero-2020
-  * SAM: Miércoles, 11-Septiembre-2019
-  * Teleco: Viernes,13-Septiembre-2019  
+* **Tiempo**: 2h  
 * **Objetivos de la sesión**:
   * Toma de contacto con el simulador [RARS](https://github.com/TheThirdOne/rars), para el procesador **RISC-V**
   * Ejecutar y depurar los programas "hola mundo"
   * Instrucción de suma: addi
 
 ## Vídeos
-
-* **Fecha**: 2019/Sep/29
 
 ### Vídeo 1/2: Simulando el "Hola Mundo" con el RARs
 
