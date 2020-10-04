@@ -46,3 +46,7 @@
 [Práctica 3: Sesiones 7 y 8](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-3:-Soluciones-a-los-ejercicios)  
 [Práctica 4: Sesiones 9, 10 y 11](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-4:-Soluciones-a-los-ejercicios)  
 [Práctica 5: Sesión 12](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-5:-Soluciones-a-los-ejercicios)  
+
+### Sesiones de Teoría
+
+[Wiki](https://github.com/myTeachingURJC/Arq-computadores-01/wiki)
