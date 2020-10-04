@@ -1,16 +1,48 @@
-[Página principal](https://github.com/myTeachingURJC/Arq-computadores-01/wiki)
+[Página principal](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki)
 
 ---
 
-## Sesiones de Teoría
+## Sesiones de Prácticas
 
-### Tema 1: Abstracciones y Tecnología 
+### P1: Simulador RARs 
 
-Sesión 1: Presentación. Introducción
+[L1: Práctica 1-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1). RARs    
+[L2: Práctica 1-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-Practica-1). Ensamblador  
+[L3: Práctica 1-3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L3:-Practica-1). Variables 
 
-### Tema 2:
+### P2: E/S mapeada. Llamadas al sistema  
+
+[L4: Pract 2-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L4:-Practica-2). E/S mapeada  
+[L5: Práctica 2-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L5:-Practica-2): Inst. ecall  
+[L6: Prác 2-3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L6:-Practica-2): Cadenas  
+
+### P3: Bucles y Saltos condicionales  
+[L7: Práct 3-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L7:-Practica-3): Bucles y saltos  
+[L8: Práct 3-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L8:-Practica-3): Cadenas II  
+
+### P4: Subrutinas  
+[L9: Pract 4-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L9:-Practica-4): Subrut. Nivel-1  
+[L10: Pract 4-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L10:-Practica-4): La pila   
+[L11: Pract 4-3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L11:-Practica-4): Recursividad 
+
+### P5: Memoria Dinámica 
+[L12: Pract 5-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L12:-Practica-5). Heap. Listas  
+
+[VÍDEO DE DESPEDIDA](https://www.youtube.com/watch?v=_rgiGgKmmjo&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=53)
 
 ### Ejercicios de examen
+
+[Simulacro examen 1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Ejercicios-1)  
+[GISAM. Ordinario. 2019-Dic-11](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-2019_12_11:GISAM)  
+[GISAM. Extra. 2020-Jul-03](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-2020_07_03:GISAM)
+[TELECO. Ordinario. 2019-Dic-13](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-2019_12_13:Teleco)  
+[TELECO. Extra. 2020-Jul-07](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-2020_07_07:Teleco)  
+[Robótica. Ordinario. 2020-Jun-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-2020_06_01:Rob%C3%B3tica)  
+[Robótica. Extra. 2020-Jul-13](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-2020_07_13:Rob%C3%B3tica)
  
 ### SOLUCIONES  
-
+[Práctica 1: Sesiones 1,2 y 3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/SOLUCIONES-a-los-ejercicios)  
+[Práctica 2: Sesiones 4, 5 y 6](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-2:-Soluciones-a-los-ejercicios)  
+[Práctica 3: Sesiones 7 y 8](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-3:-Soluciones-a-los-ejercicios)  
+[Práctica 4: Sesiones 9, 10 y 11](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-4:-Soluciones-a-los-ejercicios)  
+[Práctica 5: Sesión 12](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-5:-Soluciones-a-los-ejercicios)  
