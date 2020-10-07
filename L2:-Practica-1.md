@@ -742,7 +742,7 @@ f = (a + b) - c + d + 50
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/expresion-03.png)
 
-## Recopilación de instrucciones conocidas
+## Recopilación de instrucciones hasta el momento
 
 | Instrucción        |  Operación      |  Descripción |
 |--------------------|-----------------|--------------|
