@@ -745,11 +745,7 @@ f = (a + b) - c + d + 50
 
 ## Recopilación de instrucciones hasta el momento
 
-| Instrucción        |  Operación      |  Descripción |
-|--------------------|-----------------|--------------|
-| **addi Rd, Rs, Valor** | Rd = Rs + valor | Almacer en el registro destino Rd la suma del registro fuente (Rs) con un valor  |
-| **add Rd, Rs1, Rs2**   | Rd = Rs1 + Rs2  | Almacenar en el registro destino Rd la suma del registro Rs1 con el registro Rs1 |
-| **sub Rd, Rs1, Rs2**   | Rd = Rs1 - Rs2  | Almacenar en el registro destino Rd la resta entre el registro Rs1 y el registro Rs2 |
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/instrucciones.png)
 
 | Directiva | Descripción |
 |-----------|-------------|
