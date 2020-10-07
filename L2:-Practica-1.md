@@ -753,7 +753,7 @@ f = (a + b) - c + d + 50
 
 | Directiva | Descripción |
 |-----------|-------------|
-|  .text    | Indica al ensamblador que lo que viene a continuación son instrucciones que se deben situar en el segmento de código |
+|  **.text**    | Indica al ensamblador que lo que viene a continuación son instrucciones que se deben situar en el segmento de código |
 
 ## Actividades NO guiadas
 
