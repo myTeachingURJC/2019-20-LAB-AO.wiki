@@ -215,7 +215,7 @@ Aunque siempre utilizaremos el **mapa de memoria** que viene por **defecto**, es
 
 ### El segmento de código (text)
 
-Nuestros programas se sitúan en la región de la memoria denomina **segmento de código**, que en el RARs comienza en la dirección **0x0400000**
+Nuestros programas se sitúan en la región de la memoria denomina **segmento de código**, que en el RARs comienza en la dirección **0x00400000**
 
 Es importante recalcar que las **instrucciones del RISCV** son de **4 bytes** (32 bits) por lo que cada instrucción **ocupa 4 direcciones de memoria consecutivas**. Su primer byte SIEMPRE se encuentra en una posición de memoria **múltiplo de 4**. Esto se denomina **estar alineada**. Así, el **último dígito hexadecimal** de las direcciones donde están las instrucciones siempre acabarán en **0**, **4**, **8**, ó **C**
 
