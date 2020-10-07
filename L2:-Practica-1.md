@@ -63,6 +63,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [Restando registros. Instrucción sub](#restando-registros-instrucci%C3%B3n-sub)
     * [Ejemplo: Calcular la serie de los números enteros con signos alternados: 1-2+3-4+5-...](#ejemplo-calcular-la-serie-de-los-n%C3%BAmeros-enteros-con-signos-alternados-1-23-45-)
   * [Calculando expresiones con sumas y restas](#calculando-expresiones-con-sumas-y-restas)
+* [Recopilación de instrucciones hasta el momento](#recopilaci%C3%B3n-de-instrucciones-hasta-el-momento)
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
