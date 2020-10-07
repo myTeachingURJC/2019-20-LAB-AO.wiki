@@ -413,8 +413,10 @@ En nuestros **programas en ensamblador** podemos definir **tantas etiquetas como
 Vamos a **editar** el programa del contador **añadiendo** varias **etiquetas** para saber cuáles son sus direcciones:
 
 ```asm
-#-- Programa contador
-#-- El registro x5 se incremeta indefinidamente
+#-- Programa con dos contadores 
+#-- El registro x5 se incrementa de uno en uno
+#-- El registro x6 se incrementa de dos en dos
+#-- Se han añadido más etiquetas
 
 	.text
 
