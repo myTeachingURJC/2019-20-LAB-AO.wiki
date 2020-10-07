@@ -221,8 +221,9 @@ Es importante recalcar que las **instrucciones del RISCV** son de **4 bytes** (3
 Vamos a **editar el programa contador** para añadir una **segunda cuenta**: que el **registro x6** cuente de dos en dos. Esto nos permitirá tener un programa más largo y ver mejor las direcciones de memoria donde está almacenado
 
 ```asm
-#-- Programa contador
-#-- El registro x5 se incremeta indefinidamente
+#-- Programa con dos contadores 
+#-- El registro x5 se incrementa de uno en uno
+#-- El registro x6 se incrementa de dos en dos
 
 	.text
 	
