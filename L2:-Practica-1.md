@@ -742,6 +742,18 @@ f = (a + b) - c + d + 50
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/expresion-03.png)
 
+## Recopilación de instrucciones conocidas
+
+| Instrucción        |  Operación      |  Descripción |
+|--------------------|-----------------|--------------|
+| **addi Rd, Rs, Valor** | Rd = Rs + valor | Almacer en el registro destino Rd la suma del registro fuente (Rs) con un valor  |
+| **add Rd, Rs1, Rs2**   | Rd = Rs1 + Rs2  | Almacenar en el registro destino Rd la suma del registro Rs1 con el registro Rs1 |
+| **sub Rd, Rs1, Rs2**   | Rd = Rs1 - Rs2  | Almacenar en el registro destino Rd la resta entre el registro Rs1 y el registro Rs2 |
+
+| Directiva | Descripción |
+|-----------|-------------|
+|  .text    | Indica al ensamblador que lo que viene a continuación son instrucciones que se deben situar en el segmento de código |
+
 ## Actividades NO guiadas
 
 Es el momento de que **practiques** los conceptos. Resuleve los siguientes ejercicios **utilizando sólo** las instrucciones en ensamblador que conocemos: **add**, **sub**, **addi** y **b**. Como ocurre siempre en programación, la solución de muchos ejercicios no es única. Se puede implementar de múltiples formas
