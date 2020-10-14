@@ -184,7 +184,7 @@ Los programas, además del código, tienen **datos**. Se almacenan en una regió
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/segmento-datos-01.png)
 
-Fíjate que los datos se almacenan de forma **separa al código**, en zonas diferentes de la memoria. El espacio asignado para el código es de aproximadamente 252MB
+Fíjate que los datos se almacenan de forma **separa al código**, en zonas diferentes de la memoria. El espacio asignado para el código es de aproximadamente 252MiB (Mebibytes)
 
 ### Inicializando el segmento de datos con palabras
 
