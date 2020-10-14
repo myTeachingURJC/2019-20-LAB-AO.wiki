@@ -165,7 +165,7 @@ Este programa es la continuación del anterior. Se carga el valor 30 en el regis
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/pseudo-02.png)
 
-A partir de ahora, para mover contenido entre los registros, usaremos sempre la **pseudoinstrucción mv**
+A partir de ahora, para mover contenido entre los registros, usaremos siempre la **pseudoinstrucción mv**
 
 ### ¿Por qué hay pseudo-instrucciones?
 
