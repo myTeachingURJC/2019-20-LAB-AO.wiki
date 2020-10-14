@@ -171,7 +171,7 @@ A partir de ahora, para mover contenido entre los registros, usaremos siempre la
 
 Uno de los **criterios de diseño del RISC-V** es el de tener el **menor número posible de instrucciones**. Al tener pocas instrucciones, el procesador se puede implementar usando una **menor superficie de silicio**, por lo que en cada oblea cabrán más procesadores, y el **precio bajará**
 
-El RISC-V consigue disminuir el número de instrucciones mediante dos enfoques:
+El RISC-V consigue disminuir el número de instrucciones mediante **dos enfoques**:
 
 1. Su **arquitectura** es **modular** y **ampliable**. El núcleo del RISC-V se denomina **RV32I**, y contiene lo mínimo. No hay multiplicaciones, ni divisiones, ni otras operaciones avanzadas. Pero existen extensiones, de manera que los fabricantes pueden ampliarlos
 
