@@ -670,7 +670,7 @@ En esta **animación** se muestra en funcionamiento:
 |-----------|-------------|
 |  **.text**    | Indica al ensamblador que lo que viene a continuación son instrucciones que se deben situar en el **segmento de código** |
 |  **.data**    | Indica al ensamblador que lo que viene a continuación son **datos** que se deben situar en el **segmento de datos** |
-|  **.word**    | Almacenar en el **segmento de datos** las **palabras** indicadas (32-bits)= |
+|  **.word**    | Almacenar en el **segmento de datos** las **palabras** indicadas (32-bits) |
 
 ## Actividades NO guiadas
 
