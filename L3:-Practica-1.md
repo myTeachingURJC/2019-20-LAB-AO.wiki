@@ -654,6 +654,15 @@ En esta **animación** se muestra en funcionamiento:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/monitor-05.gif)
 
+## Recopilación de instrucciones hasta el momento
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/instrucciones.png)
+
+| Directiva | Descripción |
+|-----------|-------------|
+|  **.text**    | Indica al ensamblador que lo que viene a continuación son instrucciones que se deben situar en el **segmento de código** |
+
+
 ## Actividades NO guiadas
 
 Para aprender es necesario **practicar**. Es necesario **pensar**. Y cuando una cosa no te salga a la primera, es el momento de volver a pensar. Y volver a intentarlo. Estos ejericios son **muy fáciles**. Están pensados para que organices las ideas. Pero es necesario que los hagas. Tienes que asimilar los conceptos
