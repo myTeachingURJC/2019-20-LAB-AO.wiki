@@ -293,7 +293,7 @@ Al ensamblar el programa vemos en la **tabla de símbolo**s que efectivamente la
 
 ### Volcado del segmento de datos a fichero
 
-El segmento de datos también se puede volcar en un fichero, de la misma forma en la que obteníamos el código máquina. Sólo hay que seleccionar en el menú desplegable que se quiere volcar el segmento de datos. Por defecto se vuelcan La diferencia es que hay que indicar que se quiere vocar el segmento de datos. Por defecto se vuelcan los primeros 4KB
+El segmento de datos también se puede volcar en un fichero, de la misma forma en la que obteníamos el código máquina. Sólo hay que seleccionar en el menú desplegable que se quiere volcar el segmento de datos. Por defecto se vuelcan los primeros 4KiB
 
 Usando el ejemplo anterior vamos a **generar dos ficheros**, uno en formato **hexadecimal**, y otro en **binario**
 
