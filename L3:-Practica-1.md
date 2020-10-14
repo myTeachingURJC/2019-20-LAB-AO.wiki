@@ -196,7 +196,7 @@ En este **programa de ejemplo** se inicializa la **primera posición** del **seg
 
 ```asm
 #-- Programa de ejemplo que inicializa la primera palabra del 
-#-- semgneto de datos a un valor
+#-- segmento de datos a un valor
 
 	#-- Indicar al ensamblador que lo que viene a 
 	#-- continuacion esta en el segmento de datos
