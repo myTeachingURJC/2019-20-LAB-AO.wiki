@@ -180,7 +180,7 @@ En el caso 2, en vez de implementar las **instrucciones particulares**, lo que i
 
 ## El segmento de datos (data)
 
-Los programas, además del código, tienen **datos**. Se almacenan en una región de la memoria que se llama **segmento de datos** (data) que comienza a partir de la dirección **0x1001000**, justo después del segmento de código. El **mapa de memoria** es así:
+Los programas, además del código, tienen **datos**. Se almacenan en una región de la memoria que se llama **segmento de datos** (data) que comienza a partir de la dirección **0x10010000**, justo después del segmento de código. El **mapa de memoria** es así:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/segmento-datos-01.png)
 
