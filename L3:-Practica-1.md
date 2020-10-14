@@ -175,7 +175,7 @@ El RISC-V consigue disminuir el número de instrucciones mediante **dos enfoques
 
 1. Su **arquitectura** es **modular** y **ampliable**. El núcleo del RISC-V se denomina **RV32I**, y contiene lo mínimo. No hay multiplicaciones, ni divisiones, ni otras operaciones avanzadas. Pero existen extensiones, de manera que los fabricantes pueden ampliarlos
 
-2. **Muchas instrucciones son genéricas**, y agrupan varios casos particulares, dependiendo de los registros usados. Es el caso de addi y add, que nos permiten hacer **transferencias** entre registros, e **inicializaciones**, además de sumas
+2. **Muchas instrucciones son genéricas**, y agrupan varios casos particulares, dependiendo de los registros usados. Es el caso de *addi* y *add*, que nos permiten hacer **transferencias** entre registros, e **inicializaciones**, además de sumas
 
 En el caso 2, en vez de implementar las **instrucciones particulares**, lo que incrementaría el tamañao del procesador, se ha optado por incluir las **pseudo-instrucciones**, que en realidad son para el **ensamblador**. Desde un punto de vista del programador, son instrucciones "normales". Pero unas se ejecutan directamente en el procesador, y otras las transforma el programa ensamblador en instrucciones reales
 
