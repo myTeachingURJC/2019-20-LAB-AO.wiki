@@ -61,6 +61,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [Almacenando la suma de dos variables en otra variable](#almacenando-la-suma-de-dos-variables-en-otra-variable)
 * [Ejemplo: rellenando la memoria con valores](#ejemplo-rellenando-la-memoria-con-valores)
 * [Usando el monitor de memoria](#usando-el-monitor-de-memoria)
+* [#recopilaci%C3%B3n-de-instrucciones-hasta-el-momento]  
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
