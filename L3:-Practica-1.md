@@ -213,7 +213,7 @@ Este programa **NO** tiene código, por lo que **NO** se generará ningún códi
 
 En la ventana con la información del **segmento de código** vemos que efectivamente **NO hay nada**. Está vacio. Nos fijamos en la ventana que está debajo: es la **ventana del segmento de datos**. La identificamos porque tiene el título **Data segment**
 
-En la **izquierda** están las **direcciones**, empezando en la **0x1001000**, que ya sabemos que es la **dirección inicial** del **segmento de datos**. En la derecha se encuentran las palabras (de 32 bits) almacenadas en esas posiciones de memoria. Identificamos la que hemos colocado: **0xBEBECAFE**
+En la **izquierda** están las **direcciones**, empezando en la **0x10010000**, que ya sabemos que es la **dirección inicial** del **segmento de datos**. En la derecha se encuentran las palabras (de 32 bits) almacenadas en esas posiciones de memoria. Identificamos la que hemos colocado: **0xBEBECAFE**
 
 Para introducir **más palabras** se pueden añadir en la misma directiva .word separas con comas o bien colocar nuevas directivas .word. Utilizaremos ambos métodos  para situar **cinco palabras** en el segmento de datos
 
