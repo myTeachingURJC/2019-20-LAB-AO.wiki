@@ -88,7 +88,7 @@ Para **facilitar** la labor del programador, además de las **instruccions bási
 
 ### li: Carga de un dato inmediato
 
-Hemos aprendido que para **cargar un dato** en cualquier registro lo hacemos con la instrucción **addi**. Asi por ejemplo, si queremos inicializar el registro **x5** con el valor **30**, hacemos:
+Hemos aprendido que para **cargar un dato** en cualquier registro lo hacemos con la instrucción **addi**. Así por ejemplo, si queremos inicializar el registro **x5** con el valor **30**, hacemos:
 
 ```asm
 addi x5, x0, 30   #-- x5 = 30
