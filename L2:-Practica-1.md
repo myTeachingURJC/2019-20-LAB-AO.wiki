@@ -877,10 +877,10 @@ Comprueba el resultado para los valores de las variables: a=2, b=4, c=6, d=8, e=
 ```asm
 	.text
 	
-	addi x5, x5, 3  
-	addi x6, x6, 5  
-	addi x7, x7, 7  
-	addi x8, x8, 9  
+	addi x5, x0, 3  
+	addi x6, x0, 5  
+	addi x7, x0, 7  
+	addi x8, x0, 9  
 	
 	
 	sub x9, x7, x8   
