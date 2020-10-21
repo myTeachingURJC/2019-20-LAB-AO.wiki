@@ -1,10 +1,9 @@
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/Portada/Portada.png)
 
-# Sesión Laboratorio 4: Práctica 2-1
+# Sesión Laboratorio 4: Práctica 2-1: Entrada salida mapeada en memoria
 
 * **Tiempo**: 2h
 * **Objetivos de la sesión**: 
-  * Hacer los **tests** de teoría y práctica (1h)
   * Aprender a utilizar **constantes** definidas mediante **identificadores** (Directiva .eqv)
   * Aprender cómo funciona el sistema de **Entrada/Salida mapeado** en memoria
   * Practicar con un **display de 7 segmentos** 
