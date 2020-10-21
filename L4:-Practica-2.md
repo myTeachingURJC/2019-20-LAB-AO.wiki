@@ -3,10 +3,6 @@
 # Sesión Laboratorio 4: Práctica 2-1
 
 * **Tiempo**: 2h
-* **Fechas**: 
-  * Robótica: Viernes, 21-Febrero-2020
-  * SAM: Miércoles, 02-Octubre-2019
-  * Teleco: Viernes,04-Octubre-2019  
 * **Objetivos de la sesión**: 
   * Hacer los **tests** de teoría y práctica (1h)
   * Aprender a utilizar **constantes** definidas mediante **identificadores** (Directiva .eqv)
@@ -34,14 +30,6 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/B8o4NUaWSik/0.jpg)](https://www.youtube.com/watch?v=B8o4NUaWSik&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=13)
-
-# Parte 1: Test
-
-En la primera parte del laboratorio llegó el momento de hacer un **test** (Tanto de la parte de teoría como del propio laboratorio). Dedicaremos la primera hora a ello. **¡Mucha suerte!**  Si has hecho los ejercicios propuestos te resultará muy muy muy sencillo :wink: (Aunque tienes que responder a las preguntas muy rápido. Hay poco tiempo. Deja preparado el RARs. Haz copy&paste del código de las preguntas al simulador, ensambla y busca lo que se pide)
-
-Luego seguiremos con la sesión 4: empezamos la práctica 2
- 
-# Parte 2: Comenzamos la Práctica 2
  
 ## Contenido
 
