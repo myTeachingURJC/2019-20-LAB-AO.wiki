@@ -3,10 +3,6 @@
 # Sesión Laboratorio 5: Práctica 2-2
 
 * **Tiempo**: 2h
-* **Fechas**: 
-  * Robótica: Viernes, 28-Frebero-2020
-  * SAM: Miércoles, 09-Octubre-2019
-  * Teleco: Viernes,11-Octubre-2019  
 * **Objetivos de la sesión**:
   * Aprender cómo realizar **llamadas al sistema**
   * Conocer los **nombres ABI** de los **registros**
