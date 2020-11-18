@@ -331,7 +331,7 @@ La **operación de multiplicación** en el RISCV es **mul**, y tiene la **misma 
 En este **ejemplo** se implementa la conversión de la cadena "23" a su número
 
 ```asm
--- Conversion de una cadena de 2 dígitos a número
+#-- Conversion de una cadena de 2 dígitos a número
 
 	.include "servicios.asm"
 
