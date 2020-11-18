@@ -194,7 +194,7 @@ En este ejemplo cargamos en el registro t0 el carácter '2' y en el registro t1 
 ##-- Diferencia entre el número 2 y el carácter '2'
 
 	.include "servicios.asm"
-	llam
+	
 	.data
 msg1:   .string "Caracter '2': "
 msg2:   .string "\nNumero 2: "
