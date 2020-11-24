@@ -3,12 +3,7 @@
 # Sesión Laboratorio 9: Práctica 4-1
 
 * **Tiempo**: 2h
-* **Fechas**: 
-  * Robótica: Viernes, 27-Marzo-2020
-  * SAM: Miércoles, 6-Nov-2019
-  * Teleco: Jueves, 8-Nov-2019  
 * **Objetivos de la sesión**:
-  * Hacer los **tests** de teoría y práctica (1h)
   * Comprender la división entre **programa principal** y **subrutina** (un nivel)
   * Entender el mecanismos **jal/ret** que permite hacer **subrutinas**
   * Saber cómo escribir el **programa principal** y las **subrutinas** en **ficheros serparados**
