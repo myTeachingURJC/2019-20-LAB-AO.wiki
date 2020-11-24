@@ -3,10 +3,6 @@
 # Sesión Laboratorio 8: Práctica 3-2
 
 * **Tiempo**: 2h
-* **Fechas**: 
-  * Robótica: Miércoles, 18-Marzo-2020
-  * SAM: Miércoles, 30-Octubre-2019
-  * Teleco: Jueves, 31-Octubre-2019  
 * **Objetivos de la sesión**:
   * Instrucción de multiplicación: mul
   * Practicar con la manipulación de cadenas
