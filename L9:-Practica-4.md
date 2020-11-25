@@ -410,6 +410,12 @@ jalr x0, x1, 0
 ```
 Su significado es: Salta a la dirección dada por el **registro x1 + 0**, y la dirección siguiente a jalr guardarla en x0 (es decir, ignorarla)
 
+En realidad, en "humano" la escribimos así:
+
+```
+jalr x0, 0(x1)
+``` 
+
 ## Paso de parámetros
 
 Tanto el **programa principal** como la **subrutina** pueden intercambiar **información**. El programa principal envía información mediante los **parámetros de entrada** y la subrutina devuelve información mediante los **valores de retorno**
