@@ -412,7 +412,7 @@ Su significado es: Salta a la dirección dada por el **registro x1 + 0**, y la d
 
 En realidad, en "humano" la escribimos así:
 
-```
+```asm
 jalr x0, 0(x1)
 ``` 
 
