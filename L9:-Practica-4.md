@@ -533,7 +533,7 @@ A la hora de implementar el **programa completo** tenemos varias opciones. Una e
 	
 	#-- Llamar a la subrutina de incrementar
 	li a0, 2
-	call incrementar
+	jal incrementar
 	
 	#-- Guardar a0 en t0
 	mv t0, a0
