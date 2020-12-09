@@ -3,10 +3,6 @@
 # Sesión Laboratorio 11: Práctica 4-3
 
 * **Tiempo**: 2h
-* **Fechas**: 
-  * Robótica: Viernes, 17-Abril-2020
-  * SAM: Miércoles, 20-Nov-2019
-  * Teleco: Jueves, 22-Nov-2019  
 * **Objetivos de la sesión**:
   * Comprender los mecanismos para implementar funciones recursivas
   * Aprender a implementar funciones recursivas
