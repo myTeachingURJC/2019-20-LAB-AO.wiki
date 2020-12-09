@@ -3,10 +3,6 @@
 # Sesión Laboratorio 10: Práctica 4-2
 
 * **Tiempo**: 2h
-* **Fechas**: 
-  * Robótica: Miércoles, 25-Marzo-2020
-  * SAM: Miércoles, 13-Nov-2019
-  * Teleco: Jueves, 15-Nov-2019  
 * **Objetivos de la sesión**:
   * Entender los **niveles de profundidad** y el **encadenamiento** de llamadas de subrutinas
   * Comprender mejor el **criterio de uso** de los registros (ABI RISCV)
