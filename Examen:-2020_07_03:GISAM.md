@@ -268,10 +268,6 @@ msg3:   .string " = "
 
 	.text
 	
-	li a0, 2
-	li a1, 2
-	jal exp
-	
 	# -- Pedir un numero al usuario
 	la a0, msg1
 	li a7, PRINT_STRING
