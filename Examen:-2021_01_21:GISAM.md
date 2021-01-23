@@ -21,6 +21,18 @@
 
 ## Solución comentada
 
+**Antes** de empezar a implementar las funciones y programas pedidos hay que dar un **vistazo general** y hacerse un **mapa de la situación**. Pensar sobre ello. Determinar las **relaciones** que hay entre las funciones que nos piden. Quién hace qué. Quién llama a quién. Quien imprime en la consola y quién no. Esto nos aclarará muchas dudas. Y nos ayudará a NO cometer errores de violaciones de especificaciones (Si me piden explícitamente que en un programa principal se imprima un mensaje en la consola, y lo imprimimos desde una función, seá un error grave de violación de especificaciones). Recordad que no se puede programar lo que uno quiera, sino lo que le especifiquen. Si algo no está especificado, entonces tendremos que tomar una decisión, usando el sentido común del ingeniero. Nosotros somos los ingenieros, y nosotros tenemos que resolver los problemas
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2021-01-21-Examen-practicas-ASA2/solucion/mapa.png)
+
+En total hay **6 elementos**. Tres de ellos son **programas principales**, y tres son **funciones**, de las cuales hay **2 funciones hoja** y **1** es una **función intermedia**
+
+Así por ejemplo, desde el programa principal del **ichero test_pesomax.s** hay que llamar a la **función pesomax()** y por la especificación sabemos que esta función debe llamar a su vez a las funciones **peso()** y **max()**
+
+Una vez que tenemos esto claro, ya podemos empezar a implementar todo lo que nos piden
+
+### Pregunta 1: Función max(a,b)
+
 
 
 TODO
