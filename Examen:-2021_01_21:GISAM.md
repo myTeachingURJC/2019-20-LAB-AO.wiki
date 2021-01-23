@@ -166,6 +166,69 @@ El programa es más largo, debido a que hay que llamar al sistema operativo para
 
 ### Pregunta 3: función peso(pcad)
 
+La función peso() tiene un único parámetro de entrada: un **puntero a una cadena**, y debe devolver como parámetro de salida la **suma de todos los caracteres**. Los caracteres de una cadena en realidad son números, que están almacenados en memoria. La función peso() lo único que hace es recorrer la cadena sumando estos números, y devolviendo el resultado
+
+Esta función NO HACE NINGUNA CONVERSIÓN. Lo que se almacena en la memoria son los códigos ASCII de los caracteres correspondientes a la cadena. Esto ya lo ha el ensamblador por nosotros, en el caso de cadenas definidas en tiempo de compilación (usando la directiva .string), o bien el sistema operativo en el caso de cadenas definidas en tiempo de ejecución (pedidas al usuario)
+
+Nos piden explícitamente que usemos un **algoritmo iterativo**: es decir, NO recursivo. Nos piden la opción fácil. Sólo hay que **recorrer la cadena** en un **bucle**, sumando los caracteres. ¿Hasta cuando? Hasta que encontremos bien el **caraćter '\n'** o bien el **0.** En **ambos casos** habrá que salir del bucle
+
+```asm
+#-------------------------
+#-- Funcion Peso(cad): Calcular la suma de los codigos ascii de los caracteres de la cadena
+#--
+#-- Entradas:
+#--  a0: Puntero a la cadena de texto
+#--
+#-- Salidas:
+#--  a0: Devolver el valor calculado
+#----------------------------------------
+	
+	.globl peso
+	
+	.text
+	
+	
+	#-- Se trata de una funcion hoja, por lo 
+	#-- que no es necesario crear la pila para 
+	#-- guardar la direccion de retorno
+	
+peso:
+
+	#-- Peso inicial: 0
+	li t0, 0
+
+bucle:	
+	#-- Leer el siguiente caracter de la cadena
+	lb t1, 0(a0)
+	
+	#-- Si es 0, terminar
+	beq t1, zero, fin
+	
+	#-- Si es \n terminar
+	li t2, '\n'
+	beq t1, t2, fin
+	
+	#-- Sumar el valor actual del caracter al contador de peso
+	add t0, t0, t1
+	
+	#-- Apuntar al siguiente caracter
+	addi a0, a0, 1
+	
+	b bucle
+	
+fin:    #-- Devolver el peso
+	mv a0, t0
+
+	ret
+```
+
+Para **implementar** una función como esta, lo mejor es hacerlo directamente en un **programa principal**. Definimos una cadena constante en el segmento de datos y colocamos su dirección a 0. Ahora implementamos el bucle que calcule la suma de todos los caracteres. Una vez que ya lo tengamos funcionando, lo convertimos a una función, añadiendo la etiqueta del punto de entrada (max:), ret al final y eliminando la cadena definida y el código extra
+
+Casi tendríamos otros 2 puntos, pero hasta que no la probemos como una función no estaremos seguros. Por eso hay que hacer un programa principal en un fichero separado que llame a la función (que es justo la pregunta 4)
+
+### Pregunta 4: Programa test_peso
+
+
 
 
 TODO
