@@ -18,14 +18,12 @@
 
 ## Enunciado
 
-* Aquí está disponible el [Enunciado en PDF](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-12-11-Examen-practicas-ASA2/2019-12-exam1-Enunciado.pdf)
-* **Animación** con un **ejemplo** del funcionamiento del programa:
+* Aquí está disponible el [Enunciado en PDF](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2021-01-21-Examen-practicas-ASA2/2021-01-21-exam1-Enunciado.pdf)
+* Esta es las plantilla proporcionada: [Plantilla.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2021-01-21-Examen-practicas-ASA2/Plantilla/Plantilla.zip). Contiene los ficheros que hay que entregar
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-12-11-Examen-practicas-ASA2/Enunciado.gif)
+## Solución
 
-## Solución comentada
 
-TODO
 
 ## Solución
 
