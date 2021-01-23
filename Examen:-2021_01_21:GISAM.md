@@ -289,7 +289,60 @@ Con esto ya tenemos 2 puntos adicionales del programa pinciapal + 2 de la funci�
 
 ### Pregunta 5: función pesomax(pcad1, pcad2)
 
-TODO
+Esta función recibe dos punteros a dos cadenas, y debe llamar a la función peso() para calcular el peso de cada una de ellas, llamar a la función max() para calcular el valor máximo y devolverlo
+
+Es una función sencilla. Su única dificultad radica en el hecho de que se trata de una función intermedia, y por tanto tendremos que crear la pila para guardar la dirección de retorno. Además, como llama a otras funciones, deberemos guardar en la pila los resultados intermedios que no queremos perder (si se dejan en registros temporales se pierden al llama a otras funciones, y además el convenio nos lo prohibe)
+
+```asm
+#--------------------------
+#--  pesoMax(cad1, cad2):Funcion para calcular el peso maximo entre dos cadenas
+#--- 
+#--- Entradas:
+#--    a0: Puntero a la primera cadena
+#--    a1: Puntero a la segunda cadena
+#--
+#--  Salidas:
+#--    a0: El peso de la cadena de maximo peso
+#---------------------------------------------------
+
+	.globl pesomax
+
+	.text
+pesomax:	
+	
+	#-- Es una funcion que llama a otra funcion, por lo que 
+	#-- necesitamos crear la pila
+	addi sp, sp, -16
+	sw ra, 12(sp)
+	
+	#-- Guardar a1 en la pila (cad2) para no 
+	#-- perderlo al llamar a la funcion peso
+	sw a1, 8(sp)
+	
+	#-- Calcular el peso de cad1
+	jal peso
+	#-- Guardar el peso de cad1 en la pila, para no perderlo
+	sw a0, 4(sp)
+	
+	#-- Calcular el peso de cad2
+	lw a0, 8(sp) #-- Recuperar cad2 de la pila
+	jal peso
+	
+	#-- a0: peso de cad2
+	#-- Recuperar el peso de cad1 de la pila
+	lw a1, 4(sp)
+	
+	#-- Calcular el maximo entre los dos
+	jal max
+	
+	#-- Recuperar la direccion de retorno y liberar la pila
+	lw ra, 12(sp)
+	addi sp, sp, 16
+	
+	ret
+```
+
+Para implementar esta función yo empezaría haciendo un programa principal en el que se definen dos cadenas en tiempo de compilación, se calculan sus pesos llamando a peso() y luego su valor máximo. Una vez que esto funcionase, lo convertiría en una función
 
 ### Pregunta 6: Programa test_pesomax
 
