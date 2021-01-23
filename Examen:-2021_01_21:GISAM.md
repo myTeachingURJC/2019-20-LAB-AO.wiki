@@ -349,11 +349,95 @@ Todavía no tenemos garantizados los 2 puntos, porque no lo hemos probado todav�
 
 ### Pregunta 6: Programa test_pesomax
 
-TODO
+Por último, implementamos el **programa principal** siguiendo las especificaciones. Hay que **pedir al usuario** dos cadenas e imprimir en la consola el peso máximo. Esto lo repetimos en un bucle hasta que se introduzca la cadena nula al pedir la cadena 1 (La cadena nula es "\n"). En este programa NO haría falta realizar la comprobación de la cadena nula al pedir la cadena 2. Esto no se indica explícitamente y en el pantallazo proporcionado se termina al pedir la caden a1. Sin embargo, si es el caso de implementarlo así, estaría también bien
+
+
+```asm
+#-----------------------------
+#-- Programa principal de pruebas: test_pesomax
+#-----------------------------------------------
+
+	.include "so.s"
+
+	.eqv MAX 100
+
+	.data
+	
+	#-- Cadenas introducidas por el usuario
+cad1:	.space MAX
+cad2:   .space MAX
+
+msg1:   .string "\nIntroduzca cadena 1: "
+msg2:   .string "Introduzca cadena 2: "
+msg3:   .string "Peso maximo: "
+	
+	.text
+	
+bucle:
+	#-- Pedir cadena 1 al usuario
+	
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	la a0, cad1
+	li a1, MAX
+	li a7, READ_STRING
+	ecall
+	
+	#-- Si el primer caracter es '\n' terminar
+	lb t0, 0(a0)
+	li t1, '\n'
+	beq t0, t1, fin
+	
+	#-- Pedir cadena 2 al usuario
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	la a0, cad2
+	li a1, MAX
+	li a7, READ_STRING
+	ecall
+	
+	#-- Calcular el peso máximo
+	la a0, cad1
+	la a1, cad2
+	jal pesomax
+	
+	#-- Guardar el peso maximo en s0
+	mv s0, a0
+	
+	#-- Imprimir mensaje de salida
+	la a0, msg3
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir el peso maximo
+	mv a0,s0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Repetir
+	b bucle
+	
+fin:
+	#-- Terminar
+	li a7, EXIT
+	ecall
+	
+```
 
 ### Fichero so.o
 
-TODO
+Como especificaciones del enunciado, se pide explícitamente que las constantes de las llamadas al sistema se encuentre alojadas en el fichero **so.o**. Los servicios que hemos utilizado son el de Exit, impresion de una cadena, impresión de un número entero, y lectura de una cadena introducida por el usuario
+
+```asm
+	.eqv EXIT 10
+	.eqv PRINT_STRING 4
+	.eqv PRINT_INT 1
+	.eqv READ_STRING 8
+```
 
 # Autores
 
