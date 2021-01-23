@@ -15,6 +15,7 @@
   * [Pregunta 3: Función peso(pcad)](#pregunta-3-funci%C3%B3n-pesopcad)  
   * [Pregunta 4: Programa test_peso](#pregunta-4-programa-test_peso)  
   * [Pregunta 5: Función pesomax(pacd1, pcad2)](#pregunta-5-funci%C3%B3n-pesomaxpcad1-pcad2)  
+  * [Pregunta 6: Programa test_pesomax](#pregunta-6-programa-test_pesomax)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
@@ -344,7 +345,13 @@ pesomax:
 
 Para implementar esta función yo empezaría haciendo un programa principal en el que se definen dos cadenas en tiempo de compilación, se calculan sus pesos llamando a peso() y luego su valor máximo. Una vez que esto funcionase, lo convertiría en una función
 
+Todavía no tenemos garantizados los 2 puntos, porque no lo hemos probado todavía como función. Es el cometido de la última pregunta
+
 ### Pregunta 6: Programa test_pesomax
+
+TODO
+
+### Fichero so.o
 
 TODO
 
