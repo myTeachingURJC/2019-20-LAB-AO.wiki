@@ -431,7 +431,7 @@ fin:
 
 ### Fichero so.s
 
-Como especificaciones del enunciado, se pide explícitamente que las constantes de las llamadas al sistema se encuentre alojadas en el fichero **so.o**. Los servicios que hemos utilizado son el de Exit, impresion de una cadena, impresión de un número entero, y lectura de una cadena introducida por el usuario
+Como especificaciones del enunciado, se pide explícitamente que **las constantes** de las **llamadas al sistema** se encuentre alojadas en el fichero **so.o**. Los servicios que hemos utilizado son el de Exit, impresion de una cadena, impresión de un número entero, y lectura de una cadena introducida por el usuario
 
 ```asm
 	.eqv EXIT 10
