@@ -10,8 +10,6 @@
 
 * [Enunciado](#enunciado)  
 * [Solución comentada](#soluci%C3%B3n-comentada) 
-  * TODO
-* [Solución](#soluci%C3%B3n)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
@@ -21,11 +19,11 @@
 * Aquí está disponible el [Enunciado en PDF](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2021-01-21-Examen-practicas-ASA2/2021-01-21-exam1-Enunciado.pdf)
 * Esta es las plantilla proporcionada: [Plantilla.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2021-01-21-Examen-practicas-ASA2/Plantilla/Plantilla.zip). Contiene los ficheros que hay que entregar
 
-## Solución
+## Solución comentada
 
 
 
-## Solución
+TODO
 
 Los **cuatro ficheros** pedidos son los siguientes:
 
