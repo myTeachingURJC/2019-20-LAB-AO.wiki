@@ -9,7 +9,7 @@
 ## Contenido
 
 * [Enunciado](#enunciado)  
-* [Solución comentada](#soluci%C3%B3n-comentada) 
+* [Solución comentada](#soluci%C3%B3n-comentada)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
