@@ -14,6 +14,7 @@
   * [Pregunta 2: Programa test_max](#pregunta-2-programa-test_max)  
   * [Pregunta 3: Función peso(pcad)](#pregunta-3-funci%C3%B3n-pesopcad)  
   * [Pregunta 4: Programa test_peso](#pregunta-4-programa-test_peso)  
+  * [Pregunta 5: Función pesomax(pacd1, pcad2](#pregunta-5-funci%C3%B3n-pesomaxpcad1-pcad2)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
