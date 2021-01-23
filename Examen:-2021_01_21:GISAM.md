@@ -152,6 +152,19 @@ main:
 	ecall
 ```
 
+El programa es más largo, debido a que hay que llamar al sistema operativo para realizar la salida por la consola. La parte que llama a la función max, que es la que realmente hace la prueba, es esta:
+
+```
+#-- Llamar a max
+  li a0, K1
+  li a1, K2
+  jal max
+```
+
+**Ejecutamos** el programa dando diferentes valores a las constantes **K1** y **K2** para comprobar que efectivamente tanto la función max, como el programa de prueba están funcionando correctamente. ¡Ya tenemos 2 puntos!
+
+### Pregunta 3: función peso(pcad)
+
 TODO
 
 # Autores
