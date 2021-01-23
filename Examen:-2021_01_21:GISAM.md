@@ -79,6 +79,11 @@ Este programa parece más grande por los comentarios, pero en realidad sólo tie
 
 ### Pregunta 2: Programa test_max
 
+En esta pregunta nos piden que hagamos un **programa de pruebas para comprobar** que la función max() está implementada correctamente. Aunque no nos lo pidiesen, TAMBIÉN HARÍAMOS UN PROGRAMA DE PRUEBAS. Cada función que implementemos hay que comprobar que funciona mínimamente. Habrá que llamarla alguna vez. Eso nos da **seguridad** de que vamos bien. Si NO realizamos ninguna prueba y empezamos a encadenar funciones que se llaman unas a otras y lo probamos todo al final, entonces costará mucho hacerlo funcionar y encontrar los fallos. En el examen el tiempo es muy límitado, y NO daría tiempo
+
+En nuestro caso, el programa de pruebas no lo podemos hacer como queramos, sino que nos dan unas especificaciones que debemos seguir. Debemos llamar a la función max pasándole dos constantes, K1 y K2 (que podrían tener cualquier valor), y nos especifican cómo debe ser la **salida por la consola**. Esta salida la realiza el programa principal llamando al sistema operativo PERO NO LA FUNCION MAX. Incluir la llamada al sistema desde la función max es un fallo de especificaciones
+
+También, por especificaciones del problema, me 
 TODO
 
 # Autores
