@@ -10,6 +10,7 @@
 
 * [Enunciado](#enunciado)  
 * [Solución comentada](#soluci%C3%B3n-comentada)  
+  * [Pregunta 1: Función max(a,b)](#pregunta-1-funci%C3%B3n-maxab)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
