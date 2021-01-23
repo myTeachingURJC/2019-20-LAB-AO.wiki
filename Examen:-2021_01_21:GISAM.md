@@ -12,7 +12,7 @@
 * [Solución comentada](#soluci%C3%B3n-comentada)  
   * [Pregunta 1: Función max(a,b)](#pregunta-1-funci%C3%B3n-maxab)   
   * [Pregunta 2: Programa test_max](#pregunta-2-programa-test_max)  
-  * [Pregunta 3: ](#pregunta-2-programa-test_max)
+  * [Pregunta 3: Función peso(pcad)](#pregunta-3-funci%C3%B3n-pesopcad)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
