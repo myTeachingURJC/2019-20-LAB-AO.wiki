@@ -4,6 +4,7 @@
 
 * **Tiempo**: 2h
 * **Tipo de examen**: Remoto. Entrega realizada a través de Aula Virtual 
+* **Grados**: El examen fue el mismo para los grados de GISAM y TELECO
 * **Objetivo**:
   *  Resolver el problema de examen de la convocatoria ordinadira de GISAM, con fecha 21/Enero/2021
   
