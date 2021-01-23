@@ -282,6 +282,15 @@ main:
 	ecall
 ```
 
+Ejecutamos el programa y comprobamos el resultado. Probamos con otros valores de la cadena para asegurarnos que está todo ok. Una prueba que yo también haría sería meter una cadena que terminase en '\n', para asegurarme que en ese caso también funciona. Así, el peso de "ab" y "ab\n" debería salir igual
+
+Con esto ya tenemos 2 puntos adicionales del programa pinciapal + 2 de la función peso. ¡En total ya tenemos un 6!
+
+### Pregunta 5: función pesomax(pcad1, pcad2)
+
+TODO
+
+### Pregunta 6: Programa test_pesomax
 
 TODO
 
