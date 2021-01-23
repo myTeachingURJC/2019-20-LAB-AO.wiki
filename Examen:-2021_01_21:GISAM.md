@@ -16,6 +16,7 @@
   * [Pregunta 4: Programa test_peso](#pregunta-4-programa-test_peso)  
   * [Pregunta 5: Función pesomax(pacd1, pcad2)](#pregunta-5-funci%C3%B3n-pesomaxpcad1-pcad2)  
   * [Pregunta 6: Programa test_pesomax](#pregunta-6-programa-test_pesomax)  
+  * [Fichero so.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-2021_01_21:GISAM#fichero-sos)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
@@ -428,7 +429,7 @@ fin:
 	
 ```
 
-### Fichero so.o
+### Fichero so.s
 
 Como especificaciones del enunciado, se pide explícitamente que las constantes de las llamadas al sistema se encuentre alojadas en el fichero **so.o**. Los servicios que hemos utilizado son el de Exit, impresion de una cadena, impresión de un número entero, y lectura de una cadena introducida por el usuario
 
