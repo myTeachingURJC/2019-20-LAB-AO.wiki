@@ -12,6 +12,7 @@
 * [Solución comentada](#soluci%C3%B3n-comentada)  
   * [Pregunta 1: Función max(a,b)](#pregunta-1-funci%C3%B3n-maxab)   
   * [Pregunta 2: Programa test_max](#pregunta-2-programa-test_max)  
+  * [Pregunta 3: ](#pregunta-2-programa-test_max)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
@@ -164,6 +165,8 @@ El programa es más largo, debido a que hay que llamar al sistema operativo para
 **Ejecutamos** el programa dando diferentes valores a las constantes **K1** y **K2** para comprobar que efectivamente tanto la función max, como el programa de prueba están funcionando correctamente. ¡Ya tenemos 2 puntos!
 
 ### Pregunta 3: función peso(pcad)
+
+
 
 TODO
 
