@@ -83,7 +83,75 @@ En esta pregunta nos piden que hagamos un **programa de pruebas para comprobar**
 
 En nuestro caso, el programa de pruebas no lo podemos hacer como queramos, sino que nos dan unas especificaciones que debemos seguir. Debemos llamar a la función max pasándole dos constantes, K1 y K2 (que podrían tener cualquier valor), y nos especifican cómo debe ser la **salida por la consola**. Esta salida la realiza el programa principal llamando al sistema operativo PERO NO LA FUNCION MAX. Incluir la llamada al sistema desde la función max es un fallo de especificaciones
 
-También, por especificaciones del problema, me 
+También, por especificaciones del problema, me indican que los códigos de las llamadas al sistema se deben incluir en el fichero **so.s**
+
+Esta es la implementación del programa principal:
+
+```asm
+#-----------------------------------
+#-- Programa principal: Test_max
+#-----------------------------------
+
+	#-- Especificacion: Me piden que los codigos de los servicios
+	#-- del sistema operativo se encuentre en el fichero so.s
+	.include "so.s"
+	
+	#-- Constantes con los numeros a probar
+	.eqv K1 20
+	.eqv K2 30
+	
+	.data
+msg1:	.string "\nCalcular valor max entre: "
+msg2:   .string " y "
+msg3:   .string "\nResultado: "
+	
+	.text
+main:
+
+	#--- Imprimir mensaje
+	li a7, PRINT_STRING
+	la a0, msg1
+	ecall
+	
+	#-- Imprimir constante K1
+	li a7, PRINT_INT
+	li a0, K1
+	ecall
+	
+	#--- Imprimir mensaje
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir constante K2
+	li a0, K2
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Llamar a max
+	li a0, K1
+	li a1, K2
+	jal max
+	
+	#-- Guardar el resultado en s0
+	#-- (se podría usar tambien un registro temporal)
+	mv s0, a0
+	
+	#--- Imprimir mensaje
+	li a7, PRINT_STRING
+	la a0, msg3
+	ecall
+	
+	#-- Imprimir el resultado
+	mv a0, s0
+	li a7, PRINT_INT
+	ecall
+
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
 TODO
 
 # Autores
