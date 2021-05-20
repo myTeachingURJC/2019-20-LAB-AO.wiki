@@ -190,7 +190,7 @@ test_printhex:
 
 	# -- Es una funcion intermedia, por lo que reservamos espacio
 	# -- en la pila para guardar la direccion de retorno
-	addi sp, sp, -4
+	addi sp, sp, -16
 	
 	# -- Guardar direccion de retorno
 	sw ra, 12(sp)
@@ -242,7 +242,7 @@ bucle:
 	lw ra, 12(sp)
 	
 	# -- Recuperar el valor original del sp
-	addi sp, sp, 4
+	addi sp, sp, 16
 	
 	#-- Retornar
 	ret
