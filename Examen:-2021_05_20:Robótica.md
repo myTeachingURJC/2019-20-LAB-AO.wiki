@@ -2,7 +2,7 @@
 
 # Examen convocatoria ordinaria: 2021-05-20. Ingeniería en Robótica Software
 
-* **Tiempo**: 2:00h 
+* **Tiempo**: 2h 
 * **Descripción**: Examen del Laboratorio del grado de Ingeniería en Robótica Software. Convocatoria extraordinaria
 * **Fecha**: 2021/Mayo/20
   
