@@ -18,8 +18,8 @@
 
 ## Enunciado
 
-* Aquí está disponible el [Enunciado en PDF]()
-* Aquí están las Plantillas: [Plantillas.zip]()
+* Aquí está disponible el [Enunciado en PDF](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2021-06-16-Examen-practicas/2021-06-16-exam-Enunciado.pdf)
+* Aquí están las Plantillas: [Plantillas.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2021-06-16-Examen-practicas/Plantillas.zip)  
 
 
 ## Solución comentada
