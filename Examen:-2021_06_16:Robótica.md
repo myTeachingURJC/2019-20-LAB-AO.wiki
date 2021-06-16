@@ -30,218 +30,185 @@
 
 Como siempre ocurre al programar, existen **infinitas soluciones**. Pero en todas ellas se debe **respetar la especificación** y **no violar** el convenio de uso de registros
 
-Estos son los **cuatro ficheros** de una posible solución:
+### Parte I
 
-* **Fichero printhex.s**
+Estos son los **tres ficheros** de una posible solución:
+
+* **Fichero fib.s**
 
 ```asm
-#-------------------------------------------
-# PrintHex(num)
+#------------------------
+# int fib(a,b): Devolver el siguiente numero de fibonacci, 
+# suponiendo que a y b son numero correctos de la fibonacci
 # Entradas:
-#   a0: Numero a imprimir en hexadecimal
-# Devuelve:
-#   nada
-#-------------------------------------------
+#   a: Numero de fibonacci n
+#   b: Numero de fibonacci siguiente a n
+# Salidas:
+#   Numero de fibonacci siguiente a b:  a+b
+#---------------------------------------------
 
-        # -- Servicios del Sistema Operativo
-	.eqv PRINT_CHAR   11
-	.eqv PRINT_HEX    34
+	.globl fib
 
-	.globl printhex
-	.text
-
-printhex:
+fib:
+	#-- Asumimos que a0 y a1 son numeros de fibonacci consecutivos correctos
+	#-- (ESPECIFICACION DEL ENUNCIADO)
+	#-- El siguiente numero de fibonacci será a0 + a1
+	#-- El resultado hay que devolverlo por a0
+	add a0, a0, a1
 	
-	# -- Imprimir numero en hexadecimal
-	li a7, PRINT_HEX
+	ret
+	
+```
+
+* **Fichero test_fib.s**
+
+```asm
+
+        # -- Constantes de los servicios del sistema
+        # -- operativo (ESPECIFICACIONES ENUNCIADO)
+	.include "so.s"
+ 
+        # -- Contador de terminos de fibonacci
+        # -- (ESPECIFICACIONES ENUNCIADO)
+	.eqv N  10
+	
+	.text
+	
+	# -- Contador de terminos de la serie de fibonacci
+	# -- sin contar los dos primeros (0, 1)
+	li s2, N
+	
+	# -- valores iniciales de la secuencia de fibonacci
+	# -- Estos valores NO se imprimen. Se usan para calcular
+	# -- el siguiente trrmino
+	li s0, 0
+	li s1, 1
+	
+bucle: 
+	# -- Comprobar si quedan terminos por calcular
+	# -- Si no quedan, terminar
+        beq s2, zero, fin
+        
+        # -- Queda un término menos
+        addi s2, s2, -1
+        
+        # -- Asignar los valores actuales
+        # -- para calcular el siguiente termino de fibonacci
+        mv a0, s0
+        mv a1, s1
+	jal fib
+	
+	#-- a0 contiene el siguiente numero de fibonacci
+	
+	# -- Actualizar los terminos de fibonacci actuales
+	mv s0, s1
+	mv s1, a0
+	
+	#-- Imprimir nuevo termino
+	li a7, PRINT_INT
 	ecall
 	
-	# -- Imprimir Salto de linea
-	li a0, '\n'
+	#-- Imprimir un espacio de separacion
+	li a0, ' '
 	li a7, PRINT_CHAR
 	ecall
 	
-	#-- Retornar
-	ret
-```
-
-* Fichero **test_printhex.s**
-
-```asm
-
-	# -- Constantes
-	.eqv EXIT         10	
-	.eqv PRINT_INT    1
-	.eqv PRINT_STRING 4
+	# -- Repetir bucle
+	b bucle
 	
-	.data
-
-		
-msg:	.string ": "	
 	
-	.text
-
-	#-- Se utiliza el registro estatico s0
-	#-- como contador, para no perder su valor
-	#-- al llamar a la funcion printhex
-	
-	# -- ESPECIFICACION ENUNCIADO: Valor inicial
-	li s0, 10
-	
-	# -- Valor usado para repetir el bucle
-	# -- y obtener los numeros del 10 al 15
-	li t1, 16
-
-bucle:
-	# -- ESPECIFICACION ENUNCIADO: Imprimir el numero en decimal
-	mv a0, s0
-	li a7, PRINT_INT
-	ecall
-
-	# -- ESPECIFICACION ENUNCIADO: Imprimir cadena ": "
-	la a0, msg
-	li a7, PRINT_STRING
-	ecall
-	
-	# -- ESPECIFICACION ENUNCIADO: Imprimir en hexadecimal
-	mv a0, s0
-	jal printhex
-	
-	# -- Incrementar el numero
-	addi s0, s0, 1
-	
-	# -- Mientras s0 sea menor que 16 repetir el bucle
-	blt s0, t1, bucle
-
-	#-- Terminar
+fin:
+	# -- Terminar
 	li a7, EXIT
 	ecall
 ```
 
-* Fichero **conversor.s**
+* **Fichero so.s**
 
 ```asm
-	# -- Constantes
-	.eqv EXIT         10	
-	.eqv PRINT_INT    1
+        .eqv EXIT      10
+	.eqv PRINT_INT 1
+	.eqv PRINT_CHAR 11
 	.eqv PRINT_STRING 4
-	.eqv READ_INT     5
+	.eqv READ_INT 5
+```
 
-	.data
-msg1:	.string "\nIntroduce numero en decimal: "
-msg2:   .string "\nValor en hexadecimal: "
-num:    .word 0
+### Parte II
+
+* Fichero **print_mul5.s**
+
+```asm
+
+	#-- Constantes usadas
+	.eqv FIN 10
+	.eqv IMPRIMIR_ENTERO 1
+	.eqv IMPRIMIR_CARACTER 11
+
+	.globl print_mul5
 
 	.text
 	
+	# -- Numero de multiplos de 5 a mostrar
+	li s0, 20
+	
+	
+print_mul5:
+
+	#-- Es necesario crear la pila para guardar la direccion de retorno
+	#-- y los registros estáticos que se están modificando
+	addi sp,sp, -16
+	
+	#-- Guardar direccion de retorno
+	sw ra, 12(sp)
+	
+	#-- Guardar los registros estáticos en la pila
+	#-- para recuperarlos al final y respectar así
+	#-- el convenio
+	sw s0, 0(sp)
+	sw s1, 4(sp)	
+	
+	#-- El registro S0 lo inicializamos con n (a0)
+	#-- que es el parametro de entrada
+	mv s0, a0
+	
+# ----------------- ESTE CODIGO NO SE PUEDE MODIFICAR ----------------------------------	
+	# -- Contador: 1,2,3....
+	li s1, 1
+	
 bucle:
-	# -- Pedir cadena al usuario
-	la a0, msg1
-	li a7, PRINT_STRING
+	beq s0, zero, terminar	
+	addi s0, s0, -1
+	
+	# -- Calcular el siguiente multiplo de 5
+	mv a0, s1
+	jal mul5
+	
+	#-- En a0 se encuentra el multiplo
+	#-- Lo imprimimos en la consola
+	li a7, IMPRIMIR_ENTERO
 	ecall
 	
-	li a7, READ_INT
+	#-- Imprimir un espacio
+	li a0, ' '
+	li a7, IMPRIMIR_CARACTER
 	ecall
 	
-	#-- a0 contiene el número introducido por el usuario
-	
-	# -- Si el numero es 0, terminar
-	beq a0, zero, fin
-
-	# -- Guardar resultado en t0
-	mv t0, a0
-
-	# -- Imprimir mensaje 2
-	la a0, msg2
-	li a7, PRINT_STRING
-	ecall
-	
-	#-- Imprimirlo en hexadecimal
-	mv a0, t0
-	jal printhex
-	
-	# Repetir el bucle
+	#-- Pasar al siguiente multiplo
+	addi s1, s1, 1
 	b bucle
 
-fin:
 
-	#-- Terminar
-	li a7, EXIT
-	ecall
-```
+terminar:
+#----------- FIN DEL CODIGO QUE NO SE PUEDE MODIFICAR ------------------
 
-* Fichero **test_printhex2.s**
-
-```asm
-
-	# -- Constantes	
-	.eqv PRINT_INT    1
-	.eqv PRINT_STRING 4
-
-	.globl test_printhex
-			
-	.data
-		
-msg:	.string ": "	
-	
-	.text
-
-test_printhex:
-
-	# -- Es una funcion intermedia, por lo que reservamos espacio
-	# -- en la pila para guardar la direccion de retorno
-	addi sp, sp, -16
-	
-	# -- Guardar direccion de retorno
-	sw ra, 12(sp)
-
-	# -- Guardar el registro S0 para no violar
-	# -- el convenio
-	sw s0, 0(sp)
-
-	# ---------------------------------- Mismo codigo que problema 2 -------------
-
-	#-- Se utiliza el registro estatico s0
-	#-- como contador, para no perder su valor
-	#-- al llamar a la funcion printhex
-	
-	# -- ESPECIFICACION ENUNCIADO: Valor inicial
-	li s0, 10
-	
-	# -- Valor usado para repetir el bucle
-	# -- y obtener los numeros del 10 al 15
-	li t1, 16
-
-bucle:
-	# -- ESPECIFICACION ENUNCIADO: Imprimir el numero en decimal
-	mv a0, s0
-	li a7, PRINT_INT
-	ecall
-
-	# -- ESPECIFICACION ENUNCIADO: Imprimir cadena ": "
-	la a0, msg
-	li a7, PRINT_STRING
-	ecall
-	
-	# -- ESPECIFICACION ENUNCIADO: Imprimir en hexadecimal
-	mv a0, s0
-	jal printhex
-	
-	# -- Incrementar el numero
-	addi s0, s0, 1
-	
-	# -- Mientras s0 sea menor que 16 repetir el bucle
-	blt s0, t1, bucle
-
-	# ------------------  Hasta aqui mismo codigo que problema 2 ------------
-
-	# -- Recuperar el valor de S0
+	#-- Recuperar los valores de los registros estáticos
 	lw s0, 0(sp)
-
-	# -- Recuperar direccion de retorno de la pila
+	lw s1, 4(sp)
+	
+	#-- Recuperar la direccion de retorno
 	lw ra, 12(sp)
 	
-	# -- Recuperar el valor original del sp
+	#-- Recuperar el puntero de pila
 	addi sp, sp, 16
 	
 	#-- Retornar
@@ -251,15 +218,38 @@ bucle:
 * Fichero **main.s**
 
 ```asm
-	.eqv EXIT         10
+	.eqv READ_INT 5
+	.eqv PRINT_STRING 4
+	.eqv EXIT 10
+
+	.data
+	
+msg1:	.string "\nIntroduce numero de multiplos a imprimir: "
 
 	.text
 	
-	# -- Llamar a la funcion pedida dos veces
-	jal test_printhex
-	jal test_printhex
+bucle:	
+	#-- Imprimir mensaje de solicitud
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
 	
-	# -- Terminar 
+	#-- Pedir numero al usuario
+	li a7, READ_INT
+	ecall
+	
+	#-- a0 contiene el numero introducido por el usuario
+	#-- Si este numero es 0 se termina
+	beq a0, zero, fin 
+
+	#-- Imprimir los multiplos pedidos, llamando a print_mult()
+	jal print_mul5
+	
+	#-- Repetir el bucle
+	b bucle
+fin:
+	
+	#-- Terminar
 	li a7, EXIT
 	ecall
 	
