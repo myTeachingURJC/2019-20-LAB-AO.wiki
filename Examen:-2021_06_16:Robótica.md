@@ -129,8 +129,6 @@ fin:
         .eqv EXIT      10
 	.eqv PRINT_INT 1
 	.eqv PRINT_CHAR 11
-	.eqv PRINT_STRING 4
-	.eqv READ_INT 5
 ```
 
 ### Parte II
@@ -147,10 +145,6 @@ fin:
 	.globl print_mul5
 
 	.text
-	
-	# -- Numero de multiplos de 5 a mostrar
-	li s0, 20
-	
 	
 print_mul5:
 
