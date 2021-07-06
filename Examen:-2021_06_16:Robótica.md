@@ -1,6 +1,6 @@
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-12-11-Examen-practicas-ASA2/Portada/Portada.png)
 
-# Examen convocatoria ordinaria: 2021-06-16. Ingeniería en Robótica Software
+# Examen convocatoria extraordinaria: 2021-06-16. Ingeniería en Robótica Software
 
 * **Tiempo**: 2h 
 * **Descripción**: Examen del Laboratorio del grado de Ingeniería en Robótica Software. Convocatoria extraordinaria
