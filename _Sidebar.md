@@ -1,7 +1,8 @@
 [Página principal](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki)
 
----
 ### [Sesiones de Teoría](https://github.com/myTeachingURJC/Arq-computadores-01/wiki)
+---
+
 
 ## Sesiones de Prácticas
 
