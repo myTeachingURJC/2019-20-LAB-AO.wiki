@@ -43,7 +43,7 @@ Este es el primero. Haz click en la imagen para verlo
 
 [![Click to see the youtube video](http://img.youtube.com/vi/GYvBAHdkRwk/0.jpg)](https://www.youtube.com/watch?v=GYvBAHdkRwk&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx)
 
-### Vídeo 53/53: Despedida. Motivaciones del curso. Se puede usar como vídeo de introducción :-)
+### Vídeo 53/53: Despedida. Motivaciones del curso. Se puede usar como vídeo de introducción 😀️
 
 [![Click to see the youtube video](http://img.youtube.com/vi/_rgiGgKmmjo/0.jpg)](https://www.youtube.com/watch?v=_rgiGgKmmjo&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=53)
 
