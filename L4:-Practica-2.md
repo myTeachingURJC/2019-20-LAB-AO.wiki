@@ -199,10 +199,29 @@ Vamos a probar el programa anterior en nuestro **sistema real**. Una vez ensambl
 
 Nuestro programa tiene **5 instrucciones**, por lo que ocupa **20 bytes**. Es el tamaño de nuestro fichero **leds-on.bin**
 
-Ahora lo **grabamos** en la **memoria flash** de la placa con el RISC-V. Usamos la herramienta **iceprog**, que NO está instalada en el laboratorio. Lo dejo documentado aquí para que se vea el proceso. Desde un terminal ejecutamos este comando:
+Ahora lo **grabamos** en la **memoria flash** de la placa con el RISC-V. Usamos la herramienta [Apio](https://github.com/FPGAwars/apio/wiki), que NO está instalada en el laboratorio. Lo dejo documentado aquí para que se vea el proceso. Desde un terminal ejecutamos este comando:
 
 ```
-iceprog -o 1M leds-on.bin
+apio raw "iceprog -o 1M 01-leds-on.bin"
+```
+
+En la consola saldrá algo como esto:
+
+```
+$ apio raw "iceprog -o 1M 01-leds-on.bin"
+init..
+cdone: high
+reset..
+cdone: low
+flash ID: 0xEF 0x40 0x16 0x00
+file size: 20
+erase 64kB sector at 0x100000..
+programming..
+reading..
+VERIFY OK
+cdone: high
+Bye.
+$ 
 ```
 
 Se carga el programa en la **flash**... ¡y se ejecuta! **¡Nuestro primer programa que funciona en un RISC-V real!**. Veremos cómo **los LEDs se encienden**, con el patrón indicado por el valor 0xAA
