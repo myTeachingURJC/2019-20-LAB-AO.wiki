@@ -787,7 +787,7 @@ En esta **animación** lo puedes ver en funcionamiento. Se ha ejecutado **2 vece
 
 ### Ejercicio 3
 
-**Modificar** el programa anterior, tanto el **principal** como la subrutina **línea** para que ahora la función línea admita dos parámetros: car y x, siendo car el carácter a repetir y x el número de repeticiones:
+**Modificar** el programa anterior, tanto el **principal** como la subrutina **línea** para que ahora la función línea admita dos parámetros: car,x, siendo *car* el carácter a repetir y *x* el número de repeticiones:
 
 Este sería el **propotitpo** de la nueva función:
 
