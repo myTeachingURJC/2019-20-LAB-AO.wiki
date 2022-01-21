@@ -12,6 +12,7 @@
 
 * [Enunciado](#enunciado)  
 * [Solución](#soluci%C3%B3n)  
+  * [Pregunta 1: función printbin()](#pregunta-1-funci%C3%B3n-printbin)  
 TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
