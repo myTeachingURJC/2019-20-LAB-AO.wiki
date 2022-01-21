@@ -11,6 +11,7 @@
 ## Contenido
 
 * [Enunciado](#enunciado)  
+* [Solución](#soluci%C3%B3n)  
 TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
