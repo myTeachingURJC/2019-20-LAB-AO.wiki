@@ -16,6 +16,7 @@
   * [Pregunta 2: Programa de prueba test_printbin.s (3 puntos)](#pregunta-2-programa-de-prueba-test_printbins)
   * [Pregunta 3: Programa principal dec2bin.s (2.5 puntos)](#pregunta-3-programa-principal-dec2bins-25-puntos)  
   * [Pregunta 4: Función test_printbin() (2 puntos)](#pregunta-4-funci%C3%B3n-test_printbin-2-puntos)  
+  * [Pregunta 5: Programa principal main.s (0.5 puntos)](#pregunta-5-programa-principal-mains-05-puntos)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
