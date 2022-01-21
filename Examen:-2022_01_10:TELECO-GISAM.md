@@ -194,6 +194,8 @@ fin:
 
 Esta función se encuentra dentro del **fichero test_printbin2.s**
 
+**¡¡OJO!!*: Mucha atención a los **nombres de las funciones** y los **nombres de los ficheros**. Si los cambias, aunque sólo sea por un carácter, ya no se pueden compilar con el resto de programas. La función pedida es **test_printbin()**, en el **fichero test_printbin2.s**. Los detalles **son muy importantes**
+
 ```asm
 
 	# -- Constantes	(ESPECIFICACIÓN)
