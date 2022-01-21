@@ -6,19 +6,12 @@
 * **Tipo de examen**: Remoto. Entrega realizada a través de Aula Virtual 
 * **Grados**: El examen fue el mismo para los grados de GISAM y TELECO
 * **Objetivo**:
-  *  Resolver el problema de examen de la convocatoria ordinadira de GISAM, con fecha 21/Enero/2021
+  *  Resolver el problema de examen de la convocatoria ordinadira de GISAM, con fecha 10/Enero/2022
   
 ## Contenido
 
 * [Enunciado](#enunciado)  
-* [Solución comentada](#soluci%C3%B3n-comentada)  
-  * [Pregunta 1: Función max(a,b)](#pregunta-1-funci%C3%B3n-maxab)   
-  * [Pregunta 2: Programa test_max](#pregunta-2-programa-test_max)  
-  * [Pregunta 3: Función peso(pcad)](#pregunta-3-funci%C3%B3n-pesopcad)  
-  * [Pregunta 4: Programa test_peso](#pregunta-4-programa-test_peso)  
-  * [Pregunta 5: Función pesomax(pacd1, pcad2)](#pregunta-5-funci%C3%B3n-pesomaxpcad1-pcad2)  
-  * [Pregunta 6: Programa test_pesomax](#pregunta-6-programa-test_pesomax)  
-  * [Fichero so.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-2021_01_21:GISAM#fichero-sos)
+TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
