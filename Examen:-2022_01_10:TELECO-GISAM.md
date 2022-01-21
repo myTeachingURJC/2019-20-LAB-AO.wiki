@@ -53,11 +53,12 @@ printbin:
 	#-- Es una funcion hoja. No es necesario guardar
 	#-- la direccion de retorno en la pila
 	
-	# -- Imprimir numero en binario
+	# -- ESPECIFICACION ENUNCIADO: Imprimir numero en binario
+        # -- mediante una llamada al sistema
 	li a7, PRINT_BIN
 	ecall
 	
-	# -- Imprimir Salto de linea
+	# -- ESPECIFICACION ENUNCIADO: Imprimir Salto de linea
 	li a0, '\n'
 	li a7, PRINT_CHAR
 	ecall
@@ -67,6 +68,68 @@ printbin:
 	#-- Retornar
 	ret
 ```
+
+### Pregunta 2: Programa de prueba test_printbin.s
+
+Programa principal utilizado para comprobar el funcionamiento de la función anterior (printbin()):
+
+Fichero **test_printbin.s**:
+
+```asm
+# -- Constantes para los servicios del sistema operativo
+# -- ESPECIFICACION DEL ENUNCIADO: Deben estar en el propio fichero
+	.eqv EXIT         10	
+	.eqv PRINT_INT    1
+	.eqv PRINT_STRING 4
+	
+	# -- Constantes indicadas en el enunciado (ESPECIFICACION)
+        # -- No definir estas constatnes es una violación de las especificaciones
+	.eqv VAL_INI 255  #-- Numero inicial
+	.eqv VAL_FIN 265  #-- Numero final
+	
+	.data
+
+	#-- Mensaje a imprimir en la salida (ESPECIFICACIONES)	
+msg:	.string "--> "	
+	
+	.text
+
+	#-- Se utiliza el registro estatico s0
+	#-- como contador, para no perder su valor
+	#-- al llamar a la funcion printbin
+	
+	# -- ESPECIFICACION ENUNCIADO: Valor inicial
+        # -- No se puede usar un registro temporal, ya que al llamar a la función
+        # -- se pierde su valor
+	li s0, VAL_INI
+
+bucle:
+	# -- ESPECIFICACION ENUNCIADO: Imprimir el numero en decimal
+	mv a0, s0
+	li a7, PRINT_INT
+	ecall
+
+	# -- ESPECIFICACION ENUNCIADO: Imprimir cadena "--> "
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	# -- ESPECIFICACION ENUNCIADO: Imprimir en binario llamando a la funcion printbint
+	mv a0, s0
+	jal printbin
+	
+	# -- Incrementar el numero
+	addi s0, s0, 1
+	
+	# -- Mientras s0 sea menor o igual que VAL_FIN repetir el bucle
+	li t1,VAL_FIN
+	ble s0, t1, bucle
+
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
 
 # Autores
 
