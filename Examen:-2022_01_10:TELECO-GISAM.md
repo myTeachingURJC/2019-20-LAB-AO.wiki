@@ -12,8 +12,8 @@
 
 * [Enunciado](#enunciado)  
 * [Solución](#soluci%C3%B3n)  
-  * [Pregunta 1: función printbin()](#pregunta-1-funci%C3%B3n-printbin)  
-  * [Pregunta 2: Programa de prueba test_printbin.s](#pregunta-2-programa-de-prueba-test_printbins)
+  * [Pregunta 1: función printbin() (2 puntos)](#pregunta-1-funci%C3%B3n-printbin)  
+  * [Pregunta 2: Programa de prueba test_printbin.s (3 puntos)](#pregunta-2-programa-de-prueba-test_printbins)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
@@ -130,6 +130,63 @@ bucle:
 	ecall
 ```
 
+### Pregunta 3: Programa principal dec2bin.s (2.5 puntos)  
+
+Fichero **dec2bin.s**:
+
+```asm
+	# -- Constantes (ESPECIFICACIONES DEL ENUNCIADO)
+	.eqv EXIT         10	
+	.eqv PRINT_INT    1
+	.eqv PRINT_STRING 4
+	.eqv READ_INT     5
+
+	.data
+
+        # -- Mensajes a imprimir (ESPECIFICACIONES DEL ENUNCIADO)
+msg1:	.string "\nIntroduce numero en decimal: "
+msg2:   .string "\nValor en binario: "
+num:    .word 0
+
+	.text
+	
+bucle:
+	# -- ESPECIFICACIÓN: Pedir cadena al usuario
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	li a7, READ_INT
+	ecall
+	
+	#-- a0 contiene el número introducido por el usuario
+	
+	# -- ESPECIFICACIÓN: Si el numero es 0, terminar
+	beq a0, zero, fin
+
+	# -- Guardar resultado en t0
+	mv t0, a0
+
+	# -- ESPECIFICACIÓN: Imprimir mensaje 2
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- ESPECIFICACIÓN: Imprimirlo en binario
+	mv a0, t0
+	jal printbin
+
+	# ESPECIFICACIÓN: Debe estar en un bucle
+	# Repetir el bucle
+
+	b bucle
+
+fin:
+
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
 
 # Autores
 
