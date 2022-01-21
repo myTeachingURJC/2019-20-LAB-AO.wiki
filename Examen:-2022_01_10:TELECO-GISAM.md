@@ -1,6 +1,6 @@
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-12-11-Examen-practicas-ASA2/Portada/Portada.png)
 
-# Examen convocatoria ordinaria: 2022-01-10. TELECO
+# Examen convocatoria ordinaria: 2022-01-10. TELECO-GISAM
 
 * **Tiempo**: 2h
 * **Tipo de examen**: Remoto. Entrega realizada a través de Aula Virtual 
