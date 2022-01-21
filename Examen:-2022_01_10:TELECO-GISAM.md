@@ -276,6 +276,26 @@ bucle:
 	ret	
 ```
 
+### Pregunta 5: Programa principal main.s (0.5 puntos)
+
+Fichero main.s:
+
+**¡¡OJO!!**: Sólo se pide llamar 2 veces seguidas a la función test_printbin(). Se pide imprimir ni saltos de línea ni nada más
+
+```asm
+	.eqv EXIT         10
+
+	.text
+	
+	# -- Llamar a la funcion pedida dos veces
+	jal test_printbin
+	jal test_printbin
+	
+	# -- Terminar 
+	li a7, EXIT
+	ecall
+```
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
