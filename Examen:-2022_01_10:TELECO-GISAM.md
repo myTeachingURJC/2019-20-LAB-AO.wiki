@@ -13,7 +13,7 @@
 * [Enunciado](#enunciado)  
 * [Solución](#soluci%C3%B3n)  
   * [Pregunta 1: función printbin()](#pregunta-1-funci%C3%B3n-printbin)  
-TODO
+  * [Pregunta 2: Programa de prueba test_printbin.s](#pregunta-2-programa-de-prueba-test_printbins)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
