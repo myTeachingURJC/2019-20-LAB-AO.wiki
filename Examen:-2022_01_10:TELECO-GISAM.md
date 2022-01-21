@@ -3,7 +3,7 @@
 # Examen convocatoria ordinaria: 2022-01-10. TELECO-GISAM
 
 * **Tiempo**: 2h
-* **Tipo de examen**: Remoto. Entrega realizada a través de Aula Virtual 
+* **Tipo de examen**: Presencial, en los Laboratorios Linux de la URJC. Entrega realizada a través de Aula Virtual 
 * **Grados**: El examen fue el mismo para los grados de GISAM y TELECO
 * **Objetivo**:
   *  Resolver el problema de examen de la convocatoria ordinadira de GISAM, con fecha 10/Enero/2022
