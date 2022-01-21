@@ -18,8 +18,10 @@ TODO
 
 ## Enunciado
 
-* Aquí está disponible el [Enunciado en PDF](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2021-01-21-Examen-practicas-ASA2/2021-01-21-exam1-Enunciado.pdf)
-* Esta es las plantilla proporcionada: [Plantilla.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2021-01-21-Examen-practicas-ASA2/Plantilla/Plantilla.zip). Contiene los ficheros que hay que entregar
+* Aquí está disponible el Enunciado:
+  * Teleco: [Enunciado en PDF](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-01-10-Gisam-Teleco-Examen-Practicas/2022-01-10-exam-Enunciado-Teleco.pdf)
+  * Gisam: [Enunciado en PDF](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-01-10-Gisam-Teleco-Examen-Practicas/2022-01-10-exam-Enunciado.pdf)
+* Esta es las plantilla proporcionada: [Plantilla.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-01-10-Gisam-Teleco-Examen-Practicas/Plantillas.zip). Contiene los ficheros que hay que entregar
 
 ## Solución comentada
 
