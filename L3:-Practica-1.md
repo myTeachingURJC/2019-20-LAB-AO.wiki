@@ -665,12 +665,9 @@ En esta **animación** se muestra en funcionamiento:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/pseudo-instrucciones.png)
 
+* **Directivas**: Dar información al programa ensamblador. No generan código máquina
 
-| Directiva | Descripción |
-|-----------|-------------|
-|  **.text**    | Indica al ensamblador que lo que viene a continuación son instrucciones que se deben situar en el **segmento de código** |
-|  **.data**    | Indica al ensamblador que lo que viene a continuación son **datos** que se deben situar en el **segmento de datos** |
-|  **.word**    | Almacenar en el **segmento de datos** las **palabras** indicadas (32-bits) |
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/directivas.png)
 
 ## Actividades NO guiadas
 
