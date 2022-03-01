@@ -8,6 +8,7 @@
 ## Contenido
 
 * [Enunciado](#enunciado)  
+  * [Test (5 Ptos)](#test-5-ptos)
 * [Solución](#soluci%C3%B3n)
 * [Autores](#autores)
 * [Licencia](#licencia)
