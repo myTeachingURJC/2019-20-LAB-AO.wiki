@@ -10,7 +10,7 @@
 * [Enunciado](#enunciado)  
   * [Test (5 Ptos)](#test-5-ptos)  
   * [Programa (5 Ptos)](#programa-5-ptos)  
-* [Solución](#soluci%C3%B3n)
+* [Solución al programa](#soluci%C3%B3n-al-programa)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
