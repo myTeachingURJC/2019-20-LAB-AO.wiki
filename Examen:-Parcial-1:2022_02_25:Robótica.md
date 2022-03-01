@@ -25,7 +25,7 @@ El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** 
 * Las respuesats incorrectas restan un 25% del valor de la pregunta
 * Solución disponible en Aula virtual
 
-### Programa (5 ptos): Rendimiento
+### Programa (5 ptos)
 
 Escribe un programa en ensamblador el RISC-V, en el fichero **calc.s**, que calcule la siguiente expresión:
 
@@ -35,17 +35,15 @@ f = a + b - c + 30
 
 donde, *a*, *b*, *c* y *f* son **variables** situadas en memoria, de forma consecutiva, en ese orden. La variable *a* debe estar en la primera posición de memoria del segmento de datos. Las variables deben estar inicializadas con los valores a=1, b=2, c=3 y f=0. El programa calcula la expresión para esos valores de las variables, deja el resultado en la variable *f* y termina
 
-## Bonus: Puntuación extra si el programa tiene menos de 12 instrucciones
+**Bonus**: Puntuación extra si el programa tiene menos de 12 instrucciones
 
-**NOTA**: Envía el fichero calc.s con la solución como una entrega del laboratorio
-
-## Solución comentada
-
-(Por hacer)
+**NOTA**: Envía el fichero **calc.s** con la solución como una entrega del laboratorio
 
 ## Solución al programa
 
 Como siempre ocurre al programar, existen **infinitas soluciones**. Pero en todas ellas se debe **respetar la especificación**
+
+Este es el contenido del fichero **calc.s**:
 
  ```asm
 #-- Programa calc.s: Evaluar la siguiente expresion:
