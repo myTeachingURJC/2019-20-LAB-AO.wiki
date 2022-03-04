@@ -413,7 +413,7 @@ El programa se ensambla y se ejecuta. Vemos el resultado: aparece 200 en la cons
 También podemos ejecutar el **ejemplo read_int**. En este caso, el programa se queda **esperando** a que introduzcamos el **valor** por la **consola**. Le pasamos el **parámetro t0** para que al terminar imprima el valor del registro t0. Y con el **parámetro dec** le decimos que lo muestre en decimal
 
 ```
-java -jar ../rars1_3_1.jar t0 dec read_int.s
+java -jar rars1_5.jar t0 dec read_int.s
 ```
 
 **Introducimos** un valor, por ejemplo **600**. Termina y nos imprime el valor del **registro t0**, que efectivamente vale 600 en decimal:
