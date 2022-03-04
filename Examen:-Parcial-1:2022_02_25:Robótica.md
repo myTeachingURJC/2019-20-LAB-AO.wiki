@@ -161,12 +161,18 @@ obijuan@Hoth:~/Test$
 
 Ahora ya tenemos todos los ficheros:
 
-```
+```bash
 obijuan@Hoth:~/Test$ ls
 calc.s  get_rars.sh  rars1_5.jar  TEST-01.sh
 ```
 
-Para realizar la prueba hay que ejecutar el script `TEST-01.sh`:
+Para realizar la prueba hay que **ejecutar** el script `TEST-01.sh`:
+
+```bash
+obijuan@Hoth:~/Test$ bash TEST-01.sh
+```
+
+Esta es la salida:
 
 ```bash
 -----Ejecutando TEST-01-----
@@ -190,6 +196,7 @@ java -jar rars1_5.jar nc me ic dump 0x10010000-0x10010010 HexText mem.hex 10000 
 ```
 Al terminar se queda esperando a que apretemos **ENTER**
 
+El script es muy básico, y no detecta toda la casuistica, pero sí permite detectar las **violaciones de las ESPECIFICACIONES**
 
 
 # Autores
