@@ -107,6 +107,88 @@ f:      .word 0  #-- Variable d  Desplaz. C
 ```
 Este programa tiene **11 instrucciones**. Se cumple el BONUS! (**RECUERDA**: Las instrucciones se refieren al **Código máquina** por lo que para saber la cuenta exacta debes verlo en el RARs)
 
+## Evaluación
+
+La **evaluación** del programa se hace en **dos fases**:
+
+* **Funcionalidad** (2.5 ptos): Se comprueba si el programa funciona, y si cumple con las especificaciones (Nombre del fichero correcto, ensablado sin errores, sin errores en tiempo de ejecución, resultado correcto, variables definidas en sus posiciones de memoria especificadas, etc). Esto se hace mediante un **script de test**, que automatiza el proceso
+* **Código** (2.5 ptos): Se inspecciona visualmente cómo está hecho el código: código limpio, claro, con comentarios, instrucciones correctas, fallos de programación, etc...
+
+### TEST automático
+
+El script de test está disponible, por si quieres probarlo con tus programas para practicar. También está disponible un mini-script para bajarse el rars 1.5 desde el repositorio de github 
+
+* **Script de Test**: [TEST-01.sh](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-02-25-P1-Lab-Robotica/TEST-01.sh)  
+* **Script de descarga del RARs**: [get_rars.sh](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-02-25-P1-Lab-Robotica/get_rars.sh)
+
+#### Preparando el entorno
+
+Estos scripts se han hecho para ejecutarse en la **bash** de **LINUX**
+
+Sigue lo siguientes pasos:
+
+* Crea un directorio donde se realizarán las pruebas. Por ejemplo **Test**
+* Mete en el directorio **Test** los siguientes ficheros:
+  * `TEST-01.sh` --> Script de test
+  * `calc.c` ---> Tu programa (o puedes bajarte el fichero ya solucionado: [calc.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-02-25-P1-Lab-Robotica/calc.s)
+  * `get_rars.sh` --> (Opcional) Script para descargar el RARs
+  * `rars1_5.jar` --> El simulador RARs
+
+En el mismo directorio de Test necesitas tener el RARs. Si ya lo tienes descargado copialo a **Test**. Si no lo tienes, ejecuta el script de descarga (get_rars.sh). Estos son los ficheros de la carpeta Test:
+
+```bash
+obijuan@Hoth:~/Test$ ls
+calc.s  get_rars.sh  TEST-01.sh
+```
+
+Ejecutamos el script **get_rars**.sh:
+
+```bash
+obijuan@Hoth:~/Test$ bash get_rars.sh 
+--2022-03-04 10:18:30--  https://github.com/TheThirdOne/rars/releases/download/v1.5/rars1_5.jar
+Resolving github.com (github.com)... 140.82.121.3
+Connecting to github.com (github.com)|140.82.121.3|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+[....]
+rars1_5.jar                100%[======================================>]   1,76M  9,79MB/s    in 0,2s    
+
+2022-03-04 10:18:31 (9,79 MB/s) - ‘rars1_5.jar’ saved [1843878/1843878]
+
+obijuan@Hoth:~/Test$ 
+```
+
+Ahora ya tenemos todos los ficheros:
+
+```
+obijuan@Hoth:~/Test$ ls
+calc.s  get_rars.sh  rars1_5.jar  TEST-01.sh
+```
+
+Para realizar la prueba hay que ejecutar el script `TEST-01.sh`:
+
+```bash
+-----Ejecutando TEST-01-----
+> ✅️ rars1_5.jar existe
+> ✅️ calc.s existe
+
+> ➡️  PROBANDO: calc.s
+java -jar rars1_5.jar nc me ic dump 0x10010000-0x10010010 HexText mem.hex 10000 dump .text HexText code.hex calc.s
+
+> ✅️ mem.hex generado
+> ✅️ Variable a: 00000001
+> ✅️ Variable b: 00000002
+> ✅️ Variable c: 00000003
+> ✅️ Variable f: 0000001e
+> ✅️ El programa termina llamando a EXIT
+> ✅️🎖️  BONUS!!!. Menos de 12 instrucciones
+> Instrucciones totales: 11
+> Ciclos de ejecución: 10
+
+------FIN-------
+```
+Al terminar se queda esperando a que apretemos **ENTER**
+
+
 
 # Autores
 
