@@ -403,7 +403,7 @@ El **simulador RARs** también lo podemos usar para **ejecutar nuestros programa
 Para **ejecutar** el ejemplo de prueba de la llamada al sistema **print_int**, hacemos los siguiente. El fichero .jar con el simulador debe estar en el mismo directorio que el fuente (o bien indicamos en qué ruta está):
 
 ```
-java -jar rars1_3_1.jar print_int.s
+java -jar rars1_5.jar print_int.s
 ```
 
 El programa se ensambla y se ejecuta. Vemos el resultado: aparece 200 en la consola y el programa termina. No se ha abierto en ningún momento la interfaz gráfica
