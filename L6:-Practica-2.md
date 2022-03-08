@@ -785,7 +785,7 @@ msg1:   .string "HOLA!!"
 
 * **Instrucciones básicas**: Son las que se transforman a código máquina y que ejecuta el procesador
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/instrucciones.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/instrucciones.png)
 
 * **Pseudo-instrucciones**: No existen realmente como instrucciones. El **ensamblador** las **transforma** en instrucciones básicas. Una pseudo-instrucción puede dar lugar a 1 ó varias instrucciones básicas
 
