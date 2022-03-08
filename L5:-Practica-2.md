@@ -424,6 +424,20 @@ En esta **animación** se muestra su **funcionamiento**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/rars-consola-03.gif)
 
+## Recopilación de instrucciones hasta el momento
+
+* **Instrucciones básicas**: Son las que se transforman a código máquina y que ejecuta el procesador
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/instrucciones.png)
+
+* **Pseudo-instrucciones**: No existen realmente como instrucciones. El **ensamblador** las **transforma** en instrucciones básicas. Una pseudo-instrucción puede dar lugar a 1 ó varias instrucciones básicas
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/pseudo-instrucciones.png)
+
+* **Directivas**: Dar información al programa ensamblador. No generan código máquina
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/directivas.png)
+
 ## Actividades NO guiadas
 
 Practica. Piensa. Escribe código. Estúdialo. Modifícalo. Observa los errores. Solucionalos. Esa es la manera en que te conviertas en un/a ingeniero/a excepcional. Recuerda: como ingeniero/a te contratarán para que resuelvas problemas. Problemas nuevos. Para eso recurren a ti
