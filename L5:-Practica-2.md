@@ -48,6 +48,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
     * [Activando el diálogo de entrada](#activando-el-di%C3%A1logo-de-entrada)  
   * [PrintChar: Imprimiendo un carácter](#printint-imprimiendo-un-n%C3%BAmero-entero-en-la-consola)
 * [Usando el RARs en la línea de comandos](#usando-el-rars-en-l%C3%ADnea-de-comandos)  
+* [Recopilación de instrucciones hasta el momento](#recopilaci%C3%B3n-de-instrucciones-hasta-el-momento)  
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
