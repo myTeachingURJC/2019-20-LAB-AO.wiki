@@ -64,7 +64,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 * [Trabajando con medias palabras](#trabajando-con-medias-palabras)  
   * [La directiva .half](#la-directiva-half)
   * [Lectura de medias palabras: Instrucción lh](#lectura-de-medias-palabras-instrucci%C3%B3n-lh)  
-  * [Escritura de medias palabras: Instrucción sb](#escritura-de-medias-palabras-instrucci%C3%B3n-sh)
+  * [Escritura de medias palabras: Instrucción sh](#escritura-de-medias-palabras-instrucci%C3%B3n-sh)
 * [Accediendo a los displays y al teclado](#accediendo-a-los-displays-y-al-teclado)
   * [Acceso a los dos displays](#acceso-a-los-dos-displays)
   * [Lectura del teclado](#lectura-del-teclado)
