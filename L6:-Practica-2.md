@@ -69,6 +69,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [Acceso a los dos displays](#acceso-a-los-dos-displays)
   * [Lectura del teclado](#lectura-del-teclado)
   * [La directiva .include](#la-directiva-include)
+* [Recopilación de instrucciones hasta el momento](#recopilaci%C3%B3n-de-instrucciones-hasta-el-momento)  
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
@@ -780,6 +781,19 @@ msg1:   .string "HOLA!!"
 	ecall
 ```
 
+## Recopilación de instrucciones hasta el momento
+
+* **Instrucciones básicas**: Son las que se transforman a código máquina y que ejecuta el procesador
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/instrucciones.png)
+
+* **Pseudo-instrucciones**: No existen realmente como instrucciones. El **ensamblador** las **transforma** en instrucciones básicas. Una pseudo-instrucción puede dar lugar a 1 ó varias instrucciones básicas
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/pseudo-instrucciones.png)
+
+* **Directivas**: Dar información al programa ensamblador. No generan código máquina
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/directivas.png)
 
 ## Actividades NO guiadas
 
