@@ -793,7 +793,7 @@ msg1:   .string "HOLA!!"
 
 * **Directivas**: Dar información al programa ensamblador. No generan código máquina
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/directivas.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/directivas.png)
 
 ## Actividades NO guiadas
 
