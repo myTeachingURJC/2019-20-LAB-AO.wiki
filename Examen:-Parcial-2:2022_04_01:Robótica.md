@@ -54,7 +54,9 @@ En este pantallazo se muestra el funcionamiento
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-04-01-P2-Lab-Robotica/Enunciados/Programa-pantallazo.png)
 
-## Bonus: Optimización en tiempo. Suponiendo que cada instrucción tarda un ciclo en ejecutarse, obtendrás este bonus si consigues cifrar el texto "Holi" empleando menos de 53 ciclos
+## Bonus: Optimización en tiempo
+
+Suponiendo que cada instrucción tarda un ciclo en ejecutarse, obtendrás este bonus si consigues cifrar el texto "Holi" empleando menos de 53 ciclos
 
 **NOTA**: Envía el fichero cifrar.s con la solución como una entrega del laboratorio
 
