@@ -173,7 +173,7 @@ fin:
 	ecall
 	
 ```
-Este programa tarda 52 ciclos, por lo que se cumple el BONUS!. Los ciclos los puedes ver en el registro `cycle` de la pestaña **Control and Status** en la parte de la derecha de Rars, al lado de los registros
+Este programa tarda **52 ciclos**, por lo que se cumple el BONUS!. Los ciclos los puedes ver en el registro `cycle` de la pestaña **Control and Status** en la parte de la derecha de Rars, al lado de los registros
 
 ## Evaluación
 
