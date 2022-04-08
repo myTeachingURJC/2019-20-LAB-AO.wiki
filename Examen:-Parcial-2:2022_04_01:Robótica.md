@@ -204,6 +204,33 @@ Sigue lo siguientes pasos:
   * `get_rars.sh` --> (Opcional) Script para descargar el RARs
   * `rars1_5.jar` --> El simulador RARs
 
+En el mismo directorio de Test necesitas tener el RARs. Si ya lo tienes descargado copialo a **Test**. Si no lo tienes, ejecuta el script de descarga (get_rars.sh). Estos son los ficheros de la carpeta Test:
+
+```bash
+obijuan@Hoth:~/Test$ ls
+calc.s  get_rars.sh  TEST-01.sh
+```
+
+Ejecutamos el script **get_rars**.sh:
+
+```bash
+obijuan@Hoth:~/Test$ bash get_rars.sh 
+--2022-03-04 10:18:30--  https://github.com/TheThirdOne/rars/releases/download/v1.5/rars1_5.jar
+Resolving github.com (github.com)... 140.82.121.3
+Connecting to github.com (github.com)|140.82.121.3|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+[....]
+rars1_5.jar                100%[======================================>]   1,76M  9,79MB/s    in 0,2s    
+
+2022-03-04 10:18:31 (9,79 MB/s) - ‘rars1_5.jar’ saved [1843878/1843878]
+
+obijuan@Hoth:~/Test$ 
+```
+
+Ahora ya tenemos todos los ficheros:
+
+
+
 TODO
 
 # Autores
