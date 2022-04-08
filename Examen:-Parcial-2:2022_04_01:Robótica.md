@@ -192,6 +192,18 @@ El script de test está disponible, por si quieres probarlo con tus programas pa
 
 #### Preparando el entorno
 
+Estos scripts se han hecho para ejecutarse en la **bash** de **LINUX**
+
+Sigue lo siguientes pasos:
+
+* Crea un directorio donde se realizarán las pruebas. Por ejemplo **Test**
+* Mete en el directorio **Test** los siguientes ficheros:
+  * `TEST-01.sh` --> Script de test  
+  * `msg.txt` --> Texto con el mensaje a crifrar: [msg.txt](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-04-01-P2-Lab-Robotica/msg.txt)
+  * `cifrar.s` ---> Tu programa (o puedes bajarte el fichero ya solucionado: [cifrar.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-04-01-P2-Lab-Robotica/cifrar.s)
+  * `get_rars.sh` --> (Opcional) Script para descargar el RARs
+  * `rars1_5.jar` --> El simulador RARs
+
 TODO
 
 # Autores
