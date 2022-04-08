@@ -185,6 +185,13 @@ La **evaluación** del programa se hace en **dos fases**:
 
 ### TEST automático
 
+El script de test está disponible, por si quieres probarlo con tus programas para practicar. También está disponible un mini-script para bajarse el rars 1.5 desde el repositorio de github 
+
+* **Script de Test**: [TEST-01.sh](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-04-01-P2-Lab-Robotica/TEST-01.sh)  
+* **Script de descarga del RARs**: [get_rars.sh](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-04-01-P2-Lab-Robotica/get_rars.sh)
+
+#### Preparando el entorno
+
 TODO
 
 # Autores
