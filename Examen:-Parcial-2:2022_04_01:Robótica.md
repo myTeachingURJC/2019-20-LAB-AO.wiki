@@ -229,9 +229,47 @@ obijuan@Hoth:~/Test$
 
 Ahora ya tenemos todos los ficheros:
 
+```bash
+obijuan@Hoth:~/Test$ ls
+cifrar.s  get_rars.sh  msg.txt  rars1_5.jar  TEST-01.sh
+obijuan@Hoth:~/Test$
+```
+
+Para realizar la prueba hay que **ejecutar** el script `TEST-01.sh`:
+
+```bash
+obijuan@Hoth:~/Test$ bash TEST-01.sh
+```
+
+Esta es la salida:
+
+```bash
+-----Ejecutando TEST-01-----
+> ✅️ rars1_5.jar existe
+> ✅️ cifrar.s existe
+
+> ➡️  PROBANDO: cifrar.s
+java -jar rars1_5.jar nc me ic dump 0x10010000-0x10010010 HexText mem.hex 10000 dump .text HexText code.hex cifrar.s
+
+> ✅️ mem.hex generado
+> ✅️ Primera palabra de memoria: 6d6f7149
+> ✅️ Segunda palabra de memoria: 0000000a
+> ✅️ El programa termina llamando a EXIT
+> Instrucciones totales: 30
+> Ciclos de ejecución: 52
+> ✅️🎖️  BONUS!!!. Menos de 53 ciclos
+> Salida en consola: 
+Introduce cadena: Cadena cifrada: Iqom
+> ✅️ Salida de consola EXACTA!
+
+------FIN-------
+```
+
+Al terminar se queda esperando a que apretemos **ENTER**
+
+El script es muy básico, y no detecta toda la casuistica, pero sí permite detectar las **violaciones de las ESPECIFICACIONES**
 
 
-TODO
 
 # Autores
 
