@@ -1,0 +1,174 @@
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-12-11-Examen-practicas-ASA2/Portada/Portada.png)
+
+# Examen Parcial 3: 2022-05-06. Ingeniería en Robótica Software
+
+* **Tiempo**: 60 minutos 
+* **Descripción**: Examen Parcial 3. Laboratorio. Grado de Ingeniería en Robótica Software
+* **Fecha**: 2022/Mayo/6
+* **Temario**: Sesiones L9 y L10
+  
+## Contenido
+
+* [Enunciado](#enunciado)  
+  * [Test (5 Ptos)](#test-5-ptos)  
+  * [Programa (5 Ptos)](#programa-5-ptos)  
+* [Solución al programa](#soluci%C3%B3n-al-programa)  
+* [Evaluación](#evaluaci%C3%B3n)  
+  * [Test automático](#test-autom%C3%A1tico)  
+* [Autores](#autores)
+* [Licencia](#licencia)
+* [Enlaces](#enlaces)
+
+## Enunciado
+
+El examen se ha realizado a través de Aula virtual. Consta de **dos programas**
+
+### Programa 1 (5 ptos)
+
+El siguiente programa calcula el término de fibonacci indicado en la constante N, y lo imprime en la consola
+
+```asm
+#---------------------------
+#-- Sucesion de Fibonacci
+#-- Calcular el término n
+#---------------------------
+#-- fib(0) = 0
+#-- fib(1) = 1
+#-- fib(2) = 1
+#-- fib(3) = 2
+#-- fib(4) = 3
+#-- fib(5) = 5
+#-- fib(6) = 8
+#-- fib(n) = fib(n-1) + fib(n-2)
+
+	#-- Servicios del sistema operativo
+  	.eqv PRINT_INT    1
+	.eqv PRINT_STRING 4
+	.eqv EXIT         10
+	
+	#-- Termino de fibonacci a Calcular: fib(N)
+	#-- (Debe ser > 1)
+	.eqv N 6
+
+	.data
+msg1: .string "\nFibonacci de "
+msg2: .string " ---> "
+
+	.text
+	
+	#-- Meter en t6 el termino a calcular
+	li t6, N  
+	
+	#-- El registro t5 se usa para indicar el numero del termino 
+	#-- de fibonacci actual (n)
+	li t5, 1  #-- Termino final a calcular
+	
+	
+	#-- Los registros t0 y t1 contienen fib(n) y fib(n+1)
+	li t0, 0
+	li t1, 1
+
+bucle:		
+	#-- Comprobar si hemos calculado el termino pedido
+	beq t5,t6, fin
+	
+	#-- Calcular el siguiente termino: t2 = t1 + t0
+	add t2, t1, t0
+	
+	#-- Actualizar los valores recordados
+	mv t0, t1   #-- t0 = t1 (termino anterior)
+	mv t1, t2   #-- t1 = t2 (nuevo termino)
+	
+	#-- Incrementar el termino actual
+	addi t5, t5, 1
+	
+	#-- Repetir bucle
+	b bucle
+	
+	
+	#-- Mostrar el termino calculado
+	#-- El termino esta almacenado en t2
+fin:
+	#-- Imprimir mensaje en consola
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir n
+	mv a0, t6
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Mensaje 2
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall 
+	
+	#-- Imprimir el numero de fibonacci
+	mv a0, t2
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+Tras su ejecución esta es la salida que obtenemos en la consola:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-05-06-P3-Lab-Robotica/Programa1/prog-1-1.png)
+
+Se ha calculado el valor del término 6 de fibonnaci (N=6). Cambiando la constante, se imprime su término correspondiente
+
+Queremos separar este programa en **dos ficheros**, uno el **programa principal** y otro con la **función fib(n)** que calcula el térnimo n de fibonacci. La función fib() tiene un argumento de entrada, n, que es el término a calcular, y devuelve el valor de ese término
+
+Se pide:
+
+**a)** (2.5) Implementa la función de fibonacci en el fichero **01_fib.s**  
+**b)** (2.5) Implementa el programa principal en el fichero **01_main.s**. Para ello, modifica el programa original para que llame a la función de fibonacci para calcular el término N. La salida en consola de este programa debe ser exactamente la misma que el programa original
+
+**NOTA**: Este programa sólo consta de esos dos ficheros indicados. Debe funcionar correctamente sólo con esos dos ficheros. No puedes añadir ninguno más
+
+### Programa 2
+
+TODO
+
+## Soluciones
+
+### Solución al programa 1
+
+### Solución al programa 2
+
+## Evaluación
+
+La **evaluación** de los programas se hace en **dos fases**:
+
+* **Funcionalidad** (2.5 ptos): Se comprueba si el programa funciona, y si cumple con las especificaciones (Nombre del fichero correcto, ensablado sin errores, sin errores en tiempo de ejecución, resultado correcto, variables definidas en sus posiciones de memoria especificadas, etc). Esto se hace mediante un **script de test**, que automatiza el proceso  
+
+* **Código** (2.5 ptos): Se inspecciona visualmente cómo está hecho el código: código limpio, claro, con comentarios, instrucciones correctas, fallos de programación, etc...
+
+### TEST automáticos para el programa 1
+
+TODO
+
+#### Preparando el entorno
+
+TODO
+
+# Autores
+
+* [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Enlaces
+
+* [Documentación de la ABI del RISCV](https://github.com/riscv/riscv-elf-psabi-doc/blob/master/riscv-elf.md)
+* [Simulador RARS, en github](https://github.com/TheThirdOne/rars)
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
