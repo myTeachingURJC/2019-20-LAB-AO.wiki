@@ -13,6 +13,7 @@
   * [Programa 1 (5 ptos)](#programa-1-5-ptos)  
   * [Programa (5 Ptos)](#programa-5-ptos)  
 * [Soluciones](#soluciones)  
+  * [Solución al Programa 1](#soluci%C3%B3n-al-programa-1)  
 * [Evaluación](#evaluaci%C3%B3n)  
   * [Test automático](#test-autom%C3%A1tico)  
 * [Autores](#autores)
