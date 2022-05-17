@@ -12,7 +12,7 @@
 * [Enunciado](#enunciado)  
   * [Programa 1 (5 ptos)](#programa-1-5-ptos)  
   * [Programa (5 Ptos)](#programa-5-ptos)  
-* [Solución al programa](#soluci%C3%B3n-al-programa)  
+* [Solucióones](#soluciones)  
 * [Evaluación](#evaluaci%C3%B3n)  
   * [Test automático](#test-autom%C3%A1tico)  
 * [Autores](#autores)
