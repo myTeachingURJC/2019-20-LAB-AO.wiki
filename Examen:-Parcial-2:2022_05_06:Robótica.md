@@ -391,7 +391,7 @@ fin:
 	#-- el convenio de uso de registros
 	lw s0, 0(sp)
 	lw s1, 4(sp)
-	lw s2, 4(sp)
+	lw s2, 8(sp)
 
 	#-- Recueprar la direccion de retorno
 	lw ra, 12(sp)
