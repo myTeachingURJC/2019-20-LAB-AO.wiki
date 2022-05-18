@@ -330,6 +330,108 @@ fin:
 
 ### Solución al programa 2
 
+* Fichero **02_bloque.s**:
+
+```asm
+#--------------------------------------------------
+#-- Funcion bloque(car, lineas)
+#--
+#-- ENTRADAS:
+#--
+#--   a0: (car) Caracter a usar en la linea
+#--   a1: (lineas) Numero de lineas del bloque
+#--
+#-- SALIDAS:
+#--   Ninguna
+#--------------------------------------------------
+
+	.globl bloque
+
+	.text
+	
+bloque:
+	#-- Es una funcion intermedia
+	#-- Hay que crear la pila para guardar la direccion de retorno
+	addi sp,sp,-16
+	
+	#-- Guardar la direccion de retorno
+	sw ra, 12(sp)
+	
+	#-- Usamos registros estaticos para no perder la informacion
+	#-- al llamar a la funcion linea
+	#-- Para cumplir el convenio guardamos estos registros
+	#-- en la pila
+	sw s0, 0(sp)
+	sw s1, 4(sp)
+	sw s2, 8(sp)
+
+
+	mv s0,a0  #-- Guardar el caracter de la linea
+	mv s1,a1  #-- Guardar el numero de lineas
+	
+	#-- Contador de lineas
+	li s2,0  
+	
+bucle:
+	#-- Comprobar si se han impreso todas las lineas del bloque
+	beq s2,s1,fin
+	
+	#-- Imprimir la linea
+	mv a0,s0
+	jal linea
+	
+	#-- Incrementar contador de linea
+	addi s2,s2,1
+	
+	b bucle
+
+fin:
+
+	#-- Recuperar los registros estáticos para no violar
+	#-- el convenio de uso de registros
+	lw s0, 0(sp)
+	lw s1, 4(sp)
+	lw s2, 4(sp)
+
+	#-- Recueprar la direccion de retorno
+	lw ra, 12(sp)
+	
+    #-- Recuperar la pila
+	addi sp,sp,16
+	ret
+```
+
+* Fichero **02_main.s**:
+
+```asm
+	#-- Servicios del sistema operativo
+	.eqv PRINT_CHAR   11
+	.eqv EXIT         10
+
+	.text
+	
+	#-- Imprimir primer bloque
+	li a0, '*'
+	li a1, 3
+	jal bloque
+	
+	#-- Imprimir salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Imprimir segundo bloque
+	li a0, 'X'
+	li a1, 4
+	jal bloque
+	
+	#-- Terminar
+	li a7,EXIT
+	ecall
+```
+
+
+
 ## Evaluación
 
 La **evaluación** de los programas se hace en **dos fases**:
