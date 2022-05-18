@@ -130,7 +130,7 @@ Se pide:
 
 **NOTA**: Este programa sólo consta de esos dos ficheros indicados. Debe funcionar correctamente sólo con esos dos ficheros. No puedes añadir ninguno más
 
-### Programa 2
+### Programa 2 (5 Ptos)
 
 TODO
 
