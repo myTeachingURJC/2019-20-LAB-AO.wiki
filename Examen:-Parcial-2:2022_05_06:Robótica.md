@@ -16,7 +16,7 @@
   * [Solución al Programa 1](#soluci%C3%B3n-al-programa-1)  
   * [Solución al Programa 2](#soluci%C3%B3n-al-programa-2)  
 * [Evaluación](#evaluaci%C3%B3n)  
-  * [Test automático](#test-autom%C3%A1tico)  
+  * [Test automático](#test-autom%C3%A1ticos)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
