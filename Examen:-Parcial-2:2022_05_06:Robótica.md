@@ -447,12 +447,13 @@ La comprobación de las especificaciones se hace mediante **programas de test in
 
 Para hacer ejecutar los scripts de prueba se deben descomprimir los ficheros test1.zip y test2.zip en el directorio donde están nuestros programas. La estrucutra de directorios será la siguiente:
 
-* **Mis programas.s**
-  |
-  +-- **TEST1**
+```
+> Mis programas.s
+  +-- TEST1
   |   +-- Scripts de prueba para problema 1
-  +-- **TEST2**
+  +-- TEST2
       +-- Scripts de prueba para problema 2
+```
 
 ####  Ficheros a descargar:
 * [test1.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-05-06-P3-Lab-Robotica/Programa1/test1.zip)
