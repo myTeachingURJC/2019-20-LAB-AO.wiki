@@ -441,13 +441,23 @@ La **evaluación** de los programas se hace en **dos fases**:
 
 * **Código** (2.5 ptos): Se inspecciona visualmente cómo está hecho el código: código limpio, claro, con comentarios, instrucciones correctas, fallos de programación, etc...
 
-### TEST automáticos para el programa 1
+### TEST automáticos
 
-TODO
+La comprobación de las especificaciones se hace mediante **programas de test independientes**. Cada apartado se prueba de forma independiente. Si por ejemplo en un apartado me piden que implemente una función, esta se prueba contra un programa principal de prueba (NO el proporcionado por el estudiante). Y al revés, si se pide un programa principal, se prueba contra las funciones correctas (no las proporcionadas por el estudiante). Esto permite determiar si la interfaz implementada es al correcta, así como si se ha violado algún convenio
 
-#### Preparando el entorno
+Para hacer ejecutar los scripts de prueba se deben descomprimir los ficheros test1.zip y test2.zip en el directorio donde están nuestros programas. La estrucutra de directorios será la siguiente:
 
-TODO
+* **Mis programas.s**
+  |
+  +-- **TEST1**
+  |   +-- Scripts de prueba para problema 1
+  +-- **TEST2**
+      +-- Scripts de prueba para problema 2
+
+####  Ficheros a descargar:
+* [test1.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-05-06-P3-Lab-Robotica/Programa1/test1.zip)
+* [test2.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2022-05-06-P3-Lab-Robotica/Programa2/test2.zip)
+
 
 # Autores
 
