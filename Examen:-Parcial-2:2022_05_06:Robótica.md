@@ -457,7 +457,7 @@ Para hacer ejecutar los scripts de prueba se deben descomprimir los ficheros tes
 
 ####  Ficheros a descargar:
 * [test1.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-05-06-P3-Lab-Robotica/Programa1/test1.zip)
-* [test2.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2022-05-06-P3-Lab-Robotica/Programa2/test2.zip)
+* [test2.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-05-06-P3-Lab-Robotica/Programa2/test2.zip)
 
 
 # Autores
