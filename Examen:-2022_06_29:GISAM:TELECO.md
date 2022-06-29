@@ -12,15 +12,37 @@
 ## Contenido
 
 * [Enunciado](#enunciado)  
-* [Solución](#soluci%C3%B3n)
+  * [Programa 1 (5 ptos)](#programa-1-5-ptos)  
+  * [Programa 2 (5 Ptos)](#programa-2-5-ptos)  
+* [Soluciones](#soluciones)  
+  * [Solución al Programa 1](#soluci%C3%B3n-al-programa-1)  
+  * [Solución al Programa 2](#soluci%C3%B3n-al-programa-2)  
+* [Evaluación](#evaluaci%C3%B3n)  
+  * [Test automático](#test-autom%C3%A1ticos)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
 ## Enunciado
 
-* Aquí está disponible el [Enunciado en PDF](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2020-07-03-Examen-Practicas-GISAM/2020-07-03-exam-Enunciado.pdf)
-* [Plantillas entregadas](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2020-07-03-Examen-Practicas-GISAM/Plantilla.zip)
+El examen se ha realizado a través de Aula virtual. Consta de **dos programas**
+
+* **Ficheros a descargar**:
+  * Enunciado GISAM. Enunciado Teleco
+  * Fichero 1
+  * Fichero 2
+
+### AVISO
+
+Asegúrate que tus programas cumplen con los siguientes criterios. Si no se cumple alguno de ellos **la nota será 0** en ese apartado
+
+* **Cumplimiento de especificaciones**. Se deben cumplir las especificaciones indicadas en el enunciado: nombres de funciones, nombres de archivos, parámetros de las funciones, constantes, funcionalidad, etc. Compruébalo antes de entregar el examen
+* **Respetar el convenio**. Resuelve las preguntas sin violar el convenio del uso de registros (ABI del RISC-V)
+* **Sin errores en tiempo de ejecución (Runtime errors)**. Tus programas no deben generar excepciones al ejecutarse
+* **Sin errores al ensamblar**. Los ficheros entregados NO deben dar errores al ensamblarlos. Si una función la has dejado a medio hacer, asegúrate que al
+menos se ensambla sin errores
+
+
 
 ## Solución
 
