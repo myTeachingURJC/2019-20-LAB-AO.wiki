@@ -2,11 +2,12 @@
 
 # Examen convocatoria extraordinaria: 2022-06-293. GISAM y TELECO
 
-* **Tiempo**: 1.5h 
-* **Objetivo**:
-  *  Problema de examen de la convocatoria extraordinadira de GISAM y TELECO, con fecha 2022/Jun/29
-* **Entrega**: Por Aula virtual
-* **Comentarios**: Acceso a Internet permitido
+* **Tiempo**: Una hora y media 
+* **Descripción**: Examen final de laboratorio. Grados de ISAM y TELECO
+* **Fecha**: 2022/Junio/29
+* **Comentarios**:
+  * Acceso a Internet permitido
+  * Entrega por Aula Virtual
   
 ## Contenido
 
