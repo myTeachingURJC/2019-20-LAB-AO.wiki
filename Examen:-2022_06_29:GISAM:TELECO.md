@@ -29,9 +29,9 @@
 El examen se ha realizado a través de Aula virtual. Consta de **dos programas**
 
 * **Ficheros a descargar**:
-  * Enunciado GISAM. Enunciado Teleco
-  * Fichero 1
-  * Fichero 2
+  * [Enunciado GISAM PDF)](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-06-29-GISAM-TELECO/ASA-II-Enunciado-lab.pdf). [Enunciado Teleco (PDF)](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-06-29-GISAM-TELECO/TELECO-Enunciado-lab.pdf)  
+  * [fibonacci.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-06-29-GISAM-TELECO/fibonacci.s)  
+  * [02_linea.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-06-29-GISAM-TELECO/02_linea.s)
 
 ### AVISO
 
