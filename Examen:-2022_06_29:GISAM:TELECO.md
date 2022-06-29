@@ -223,7 +223,7 @@ b) (2.5 ptos) Implementar el **programa principal** en el fichero `02_main.s`
 
 **NOTA**: Este programa está formado únicamente por tres ficheros: 02_linea.s, 02_bloque.s y 02_main.s. Debe funcionar sin añadir ninguno más
 
-## Soluciones
+## Solución del examen
 
 ### Solución al programa 1
 
