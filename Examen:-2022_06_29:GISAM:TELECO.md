@@ -449,17 +449,70 @@ fin:
 	ecall
 ```
 
+## Evaluación
 
+La **evaluación** de los programas se hace en **dos fases**:
 
+* **Funcionalidad** (2.5 ptos): Se comprueba si el programa funciona, y si cumple con las especificaciones (Nombre del fichero correcto, ensablado sin errores, sin errores en tiempo de ejecución, resultado correcto, variables definidas en sus posiciones de memoria especificadas, etc). Esto se hace mediante un **script de test**, que automatiza el proceso  
 
+* **Código** (2.5 ptos): Se inspecciona visualmente cómo está hecho el código: código limpio, claro, con comentarios, instrucciones correctas, fallos de programación, etc...
 
+### TEST automáticos
 
+La comprobación de las especificaciones se hace mediante **programas de test independientes**. Cada apartado se prueba de forma independiente. Si por ejemplo en un apartado me piden que implemente una función, esta se prueba contra un programa principal de prueba (NO el proporcionado por el estudiante). Y al revés, si se pide un programa principal, se prueba contra las funciones correctas (no las proporcionadas por el estudiante). Esto permite determiar si la interfaz implementada es al correcta, así como si se ha violado algún convenio
 
+Para hacer ejecutar los scripts de prueba se deben descomprimir los ficheros test1.zip y test2.zip en el directorio donde están nuestros programas. La estrucutra de directorios será la siguiente:
 
+```
+> Mis programas.s
+  +-- TEST1
+  |   +-- Scripts de prueba para problema 1
+  +-- TEST2
+      +-- Scripts de prueba para problema 2
+```
 
+####  Ficheros a descargar:
+* [test1.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-05-06-P3-Lab-Robotica/Programa1/test1.zip)
+* [test2.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-05-06-P3-Lab-Robotica/Programa2/test2.zip)
 
+#### Ejemplo
 
-## Solución
+Por ejemplo, supongamos que tenemos los ficheros el programa 1 en la carpeta `programa-1`. Para comprobar el apartado a ejecutamos este comando:
+
+```bash
+obijuan@Hoth:~/Examen/Programa-1/TEST1$ bash TEST-a.sh
+```
+
+La salida que aparecerá en la pantalla, si el fichero del apartado a es correcto, será similar a esta:
+
+```bash
+-----Ejecutando TEST-a-1-----
+> ✅️ rars1_5.jar existe
+> ✅️ 01_fib.s existe
+
+> ➡️  PROBANDO: 01_fib.s
+java -jar rars1_5.jar nc me ic 10000 01_main_TB.s ../01_fib.s
+
+> COMPROBANDO VALORES recibidos
+> ✅️ Fib(3)=2. OK!
+> ✅️ Convenio OK!
+> ✅️ Fib(6)=8. OK!
+> ✅️ Convenio OK!
+> ✅️ Fib(10)=55. OK!
+> ✅️ Convenio OK!
+
+> Salida en consola: 
+2
+Convenio OK!!
+8
+Convenio OK!!
+55
+Convenio OK!!
+> Ciclos de ejecución: 407
+> ✅️ El programa termina llamando a EXIT
+
+------FIN-------
+```
 
 
 	
