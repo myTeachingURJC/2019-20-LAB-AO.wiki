@@ -4,7 +4,7 @@
 
 * **Tiempo**: 1.5h 
 * **Objetivo**:
-  *  Problema de examen de la convocatoria extraordinadira de GISAM, con fecha 2022/Jun/29
+  *  Problema de examen de la convocatoria extraordinadira de GISAM y TELECO, con fecha 2022/Jun/29
   
 ## Contenido
 
