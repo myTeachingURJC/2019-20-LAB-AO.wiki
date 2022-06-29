@@ -15,7 +15,7 @@
   * [Aviso](#aviso)  
   * [Programa 1 (5 ptos)](#programa-1-5-ptos)  
   * [Programa 2 (5 Ptos)](#programa-2-5-ptos)  
-* [Soluciones](#soluci%C3%B3n-del-examen)  
+* [Solución del examen](#soluci%C3%B3n-del-examen)  
   * [Solución al Programa 1](#soluci%C3%B3n-al-programa-1)  
   * [Solución al Programa 2](#soluci%C3%B3n-al-programa-2)  
 * [Evaluación](#evaluaci%C3%B3n)  
