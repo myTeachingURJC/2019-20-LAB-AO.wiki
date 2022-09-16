@@ -146,7 +146,7 @@ Los **pasos** para la instalación son:
 
 ##### Instalación en Ubuntu 22.04
 
-* Instala **Java 10**. Desde un terminal ejecuta:
+* Instala **Java 11**. Desde un terminal ejecuta:
 
 ```
 sudo apt install default-jdk
