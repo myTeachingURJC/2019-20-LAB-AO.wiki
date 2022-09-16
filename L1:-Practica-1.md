@@ -64,7 +64,7 @@ Esta es la pinta que tiene un RISC-V, sintetizado en una **FPGA Libre**. Está e
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/intro-01.jpg)
 
-Los detalles de la implementación del RISC-V en la FPGA no son de esta asignatura, pero si tienes curiosidad e interés, puedes encontrar más información en este repositorio: [RISC-V-FPGA](https://github.com/Obijuan/RISC-V-FPGA) (Proyecto en construcción)
+Los detalles de la implementación del RISC-V en la FPGA no son de esta asignatura, pero si tienes curiosidad e interés, puedes encontrar más información en este repositorio: [RISC-V-FPGA](https://github.com/Obijuan/RISC-V-FPGA) (Proyecto en construcción). También en esta sesión de la asignatura de Mecatrónica del Grado de Robótica Software: [Procesadores en FPGA: RISC-V](https://github.com/myTeachingURJC/Mecatronica/wiki/S7:-Procesadores-en-FPGA:-RISC-V)  
 
 ## Actividades guiadas
 
