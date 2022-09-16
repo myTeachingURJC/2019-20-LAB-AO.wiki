@@ -8,10 +8,10 @@ Este curso está refenciado en el [índice de materiales educativos](https://git
 La asignatura de **arquitectura de computadores** de la [ETSIT-URJC](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion) se imparte en diferentes grados. El material es común para todas ellas
 
 * **Grados**:
-  * [Ingeniería de Sistemas Audiovisuales y Multimedia](https://www.urjc.es/estudios/grado/637-ingenieria-en-sistemas-audiovisuales-y-multimedia). 4º curso. 1er cuatrimestre (Q1). 6 créditos. Laboratorio: L3.209
-  * [Ingeniería en Tecnologías de la Telecomunicación](https://www.urjc.es/estudios/grado/635-ingenieria-en-tecnologias-de-la-telecomunicacion). 3er curso. 1er cuatrimestre (Q1). 6 créditos. L3.208
-  * [Ingeniería en Sistemas de Telecomunicación](https://www.urjc.es/estudios/grado/636-ingenieria-en-sistemas-de-la-telecomunicacion). 3er curso. 1er cuatrimestre (Q1). 6 créditos. L3.208
-  * [Ingeniería Telemática](https://www.urjc.es/estudios/grado/634-ingenieria-telematica). 3er curso. 1er cuatrimestre (Q1). 6 créditos. L3.208
+  * [Ingeniería de Sistemas Audiovisuales y Multimedia](https://www.urjc.es/estudios/grado/637-ingenieria-en-sistemas-audiovisuales-y-multimedia). 4º curso. 1er cuatrimestre (Q1). 6 créditos. Laboratorio: L3.207
+  * [Ingeniería en Tecnologías de la Telecomunicación](https://www.urjc.es/estudios/grado/635-ingenieria-en-tecnologias-de-la-telecomunicacion). 3er curso. 1er cuatrimestre (Q1). 6 créditos. L3.210
+  * [Ingeniería en Sistemas de Telecomunicación](https://www.urjc.es/estudios/grado/636-ingenieria-en-sistemas-de-la-telecomunicacion). 3er curso. 1er cuatrimestre (Q1). 6 créditos. L3.210
+  * [Ingeniería Telemática](https://www.urjc.es/estudios/grado/634-ingenieria-telematica). 3er curso. 1er cuatrimestre (Q1). 6 créditos. L3.210
   * [Ingeniería de Robótica Software](https://www.urjc.es/estudios/grado/3099-ingenieria-de-robotica-software). 1er curso.  2º cuatrimestre (Q2). 6 créditos. L3.207
 * **Doble grados**:
   * [Ingeniería de Telecomunicación + Administración y Dirección de Empresas](https://www.urjc.es/estudios/doble-grado/1005-ingenieria-en-sistemas-de-telecomunicacion-administracion-y-direccion-de-empresas). 4º curso. 1er cuatrimestre (Q1). 6 créditos. L3.208
