@@ -745,11 +745,13 @@ f = (a + b) - c + d + 50
 
 ## Recopilación de instrucciones hasta el momento
 
+* **Instrucciones básicas**: Son las que se transforman a código máquina y que ejecuta el procesador
+
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/instrucciones.png)
 
-| Directiva | Descripción |
-|-----------|-------------|
-|  **.text**    | Indica al ensamblador que lo que viene a continuación son instrucciones que se deben situar en el **segmento de código** |
+* **Directivas**: Dar información al programa ensamblador. No generan código máquina
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/directivas.png)
 
 ## Actividades NO guiadas
 
