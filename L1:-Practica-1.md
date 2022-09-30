@@ -451,6 +451,12 @@ Si ejecutamos el programa, sin paso a paso, no veremos nada en el registro, porq
 
 Para terminar pichamos en el icono de STOP. Esto para la simulación
 
+## Recopilación de instrucciones hasta el momento
+
+* **Instrucciones básicas**: Son las que se transforman a código máquina y que ejecuta el procesador
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/instrucciones.png)
+
 ## Actividades NO guiadas
 
 Estas actividades están pensadas para que las **hagas por tu cuenta**, sin guía del profesor. Queremos que **pienses**. Habrá muchas cosas que no sepas, o que no entiendas: Investiga, lee, prueba, practica
