@@ -43,6 +43,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [Nuestra primera intrucción: addi](#nuestra-primera-intrucci%C3%B3n-addi)
   * [Nuestro primero programa](#nuestro-primer-programa)
   * [Un programa contador](#un-programa-contador)
+* [Recopilación de instrucciones hasta el momento](#recopilaci%C3%B3n-de-instrucciones-hasta-el-momento)  
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
