@@ -454,7 +454,7 @@ Si este programa se ejecutase en el **RISC-V real** se vería la cuenta en binar
 
 ### Ejercicio 6
 
-**Escribe** un programa que muestre por el display de 7-segmentos derecho el dígito 3. Utiliza un identificador para este valor que hace aparecer un 3. Obtén los valores para que aparezca uno 1, 2 y 4
+**Escribe** un programa que muestre por el display de 7-segmentos derecho el dígito 3. Utiliza un identificador para este valor que hace aparecer un 3. Obtén los valores para que aparezcan los dígitos 1, 2 y 4
 
 ### Ejercicio 7
 
