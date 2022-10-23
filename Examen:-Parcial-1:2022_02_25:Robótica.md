@@ -32,7 +32,7 @@ El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** 
 
 ### Programa (5 ptos)
 
-Escribe un programa en ensamblador el RISC-V, en el fichero **calc.s**, que calcule la siguiente expresión:
+Escribe un programa en ensamblador del RISC-V, en el fichero **calc.s**, que calcule la siguiente expresión:
 
 ```
 f = a + b - c + 30
