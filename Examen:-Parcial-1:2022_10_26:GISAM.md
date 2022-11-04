@@ -136,7 +136,66 @@ Sigue lo siguientes pasos:
 
 En el mismo directorio de Test necesitas tener el RARs. Si ya lo tienes descargado copialo a **Test**. Si no lo tienes, ejecuta el script de descarga (get_rars.sh). Estos son los ficheros de la carpeta Test:
 
-TODO
+```bash
+obijuan@Hoth:~/Test$ ls
+calc.s  get_rars.sh  TEST-01.sh
+```
+
+Ejecutamos el script **get_rars**.sh:
+
+```bash
+obijuan@Hoth:~/Test$ bash get_rars.sh 
+--2022-03-04 10:18:30--  https://github.com/TheThirdOne/rars/releases/download/v1.5/rars1_5.jar
+Resolving github.com (github.com)... 140.82.121.3
+Connecting to github.com (github.com)|140.82.121.3|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+[....]
+rars1_5.jar                100%[======================================>]   1,76M  9,79MB/s    in 0,2s    
+
+2022-03-04 10:18:31 (9,79 MB/s) - ‘rars1_5.jar’ saved [1843878/1843878]
+
+obijuan@Hoth:~/Test$ 
+```
+
+Ahora ya tenemos todos los ficheros:
+
+```bash
+obijuan@Hoth:~/Test$ ls
+calc.s  get_rars.sh  rars1_5.jar  TEST-01.sh
+```
+
+Para realizar la prueba hay que **ejecutar** el script `TEST-01.sh`:
+
+```bash
+obijuan@Hoth:~/Test$ bash TEST-01.sh
+```
+
+Esta es la salida:
+
+```bash
+-----Ejecutando TEST-01-----
+> ✅️ rars1_5.jar existe
+> ✅️ calc.s existe
+
+> ➡️  PROBANDO: calc.s
+java -jar rars1_5.jar nc me ic dump 0x10010000-0x10010010 HexText mem.hex 10000 dump .text HexText code.hex calc.s
+
+> ✅️ mem.hex generado
+> ✅️ Variable a: 00000001
+> ✅️ Variable b: 00000002
+> ✅️ Variable c: 00000003
+> ✅️ Variable f: 0000001e
+> ✅️ El programa termina llamando a EXIT
+> ✅️🎖️  BONUS!!!. Menos de 12 instrucciones
+> Instrucciones totales: 11
+> Ciclos de ejecución: 10
+
+------FIN-------
+```
+Al terminar se queda esperando a que apretemos **ENTER**
+
+El script es muy básico, y no detecta toda la casuistica, pero sí permite detectar las **violaciones de las ESPECIFICACIONES**
+
 
 
 # Autores
