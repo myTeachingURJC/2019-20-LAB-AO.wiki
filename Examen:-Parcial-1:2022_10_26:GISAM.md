@@ -130,7 +130,7 @@ Sigue lo siguientes pasos:
 * Crea un directorio donde se realizarán las pruebas. Por ejemplo **Test**
 * Mete en el directorio **Test** los siguientes ficheros:
   * `TEST-01.sh` --> Script de test
-  * `display.s` ---> Tu programa (o puedes bajarte el fichero ya solucionado: display.s (TODO)
+  * `display.s` ---> Tu programa (o puedes bajarte el fichero ya solucionado: [display.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-10-26-P1-GISAM/display.s) 
   * `get_rars.sh` --> (Opcional) Script para descargar el RARs
   * `rars1_5.jar` --> El simulador RARs
 
@@ -138,21 +138,19 @@ En el mismo directorio de Test necesitas tener el RARs. Si ya lo tienes descarga
 
 ```bash
 obijuan@Hoth:~/Test$ ls
-calc.s  get_rars.sh  TEST-01.sh
+display.s  get_rars.sh  TEST-01.sh
 ```
 
 Ejecutamos el script **get_rars**.sh:
 
 ```bash
-obijuan@Hoth:~/Test$ bash get_rars.sh 
---2022-03-04 10:18:30--  https://github.com/TheThirdOne/rars/releases/download/v1.5/rars1_5.jar
-Resolving github.com (github.com)... 140.82.121.3
-Connecting to github.com (github.com)|140.82.121.3|:443... connected.
-HTTP request sent, awaiting response... 302 Found
+/home/obijuan/Develop/MyTeachingURJC/2019-20-LAB-AO/wiki/Examenes/2022-10-26-P1-GISAM/display.s
+/home/obijuan/Develop/MyTeachingURJC/2019-20-LAB-AO/wiki/Examenes/2022-10-26-P1-GISAM/get_rars.sh
+/home/obijuan/Develop/MyTeachingURJC/2019-20-LAB-AO/wiki/Examenes/2022-10-26-P1-GISAM/TEST-01.sh
 [....]
 rars1_5.jar                100%[======================================>]   1,76M  9,79MB/s    in 0,2s    
 
-2022-03-04 10:18:31 (9,79 MB/s) - ‘rars1_5.jar’ saved [1843878/1843878]
+2022-11-04 09:15:40 (8,71 MB/s) - ‘rars1_5.jar’ saved [1843878/1843878]
 
 obijuan@Hoth:~/Test$ 
 ```
@@ -161,7 +159,7 @@ Ahora ya tenemos todos los ficheros:
 
 ```bash
 obijuan@Hoth:~/Test$ ls
-calc.s  get_rars.sh  rars1_5.jar  TEST-01.sh
+display.s  get_rars.sh  rars1_5.jar  TEST-01.sh
 ```
 
 Para realizar la prueba hay que **ejecutar** el script `TEST-01.sh`:
@@ -175,27 +173,23 @@ Esta es la salida:
 ```bash
 -----Ejecutando TEST-01-----
 > ✅️ rars1_5.jar existe
-> ✅️ calc.s existe
+> ✅️ display.s existe
 
-> ➡️  PROBANDO: calc.s
-java -jar rars1_5.jar nc me ic dump 0x10010000-0x10010010 HexText mem.hex 10000 dump .text HexText code.hex calc.s
+> ➡️  PROBANDO: display.s
+java -jar rars1_5.jar nc me ic dump 0x10010000-0x10010010 HexText mem.hex 10000 dump .text HexText code.hex display.s
 
 > ✅️ mem.hex generado
-> ✅️ Variable a: 00000001
-> ✅️ Variable b: 00000002
-> ✅️ Variable c: 00000003
-> ✅️ Variable f: 0000001e
+> ✅️ Variable Digito: 00000066
 > ✅️ El programa termina llamando a EXIT
-> ✅️🎖️  BONUS!!!. Menos de 12 instrucciones
-> Instrucciones totales: 11
-> Ciclos de ejecución: 10
+> ✅️🎖️  BONUS!!!. Menos de 17 instrucciones
+> Instrucciones totales: 16
+> Ciclos de ejecución: 15
 
 ------FIN-------
 ```
 Al terminar se queda esperando a que apretemos **ENTER**
 
 El script es muy básico, y no detecta toda la casuistica, pero sí permite detectar las **violaciones de las ESPECIFICACIONES**
-
 
 
 # Autores
