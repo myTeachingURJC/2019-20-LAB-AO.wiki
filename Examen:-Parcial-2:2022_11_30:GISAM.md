@@ -65,7 +65,7 @@ Como siempre ocurre al programar, existen **infinitas soluciones**. Pero en toda
 
 Este es el contenido del fichero **mayus.s**:
 
-``asm
+```asm
 #-- Programa mayus.s. Convertir una cadena introducidda por el usuario 
 #-- de minúsculas a mayúsculas utilizando el siguiente algoritmo:
 #--
