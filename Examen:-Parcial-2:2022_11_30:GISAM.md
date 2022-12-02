@@ -55,7 +55,7 @@ En este pantallazo se muestra el funcionamiento
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-11-30-P2-GISAM/Programa-pantallazo.png)
 
 ## Bonus: Optimización en tiempo. 
-Suponiendo que cada instrucción tarda un ciclo en ejecutarse, obtendrás este bonus si consigues pasar la cadena "artemis" a mayúsculas empleando menos de 73 ciclos
+Suponiendo que cada instrucción tarda un ciclo en ejecutarse, obtendrás este bonus si consigues pasar la cadena "artemis" a mayúsculas empleando **menos de 73 ciclos**
 
 **NOTA**: Envía el fichero mayus.s con la solución como una **entrega del laboratorio**
 
