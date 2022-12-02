@@ -40,15 +40,15 @@ La **primera palabra** del segmento de datos se **DEBE** dejar a **0**, y NO se 
 
 Para convertir a mayúsculas usamos el **siguiente algoritmo**, que consiste en sumar el valor `-32` a todos los carateres de la cadena
 
-1. Inicializar el puntero a la cadena inicial (en minúsculas)
-2. Inicializar el puntero a la cadena destino (La que estará en mayúsculas)
-3. Leer el caracter actual de la cadena inicial
-4. Si este caracter es '\n', terminar
-5. Sumar el valor -32 al caracter actual
-6. Guardar este nuevo valor en la posición actual de la cadena destino
-7. Incrementar el puntero de cadena inicial
-8. Incrementar el puntero de la cadena destino
-9. Repetir desde el punto 3
+1. Inicializar el puntero a la cadena inicial (en minúsculas)  
+2. Inicializar el puntero a la cadena destino (La que estará en mayúsculas)  
+3. Leer el caracter actual de la cadena inicial  
+4. Si este caracter es '\n', terminar  
+5. Sumar el valor -32 al caracter actual  
+6. Guardar este nuevo valor en la posición actual de la cadena destino  
+7. Incrementar el puntero de cadena inicial  
+8. Incrementar el puntero de la cadena destino  
+9. Repetir desde el punto 3  
 
 En este pantallazo se muestra el funcionamiento
 
