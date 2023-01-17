@@ -1,0 +1,63 @@
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-12-11-Examen-practicas-ASA2/Portada/Portada.png)
+
+# Examen Parcial 3: 2022-12-21. Ingeniería en Sistemas Audiovisuales y Multimedia
+
+* **Tiempo**: 1 hora 
+* **Descripción**: Examen Parcial 3. Laboratorio. Grado de Ingeniería en Robótica Software
+* **Fecha**: 2022/Diciembre/21
+* **Temario**: Sesiones L9 y L10
+  
+## Contenido
+
+* [Enunciado](#enunciado)   
+  * [Programa (5 Ptos)](#programa-5-ptos)  
+* [Solución al programa](#soluci%C3%B3n-al-programa)  
+* [Evaluación](#evaluaci%C3%B3n)  
+  * [Test automático](#test-autom%C3%A1tico)  
+* [Autores](#autores)
+* [Licencia](#licencia)
+* [Enlaces](#enlaces)
+
+## Enunciado
+
+El examen se ha realizado a través de Aula virtual. Tiene sólo una parte: un **programa**
+
+### Programa (10 ptos)
+
+
+## Solución al programa
+
+Como siempre ocurre al programar, existen **infinitas soluciones**. Pero en todas ellas se debe **respetar la especificación**
+
+Este es el contenido del fichero ****:
+
+
+## Evaluación
+
+La **evaluación** del programa se hace en **dos fases**:
+
+* **Funcionalidad** (5 ptos): Se comprueba si el programa funciona, y si cumple con las especificaciones (Nombre del fichero correcto, ensablado sin errores, sin errores en tiempo de ejecución, resultado correcto, variables definidas en sus posiciones de memoria especificadas, etc). Esto se hace mediante un **script de test**, que automatiza el proceso  
+
+* **Código** (5 ptos): Se inspecciona visualmente cómo está hecho el código: código limpio, claro, con comentarios, instrucciones correctas, fallos de programación, etc...
+
+### TEST automático
+
+TODO
+
+# Autores
+
+* [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Enlaces
+
+* [Documentación de la ABI del RISCV](https://github.com/riscv/riscv-elf-psabi-doc/blob/master/riscv-elf.md)
+* [Simulador RARS, en github](https://github.com/TheThirdOne/rars)
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
