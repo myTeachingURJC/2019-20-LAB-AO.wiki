@@ -24,7 +24,7 @@ El examen se ha realizado a través de Aula virtual. Tiene sólo una parte: un *
 
 ### Programa (10 ptos)
 
-* [Enunciado en PDF]()
+* [Enunciado en PDF](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-12-21-P3-GISAM/Enunciado-programa.pdf)
 
 Escribe un programa en ensamblador para un Riscv **RV32I**:
 
@@ -32,7 +32,7 @@ Escribe un programa en ensamblador para un Riscv **RV32I**:
 
 **b)** (3 ptos)  Implementa un programa principal en el fichero **main.s**. Este programa deberá pedir un número entero al usuario y mostrará en pantalla su valor doble, **siguiendo el formado** indicado en este pantallazo de ejemplo
 
-![](problema-01.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-12-21-P3-GISAM/problema-01.png)
 
 **NOTA**: Todas las constantes necesarias para los servicios del sistema operativo deberán estar en el fichero **so.s**
 
