@@ -45,7 +45,113 @@ Escribe un programa en ensamblador para un Riscv **RV32I**:
 
 Como siempre ocurre al programar, existen **infinitas soluciones**. Pero en todas ellas se debe **respetar la especificación**
 
-Este es el contenido del fichero ****:
+Este es el contenido del fichero **doble.s**:
+
+```asm
+#----------------------------------------------------------------
+#-- Funcion doble(n): Calcula el doble del numero recibido
+#-------------------------------
+#-- ENTRADAS:
+#--    * a0:  Numero a doblar
+#-- SALIDAS:
+#--    * a0: Numero doble (2 * a0)
+#----------------------------------------------------------------
+
+	.globl doble
+	
+	.text
+
+doble:
+
+	#-- Es una función hoja, por lo que no hay que guardar la direccion
+	#-- de retorno en la pila
+	add a0, a0, a0
+
+	ret
+```
+
+* Este es el fichero **main.s**:
+
+```asm
+#----------------------------------
+#-- Programa principal:
+#----------------------------------
+
+	.include "so.s"
+
+	.data
+
+	#-- Mensajes indicados en la ESPECIFICACION
+msg1: 	.string "Introduzca un numero entero: "
+msg2:   .string "El doble de "
+msg3:   .string " es "
+
+	.text
+	
+	#------ Pedir un numero al usuario
+	#-- Imprmir los mensajes pedidos (ESPECIFICACION) 
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Lectura del numero entero (n)
+	li a7, READ_INT
+	ecall
+	
+	#-- a0 contiene el numero introducido por el usuario
+	#-- Lo guardamos en s0 para no perderlo
+	mv s0, a0
+	
+	#-- Calcular el doble del numero
+	jal doble
+	
+	#-- a0 contiene el doble
+	mv s1, a0  #-- Guardar el doble en s1
+	
+	#-- Imprimir el resultado:
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir el numero original
+	mv a0, s0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Imprimir el mensaje 3
+	la a0, msg3
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir el resultado
+	mv a0, s1
+	li a7, PRINT_INT
+	ecall
+	
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall 
+```
+
+Todas las constantes utilizadas se deben meter en el **fichero so.s** (ESPECIFICACIONES):
+
+```asm
+#-- Código de los servicios del sistema operativo
+#-- Incluir estos archivos en tus programas
+#-- para acceder a ellos fácilmente, y hacerlos más
+#-- legibles
+
+	
+	
+	.eqv PRINT_STRING 4
+	.eqv READ_STRING  8
+	.eqv READ_INT     5
+	.eqv PRINT_INT    1
+	.eqv PRINT_CHAR   11
+	.eqv READ_CHAR    12
+	.eqv EXIT         10
+```
 
 
 ## Evaluación
