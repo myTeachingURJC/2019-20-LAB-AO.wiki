@@ -28,9 +28,9 @@ El examen se ha realizado a través de Aula virtual. Tiene sólo una parte: un *
 
 Escribe un programa en ensamblador para un Riscv **RV32I**:
 
-**a)** (2 ptos) Implementar la función **doble(n)**, que toma el valor entero **n** y devuelve el doble. Esta función tiene un parámetro de entrada (n) y un valor de retorno (el valor doble). Por ejemplo, la llamada a la función doble(8) nos devolverá el valor 16. Recuerda que el RV32I **NO** tiene la instrucción de multiplicación (por lo que no la puedes usar). Esta función debe estar implementada en el fichero **doble.s**
+**a)** (5 ptos) Implementar la función **doble(n)**, que toma el valor entero **n** y devuelve el doble. Esta función tiene un parámetro de entrada (n) y un valor de retorno (el valor doble). Por ejemplo, la llamada a la función doble(8) nos devolverá el valor 16. Recuerda que el RV32I **NO** tiene la instrucción de multiplicación (por lo que no la puedes usar). Esta función debe estar implementada en el fichero **doble.s**
 
-**b)** (3 ptos)  Implementa un programa principal en el fichero **main.s**. Este programa deberá pedir un número entero al usuario y mostrará en pantalla su valor doble, **siguiendo el formado** indicado en este pantallazo de ejemplo
+**b)** (5 ptos)  Implementa un programa principal en el fichero **main.s**. Este programa deberá pedir un número entero al usuario y mostrará en pantalla su valor doble, **siguiendo el formado** indicado en este pantallazo de ejemplo
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-12-21-P3-GISAM/problema-01.png)
 
@@ -156,15 +156,76 @@ Todas las constantes utilizadas se deben meter en el **fichero so.s** (ESPECIFIC
 
 ## Evaluación
 
-La **evaluación** del programa se hace en **dos fases**:
+La **evaluación** de cada apartado se hace en **dos fases**:
 
-* **Funcionalidad** (5 ptos): Se comprueba si el programa funciona, y si cumple con las especificaciones (Nombre del fichero correcto, ensablado sin errores, sin errores en tiempo de ejecución, resultado correcto, variables definidas en sus posiciones de memoria especificadas, etc). Esto se hace mediante un **script de test**, que automatiza el proceso  
+* **Funcionalidad** (2.5 ptos): Se comprueba si el programa funciona, y si cumple con las especificaciones (Nombre del fichero correcto, ensablado sin errores, sin errores en tiempo de ejecución, resultado correcto, variables definidas en sus posiciones de memoria especificadas, etc). Esto se hace mediante un **script de test**, que automatiza el proceso  
 
-* **Código** (5 ptos): Se inspecciona visualmente cómo está hecho el código: código limpio, claro, con comentarios, instrucciones correctas, fallos de programación, etc...
+* **Código** (2.5 ptos): Se inspecciona visualmente cómo está hecho el código: código limpio, claro, con comentarios, instrucciones correctas, fallos de programación, etc...
 
 ### TEST automático
 
-TODO
+La **comprobación de las especificaciones** se hace mediante **programas de test independientes**. Cada apartado se prueba de forma independiente. Si por ejemplo en un apartado me piden que implemente una función, esta se prueba contra un programa principal de prueba (NO el proporcionado por el estudiante). Y al revés, si se pide un programa principal, se prueba contra las funciones correctas (no las proporcionadas por el estudiante). Esto permite determiar si **la interfaz implementada es al correcta**, así como si **se ha violado algún convenio**
+
+Para ejecutar los scripts de prueba se debe **descomprimir** el fichero **test1.zip** en el **directorio donde están nuestros programas**. La estrucutra de directorios será la siguiente:
+
+```
+Mis programas.s
+└── TEST1
+   ├── doble_TB.s
+   ├── get_rars.sh
+   ├── main_TB.s
+   ├── msg.txt
+   ├── rars1_5.jar
+   ├── servicios.s
+   ├── system.h
+   ├── TEST-a.sh   --> Script de prueba del apartado a
+   ├── TEST-b-1.sh --> Script de prueba del apartado b
+   ├── TEST-b-2.sh --> Prueba del programa del estudiante
+   └── test.h
+```
+
+####  Ficheros a descargar:
+* [test1.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-12-21-P3-GISAM/test1.zip)
+
+#### Ejemplo
+
+Por ejemplo, supongamos que tenemos los ficheros el programa 1 en la carpeta `programa-1`. Para comprobar el apartado a ejecutamos este comando:
+
+```bash
+obijuan@Hoth:~/Examen/Programa-1/TEST1$ bash TEST-a.sh
+```
+
+La salida que aparecerá en la pantalla, si el fichero del apartado a es correcto, será similar a esta:
+
+```bash
+-----Ejecutando TEST-a-1-----
+> ✅️ rars1_5.jar existe
+> ✅️ doble.s existe
+
+> ➡️  PROBANDO: doble.s
+java -jar rars1_5.jar nc me ic 10000 main_TB.s ../doble.s
+
+> COMPROBANDO VALORES recibidos
+> ✅️ doble(8)=16. OK!
+> ✅️ Convenio OK!
+> ✅️ doble(1)=2. OK!
+> ✅️ Convenio OK!
+> ✅️ doble(16)=32. OK!
+> ✅️ Convenio OK!
+
+> Salida en consola: 
+16
+Convenio OK!!
+2
+Convenio OK!!
+32
+Convenio OK!!
+> Ciclos de ejecución: 296
+> ✅️ El programa termina llamando a EXIT
+
+------FIN-------
+
+```
 
 # Autores
 
