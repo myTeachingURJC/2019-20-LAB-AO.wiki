@@ -175,13 +175,40 @@ Mis programas.s
    ├── get_rars.sh
    ├── main_TB.s
    ├── msg.txt
-   ├── rars1_5.jar
    ├── servicios.s
    ├── system.h
    ├── TEST-a.sh   --> Script de prueba del apartado a
    ├── TEST-b-1.sh --> Script de prueba del apartado b
    ├── TEST-b-2.sh --> Prueba del programa del estudiante
    └── test.h
+```
+
+En el mismo directorio de TEST1 necesitas tener el RARs. Si ya lo tienes descargado copialo a **TEST1**. Si no lo tienes, ejecuta el script de descarga (get_rars.sh). Estos son los ficheros de la carpeta Test:
+
+```bash
+obijuan@Hoth:~/Test$ ls
+calc.s  get_rars.sh  TEST-01.sh
+```
+
+Ejecutamos el script **get_rars**.sh:
+
+```bash
+obijuan@Hoth:~/Examen/Programa-1/TEST1
+$ bash get_rars.sh
+
+--2023-01-19 12:07:51--  https://github.com/TheThirdOne/rars/releases/download/v1.5/rars1_5.jar
+Resolving github.com (github.com)... 140.82.121.4
+Connecting to github.com (github.com)|140.82.121.4|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: [...]
+[...]
+HTTP request sent, awaiting response... 200 OK
+Length: 1843878 (1,8M) [application/octet-stream]
+Saving to: ‘rars1_5.jar’
+
+rars1_5.jar         100%[===================>]   1,76M  8,91MB/s    in 0,2s    
+
+2023-01-19 12:07:52 (8,91 MB/s) - ‘rars1_5.jar’ saved [1843878/1843878]
 ```
 
 ####  Ficheros a descargar:
