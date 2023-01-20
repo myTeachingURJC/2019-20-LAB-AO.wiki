@@ -14,7 +14,7 @@
   * [Pregunta 1: Función doble() (2 puntos)](#pregunta-1-funci%C3%B3n-doble-2-puntos)  
   * [Pregunta 2: Programa principal main.s (3 puntos)](#pregunta-2-programa-principal-mains-3-puntos)  
   * [Pregunta 3: Función cuadruple() (3 puntos)](#pregunta-3-programa-principal-cuadruples-3-puntos)  
-  * [Pregunta 4: Función test_printbin() (2 puntos)](#pregunta-4-funci%C3%B3n-test_printbin-2-puntos)  
+  * [Pregunta 4: Programa principal main2.s (2 puntos)](#pregunta-4-programa-principal-main2s-2-puntos)  
   * [Pregunta 5: Programa principal main.s (0.5 puntos)](#pregunta-5-programa-principal-mains-05-puntos)  
 * [Autores](#autores)
 * [Licencia](#licencia)
