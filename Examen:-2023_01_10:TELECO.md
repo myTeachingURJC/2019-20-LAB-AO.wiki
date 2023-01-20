@@ -4,7 +4,7 @@
 
 * **Tiempo**: 2h
 * **Tipo de examen**: Presencial, en los Laboratorios Linux de la URJC. Entrega realizada a través de Aula Virtual 
-* **Grados**:   
+* **Grado**: TELECO  
 * **Descripción**: Enunciado del examen y SOLUCIONES
   
 ## Contenido
