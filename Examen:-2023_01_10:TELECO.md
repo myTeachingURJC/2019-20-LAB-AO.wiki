@@ -26,272 +26,235 @@
 
 ## Solución 
 
-### Pregunta 1: Función printbin()
+### Pregunta 1: Función doble() (2 puntos)
 
-Está implementada en el fichero **printbin.s**:
+Está implementada en el fichero **doble.s** (ESPECIFICACIONES):
 
 ```asm
+#----------------------------------------------------------------
+#-- Funcion doble(n): Calcula el doble del numero recibido
+#-------------------------------
+#-- ENTRADAS:
+#--    * a0:  Numero a doblar
+#-- SALIDAS:
+#--    * a0: Numero doble (2 * a0)
+#----------------------------------------------------------------
+
+	.globl doble
 	
-
-#-------------------------------------------
-# PrintBin(num)
-# Entradas:
-#   a0: Numero a imprimir en binario
-# Devuelve:
-#   nada
-#-------------------------------------------
-
-	.eqv PRINT_CHAR   11
-	.eqv PRINT_BIN    35
-
-	.globl printbin
 	.text
 
-printbin:
+doble:
 
-	#-- Es una funcion hoja. No es necesario guardar
-	#-- la direccion de retorno en la pila
-	
-	# -- ESPECIFICACION ENUNCIADO: Imprimir numero en binario
-        # -- mediante una llamada al sistema
-	li a7, PRINT_BIN
-	ecall
-	
-	# -- ESPECIFICACION ENUNCIADO: Imprimir Salto de linea
-	li a0, '\n'
-	li a7, PRINT_CHAR
-	ecall
-	
-    # -- 
+	#-- Es una función hoja, por lo que no hay que guardar la direccion
+	#-- de retorno en la pila
+	add a0, a0, a0
 
-	#-- Retornar
 	ret
 ```
 
-### Pregunta 2: Programa de prueba test_printbin.s
+### Pregunta 2: Programa principal main.s (3 puntos)
 
-Programa principal utilizado para comprobar el funcionamiento de la función anterior (printbin()):
+**Programa principal** utilizado para comprobar el funcionamiento de la función anterior (doble()):
 
-Fichero **test_printbin.s**:
-
-```asm
-# -- Constantes para los servicios del sistema operativo
-# -- ESPECIFICACION DEL ENUNCIADO: Deben estar en el propio fichero
-	.eqv EXIT         10	
-	.eqv PRINT_INT    1
-	.eqv PRINT_STRING 4
-	
-	# -- Constantes indicadas en el enunciado (ESPECIFICACION)
-        # -- No definir estas constatnes es una violación de las especificaciones
-	.eqv VAL_INI 255  #-- Numero inicial
-	.eqv VAL_FIN 265  #-- Numero final
-	
-	.data
-
-	#-- Mensaje a imprimir en la salida (ESPECIFICACIONES)	
-msg:	.string "--> "	
-	
-	.text
-
-	#-- Se utiliza el registro estatico s0
-	#-- como contador, para no perder su valor
-	#-- al llamar a la funcion printbin
-	
-	# -- ESPECIFICACION ENUNCIADO: Valor inicial
-        # -- No se puede usar un registro temporal, ya que al llamar a la función
-        # -- se pierde su valor
-	li s0, VAL_INI
-
-bucle:
-	# -- ESPECIFICACION ENUNCIADO: Imprimir el numero en decimal
-	mv a0, s0
-	li a7, PRINT_INT
-	ecall
-
-	# -- ESPECIFICACION ENUNCIADO: Imprimir cadena "--> "
-	la a0, msg
-	li a7, PRINT_STRING
-	ecall
-	
-	# -- ESPECIFICACION ENUNCIADO: Imprimir en binario llamando a la funcion printbint
-	mv a0, s0
-	jal printbin
-	
-	# -- Incrementar el numero
-	addi s0, s0, 1
-	
-	# -- Mientras s0 sea menor o igual que VAL_FIN repetir el bucle
-	li t1,VAL_FIN
-	ble s0, t1, bucle
-
-	#-- Terminar
-	li a7, EXIT
-	ecall
-```
-
-### Pregunta 3: Programa principal dec2bin.s (2.5 puntos)  
-
-Fichero **dec2bin.s**:
+Fichero **main.s** (ESPECIFICACIONES):
 
 ```asm
-	# -- Constantes (ESPECIFICACIONES DEL ENUNCIADO)
-	.eqv EXIT         10	
-	.eqv PRINT_INT    1
-	.eqv PRINT_STRING 4
-	.eqv READ_INT     5
+#----------------------------------
+#-- Programa principal:
+#----------------------------------
+
+	.include "so.s"
 
 	.data
 
-        # -- Mensajes a imprimir (ESPECIFICACIONES DEL ENUNCIADO)
-msg1:	.string "\nIntroduce numero en decimal: "
-msg2:   .string "\nValor en binario: "
-num:    .word 0
+	#-- Mensajes indicados en la ESPECIFICACION
+msg1: 	.string "Introduzca un numero entero: "
+msg2:   .string "El doble de "
+msg3:   .string " es "
 
 	.text
 	
-bucle:
-	# -- ESPECIFICACIÓN: Pedir cadena al usuario
+	#------ Pedir un numero al usuario
+	#-- Imprmir los mensajes pedidos (ESPECIFICACION) 
 	la a0, msg1
 	li a7, PRINT_STRING
 	ecall
 	
+	#-- Lectura del numero entero (n)
 	li a7, READ_INT
 	ecall
 	
-	#-- a0 contiene el número introducido por el usuario
+	#-- a0 contiene el numero introducido por el usuario
+	#-- Lo guardamos en s0 para no perderlo
+	mv s0, a0
 	
-	# -- ESPECIFICACIÓN: Si el numero es 0, terminar
-	beq a0, zero, fin
-
-	# -- Guardar resultado en t0
-	mv t0, a0
-
-	# -- ESPECIFICACIÓN: Imprimir mensaje 2
+	#-- Calcular el doble del numero
+	jal doble
+	
+	#-- a0 contiene el doble
+	mv s1, a0  #-- Guardar el doble en s1
+	
+	#-- Imprimir el resultado:
 	la a0, msg2
 	li a7, PRINT_STRING
 	ecall
 	
-	#-- ESPECIFICACIÓN: Imprimirlo en binario
-	mv a0, t0
-	jal printbin
-
-	# ESPECIFICACIÓN: Debe estar en un bucle
-	# Repetir el bucle
-
-	b bucle
-
-fin:
-
-	#-- Terminar
-	li a7, EXIT
-	ecall
-```
-
-### Pregunta 4: Función test_printbin() (2 puntos)
-
-Esta función se encuentra dentro del **fichero test_printbin2.s**
-
-**¡¡OJO!!**: Mucha atención a los **nombres de las funciones** y los **nombres de los ficheros**. Si los cambias, aunque sólo sea por un carácter, ya no se pueden compilar con el resto de programas. La función pedida es **test_printbin()**, en el **fichero test_printbin2.s**. Los detalles **son muy importantes**
-
-```asm
-
-	# -- Constantes	(ESPECIFICACIÓN)
-	.eqv PRINT_INT    1
-	.eqv PRINT_STRING 4
-	
-	# -- Constantes indicadas en el enunciado (ESPECIFICACION)
-	.eqv VAL_INI 255  #-- Numero inicial
-	.eqv VAL_FIN 265  #-- Numero final
-
-        # -- ESPECIFICACION: Nombre de la funcion
-	.globl test_printbin
-			
-	.data
-		
-msg:	.string "--> "	
-	
-	.text
-
-test_printbin:
-
-	# -- Es una funcion intermedia, por lo que reservamos espacio
-	# -- en la pila para guardar la direccion de retorno
-	addi sp, sp, -16
-	
-	# -- Guardar direccion de retorno
-	sw ra, 12(sp)
-
-	# -- Guardar el registro S0 para no violar
-	# -- el convenio
-	sw s0, 0(sp)
-	
-        # ---------------------------------- Mismo codigo que problema 2 -------------
-
-	#-- Se utiliza el registro estatico s0
-	#-- como contador, para no perder su valor
-	#-- al llamar a la funcion printhex
-
-	# -- ESPECIFICACION ENUNCIADO: Valor inicial
-	li s0, VAL_INI
-	
-	
-
-bucle:
-	# -- ESPECIFICACION ENUNCIADO: Imprimir el numero en decimal
+	#-- Imprimir el numero original
 	mv a0, s0
 	li a7, PRINT_INT
 	ecall
-
-	# -- ESPECIFICACION ENUNCIADO: Imprimir cadena "--> "
-	la a0, msg
+	
+	#-- Imprimir el mensaje 3
+	la a0, msg3
 	li a7, PRINT_STRING
 	ecall
 	
-	# -- ESPECIFICACION ENUNCIADO: Imprimir en binario
-	mv a0, s0
-	jal printbin
+	#-- Imprimir el resultado
+	mv a0, s1
+	li a7, PRINT_INT
+	ecall
 	
-	# -- Incrementar el numero
-	addi s0, s0, 1
 	
-	# -- Mientras s0 sea menor que VAL_FIN repetir el bucle
-	li t1, VAL_FIN
-	ble s0, t1, bucle
-
-       # ------------------  Hasta aqui mismo codigo que problema 2 ------------
-
-	# -- Recuperar el valor de S0
-	lw s0, 0(sp)
-
-	# -- Recuperar direccion de retorno de la pila
-	lw ra, 12(sp)
-	
-	# -- Recuperar el valor original del sp
-	addi sp, sp, 16
-	
-	#-- Retornar
-	ret	
+	#-- Terminar
+	li a7, EXIT
+	ecall 
 ```
 
-### Pregunta 5: Programa principal main.s (0.5 puntos)
+### Pregunta 3: Programa principal cuadruple.s (3 puntos)  
 
-Fichero main.s:
-
-**¡¡OJO!!**: Sólo se pide llamar 2 veces seguidas a la función test_printbin(). Se pide imprimir ni saltos de línea ni nada más
+Fichero **cuadruple.s** (ESPECIFICACIONES):
 
 ```asm
-	.eqv EXIT         10
+#----------------------------------------------------------------
+#-- Funcion cuadruple(n): Calcula el cuadruple del numero recibido
+#-------------------------------
+#-- ENTRADAS:
+#--    * a0:  Numero a cuatriplicar
+#-- SALIDAS:
+#--    * a0: Numero cuatriplicado (4 * a0)
+#----------------------------------------------------------------
+
+	.globl cuadruple
 
 	.text
 	
-	# -- Llamar a la funcion pedida dos veces
-	jal test_printbin
-	jal test_printbin
+	#-- Es una funcion intermecia, por lo que hay que crear la pila
+	#-- para guardar la direccion de retorno
+cuadruple:
+
+	#-- Crear la pila
+	addi sp,sp, -16
 	
-	# -- Terminar 
-	li a7, EXIT
-	ecall
+	#-- Almacenar direccion de retorno 
+	sw ra, 12(sp)
+
+	#-- Calcular el doble
+	jal doble
+	
+	#-- En a0 obtenemos el doble
+	
+	#-- Calcular otra vez el doble
+	jal doble
+	
+	#-- En a0 tenemos el cuadruple
+	
+	#-- Recuperar la direccion de retorno de la pila
+	lw ra, 12(sp)
+
+	#-- Eliminar pila
+	addi sp,sp, 16
+	ret
+
 ```
+
+### Pregunta 4: Programa principal main2.s (2 puntos)
+
+Esta función se encuentra dentro del **main2.s** (ESPECIFICACIONES)
+
+```asm
+#----------------------------------
+#-- Programa principal:
+#----------------------------------
+
+	.include "so.s"
+
+	.data
+
+	#-- Mensajes indicados en la ESPECIFICACION
+msg1: 	.string "Introduzca un numero entero: "
+msg2:   .string "El cuadruple de "
+msg3:   .string " es "
+
+	.text
+	
+	#------ Pedir un numero al usuario
+	#-- Imprmir los mensajes pedidos (ESPECIFICACION) 
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Lectura del numero entero (n)
+	li a7, READ_INT
+	ecall
+	
+	#-- a0 contiene el numero introducido por el usuario
+	#-- Lo guardamos en s0 para no perderlo
+	mv s0, a0
+	
+	#-- Calcular el doble del numero
+	jal cuadruple
+	
+	#-- a0 contiene el doble
+	mv s1, a0  #-- Guardar el doble en s1
+	
+	#-- Imprimir el resultado:
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir el numero original
+	mv a0, s0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Imprimir el mensaje 3
+	la a0, msg3
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir el resultado
+	mv a0, s1
+	li a7, PRINT_INT
+	ecall
+	
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall 
+```
+
+### Fichero so.s
+
+Según las ESPECIFICACIONES, todas las constantes necesarias para **los servicios del sistema operativo** se deben situar en el fichero **so.s**:
+
+```asm
+#-- Código de los servicios del sistema operativo
+#-- Incluir estos archivos en tus programas
+#-- para acceder a ellos fácilmente, y hacerlos más
+#-- legibles
+
+	
+	
+	.eqv PRINT_STRING 4
+	.eqv READ_STRING  8
+	.eqv READ_INT     5
+	.eqv PRINT_INT    1
+	.eqv PRINT_CHAR   11
+	.eqv READ_CHAR    12
+	.eqv EXIT         10
+```
+
 
 # Autores
 
