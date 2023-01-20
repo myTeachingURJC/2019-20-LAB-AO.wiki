@@ -5,8 +5,6 @@
 * **Tiempo**: 2h
 * **Tipo de examen**: Presencial, en los Laboratorios Linux de la URJC. Entrega realizada a través de Aula Virtual 
 * **Grados**: TELECO
-* **Objetivo**:
-  *  Resolver el problema de examen de la convocatoria ordinadira de GISAM, con fecha 10/Enero/2023
   
 ## Contenido
 
