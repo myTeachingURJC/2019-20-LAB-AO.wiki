@@ -171,7 +171,7 @@ cuadruple:
 
 ### Pregunta 4: Programa principal main2.s (2 puntos)
 
-Esta función se encuentra dentro del **main2.s** (ESPECIFICACIONES)
+Esta función se encuentra dentro del fichero **main2.s** (ESPECIFICACIONES)
 
 ```asm
 #----------------------------------
