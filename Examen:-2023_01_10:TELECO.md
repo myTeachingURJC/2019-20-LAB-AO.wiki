@@ -16,6 +16,7 @@
   * [Pregunta 3: Función cuadruple() (3 puntos)](#pregunta-3-programa-principal-cuadruples-3-puntos)  
   * [Pregunta 4: Programa principal main2.s (2 puntos)](#pregunta-4-programa-principal-main2s-2-puntos)  
   * [Fichero so.s](#fichero-sos)  
+* [Evaluación](#evaluaci%C3%B3n)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
