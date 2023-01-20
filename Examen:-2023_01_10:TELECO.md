@@ -22,10 +22,7 @@
 
 ## Enunciado
 
-TODO
-
-* Aquí está disponible el Enunciado:
-  * Teleco: [Enunciado en PDF](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-01-10-Gisam-Teleco-Examen-
+* [2023-01-10-exam-Enunciado-Teleco.pdf](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-01-10-TELECO/2023-01-10-exam-Enunciado-Teleco.pdf)  
 
 ## Solución 
 
