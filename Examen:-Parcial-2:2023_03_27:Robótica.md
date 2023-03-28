@@ -112,6 +112,21 @@ fin:
 
 Este programa tiene **21 instrucciones** en código máquina, por lo que se cumple el Bonus
 
+Este es el fichero `serv.s` con las constantes de los servicios del sistema operativo:
+
+```asm
+#-- Código de los servicios del sistema operativo
+
+	.eqv PRINT_INT    1
+	.eqv READ_INT     5
+	.eqv PRINT_STRING 4
+	.eqv READ_STRING  8
+	.eqv PRINT_CHAR   11
+	.eqv READ_CHAR    12
+	.eqv PRINT_INT_HEX 34
+	.eqv EXIT         10
+```
+
 ## Evaluación
 
 La **evaluación** del programa se hace en **dos fases**:
