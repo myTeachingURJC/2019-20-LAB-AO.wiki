@@ -139,7 +139,81 @@ La **evaluación** del programa se hace en **dos fases**:
 
 El script de test está disponible, por si quieres probarlo con tus programas para practicar. También está disponible un mini-script para bajarse el rars 1.5 desde el repositorio de github 
 
-TODO
+* **Script de Test**: [TEST.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-03-27-P2-Robotica/TEST.zip)  
+* **Script de descarga del RARs**: [get_rars.sh](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-03-27-P2-Robotica/get_rars.sh)
+
+#### Preparando el entorno
+
+Estos scripts se han hecho para ejecutarse en la **bash** de **LINUX**
+
+Sigue lo siguientes pasos:
+
+* Crea un directorio donde se realizarán las pruebas. Por ejemplo **Parcial1**
+* Pon en ese directorio el programa realizado: `conv_dec_hex.s` y `serv.s`, o puedes bajarte los ficheros ya solucionados:  [conv_dec_hex.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-03-27-P2-Robotica/conv_dec_hex.s), [serv.c](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-03-27-P2-Robotica/serv.s) 
+* Descomprime el archivo TEST.zip. Se crea el directorio TEST. Mete ahí los siguientes ficheros:
+  * `get_rars.sh` --> (Opcional) Script para descargar el RARs
+  * `rars1_5.jar` --> El simulador RARs
+ 
+En el directorio TEST necesitas tener el RARs. Si ya lo tienes descargado copialo a **TEST**. Si no lo tienes, ejecuta el script de descarga (get_rars.sh). Estos son los ficheros de la carpeta Test:
+
+```bash
+obijuan@Hoth:~/Parcial-2/TEST$ ls
+get_rars.sh  TEST-01.sh
+```
+
+Ejecutamos el script **get_rars**.sh:
+
+```bash
+obijuan@Hoth:~/Parcial-2/TEST
+$ ./get_rars.sh
+--2023-03-05 11:53:47--  https://github.com/TheThirdOne/rars/releases/download/v1.5/rars1_5.jar
+Resolving github.com (github.com)... 140.82.121.4
+[....]
+rars1_5.jar                100%[======================================>]   1,76M  9,79MB/s    in 0,2s    
+
+2022-11-04 09:15:40 (8,71 MB/s) - ‘rars1_5.jar’ saved [1843878/1843878]
+
+obijuan@Hoth:~/Test$ 
+```
+
+Ahora ya tenemos todos los ficheros:
+
+```bash
+obijuan@Hoth:~/Parcial-2/TEST$ ls
+get_rars.sh  rars1_5.jar  TEST-01.sh
+```
+
+Para realizar la prueba hay que **ejecutar** el script `TEST-01.sh`:
+
+```bash
+obijuan@Hoth:~/Parcial-2/TEST$ bash TEST-01.sh
+```
+
+Esta es la salida:
+
+```bash
+-----Ejecutando TEST-01-----
+> rars1_5.jar existe
+> ✅️ ../calculos.s existe
+
+> ➡️  PROBANDO: ../calculos.s
+java -jar rars1_5.jar nc me ic dump 0x10010000-0x10010010 HexText mem.hex 10000 dump .text HexText code.hex ../calculos.s
+
+> ✅️ mem.hex generado
+> ✅️ Var1: 000000aa
+> ✅️ Var2: 00000019
+> ✅️ Var3: 0000001a
+> ✅️ El programa termina llamando a EXIT
+> Instrucciones totales: 13
+> ✅️🎖️  BONUS!!!. Menos de 14 instrucciones
+> Ciclos de ejecución: 12
+
+------FIN-------
+
+```
+Al terminar se queda esperando a que apretemos **ENTER**
+
+El script es muy básico, y no detecta toda la casuistica, pero sí permite detectar las **violaciones de las ESPECIFICACIONES**
 
 # Autores
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
