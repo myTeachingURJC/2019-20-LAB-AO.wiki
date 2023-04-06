@@ -148,7 +148,7 @@ Estos scripts se han hecho para ejecutarse en la **bash** de **LINUX**
 
 Sigue lo siguientes pasos:
 
-* Crea un directorio donde se realizarán las pruebas. Por ejemplo **Parcial1**
+* Crea un directorio donde se realizarán las pruebas. Por ejemplo **Parcial-1**
 * Pon en ese directorio el programa realizado: `conv_dec_hex.s` y `serv.s`, o puedes bajarte los ficheros ya solucionados:  [conv_dec_hex.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-03-27-P2-Robotica/conv_dec_hex.s), [serv.c](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-03-27-P2-Robotica/serv.s) 
 * Descomprime el archivo TEST.zip. Se crea el directorio TEST. Mete ahí los siguientes ficheros:
   * `get_rars.sh` --> (Opcional) Script para descargar el RARs
