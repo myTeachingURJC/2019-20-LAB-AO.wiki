@@ -194,20 +194,32 @@ Esta es la salida:
 ```bash
 -----Ejecutando TEST-01-----
 > rars1_5.jar existe
-> ✅️ ../calculos.s existe
+> ✅️ ../conv_dec_hex.s existe
+> ✅️ ../serv.s existe
 
-> ➡️  PROBANDO: ../calculos.s
-java -jar rars1_5.jar nc me ic dump 0x10010000-0x10010010 HexText mem.hex 10000 dump .text HexText code.hex ../calculos.s
+> ➡️  PROBANDO: ../conv_dec_hex.s
+java -jar rars1_5.jar nc me ic dump 0x10010040-0x10010044 HexText mem.hex 10000 dump .text HexText code.hex ../conv_dec_hex.s
 
 > ✅️ mem.hex generado
-> ✅️ Var1: 000000aa
-> ✅️ Var2: 00000019
-> ✅️ Var3: 0000001a
+> ✅️ Consola salida: Mensaje 1
+> ✅️ Consola salida: Mensaje 2
+> ✅️ Conversion de 15 OK
+> ✅️ Conversion de 255 OK
+> ✅️ Servicio 34 definido
 > ✅️ El programa termina llamando a EXIT
-> Instrucciones totales: 13
-> ✅️🎖️  BONUS!!!. Menos de 14 instrucciones
-> Ciclos de ejecución: 12
+> Instrucciones totales: 21
+> 😀️ 0x10010040: 000000ff
+> ✅️🎖️  BONUS!!!
+> Ciclos de ejecución: 47
+> SALIDA EN CONSOLA
 
+
+
+Introduce numero en decimal: Valor en hexadecimal: 0x0000000f
+
+Introduce numero en decimal: Valor en hexadecimal: 0x000000ff
+
+Introduce numero en decimal: 
 ------FIN-------
 
 ```
