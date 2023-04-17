@@ -56,7 +56,7 @@
 [Robótica. Extra. 2021-Junio-16](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-2021_06_16:Rob%C3%B3tica)  
 [Robótica. Parcial 1. 2022-Feb-25](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-1:2022_02_25:Rob%C3%B3tica)  
 [Robótica. Parcial 2. 2022-Abril-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-2:2022_04_01:Rob%C3%B3tica)  
-[Robótica. Parcial 3. 2022-Mayo-6](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-2:2022_05_06:Rob%C3%B3tica)  
+[Robótica. Parcial 3. 2022-Mayo-6](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-3:2022_05_06:Rob%C3%B3tica)  
 [Robótica. Parcial 1. 2023-Feb-27](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-1:2023_02_27:Robotica)  
 [Robótica. Parcial 2. 2023-Mar-27](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-2:2023_03_27:Rob%C3%B3tica)  
  
