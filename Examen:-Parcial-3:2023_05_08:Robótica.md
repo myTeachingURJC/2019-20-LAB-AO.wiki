@@ -61,7 +61,7 @@ La salida en la consola debe ser la siguiente:
 
 El código se escribirá en lenguaje ensamblador del procesador RV32IM
 
-Se pide:
+**Se pide**:
 
 **a)** (3 ptos) Implementar la **función** *random(Xn)* en el fichero `random.s`. Los coeficientes deben estar definidos 
 como las constantes CA, CB y CC en el código. Utilizar la instrucción `rem` (ver manual) para calcular la operación de módulo
