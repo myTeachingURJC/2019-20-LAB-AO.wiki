@@ -90,10 +90,6 @@ Y en esta **animación** se muestra el funcionamiento:
 
 * (4 ptos) Implementa la función countdown(ini) en el fichero `countdown.s`. Todas las constantes que uses deben estar definidas en el mismo fichero. Usa los ficheros `digit.s` y `2_main.s` para probar tu función, pero NO puedes modificarlos
 
-
-
-
-
 ## Soluciones
 
 ### Solución al programa 1
@@ -102,7 +98,7 @@ Y en esta **animación** se muestra el funcionamiento:
 
 
 
-
+-------------------------------
 * Fichero **01_fib.s**:
 
 ```asm
