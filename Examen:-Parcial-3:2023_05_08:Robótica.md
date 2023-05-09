@@ -69,8 +69,30 @@ como las constantes CA, CB y CC en el código. Utilizar la instrucción `rem` (v
 **b)** (3 ptos) Implementar el **programa principal** en el fichero `1_main.s`. Todas las constantes necesarias para acceder 
 a los servicios del sistema operativo deben estar definidas dentro de este fichero
 
-
 ### Programa 2 (4 Ptos)
+
+Nos han contratado como ingenieros software para trabajar en el proyecto Artemis II, que enviará una tripulación a la orbita lunar en 2024. El centro de control de lanzamiento está actualizando sus consolas para usar procesadores RISC-V. Nuestro equipo de ingeniería es el encargado de construir y programar estas nuevas consolas
+
+Nuestro jefe de proyecto nos ha dado la tarea de implementar la función **countdown(ini)** que muestra una cuenta atrás en un display de 7 segmentos comenzando por el digito ini (0-9). Sólo tiene un parámetro de entrada, y no devuelve ningún valor. Así, si llamamos a la función countdown(3), en el display de 7 segmentos se verán los números 3, 2, 1 y 0. Cada vez que se muestra un dígito, hay que realizar una espera de 500 ms llamando al servicio **sleep** del sistema operativo
+
+Para mostrar números en el display, otro ingeniero nos ha proporcionado la función **digit(n)**, que muestra el número *n* en el display (n debe estar en el rango 0-9). Así, digit(7) muestra el número 7 en el display. Esta función se encuentra en el fichero **digit.s**
+
+Otro ingeniero nos ha proporcionado un programa de pruebas, en el fichero **2_main.s**. Este programa pide al usuario el numero de comienzo de la cuenta atrás (0-9), llama a la función countdown() con este número, para iniciar la cuenta atrás en el display, muestra mensajes en la consola y termina.  En esta imágen se muestra el resultado una vez finalizada una cuenta atrás de 9:
+
+![Figura 2](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Examenes/2023-05-08-P3-Robotica/prog2.png)
+
+Y en esta **animación** se muestra el funcionamiento:
+
+![Animacion](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2023-05-08-P3-Robotica/prog2-anim.gif?raw=true)
+
+
+**Se pide**:
+
+* (4 ptos) Implementa la función countdown(ini) en el fichero `countdown.s`. Todas las constantes que uses deben estar definidas en el mismo fichero. Usa los ficheros `digit.s` y `2_main.s` para probar tu función, pero NO puedes modificarlos
+
+
+
+
 
 ## Soluciones
 
