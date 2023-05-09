@@ -85,10 +85,13 @@ Y en esta **animación** se muestra el funcionamiento:
 
 ![Animacion](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2023-05-08-P3-Robotica/prog2-anim.gif?raw=true)
 
-
 **Se pide**:
 
 * (4 ptos) Implementa la función countdown(ini) en el fichero `countdown.s`. Todas las constantes que uses deben estar definidas en el mismo fichero. Usa los ficheros `digit.s` y `2_main.s` para probar tu función, pero NO puedes modificarlos
+
+* Ficheros dados:
+  * [digit.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-05-08-P3-Robotica/digit.s)
+  * [2_main.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-05-08-P3-Robotica/2_main.s)
 
 ## Soluciones
 
@@ -205,115 +208,19 @@ bucle:
 
 ### Solución al programa 2
 
-* Fichero **02_bloque.s**:
+* Fichero **countdown.s**:
 
-```asm
-#--------------------------------------------------
-#-- Funcion bloque(car, lineas)
-#--
-#-- ENTRADAS:
-#--
-#--   a0: (car) Caracter a usar en la linea
-#--   a1: (lineas) Numero de lineas del bloque
-#--
-#-- SALIDAS:
-#--   Ninguna
-#--------------------------------------------------
-
-	.globl bloque
-
-	.text
-	
-bloque:
-	#-- Es una funcion intermedia
-	#-- Hay que crear la pila para guardar la direccion de retorno
-	addi sp,sp,-16
-	
-	#-- Guardar la direccion de retorno
-	sw ra, 12(sp)
-	
-	#-- Usamos registros estaticos para no perder la informacion
-	#-- al llamar a la funcion linea
-	#-- Para cumplir el convenio guardamos estos registros
-	#-- en la pila
-	sw s0, 0(sp)
-	sw s1, 4(sp)
-	sw s2, 8(sp)
-
-
-	mv s0,a0  #-- Guardar el caracter de la linea
-	mv s1,a1  #-- Guardar el numero de lineas
-	
-	#-- Contador de lineas
-	li s2,0  
-	
-bucle:
-	#-- Comprobar si se han impreso todas las lineas del bloque
-	beq s2,s1,fin
-	
-	#-- Imprimir la linea
-	mv a0,s0
-	jal linea
-	
-	#-- Incrementar contador de linea
-	addi s2,s2,1
-	
-	b bucle
-
-fin:
-
-	#-- Recuperar los registros estáticos para no violar
-	#-- el convenio de uso de registros
-	lw s0, 0(sp)
-	lw s1, 4(sp)
-	lw s2, 8(sp)
-
-	#-- Recueprar la direccion de retorno
-	lw ra, 12(sp)
-	
-    #-- Recuperar la pila
-	addi sp,sp,16
-	ret
+```s
 ```
-
-* Fichero **02_main.s**:
-
-```asm
-	#-- Servicios del sistema operativo
-	.eqv PRINT_CHAR   11
-	.eqv EXIT         10
-
-	.text
-	
-	#-- Imprimir primer bloque
-	li a0, '*'
-	li a1, 3
-	jal bloque
-	
-	#-- Imprimir salto de linea
-	li a0, '\n'
-	li a7, PRINT_CHAR
-	ecall
-	
-	#-- Imprimir segundo bloque
-	li a0, 'X'
-	li a1, 4
-	jal bloque
-	
-	#-- Terminar
-	li a7,EXIT
-	ecall
-```
-
 
 
 ## Evaluación
 
-La **evaluación** de los programas se hace en **dos fases**:
+La **evaluación** de los programas se hace en **dos fases**. Cada una vale la mitad de los puntos:
 
-* **Funcionalidad** (2.5 ptos): Se comprueba si el programa funciona, y si cumple con las especificaciones (Nombre del fichero correcto, ensablado sin errores, sin errores en tiempo de ejecución, resultado correcto, variables definidas en sus posiciones de memoria especificadas, etc). Esto se hace mediante un **script de test**, que automatiza el proceso  
+* **Funcionalidad**: Se comprueba si el programa funciona, y si cumple con las especificaciones (Nombre del fichero correcto, ensablado sin errores, sin errores en tiempo de ejecución, resultado correcto, variables definidas en sus posiciones de memoria especificadas, etc). Esto se hace mediante un **script de test**, que automatiza el proceso  
 
-* **Código** (2.5 ptos): Se inspecciona visualmente cómo está hecho el código: código limpio, claro, con comentarios, instrucciones correctas, fallos de programación, etc...
+* **Código**: Se inspecciona visualmente cómo está hecho el código: código limpio, claro, con comentarios, instrucciones correctas, fallos de programación, etc...
 
 ### TEST automáticos
 
@@ -330,52 +237,19 @@ Para hacer ejecutar los scripts de prueba se deben descomprimir los ficheros tes
 ```
 
 ####  Ficheros a descargar:
-* [test1.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-05-06-P3-Lab-Robotica/Programa1/test1.zip)
-* [test2.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-05-06-P3-Lab-Robotica/Programa2/test2.zip)
+(TODO)
+* test1.zip
+* test2.zip
 
 #### Ejemplo
 
-Por ejemplo, supongamos que tenemos los ficheros el programa 1 en la carpeta `programa-1`. Para comprobar el apartado a ejecutamos este comando:
-
-```bash
-obijuan@Hoth:~/Examen/Programa-1/TEST1$ bash TEST-a.sh
-```
-
-La salida que aparecerá en la pantalla, si el fichero del apartado a es correcto, será similar a esta:
-
-```bash
------Ejecutando TEST-a-1-----
-> ✅️ rars1_5.jar existe
-> ✅️ 01_fib.s existe
-
-> ➡️  PROBANDO: 01_fib.s
-java -jar rars1_5.jar nc me ic 10000 01_main_TB.s ../01_fib.s
-
-> COMPROBANDO VALORES recibidos
-> ✅️ Fib(3)=2. OK!
-> ✅️ Convenio OK!
-> ✅️ Fib(6)=8. OK!
-> ✅️ Convenio OK!
-> ✅️ Fib(10)=55. OK!
-> ✅️ Convenio OK!
-
-> Salida en consola: 
-2
-Convenio OK!!
-8
-Convenio OK!!
-55
-Convenio OK!!
-> Ciclos de ejecución: 407
-> ✅️ El programa termina llamando a EXIT
-
-------FIN-------
-```
+TODO
 
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+* Juan Ignacio Pérez
 
 ![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
