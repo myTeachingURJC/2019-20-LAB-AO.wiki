@@ -25,10 +25,49 @@
 
 * Enunciado (PDF): [Enunciado.pdf](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/794f0e3435b291dc8a91e9d7611715ca88e3862a/wiki/Examenes/2023-05-08-P3-Robotica/Enunciado.pdf)
 * Plantilla (Zip): [Plantillas.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-05-08-P3-Robotica/Plantillas.zip)
+* Tiempo: 1 hora
+
+* Ficheros a entregar:
+  * Del ejercicio 1:
+    * **random.s**
+    * **1_main.s**
+  * Del ejercicio 2:
+    * **countdown.s**
+
+* Tus programas deben funcionar con sólo esos 3 archivos. No deben depender de ninguno otro (Por tanto, las constantes del sistema operativo las debes definir dentro de ellos)
+
 
 ### Programa 1 (6 ptos)
 
+La generación de números aleatorios ha sido uno de los grandes problemas de la computación.
+Una solución es utilizar sucesiones de números pseudoaleatorios generados a partir de esta expresión:
 
+```Xn+1 = (a*Xn + b) mod c```
+
+Donde **a**,**b** y **c** son constantes. **Xn** es un número pseudoaleatorio a partir del cual se calcula el siguiente (xn+1).
+El valor inicial **Xo** se denomina **semilla**
+
+Las operaciones necesarias son la multiplicación, adición y **resto** (operación módulo).
+Todas ellas están disponibles en los procesadores RV32IM. Las instrucciones correspondientes son mul, add y **rem**
+
+Queremos escribir la función **random(Xn)** que implementa esta expresión. Tiene un único parámetro de entrada, Xn, que es el número pseudoaleatorio actual, y calcula el siguiente usando los coeficientes a=37, b=1373 y c=16
+
+Para probar esta función se utiliza un **programa principal** que imprime en la consola los **20 primeros números pseudoaleatorios** 
+separados por el carácter '-'. Se utiliza como **semilla** el valor Xo = 3
+
+La salida en la consola debe ser la siguiente:
+
+![Figura-1](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Examenes/2023-05-08-P3-Robotica/prog1.png)
+
+El código se escribirá en lenguaje ensamblador del procesador RV32IM
+
+Se pide:
+
+**a)** (3 ptos) Implementar la **función** *random(Xn)* en el fichero `random.s`. Los coeficientes deben estar definidos 
+como las constantes CA, CB y CC en el código. Utilizar la instrucción `rem` (ver manual) para calcular la operación de módulo
+
+**b)** (3 ptos) Implementar el **programa principal** en el fichero `1_main.s`. Todas las constantes necesarias para acceder 
+a los servicios del sistema operativo deben estar definidas dentro de este fichero
 
 
 ### Programa 2 (4 Ptos)
