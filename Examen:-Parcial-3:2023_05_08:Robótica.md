@@ -10,7 +10,7 @@
 ## Contenido
 
 * [Enunciado](#enunciado)  
-  * [Programa 1 (5 ptos)](#programa-1-5-ptos)  
+  * [Programa 1 (6 ptos)](#programa-1-6-ptos)  
   * [Programa 2 (5 Ptos)](#programa-2-5-ptos)  
 * [Soluciones](#soluciones)  
   * [Solución al Programa 1](#soluci%C3%B3n-al-programa-1)  
