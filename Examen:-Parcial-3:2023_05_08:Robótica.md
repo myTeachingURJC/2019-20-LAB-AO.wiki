@@ -11,7 +11,7 @@
 
 * [Enunciado](#enunciado)  
   * [Programa 1 (6 ptos)](#programa-1-6-ptos)  
-  * [Programa 2 (5 Ptos)](#programa-2-5-ptos)  
+  * [Programa 2 (5 Ptos)](#programa-2-4-ptos)  
 * [Soluciones](#soluciones)  
   * [Solución al Programa 1](#soluci%C3%B3n-al-programa-1)  
   * [Solución al Programa 2](#soluci%C3%B3n-al-programa-2)  
