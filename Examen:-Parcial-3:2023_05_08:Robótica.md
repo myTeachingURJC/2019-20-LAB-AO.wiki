@@ -292,16 +292,14 @@ Los ejercicios los han corregido los siguientes profesores:
 
 ### TEST automáticos
 
-La comprobación de las especificaciones se hace mediante **programas de test independientes**. Cada apartado se prueba de forma independiente. Si por ejemplo en un apartado me piden que implemente una función, esta se prueba contra un programa principal de prueba (NO el proporcionado por el estudiante). Y al revés, si se pide un programa principal, se prueba contra las funciones correctas (no las proporcionadas por el estudiante). Esto permite determiar si la interfaz implementada es al correcta, así como si se ha violado algún convenio
+El script de test para el **Ejercicio 2** está disponible, por si quieres probarlo con tus programas para practicar. También está disponible un mini-script para bajarse el **rars 1.5** desde el repositorio de github 
+
+* **Script de Test**: [TEST2.zip]()  
+* **Script de descarga del RARs**: [get_rars.sh]()
 
 
-Para hacer ejecutar el script de prueba del **Ejercicio 2** se deben descomprimir el fichero test2.zip en el directorio donde están nuestros programas. La estrucutra de directorios será la siguiente:
 
-```
-> Mis programas.s
-  +-- TEST2
-      +-- Scripts de prueba para problema 2
-```
+
 
 ####  Ficheros a descargar:
 (TODO)
