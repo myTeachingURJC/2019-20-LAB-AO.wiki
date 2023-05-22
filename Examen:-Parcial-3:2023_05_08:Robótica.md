@@ -342,36 +342,20 @@ $ bash TEST-a.sh
 Esta es la salida:
 
 ```bash
------Ejecutando TEST-01-----
-> rars1_5.jar existe
-> ✅️ ../conv_dec_hex.s existe
-> ✅️ ../serv.s existe
+-----Ejecutando TEST-a-1-----
+> ✅️ rars1_5.jar existe
+> ✅️ countdown.s existe
 
-> ➡️  PROBANDO: ../conv_dec_hex.s
-java -jar rars1_5.jar nc me ic dump 0x10010040-0x10010044 HexText mem.hex 10000 dump .text HexText code.hex ../conv_dec_hex.s
+> ➡️  PROBANDO: countdown.s
+java -jar rars1_5.jar nc me ic 300 main_TB.s ../countdown.s digit.s
 
-> ✅️ mem.hex generado
-> ✅️ Consola salida: Mensaje 1
-> ✅️ Consola salida: Mensaje 2
-> ✅️ Conversion de 15 OK
-> ✅️ Conversion de 255 OK
-> ✅️ Servicio 34 definido
+> COMPROBANDO VALORES recibidos
+> ✅️ Convenio OK!
+
+> Ciclos de ejecución: 134
 > ✅️ El programa termina llamando a EXIT
-> Instrucciones totales: 21
-> 😀️ 0x10010040: 000000ff
-> ✅️🎖️  BONUS!!!
-> Ciclos de ejecución: 47
-> SALIDA EN CONSOLA
 
-
-
-Introduce numero en decimal: Valor en hexadecimal: 0x0000000f
-
-Introduce numero en decimal: Valor en hexadecimal: 0x000000ff
-
-Introduce numero en decimal: 
 ------FIN-------
-
 ```
 Al terminar se queda esperando a que apretemos **ENTER**
 
