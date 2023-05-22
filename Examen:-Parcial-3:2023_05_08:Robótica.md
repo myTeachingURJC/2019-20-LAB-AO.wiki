@@ -312,36 +312,31 @@ Sigue lo siguientes pasos:
 En el directorio TEST2 necesitas tener el RARs. Si ya lo tienes descargado copialo a **TEST2**. Si no lo tienes, ejecuta el script de descarga (get_rars.sh). Estos son los ficheros de la carpeta Test:
 
 ```bash
-obijuan@Hoth:~/Parcial-3/TEST2$ ls
-get_rars.sh  TEST-01.sh
+obijuan@Hoth:~/Parcial-3/TEST2
+$ ls
+digit.s  get_rars.sh  main_TB.s  servicios.s  system.h  TEST-a.sh  test.h
 ```
 
 Ejecutamos el script **get_rars**.sh:
 
 ```bash
-obijuan@Hoth:~/Parcial-2/TEST
-$ ./get_rars.sh
---2023-03-05 11:53:47--  https://github.com/TheThirdOne/rars/releases/download/v1.5/rars1_5.jar
+obijuan@Hoth:~/Parcial-3/TEST2
+$ ./get_rars.sh 
+--2023-05-22 10:45:15--  https://github.com/TheThirdOne/rars/releases/download/v1.5/rars1_5.jar
 Resolving github.com (github.com)... 140.82.121.4
 [....]
 rars1_5.jar                100%[======================================>]   1,76M  9,79MB/s    in 0,2s    
 
-2022-11-04 09:15:40 (8,71 MB/s) - ‘rars1_5.jar’ saved [1843878/1843878]
+rars1_5.jar         100%[===================>]   1,76M  --.-KB/s    in 0,08s   
 
-obijuan@Hoth:~/Test$ 
+2023-05-22 10:45:16 (22,3 MB/s) - ‘rars1_5.jar’ saved [1843878/1843878]
 ```
 
-Ahora ya tenemos todos los ficheros:
+Para realizar la prueba hay que **ejecutar** el script `TEST-a.sh`:
 
 ```bash
-obijuan@Hoth:~/Parcial-2/TEST$ ls
-get_rars.sh  rars1_5.jar  TEST-01.sh
-```
-
-Para realizar la prueba hay que **ejecutar** el script `TEST-01.sh`:
-
-```bash
-obijuan@Hoth:~/Parcial-2/TEST$ bash TEST-01.sh
+obijuan@Hoth:~/Parcial-3/TEST2
+$ bash TEST-a.sh
 ```
 
 Esta es la salida:
