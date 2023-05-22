@@ -285,16 +285,20 @@ La **evaluación** de los programas se hace en **dos fases**. Cada una vale la m
 
 * **Código**: Se inspecciona visualmente cómo está hecho el código: código limpio, claro, con comentarios, instrucciones correctas, fallos de programación, etc...
 
+Los ejercicios los han corregido los siguientes profesores:
+
+* **Ejercicio 1**: Jose Ignacio Pérez. Sin test automáticos
+* **Ejercicio 2**: Juan González Gómez. Con test automático
+
 ### TEST automáticos
 
 La comprobación de las especificaciones se hace mediante **programas de test independientes**. Cada apartado se prueba de forma independiente. Si por ejemplo en un apartado me piden que implemente una función, esta se prueba contra un programa principal de prueba (NO el proporcionado por el estudiante). Y al revés, si se pide un programa principal, se prueba contra las funciones correctas (no las proporcionadas por el estudiante). Esto permite determiar si la interfaz implementada es al correcta, así como si se ha violado algún convenio
 
-Para hacer ejecutar los scripts de prueba se deben descomprimir los ficheros test1.zip y test2.zip en el directorio donde están nuestros programas. La estrucutra de directorios será la siguiente:
+
+Para hacer ejecutar el script de prueba del **Ejercicio 2** se deben descomprimir el fichero test2.zip en el directorio donde están nuestros programas. La estrucutra de directorios será la siguiente:
 
 ```
 > Mis programas.s
-  +-- TEST1
-  |   +-- Scripts de prueba para problema 1
   +-- TEST2
       +-- Scripts de prueba para problema 2
 ```
