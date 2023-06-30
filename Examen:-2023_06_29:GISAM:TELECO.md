@@ -96,120 +96,101 @@ FICHEROS A ENTREGAR: `02_skip_spaces.s` y `02_main.s`
 
 ### Solución al programa 1
 
-* Fichero **01_fib.s**:
+* Fichero **01_strcpy.s**:
 
 ```asm
-#------------------------------------------------
-#-- Funcion de fibonacci
-#-- ENTRADA:
-#--   a0:  Termino a calcular (n > 1)
+#------------------------------------------------------
+#-- Funcion strcpy(src, dest)
 #--
-#-- SALIDA:
-#--   a0: Termino de fibonacci pedido fib(n)
-#------------------------------------------------
-
-    .globl fib
-	.text
+#--  Copiar la cadena fuente en la cadena destino
+#--
+#-- ENTRADAS:
+#--   a0  : Src. Puntero a cadena fuente
+#--   a1  : Dest. Puntero a cadena destino
+#--
+#-- DEVUELVE: Nada
+#-------------------------------------------------------
+	.globl strcpy
+strcpy:
 	
-fib:
-	#-- Meter en t6 el termino a calcular
-	mv t6, a0  
+	bucle:
+	#-- Leer byte
+	lb t0, 0(a0)
 	
-	#-- El registro t5 se usa para indicar el numero del termino 
-	#-- de fibonacci actual (n)
-	li t5, 1  #-- Termino final a calcular
+	#-- Copiarlo a cadena destino
+	sb t0, 0(a1)
 	
+	#-- Si el byte leido es 0, hemos llegado al final. Salir del bucle
+	beq t0, zero, fin
 	
-	#-- Los registros t0 y t1 contienen fib(n) y fib(n+1)
-	li t0, 0
-	li t1, 1
-
-bucle:		
-	#-- Comprobar si hemos calculado el termino pedido
-	beq t5,t6, fin
+	#-- Incrementar punteros fuente y destino
+	addi a0, a0, 1
+	addi a1, a1, 1
 	
-	#-- Calcular el siguiente termino: t2 = t1 + t0
-	add t2, t1, t0
-	
-	#-- Actualizar los valores recordados
-	mv t0, t1   #-- t0 = t1 (termino anterior)
-	mv t1, t2   #-- t1 = t2 (nuevo termino)
-	
-	#-- Incrementar el termino actual
-	addi t5, t5, 1
-	
-	#-- Repetir bucle
+	#-- Repetir
 	b bucle
 	
 	
-	#-- Devolver el numero de fibonacci
-	#-- calculado
 fin:
-	mv a0, t2
-	
 	ret
+	
 ```
 
 * Fichero **01_main.s**:
 
 ```asm
-#---------------------------
-#-- Sucesion de Fibonacci
-#-- Calcular el término n
-#---------------------------
-#-- fib(0) = 0
-#-- fib(1) = 1
-#-- fib(2) = 1
-#-- fib(3) = 2
-#-- fib(4) = 3
-#-- fib(5) = 5
-#-- fib(6) = 8
-#-- fib(n) = fib(n-1) + fib(n-2)
+#--------------------------------------------------------
+#-- Programa de pruebas. Este programa hace lo siguiente:
+#--
+#--   * Pide al usuario una cadena (que representa un comando)
+#--   * Esta cadena se copia a otra zona de memoria (cmd)
+#--   * Se imprime la nueva cadena para comprobar que se ha copiado bien
+#------------------------------------------------------------------------
 
-	#-- Servicios del sistema operativo
-  	.eqv PRINT_INT    1
-	.eqv PRINT_STRING 4
-	.eqv EXIT         10
+	#-- Tamaño del buffer de caracteres
+	.eqv MAX 16
 	
-	#-- Termino de fibonacci a Calcular: fib(N)
-	#-- (Debe ser > 1)
-	.eqv N 7
+	#-- Servicios del sistema operativo
+	.eqv EXIT 10
+	.eqv PRINT_STRING 4
+	.eqv READ_STRING 8
 
 	.data
-msg1: .string "\nFibonacci de "
-msg2: .string " ---> "
+	
+	
+buffer: .space MAX   #-- Buffer de entrada
+cmd:    .space MAX   #-- Zona donde copiar el comando introducido
+prompt: .string "$ "	#-- Prompt a mostrar al usuario
+msg:    .string "Comando: "
 
+	
 	.text
 	
-	#-- Calcular el termino N de fibonacci
-	li a0, N
-	jal fib
-	
-	#-- a0 contiene fib(N)
-	#-- Guadar a0 en t0
-	mv t0, a0
-	
-	
-	#-- Mostrar el termino calculado
-fin:
-	#-- Imprimir mensaje en consola
-	la a0, msg1
+	#-- Imprimir el prompt
+	la a0, prompt
 	li a7, PRINT_STRING
 	ecall
 	
-	#-- Imprimir n
-	li a0, N
-	li a7, PRINT_INT
+	#-- Leer comando introducido por el usuario
+	la a0, buffer
+	li a1, MAX
+	li a7, READ_STRING
 	ecall
 	
-	#-- Mensaje 2
-	la a0, msg2
+	#-- Copiar el buffer introducido a la zona de comando
+	#-- a0: Puntero a buffer (cadena fuente)
+	#-- a1: Puntero a cmd  (cadena destino)
+	la a1, cmd
+	jal strcpy
+
+	#-- Imprimir mensaje al usuario
+	la a0, msg
 	li a7, PRINT_STRING
-	ecall 
+	ecall
 	
-	#-- Imprimir el numero de fibonacci
-	mv a0, t0
-	li a7, PRINT_INT
+	#-- Imprimir la cadena copiada
+	la a0, cmd
+	li a7, PRINT_STRING
 	ecall
 	
 	#-- Terminar
