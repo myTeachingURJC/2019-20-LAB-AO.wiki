@@ -200,73 +200,42 @@ msg:    .string "Comando: "
 
 ### Solución al programa 2
 
-* Fichero **02_bloque.s**:
+* Fichero **02_skip_spaces.s**:
 
 ```asm
-#--------------------------------------------------
-#-- Funcion bloque(car, lineas)
+#-------------------------------------------
+#-- Funcion skip_spaces(cad)
+#--
+#-- Saltar los espacios iniciales de la cadena nada
+#-- Se debe implementar llamando a la funcion skip()
 #--
 #-- ENTRADAS:
+#--  a0 (cad): Puntero a la cadena
 #--
-#--   a0: (car) Caracter a usar en la linea
-#--   a1: (lineas) Numero de lineas del bloque
+#-- DEVUELVE:
+#--   a0: Direccion de la subcadena que no tiene espacios
+#--       iniciales
 #--
-#-- SALIDAS:
-#--   Ninguna
-#--------------------------------------------------
-
-	.globl bloque
+#----------------------------------------------------------------------
+	
+	.globl skip_spaces
 
 	.text
 	
-bloque:
+skip_spaces:
 	#-- Es una funcion intermedia
-	#-- Hay que crear la pila para guardar la direccion de retorno
+	#-- Hay que guardar la direccion de retorno en la pila
 	addi sp,sp,-16
-	
-	#-- Guardar la direccion de retorno
 	sw ra, 12(sp)
 	
-	#-- Usamos registros estaticos para no perder la informacion
-	#-- al llamar a la funcion linea
-	#-- Para cumplir el convenio guardamos estos registros
-	#-- en la pila
-	sw s0, 0(sp)
-	sw s1, 4(sp)
-	sw s2, 8(sp)
-
-
-	mv s0,a0  #-- Guardar el caracter de la linea
-	mv s1,a1  #-- Guardar el numero de lineas
+	#-- llamar a la funcion skip pasando como argumento un espacio
+	li a1, ' ' 
+	jal skip
 	
-	#-- Contador de lineas
-	li s2,0  
-	
-bucle:
-	#-- Comprobar si se han impreso todas las lineas del bloque
-	beq s2,s1,fin
-	
-	#-- Imprimir la linea
-	mv a0,s0
-	jal linea
-	
-	#-- Incrementar contador de linea
-	addi s2,s2,1
-	
-	b bucle
-
-fin:
-
-	#-- Recuperar los registros estáticos para no violar
-	#-- el convenio de uso de registros
-	lw s0, 0(sp)
-	lw s1, 4(sp)
-	lw s2, 8(sp)
-
-	#-- Recueprar la direccion de retorno
+	#-- Recuperar la direccion de retorno
 	lw ra, 12(sp)
 	
-    #-- Recuperar la pila
+	#-- Recuperar la pila
 	addi sp,sp,16
 	ret
 ```
@@ -274,29 +243,66 @@ fin:
 * Fichero **02_main.s**:
 
 ```asm
+	#-- Tamaño del buffer de caracteres
+	.eqv MAX 16
+	
 	#-- Servicios del sistema operativo
-	.eqv PRINT_CHAR   11
-	.eqv EXIT         10
+	.eqv EXIT 10
+	.eqv PRINT_STRING 4
+	.eqv READ_STRING 8
+
+	.data
+	
+	#-- Prompt a mostrar al usuario
+buffer: .space MAX   #-- Buffer de entrada
+prompt: .string "$ "	
+msg:    .string "Sin espacios iniciales: --"
+
 
 	.text
 	
-	#-- Imprimir primer bloque
-	li a0, '*'
-	li a1, 3
-	jal bloque
-	
-	#-- Imprimir salto de linea
-	li a0, '\n'
-	li a7, PRINT_CHAR
+loop:
+	#-- Imprimir el prompt
+	la a0, prompt
+	li a7, PRINT_STRING
 	ecall
 	
-	#-- Imprimir segundo bloque
-	li a0, 'X'
-	li a1, 4
-	jal bloque
+	#-- Leer comando introducido por el usuario
+	la a0, buffer
+	li a1, MAX
+	li a7, READ_STRING
+	ecall
+
+	#--- Saltar los espacios
+	jal skip_spaces
+
+	#-- Leer caracter siguiente
+	lb t0, 0(a0)
 	
+	#-- Si es \n se termina
+	li t1, '\n'
+	beq t0,t1, fin
+	
+	#-- a0 contiene la direccion de la cadena sin espacios
+	mv t1,a0
+	
+	#-- Imprimir mensaje
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir la cadena sin espacios
+	mv a0, t1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Repetir
+	b loop
+	
+	
+fin:
 	#-- Terminar
-	li a7,EXIT
+	li a7, EXIT
 	ecall
 ```
 
@@ -310,63 +316,7 @@ La **evaluación** de cada apartado (2.5 ptos) de un programa se hace en **dos f
 
 ### TEST automáticos
 
-La comprobación de las especificaciones se hace mediante **programas de test independientes**. Cada apartado se prueba de forma independiente. Si por ejemplo en un apartado me piden que implemente una función, esta se prueba contra un programa principal de prueba (NO el proporcionado por el estudiante). Y al revés, si se pide un programa principal, se prueba contra las funciones correctas (no las proporcionadas por el estudiante). Esto permite determiar si la interfaz implementada es al correcta, así como si se ha violado algún convenio
-
-Para hacer ejecutar los scripts de prueba se deben descomprimir los ficheros test1.zip y test2.zip en el directorio donde están nuestros programas. La estrucutra de directorios será la siguiente:
-
-```
-> Mis programas.s
-  +-- TEST1
-  |   +-- Scripts de prueba para problema 1
-  +-- TEST2
-      +-- Scripts de prueba para problema 2
-```
-
-####  Ficheros a descargar:
-* [test1.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-05-06-P3-Lab-Robotica/Programa1/test1.zip)
-* [test2.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-05-06-P3-Lab-Robotica/Programa2/test2.zip)
-
-#### Ejemplo
-
-Por ejemplo, supongamos que tenemos los ficheros el programa 1 en la carpeta `programa-1`. Para comprobar el apartado a ejecutamos este comando:
-
-```bash
-obijuan@Hoth:~/Examen/Programa-1/TEST1$ bash TEST-a.sh
-```
-
-La salida que aparecerá en la pantalla, si el fichero del apartado a es correcto, será similar a esta:
-
-```bash
------Ejecutando TEST-a-1-----
-> ✅️ rars1_5.jar existe
-> ✅️ 01_fib.s existe
-
-> ➡️  PROBANDO: 01_fib.s
-java -jar rars1_5.jar nc me ic 10000 01_main_TB.s ../01_fib.s
-
-> COMPROBANDO VALORES recibidos
-> ✅️ Fib(3)=2. OK!
-> ✅️ Convenio OK!
-> ✅️ Fib(6)=8. OK!
-> ✅️ Convenio OK!
-> ✅️ Fib(10)=55. OK!
-> ✅️ Convenio OK!
-
-> Salida en consola: 
-2
-Convenio OK!!
-8
-Convenio OK!!
-55
-Convenio OK!!
-> Ciclos de ejecución: 407
-> ✅️ El programa termina llamando a EXIT
-
-------FIN-------
-```
-
-
-	
+TODO
 
 # Autores
 
