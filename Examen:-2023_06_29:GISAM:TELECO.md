@@ -2,7 +2,7 @@
 
 # Examen convocatoria extraordinaria: 2023-06-29. GISAM y TELECO
 
-* **Tiempo**: Una hora y media 
+* **Tiempo**: Dos horas
 * **Descripción**: Examen final de laboratorio. Grados de ISAM y TELECO
 * **Fecha**: 2023/Junio/29
 * **Comentarios**:
