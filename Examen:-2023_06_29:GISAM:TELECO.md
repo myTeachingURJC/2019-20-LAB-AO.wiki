@@ -66,80 +66,31 @@ NOTA: No se te pide que inventes nada. Deberás modificar el código original pa
 FICHEROS A ENTREGAR: `01_strcpy.s` y `01_main.s` (Tu programa debe funcionar sólo con esos dos ficheros, sin depender de ninguno adicional)
 
 
-
-
 ### Programa 2 (5 Ptos)
 
-La función *linea(car)* imprime en la consola una línea de **5 caracteres**. Tiene un parámetro de entrada, *car*, que indica el carácter a usar para dibujar la línea. No tienen ningún parámetro de salida
+Seguimos con el desarrollo de una aplicación en la línea de comandos, escrita en lenguaje ensamblador para un RV32I. Nuestro jefe de proyecto nos ha proporcionado la función `skip(cad, car)`, en el fichero [02_skip.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2023-06-29-GISAM-TELECO/Programa-2/02_skip.s?raw=true)
 
-La implementación de esta función se encuentra en el fichero `02_linea.s`, cuyo contenido es:
+Esta función se usa para ignorar los caracteres iniciales de una cadena. El primer argumento (cad) es un puntero a la cadena, y el segundo (car) es el caracter a ignorar. Así, por ejemplo, si le pasamos el puntero a la cadena "***holi" y llamamos a la función skip indicando `*` como segundo argumento, la función devolverá el puntero a la parte de la cadena donde NO están los asteriscos iniciales: "holi"
 
-```asm
-#----------------------------------------
-#-- Funcion linea(car)
-#--
-#-- Dibujar una linea de 5 caracteres
-#-- ENTRADAS:
-#--   a0: caracter a usar para dibujar la linea
-#--
-#-- SALIDAS: Ninguna
-#----------------------------------------
+Nuestro jefe de proyecto nos pide crear **la nueva funcion** `skip_spaces(cad)` que simplemente llama a la función `skip()` pasando como argumento la misma cadena (cad) pero usando un espacio para el argumento `car`. Es decir, su única misión es llamar, a su vez, a la función `skip(cad, ' ')`. Otro ingeniero del equipo añadirá en el futuro más funcionalidad. Nuestra misión es simplemente crear el esqueleto.
 
-	.globl linea
-	
-	#-- Servicios del sistema operativo
-	.eqv PRINT_CHAR   11
-	
-	
-	#-- Numero de caracteres en la linea
-	.eqv N 5
-	
-	.text
-	
-	#-- Punto de entrada de la funcion
-linea:
+Además, tenemos que crear un programa principal para comprobar que la función `skip_spaces()` funciona correctamente. Este programa debe imprimir el prompt (`$ `), esperar a que el usuario introduzca una cadena, llamar a la función `skip_spaces()`, imprimir el mensaje "Sin espacios iniciales: --" y luego la cadena sin los espacios iniciales. Esto se repite en un bucle hasta que el usuario apriete enter sin introducir nada más. En ese momento se termina el programa
 
-	#-- Contador de caracteres en la linea
-	li t0, 0
-	
-	#-- Comprobar si la linea se ha completado
-bucle:
-	li t1, N
-	beq t0,t1,fin
-	
-	#-- Imprimir el caracter
-	li a7, PRINT_CHAR
-	ecall
-	
-	#-- Incrementar el contador de caracteres
-	addi t0,t0,1
-	
-	b bucle
-	
-fin:
-	#-- Imprimir un salto de linea
-	li a0, '\n'
-	li a7, PRINT_CHAR
-	ecall
-	
-	#-- Retornar
-	ret
-```
+En este pantallazo se muestra un ejemplo de ejecución del programa principal en la que el usuario ha introducido tres veces la cadena  `"holi"`, con 0, 2 y 4 espacios iniciales, y finalmente aprieta enter sin introducir nada
 
-La función *bloque(car, lineas)* imprime varias líneas de caracteres, una debajo de la otra. Tiene dos parámetros de entrada: el carácter a usar para dibujar las líneas, y el número de líneas a dibujar. No devuelve ningún valor. La función *bloque()* llama a la función *linea()* para dibujar cada una de las líneas
+![Alt text](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2023-06-29-GISAM-TELECO/prog2-1.png?raw=true)
 
-Además se quiere hacer un programa principal cuya salida en consola sea la siguiente:
-
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-05-06-P3-Lab-Robotica/Programa2/prog-2.png)
-
-El programa imprime en la consola dos bloques, llamando a la función bloque(). El primero está formado por **3 líneas** con asteriscos, y el segundo por **4 líneas** con el carácter 'X'. Ambos bloques están separados por un salto de línea
+Comprobamos que en todos los casos, efectivamente, se imprime la cadena "holi" sin los espacios iniciales. Es la prueba de que nuestra función `skip_spaces()` funciona correctamente
 
 Se pide:
 
-a) (2.5 ptos) Implementar la función *bloque* en el fichero `02_bloque.s`  
+a) (2.5 ptos) Implementar la función `skip_spaces()` en el fichero `02_skip_spaces.s`  
 b) (2.5 ptos) Implementar el **programa principal** en el fichero `02_main.s`  
 
-**NOTA**: Este programa está formado únicamente por tres ficheros: 02_linea.s, 02_bloque.s y 02_main.s. Debe funcionar sin añadir ninguno más
+**NOTA**: Este programa está formado únicamente por tres ficheros: 02_skip.s, 02_skip_spaces.s y 02_main.s. Debe funcionar sin añadir ninguno más
+
+FICHEROS A ENTREGAR: `02_skip_spaces.s` y `02_main.s`
+
 
 ## Solución del examen
 
