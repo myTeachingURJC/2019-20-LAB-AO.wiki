@@ -29,8 +29,8 @@
 El examen se ha realizado a través de Aula virtual. Consta de **dos programas**
 
 * **Ficheros a descargar**:
-  * [Enunciado (PDF)](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/cb7d736f12e1f0bc7d7ba8ebdada5618fda09852/wiki/Examenes/2023-06-29-GISAM-TELECO/Enunciado-lab.pdf)
-  * [Plantillas](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/cb7d736f12e1f0bc7d7ba8ebdada5618fda09852/wiki/Examenes/2023-06-29-GISAM-TELECO/Plantillas.zip)
+  * [Enunciado (PDF)](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2023-06-29-GISAM-TELECO/Enunciado-lab.pdf?raw=true)
+  * [Plantillas]()
  
 
 ### AVISO
