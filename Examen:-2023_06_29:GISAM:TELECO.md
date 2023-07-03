@@ -328,10 +328,45 @@ Para hacer ejecutar los scripts de prueba se deben descomprimir los ficheros **t
       +-- Scripts de prueba para problema 2
 ```
 
+**IMPORTANTE!**: Es necesario que el ejecutable con el **rars** esté dentro de las carpetas TEST1 y TEST2. Bien lo puedes copiar a mano, o bien puedes ejecutar el scritp `get_rars.sh` para descargarlo automáticamente
+
 ####  Ficheros a descargar:
 * [TEST1.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2023-06-29-GISAM-TELECO/Programa-1/TEST1.zip?raw=true)
 * [TEST2.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2023-06-29-GISAM-TELECO/Programa-2/TEST2.zip?raw=true)
 
+#### Ejemplo
+
+Por ejemplo, supongamos que tenemos los ficheros del programa 1 en la carpeta `programa-1`. Para comprobar el **apartado a** ejecutamos este comando:
+
+```bash
+obijuan@Hoth:~/Examen/Programa-1/TEST1
+$ ./TEST-a.sh
+```
+
+La salida que aparecerá en la pantalla, si el fichero del apartado a es correcto, será similar a esta:
+
+```bash
+-----Ejecutando TEST-a-1-----
+> ✅️ rars1_5.jar existe
+> ✅️ 01_strcpy.s existe
+
+> ➡️  PROBANDO: 01_strcpy.s
+java -jar rars1_5.jar nc me ic 10000 main_TB.s ../01_strcpy.s
+
+> COMPROBANDO VALORES recibidos
+> ✅️ Subcadena 1 OK!
+> ✅️ Subcadena 2 OK!
+> ✅️ Convenio OK!
+
+> Salida en consola: 
+Cadena de prueba...
+Test
+Convenio OK!!
+> Ciclos de ejecución: 254
+> ✅️ El programa termina llamando a EXIT
+
+------FIN-------
+```
 
 # Autores
 
