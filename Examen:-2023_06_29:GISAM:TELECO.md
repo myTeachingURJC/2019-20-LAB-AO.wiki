@@ -316,7 +316,22 @@ La **evaluación** de cada apartado (2.5 ptos) de un programa se hace en **dos f
 
 ### TEST automáticos
 
-TODO
+La comprobación de las especificaciones se hace mediante **programas de test independientes**. Cada apartado se prueba de forma independiente. Si por ejemplo en un apartado me piden que implemente una función, esta se prueba contra un programa principal de prueba (NO el proporcionado por el estudiante). Y al revés, si se pide un programa principal, se prueba contra las funciones correctas (no las proporcionadas por el estudiante). Esto permite determiar si la interfaz implementada es la correcta, así como si se ha violado algún convenio
+
+Para hacer ejecutar los scripts de prueba se deben descomprimir los ficheros **test1.zip** y **test2.zip** en el directorio donde están nuestros programas. La estrucutra de directorios será la siguiente:
+
+```bash
+> Mis programas.s
+  +-- TEST1
+  |   +-- Scripts de prueba para problema 1
+  +-- TEST2
+      +-- Scripts de prueba para problema 2
+```
+
+####  Ficheros a descargar:
+* [TEST1.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2023-06-29-GISAM-TELECO/Programa-1/TEST1.zip)
+* [TEST2.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2023-06-29-GISAM-TELECO/Programa-2/TEST2.zip)
+
 
 # Autores
 
