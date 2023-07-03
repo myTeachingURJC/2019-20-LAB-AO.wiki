@@ -329,8 +329,8 @@ Para hacer ejecutar los scripts de prueba se deben descomprimir los ficheros **t
 ```
 
 ####  Ficheros a descargar:
-* [TEST1.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2023-06-29-GISAM-TELECO/Programa-1/TEST1.zip)
-* [TEST2.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2023-06-29-GISAM-TELECO/Programa-2/TEST2.zip)
+* [TEST1.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2023-06-29-GISAM-TELECO/Programa-1/TEST1.zip?raw=true)
+* [TEST2.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2023-06-29-GISAM-TELECO/Programa-2/TEST2.zip?raw=true)
 
 
 # Autores
