@@ -1050,6 +1050,13 @@ Así, en la primera iteración se calcula f para los valores: a=1, b=2, c=3, d=4
 
 * ¿Cuánto vale la expresión en la iteración 10?. Simúlalo con breakpoints para comprobarlo
 
+# Notas para el profesor:
+* Título informal de la clase: "Calculando expresiones"
+* Queremos realizar el siguiente cálculo: `f = (a + b) - c + d + 50`. Lo expresamos en lenguaje matemático. a,b,c,d,f son variables matemáticas
+* Si usamos lenguaje de alto nivel, como python, la expresión se escribe tal cual. Y una vez asignados valores a las variables se realiza el cálculo
+* Sin embargo, el procesador no es capaz de entender esa expresión. Hay que dividirla en trocitos más pequeños. Hay que "descuartizarla"
+* ¿Quién es el descuartizador? Típicamente el compilador... pero como estamos a bajo nivel, seremos nosotros los que hagamos esa función
+* En la clase se introducen todos los conceptos previos para lograr el objetivo de entender cómo implementar una expresión de ese tipo
 
 # Autores
 
