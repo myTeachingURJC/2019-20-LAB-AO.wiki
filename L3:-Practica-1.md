@@ -819,13 +819,15 @@ Las direcciones a comprobar son  4, correspondientes a las palabras 1, 4,5 y 8 d
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/Ejercicio-11.png)
 
 # Notas para el profesor
-* Título informal de la clase: "Una memoria para unirlos a todos..."
+* Título informal de la clase: "Sumando variables..."
+* Nuestro objetivo es entender cómo se realiza la operacion c = a + b, donde a,b y c son VARIABLES almacenadas en memoria
 * Ya sabemos cómo hace el procesador para calcular una expresión sencilla con variables matemáticas: hay que descomponerla en operaciones más sencillas ENTRE REGISTROS
 * ¿Y si estamos programando un juego como el Fornite donde hay que hacer calculos con millones de datos?
 * La información no nos cabe en los registros (sólo hay 32)... necesitamos guardarlo en memoria. Son nuestras variables
 * Ahora la memoria contiene el programa, y también los datos
 * Eso sí, los datos, para usarlos, hay que llevarlos de memoria a registros, realizar el cálculo, y situarlos de vuelta en la memoria... ¡Hay mucho trasiego de datos entre los registros y la memoria!
 * En esta sesión se introducen TODOS los conceptos necesarios para realizar esta transferencia entre memoria y registros 
+* Estos mecanismos nos permite alcanzar nuestro objetivo de realizar el cálculo c = a + b. ¡Cuántas cosas ocurren para que esto se realice! ¡Cuántos conceptos hay involucrados en esta operación tan básica!!
 
 # Autores
 
