@@ -489,6 +489,11 @@ Para probarlo, bajar la velocidad a **29 instrucciones por segundo**. De esta fo
 
 **Modifica** el programa del ejercicio 7 para que se impriman los valores del segmento de datos en **hexadecimal** usando el **servicio PrintHex**. Incializa el segmento de datos con las palabras: 10,11,12,13,14,15,127,255,0x00FABADA, 0xCAFEBACA
 
+# Notas para el profesor
+* Título informal de la clase: "No estamos solos..."
+* A partir de ahora ya no podemos hacer lo que queramos... hay que seguir unas REGLAS, para convivir con otros programas
+* El primer "programa" ajeno con el que convivimos es el Sistema Operativo
+* Cuando estamos sólos en casa, hacemos lo que queremos... es la anarquía... Si compartimos piso la cosa cambiar...
 
 # Autores
 
