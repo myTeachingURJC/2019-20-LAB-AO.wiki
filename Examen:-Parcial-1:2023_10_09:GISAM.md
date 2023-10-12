@@ -99,7 +99,62 @@ La **evaluación** del programa se hace en **dos fases**:
 
 El script de test está disponible, por si quieres probarlo con tus programas para practicar
 
-TODO
+* **Script de Test**: [test.py](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2023-10-09-P1-GISAM/test.py)  
+
+#### Preparando el entorno
+
+El script de test se debe ejecutan en la terminal de **LINUX**
+
+Sigue lo siguientes pasos:
+
+* Crea un directorio donde se realizarán las pruebas. Por ejemplo **Parcial1**
+* Pon en ese directorio el programa realizado: `calc.s`, o puedes bajarte el fichero ya solucionado:  [calc.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2023-10-09-P1-GISAM/calc.s) 
+* Crea el directorio Parcial1/TEST y mete los siguientes ficheros
+  * `test.py` --> Script de test
+
+La estructura queda así:
+```
+Parcial1/
+├── calc.s
+└── TEST
+    └── test.py
+```
+
+Ejecutamos el script **test.py**:
+
+```bash
+obijuan@Hoth:~/Parcial1/TEST
+$ python3 test.py
+────────────────────────────────────────
+ARQUI-BOT
+────────────────────────────────────────
+> ❌️ RARS no existe
+  > Descargando RARS desde la URL: https://github.com/TheThirdOne/rars/releases/download/v1.5/rars1_5.jar
+  > OK!
+
+> ✅️ RARS EXISTE
+> ✅️ ../calc.s existe
+> Probando: ../calc.s
+> Ejecutando: java -jar rars1_5.jar x10 nc me ic 10000 dump 0x10010000-0x10010010 HexText data.hex dump .text HexText text.hex ../calc.s
+> ✅️ data.hex generado
+> ✅️ a: 0xa
+> ✅️ b: 0x14
+> ✅️ X10: 39
+> ✅️ El programa termina llamando a EXIT
+> Instrucciones totales: 10
+> Ciclos de ejecución: 9
+> Comprobando BONUS...
+  > ✅️ Resultado guardado en memoria
+  > ✅️ Menos de 11 instrucciones
+  > 🎖️  BONUS CONSEGUIDO!!!
+────────────────────────────────────────
+
+Pulsa ENTER...
+
+```
+
+El script es muy básico, y no detecta toda la casuistica, pero sí permite detectar las **violaciones de las ESPECIFICACIONES**
+
 
 # Autores
 
