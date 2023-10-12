@@ -150,11 +150,11 @@ ARQUI-BOT
 ────────────────────────────────────────
 
 Pulsa ENTER...
-
 ```
 
-El script es muy básico, y no detecta toda la casuistica, pero sí permite detectar las **violaciones de las ESPECIFICACIONES**
+Primero comprueba si en el directorio está el fichero rars_1.5.jar. Si no es así, se lo baja del repositorio. A continuación analiza el fichero `calc.s` y muestra en la salida los resultados
 
+El script es muy básico, y no detecta toda la casuistica, pero sí permite detectar las **violaciones de las ESPECIFICACIONES**
 
 # Autores
 
