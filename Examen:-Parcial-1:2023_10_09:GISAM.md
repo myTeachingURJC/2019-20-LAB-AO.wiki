@@ -97,7 +97,7 @@ La **evaluación** del programa se hace en **dos fases**:
 
 ### TEST automático
 
-El script de test está disponible, por si quieres probarlo con tus programas para practicar. También está disponible un mini-script para bajarse el rars 1.5 desde el repositorio de github 
+El script de test está disponible, por si quieres probarlo con tus programas para practicar
 
 TODO
 
