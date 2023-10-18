@@ -905,6 +905,13 @@ Para probarlo, bien **bajar la velocidad de ejecución** o bien colocar un **bre
 
 **Escribe** un programa para leer el código de cualquiera de las **teclas** de la **primera fila** del **teclado hexadecimal**. Este código se debe escribir en el **puerto de salida** del **display de 7 segmentos izquierdo**. Meterlo en un **bucle infinito** para que esta operación se realiza todo el tiempo. No olvidar probarlo a **baja velocidad**, para que se refresque el teclado y el display
 
+# Notas para el profesor
+
+* Título informal de la clase "Comunicación con humanos..."
+* La comunicación básica entre el computador y los humanos es mediante "mensajes de texto"
+* Estos mensajes los codificamos como cadenas de caracteres (strings), que son una serie de bytes consecutivos que terminan por el numero 0
+* En esta sesión veremos todo lo necesario para trabajar con cadenas y comunicar la cpu con el humano (tanto en entrada como en salida)
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
