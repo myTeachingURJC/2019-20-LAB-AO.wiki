@@ -14,8 +14,6 @@
 
 ## Vídeos
 
-* **Fecha**: 2019/Nov/14
-
 ### Vídeo 1/5: Cadenas definidas en tiempo de compilación
 
 Haz click en la imagen para ver el **vídeo en Youtube**
