@@ -50,7 +50,6 @@ Conseguirás este bonus si has obtenido la máxima puntuación (programa perfect
 ## Solución al programa
 
 ```asm
-```asm
 #-- Calcular las expresiones
 #--  f = 3X - Y + 1, donde X, Y, Z son tres CONSTANTES inicializadas a 10, 5 y 3 respectivamente
 #--  g = f - Z
