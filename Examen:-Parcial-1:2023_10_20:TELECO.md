@@ -122,7 +122,59 @@ La **evaluación** del programa se hace en **dos fases**:
 
 ### TEST automático
 
-(Por hacer)
+El script de test está disponible, por si quieres probarlo con tus programas para practicar
+
+* **Script de Test**: [test.py](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-10-20-P1-TELECO/test.py)  
+
+#### Preparando el entorno
+
+El script de test se debe ejecutan en la terminal de **LINUX**
+
+Sigue lo siguientes pasos:
+
+* Crea un directorio donde se realizarán las pruebas. Por ejemplo **Parcial1**
+* Pon en ese directorio el programa realizado: `calculo.s`, o puedes bajarte el fichero ya solucionado:  [calculo.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-10-20-P1-TELECO/calculo.s) 
+* Crea el directorio Parcial1/TEST y mete los siguientes ficheros
+  * `test.py` --> Script de test
+
+La estructura queda así:
+```
+Parcial1/
+├── calculo.s
+└── TEST
+    └── test.py
+```
+
+Ejecutamos el script **test.py**:
+
+```bash
+────────────────────────────────────────
+ARQUI-BOT
+────────────────────────────────────────
+> ❌️ RARS no existe
+  > Descargando RARS desde la URL: https://github.com/TheThirdOne/rars/releases/download/v1.5/rars1_5.jar
+  > OK!
+
+> ✅️ RARS EXISTE
+> ✅️ ../calculo.s existe
+> Probando: ../calculo.s
+> Ejecutando: java -jar rars1_5.jar x10 nc me ic 10000 dump 0x10010000-0x10010010 HexText data.hex dump .text HexText text.hex ../calculo.s
+> ✅️ data.hex generado
+> ✅️ f: 0x1a
+> ✅️ g: 0x17
+> ✅️ El programa termina llamando a EXIT
+> Instrucciones totales: 14
+> Ciclos de ejecución: 13
+> Comprobando BONUS...
+  > ✅️ Menos de 15 instrucciones
+  > 🎖️  BONUS CONSEGUIDO!!!
+────────────────────────────────────────
+
+```
+
+Primero comprueba si en el directorio está el fichero rars_1.5.jar. Si no es así, se lo baja del repositorio. A continuación analiza el fichero `calculo.s` y muestra en la salida los resultados
+
+El script es muy básico, y no detecta toda la casuistica, pero sí permite detectar las **violaciones de las ESPECIFICACIONES**
 
 # Autores
 
