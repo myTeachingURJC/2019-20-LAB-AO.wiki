@@ -657,6 +657,24 @@ Alguien ha escrito un programa en el simulador RARs, que al ensamblarlo produce 
 3. ¿Cuál sería el **código fuente** del programa ensamblador que al ensamblarlo produce ese segmento de código?  
 4. **Comprobar** que el código es correcto, **ensamblándolo** y viendo que efectivamente el segmento de código generado es igual al mostrado en la imagen
 
+# Notas para el profesor
+
+* Título informal de la clase: "Esta sí, esta no...." (de la mítica canción de chimo Bayo)
+* Una calculadora hace cálculos
+* Un computador sabemos intuitivamente que "hace más " cosas que una calculadora
+* ¿Qué diferencia a un computador de una calculadora?. Por qué un computador es más "potente" que una calculadora?
+* Un computador tiene la potencia para ejecutar CUALQUIER ALGORITMOS
+* Para ejecutar cualquier algoritmo necesitamos los siguiente:
+1. Capacidad de hacer cálculos: + (a partir de la operación de suma se obtienen todas las demás)
+2. Capacidad para tener variables: Almacenar en memoria y recuperar de ella 
+3. Entrada/salida (que para nosotros es lo mismo que acceder a "variables" especiales)
+4. ¡TOMA DE DECISIONES! (IF)
+* Resumiendo: Necesitamos (+, var, IF)
+* En el riscv tenemos:
+1. +: add, addi
+2. var: lw, sw
+3. IF: ?
+* En esta sesión se ven todos los conceptos necesarios para entender cómo los procesadores implementan la instrucción IF, para así tomar decisiones y convertirse en máquinas de turing (es decir, tener la suficiente potencia para ejecutar CUALQUIER ALGORITMO!)
 
 # Autores
 
