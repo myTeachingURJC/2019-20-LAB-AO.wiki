@@ -735,6 +735,12 @@ En esta **animación** se muestra un ejemplo de **funcionamiento**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/Ej10-1.gif)
 
+# Notas para el profesor
+
+* Título informal de la clase: "Programando Algoritmos!"
+* Ahora nuestro RISCV tiene la Potencia de ejecutar cualquier algoritmo, gracias a las instrucciones de toma de deciciones (saltos condicionales)
+* Vamos a empezar a programar algunos algoritmos para la manipulación de cadenas
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
