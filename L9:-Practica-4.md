@@ -876,6 +876,13 @@ Hacer un **programa principal** que pida al usuario una cadena, llame a la funci
 
 ![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/L08/Ej05-1.gif)
 
+# Notas para el profesor:
+* Título informa de la clase: "Divide y Vencerás"
+* En Ingeniería se usa la técnica de divide y vencerás para abordar proyectos complejos
+* Las cosas grandes se dividen en trocitos más pequeños hasta que son abordables
+* En ingeniería del software la unidad mínima para estructura el código es la función (subrutina)
+* [El arte de la guerra](https://es.wikipedia.org/wiki/El_arte_de_la_guerra), de Sun Tzu
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
