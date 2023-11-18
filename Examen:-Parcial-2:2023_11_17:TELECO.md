@@ -32,80 +32,26 @@ El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** 
 
 ### Programa (5 ptos)
 
-Escribe un programa en ensamblador del RISC-V, en el fichero **calculo.s**, que calcule las siguientes expresiones:
+Escribe un programa en ensamblador del RISC-V, en el fichero `randhex.s`, para mostrar números aleatorios. Primero se pide al usuario la cantidad de números a mostrar, y a continuación se imprimen los números aleatorios en la consola, en hexadecimal, uno por cada línea. Tras esto el programa termina. 
 
-```
-f = 3X - Y + 1
-g = f - Z
-```
+En este pantallazo se muestra la salida del programa cuando el usuario introduce el número 5. Utiliza exactamente las mismas cadenas y saltos de línea (ESPECIFICACIÓN)
 
-Donde `f` y `g` son dos VARIABLES almacenadas en memoria, consecutivamente. En la primera direccion del segmento de datos se sitúa la variable `f` y a continuación la variable `g`. Además, `X`, `Y` y `Z` son CONSTANTES con los valores `X=10`, `Y=5` y `Z=3`
+![](prog-1.png)
 
-El programa deberá realizar los cálculos pedidos a partir de las constantes, guardar el valor en sus respectivas variables en memoria y terminar
+Utiliza un servicio del sistema operativo para calcular el número aleatorio (usa el 1 como índice del generador de números pseudoaleatorios)  
+Utiliza otro servicio del sistema operativo para imprimir los números en hexadecimal
 
-## BONUS: 
-Conseguirás este bonus si has obtenido la máxima puntuación (programa perfecto) y si tiene menos de 15 instrucciones
+Todas las constantes del sistema operativo deben definirse en el fichero `sis.s`
+
+## Bonus
+
+El número introducido por el usuario se debe almacenar al comienzo del segmento de datos. El programa completo (con los bonus) debe ocupar menos de 24 instrucciones
+
+**NOTA**: Envía ambos ficheros (`randhex.s` y `sis.s`), de forma independiente, a través de la entrega de prácticas
 
 
 ## Solución al programa
 
-```asm
-#-- Calcular las expresiones
-#--  f = 3X - Y + 1, donde X, Y, Z son tres CONSTANTES inicializadas a 10, 5 y 3 respectivamente
-#--  g = f - Z
-#--
-#--  f y g son VARIABLES
-#--  X,Y,Z son CONSTANTES inicializadas a 10, 5 y 3 respectivamente
-
-	#-- Constantes (ESPECIFICACIONES)
-	.eqv X 10
-	.eqv Y 5
-	.eqv Z 3
-
-	#-- Variables (ESPECIFICACIONES)
-	.data
-f:	.word 0    #-- f en la primera direccion (ESPECIFICACION)
-g:	.word 0    #-- g en la siguiente direccion (de palabra) (ESPECIFICACION)
-
-	.text
-	
-	#-- Registros usados para los calculos
-	#-- x5 --> X
-	#-- x6 --> Y
-	#-- x7 --> Z
-	
-	#-- Inicializar los registros con los valores de las constantes
-	li x5, X
-	li x6, Y
-	li x7, Z
-	
-	#-- Calcular f = 3X - Y + 1
-	#-- x10 --> f
-	add x10, x5, x5   #-- f = X + _X
-	add x10, x10, x5  #-- f = X + X + X = 3X
-	sub x10, x10, x6  #-- f = 3X - Y
-	addi x10, x10, 1  #-- f = 3X - Y + 1
-	
-	#-- Almacenar variable f
-	la x8, f       #--- x8: Direccion de f
-	sw x10, 0(x8)
-	
-	#-- Calcular g:  g = f - Z
-	sub x10, x10, x7
-	
-	#-- Almacenar variable g
-	#-- g se encuentra 4 bytes por encima de f
-	sw x10, 4(x8)
-	
-	
-	#-- Este programa tiene 14 instrucciones... CUMPLE EL BONUS!!
-	
-	#-- Terinar
-	li a7, 10
-	ecall
-```
-
-Este programa tiene **14 instrucciones**. ¡¡El bonus se cumple!!
 
 
 ## Evaluación
