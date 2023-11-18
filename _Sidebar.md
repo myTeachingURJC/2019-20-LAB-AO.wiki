@@ -44,6 +44,7 @@
 [GISAM. Parcial 2. 2022-Nov-30](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-2:2022_11_30:GISAM)  
 [GISAM. Parcial 3. 2022-Dic-21](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-3:2022_12_21:GISAM)    
 [GISAM. Parcial 1. 2023-Oct-09](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-1:2023_10_09:GISAM)  
+[GISAM. Parcial 2. 2023-Nov-11](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-1:2023_11_13:GISAM)  
 [TELECO. Ordinario. 2019-Dic-13](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-2019_12_13:Teleco)  
 [TELECO. Extra. 2020-Jul-07](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-2020_07_07:Teleco)  
 [TELECO. Ordinario. 2021-Ene-21](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-2021_01_21:GISAM)  
