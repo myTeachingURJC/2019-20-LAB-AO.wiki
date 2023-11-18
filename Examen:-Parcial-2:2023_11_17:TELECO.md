@@ -52,7 +52,83 @@ El número introducido por el usuario se debe almacenar al comienzo del segmento
 
 ## Solución al programa
 
+* **Fichero**: `randhex.s`
 
+```asm
+#-- Programa para imprimir numeros aleatorios en hexadecimal
+
+	#-- Servicios del sistema operativo (ESPECIFICACION)
+	.include "sis.s"
+
+	.data
+num:    .word 0  #-- (BONUS) ESPECIFICACION: Numero introducido por el usuario
+msg1:	.string "Cantidad de numeros aleatorios: " #-- ESPECIFICACION
+
+	.text
+	
+	#-- Imprimir mensaje
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Pedir cantidad de numeros aleatorios #-- ESPECIFICACION
+	li a7, READ_INT
+	ecall
+	
+	#-- t0: Cantidad de numeros aleatorios
+	mv t0,a0
+	
+	#-- BONUS! Guardar este numero al comienzo del segmento de datos
+	la t1,num
+	sw t0,0(t1)
+	
+	#-- Bucle principal
+bucle:
+	#-- Si el numero es 0, terminar
+	beq t0, zero, fin
+	
+	#-- Obtener numero aleatorio, llamando al sistema operativo
+	#-- (ESPECIFICACION)
+	li a0,1   #---- (ESPECIFICACION: índice del generador de números pseudoaleatorios)
+	li a7, RAND_INT
+	ecall
+	
+	#-- Imprimir numero aleatorio, en hexadecimal (ESPECIFICACION)
+	li a7, PRINT_INT_HEX
+	ecall
+	
+	#-- Imprimir salto de linea (ESPECIFICACION)
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Decrementar t0
+	addi t0,t0,-1
+	
+	#-- Repetir
+	b bucle
+	
+fin:
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+El programa tiene **23 Instrucciones** en código máquina, por lo que se cumple el Bonus
+
+* **Fichero**: `sis.s`
+
+```asm
+#-- Código de los servicios del sistema operativo
+
+	.eqv PRINT_STRING  4   #-- Impresión de una cadena
+	.eqv READ_INT      5   #-- Lectura de un número entero
+	.eqv PRINT_INT     1   #-- Impresión de un número entero
+	.eqv PRINT_INT_HEX 34  #-- Impresión de un número entero en hexadecimal
+	.eqv RAND_INT      41  #-- Obtención de un número aleatorio
+	.eqv PRINT_CHAR    11  #-- Impresión de un carácter
+	.eqv EXIT          10  #-- Terminar
+```
 
 ## Evaluación
 
