@@ -142,7 +142,7 @@ La **evaluación** del programa se hace en **dos fases**:
 
 El script de test está disponible, por si quieres probarlo con tus programas para practicar
 
-* **Script de Test**: [test.py](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2023-10-09-P1-GISAM/test.py)  
+* **Script de Test**: [TEST.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-11-13-P2-GISAM/TEST.zip)  
 
 #### Preparando el entorno
 
@@ -150,24 +150,27 @@ El script de test se debe ejecutan en la terminal de **LINUX**
 
 Sigue lo siguientes pasos:
 
-* Crea un directorio donde se realizarán las pruebas. Por ejemplo **Parcial1**
-* Pon en ese directorio el programa realizado: `calc.s`, o puedes bajarte el fichero ya solucionado:  [calc.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2023-10-09-P1-GISAM/calc.s) 
-* Crea el directorio Parcial1/TEST y mete los siguientes ficheros
-  * `test.py` --> Script de test
+* Crea un directorio donde se realizarán las pruebas. Por ejemplo **Parcial2**
+* Pon en ese directorio los ficheros del programa: `random.s` y `so.s`, o puedes bajarte los ficheros solucion:  [random.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-11-13-P2-GISAM/random.s) y [so.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-11-13-P2-GISAM/so.s)
+* Descarga el fichero con el escript de test: [TEST.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-11-13-P2-GISAM/TEST.zip) 
+* Cópialo en el directorio `Parcial2`
+* Descomprímelo
 
 La estructura queda así:
 ```
-Parcial1/
-├── calc.s
+Parcial2/
+├── random.s
+├── so.s
 └── TEST
-    └── test.py
+    ├── test.py
+    └── input.txt
 ```
 
 Ejecutamos el script **test.py**:
 
 ```bash
-obijuan@Hoth:~/Parcial1/TEST
-$ python3 test.py
+obijuan@Hoth:~/Parcial2/TEST
+$ ./test.py 
 ────────────────────────────────────────
 ARQUI-BOT
 ────────────────────────────────────────
@@ -176,26 +179,36 @@ ARQUI-BOT
   > OK!
 
 > ✅️ RARS EXISTE
-> ✅️ ../calc.s existe
-> Probando: ../calc.s
-> Ejecutando: java -jar rars1_5.jar x10 nc me ic 10000 dump 0x10010000-0x10010010 HexText data.hex dump .text HexText text.hex ../calc.s
+> ✅️ ../random.s existe
+> ✅️ ../so.s existe
+> Probando: ../random.s
+> Ejecutando: java -jar rars1_5.jar nc me ic 10000 dump 0x10010000-0x10010010 HexText data.hex dump .text HexText text.hex ../random.s
 > ✅️ data.hex generado
-> ✅️ a: 0xa
-> ✅️ b: 0x14
-> ✅️ X10: 39
+> ✅️ 4 lineas de salida
+> ✅️ Mensaje para usuario ok
+> Numeros aleatorios:
+  🔹️297187962 
+  🔹️-575808710 
+  🔹️-2010833053 
+  🔹️-1829866429 
 > ✅️ El programa termina llamando a EXIT
-> Instrucciones totales: 10
-> Ciclos de ejecución: 9
+> Instrucciones totales: 23
+> Ciclos de ejecución: 56
 > Comprobando BONUS...
-  > ✅️ Resultado guardado en memoria
-  > ✅️ Menos de 11 instrucciones
+  > ✅️ Entrada de usuario guardada en memoria
+  > ✅️ Menos de 24 instrucciones
   > 🎖️  BONUS CONSEGUIDO!!!
-────────────────────────────────────────
+
+SALIDA programa:
+ Cantidad de numeros aleatorios: 297187962
+-575808710
+-2010833053
+-1829866429
 
 Pulsa ENTER...
 ```
 
-Primero comprueba si en el directorio está el fichero rars_1.5.jar. Si no es así, se lo baja del repositorio. A continuación analiza el fichero `calc.s` y muestra en la salida los resultados
+Primero comprueba si en el directorio está el fichero rars_1.5.jar. Si no es así, se lo baja del repositorio. A continuación analiza el fichero `random.s` y muestra en la salida los resultados
 
 El script es muy básico, y no detecta toda la casuistica, pero sí permite detectar las **violaciones de las ESPECIFICACIONES**
 
