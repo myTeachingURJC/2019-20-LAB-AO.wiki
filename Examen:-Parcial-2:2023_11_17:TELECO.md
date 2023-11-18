@@ -36,7 +36,7 @@ Escribe un programa en ensamblador del RISC-V, en el fichero `randhex.s`, para m
 
 En este pantallazo se muestra la salida del programa cuando el usuario introduce el número 5. Utiliza exactamente las mismas cadenas y saltos de línea (ESPECIFICACIÓN)
 
-![](prog-1.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2023-11-17-P2-Teleco/prog-1.png)
 
 Utiliza un servicio del sistema operativo para calcular el número aleatorio (usa el 1 como índice del generador de números pseudoaleatorios)  
 Utiliza otro servicio del sistema operativo para imprimir los números en hexadecimal
