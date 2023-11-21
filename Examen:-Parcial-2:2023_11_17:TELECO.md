@@ -144,7 +144,78 @@ La **evaluación** del programa se hace en **dos fases**:
 
 ### TEST automático
 
-TODO
+El script de test está disponible, por si quieres probarlo con tus programas para practicar
+
+* **Script de Test**: [TEST.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-11-13-P2-GISAM/TEST.zip)  
+
+#### Preparando el entorno
+
+El script de test se debe ejecutan en la terminal de **LINUX**
+
+Sigue lo siguientes pasos:
+
+* Crea un directorio donde se realizarán las pruebas. Por ejemplo **Parcial2**
+* Pon en ese directorio los ficheros del programa: `randhex.s` y `sis.s`, o puedes bajarte los ficheros solucion:  [randhex.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-11-17-P2-Teleco/randhex.s) y [sis.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-11-17-P2-Teleco/sis.s)
+* Descarga el fichero con el escript de test: [TEST.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-11-17-P2-Teleco/TEST.zip) 
+* Cópialo en el directorio `Parcial2`
+* Descomprímelo
+
+La estructura queda así:
+```
+Parcial2/
+├── randhex.s
+├── sis.s
+└── TEST
+    ├── test.py
+    └── input.txt
+```
+
+Ejecutamos el script **test.py**:
+
+```bash
+obijuan@Hoth:~/Parcial2/TEST
+────────────────────────────────────────
+ARQUI-BOT
+────────────────────────────────────────
+> ❌️ RARS no existe
+  > Descargando RARS desde la URL: https://github.com/TheThirdOne/rars/releases/download/v1.5/rars1_5.jar
+  > OK!
+
+> ✅️ RARS EXISTE
+> ✅️ ../randhex.s existe
+> ✅️ ../sis.s existe
+> Probando: ../randhex.s
+> Ejecutando: java -jar rars1_5.jar nc me ic 10000 dump 0x10010000-0x10010010 HexText data.hex dump .text HexText text.hex ../randhex.s
+> ✅️ data.hex generado
+> ✅️ 4 lineas de salida
+> ✅️ Mensaje para usuario ok
+> Numeros aleatorios:
+  🔹️0x1D262D4D 
+  🔹️0xF1C9AF9C 
+  🔹️0x5C63FC1D 
+  🔹️0x19A6C99B 
+> ✅️ El programa termina llamando a EXIT
+> Instrucciones totales: 23
+> Ciclos de ejecución: 56
+> Comprobando BONUS...
+  > ✅️ Entrada de usuario guardada en memoria
+  > ✅️ Menos de 24 instrucciones
+  > 🎖️  BONUS CONSEGUIDO!!!
+────────────────────────────────────────
+SALIDA programa:
+ Cantidad de numeros aleatorios: 0x1d262d4d
+0xf1c9af9c
+0x5c63fc1d
+0x19a6c99b
+
+Pulsa ENTER...
+
+```
+
+Primero comprueba si en el directorio está el fichero rars_1.5.jar. Si no es así, se lo baja del repositorio. A continuación analiza el fichero `randhex.s` y muestra en la salida los resultados
+
+El script es muy básico, y no detecta toda la casuistica, pero sí permite detectar las **violaciones de las ESPECIFICACIONES**
+
 
 # Autores
 
