@@ -138,6 +138,7 @@ La **evaluación** del programa se hace en **dos fases**:
   * Violacion de especificaciones: -0.5
   * Programa no ensambla: -0.5
   * Error en tiempo de ejecución al pasar las pruebas: Runtime error: -0.5
+  * ...
 
 
 * **Código** (2.5 ptos): Se inspecciona visualmente cómo está hecho el código: código limpio, claro, con comentarios, instrucciones correctas, fallos de programación, etc...
