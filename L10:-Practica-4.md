@@ -868,7 +868,7 @@ fin:
 	ret
 ```
 
-Definimos la subrutina *void print_error(pcad)** de forma que se **imprima el mensaje** apuntado por su parámetro **pcad**, enmarcado en una línea superior de 40 asteriscos y una línea inferior de también 40 asteriscos. Debe estar en su propio fichero
+Definimos la subrutina *void print_error(pcad)* de forma que se **imprima el mensaje** apuntado por su parámetro **pcad**, enmarcado en una línea superior de 40 asteriscos y una línea inferior de también 40 asteriscos. Debe estar en su propio fichero
 
 Por último, el programa principa llama dos veces a la subrutina print_error(), con la cadena "MENSAJE DE ERROR". De esta forma, al ejecutar el programa principal, debe aparecer en la consola lo siguiente:
 
