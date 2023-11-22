@@ -1334,6 +1334,12 @@ El **programa principal** llamará a la función **operar(x,y,10,100)**, usando 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/Ej10-1.gif)
 
+# Nota para el profesor:
+* Título informal de la clase: "Hasta el infinito y ... stack overflow!"
+* Para aplicar la metodología de "Divide y vencerás", y descomponer nuestro programa en muchas subrutinas en diferenets niveles... necesitamos un componente nuevo: La pila
+* Al descomponer en niveles surgen 2 problemas principales: almacenar las direcciones de retorno, y cumplir LA LEY de la ABI. Necesitamos una zona segura de memoria para ello: La PILA
+
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
