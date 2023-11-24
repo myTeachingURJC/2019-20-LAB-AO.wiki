@@ -450,9 +450,15 @@ sb t1, 0(t0) #-- Escribir el carácter de t1 en la posición actual de la cadena
 
 5. **Detección del final**: El final de la cadena lo detectamos bien usando el carácter de terminación '\0' o bien el carácter '\n' que se introduce siempre al final de la cadena (antes del '\0') al invocar el servicio READ_STRING. Hay que leer el carácter actual, y si es alguno de esos, hemos terminado de recorrer la cadena
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/cadena-op-01.png)
+
 
 En este **ejemplo** se **recorre** una cadena definida en **tiempo de compilación** y se sustituyen todos los caracteres 'a' por 'i'
+
+En este dibujo se muestra el funcionamiento gráficamente:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/cadena-op-01.png)
+
+Y este es el código:
 
 ```asm
 #-- Recorrer una cadena definida en tiempo de compilacion
