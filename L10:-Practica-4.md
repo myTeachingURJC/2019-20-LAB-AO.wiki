@@ -1035,7 +1035,7 @@ mv a1, t0
 
 #....
 ```
-* ¿Cuanto valor a0?
+* ¿Cuanto vale a0?
 * ¿Cuanto vale a1?
 
 2. Este fragmento de **programa principal** llama a la **función print_int(num)**, que imprime en la connsola el número entero pasado como parámetro y no retorna ningún valor.  ¿Es correcto? ¿Qué numeros se imprimen en la consola?
