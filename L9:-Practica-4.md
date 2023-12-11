@@ -714,7 +714,7 @@ Bien lo podemos poner todo en el **mismo fichero**, o bien lo podemos **separar*
 Los registros **NO PODEMOS** usarlos como queramos, porque hay unos convenios para que podamos reutilizar los programas. La violación de estos convenios se considera un **ERROR GRAVE**, y aunque el programa realice su función correctamente, sería incompatible con el código hecho por otros miembros del equipo
 
 * Sólo se pueden **pasar parámetros** a nuestras subrutinas mediante los **registros a0-a7**. NUNCA lo haremos usando otros registros
-* El paso de parámetros a las subrutinas se hace en orden: El primer argumento se pasa por a0, el segundo por a1, el tercero por a3, etc.
+* El paso de parámetros a las subrutinas se hace en orden: El primer argumento se pasa por a0, el segundo por a1, el tercero por a2, etc.
 * Sólo se pueden **recibir valores de retorno** usando los **registros a0 y a1**
 * Los valores de retorno se hacen en orden. Si la función tiene un único valor de retorno se devuelve por a0. Si tiene dos, el segundo por a1
 * Los **registros s0-s11** son registros **estáticos**. Esto significa que NO se pueden modificar al ejecutar una subrutina: Su valor, antes y depués de llamar a una subrutina tiene que ser el mismo (no puede cambiar)
