@@ -116,7 +116,7 @@ fin:
 	ecall
 ```
 
-Tras su ejecución esta es la salida que obtenemos en la consola:
+Tras su ejecución, esta es la salida que obtenemos en la consola:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2022-05-06-P3-Lab-Robotica/Programa1/prog-1-1.png)
 
