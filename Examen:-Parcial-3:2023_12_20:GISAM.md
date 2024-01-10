@@ -259,6 +259,80 @@ La **evaluación** de cada apartado se hace en **dos fases**. Sea P la puntuaci�
 
 La **comprobación de las especificaciones** se hace mediante **programas de test independientes**. Cada apartado se prueba de forma independiente. Si por ejemplo en un apartado me piden que implemente una función, esta se prueba contra un programa principal de prueba (NO el proporcionado por el estudiante). Y al revés, si se pide un programa principal, se prueba contra las funciones correctas (no las proporcionadas por el estudiante). Esto permite determiar si **la interfaz implementada es al correcta**, así como si **se ha violado algún convenio**
 
+Los scripts de test están disponible, por si quieres probarlos con tus programas para practicar
+
+* **Test para Programa 1**: [TEST1.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-12-20-P3-GISAM/TEST1.zip)  
+* **Test para Programa 2**: [TEST2.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-12-20-P3-GISAM/TEST2.zip)  
+
+#### Preparando el entorno
+
+Los scripts de test se debe ejecutan en la terminal de **LINUX**
+
+Sigue lo siguientes pasos:
+
+* Crea un directorio donde se realizarán las pruebas. Por ejemplo **Parcial3**
+* Pon en ese directorio los ficheros del programa: `random.s` y `so.s`, o puedes bajarte los ficheros solucion:  [random.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-11-13-P2-GISAM/random.s) y [so.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-11-13-P2-GISAM/so.s)
+* Descarga el fichero con el escript de test: [TEST.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-11-13-P2-GISAM/TEST.zip) 
+* Cópialo en el directorio `Parcial2`
+* Descomprímelo
+
+La estructura queda así:
+```
+Parcial2/
+├── random.s
+├── so.s
+└── TEST
+    ├── test.py
+    └── input.txt
+```
+
+Ejecutamos el script **test.py**:
+
+```bash
+obijuan@Hoth:~/Parcial2/TEST
+$ ./test.py 
+────────────────────────────────────────
+ARQUI-BOT
+────────────────────────────────────────
+> ❌️ RARS no existe
+  > Descargando RARS desde la URL: https://github.com/TheThirdOne/rars/releases/download/v1.5/rars1_5.jar
+  > OK!
+
+> ✅️ RARS EXISTE
+> ✅️ ../random.s existe
+> ✅️ ../so.s existe
+> Probando: ../random.s
+> Ejecutando: java -jar rars1_5.jar nc me ic 10000 dump 0x10010000-0x10010010 HexText data.hex dump .text HexText text.hex ../random.s
+> ✅️ data.hex generado
+> ✅️ 4 lineas de salida
+> ✅️ Mensaje para usuario ok
+> Numeros aleatorios:
+  🔹️297187962 
+  🔹️-575808710 
+  🔹️-2010833053 
+  🔹️-1829866429 
+> ✅️ El programa termina llamando a EXIT
+> Instrucciones totales: 23
+> Ciclos de ejecución: 56
+> Comprobando BONUS...
+  > ✅️ Entrada de usuario guardada en memoria
+  > ✅️ Menos de 24 instrucciones
+  > 🎖️  BONUS CONSEGUIDO!!!
+
+SALIDA programa:
+ Cantidad de numeros aleatorios: 297187962
+-575808710
+-2010833053
+-1829866429
+
+Pulsa ENTER...
+```
+
+Primero comprueba si en el directorio está el fichero rars_1.5.jar. Si no es así, se lo baja del repositorio. A continuación analiza el fichero `random.s` y muestra en la salida los resultados
+
+El script es muy básico, y no detecta toda la casuistica, pero sí permite detectar las **violaciones de las ESPECIFICACIONES**
+
+
 ---------
 TODO
 
