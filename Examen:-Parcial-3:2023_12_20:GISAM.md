@@ -277,7 +277,7 @@ Sigue lo siguientes pasos:
 * Descomprímelos
 
 La estructura queda así:
-```
+```bash
 $ tree
 Parcial3
 ├── 1_main.s
