@@ -271,28 +271,47 @@ Los scripts de test se debe ejecutan en la terminal de **LINUX**
 Sigue lo siguientes pasos:
 
 * Crea un directorio donde se realizarán las pruebas. Por ejemplo **Parcial3**
-* Pon en ese directorio los ficheros del programa: `random.s` y `so.s`, o puedes bajarte los ficheros solucion:  [random.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-11-13-P2-GISAM/random.s) y [so.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-11-13-P2-GISAM/so.s)
-* Descarga el fichero con el escript de test: [TEST.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-11-13-P2-GISAM/TEST.zip) 
-* Cópialo en el directorio `Parcial2`
-* Descomprímelo
+* Pon en ese directorio los ficheros pedidos en el enunciado: `abs.s`, `1_main.s` y `triangulo.s`, o puedes bajarte los ficheros solucion:  [abs.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2023-12-20-P3-GISAM/abs.s), [1_main.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2023-12-20-P3-GISAM/1_main.s) y [triangulo.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2023-12-20-P3-GISAM/triangulo.s)
+* Descarga los ficheros con los escript de tests: [TEST1.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-12-20-P3-GISAM/TEST1.zip)  y  [TEST2.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2023-12-20-P3-GISAM/TEST2.zip)  
+* Cópialos en el directorio `Parcial3`
+* Descomprímelos
 
 La estructura queda así:
 ```
-Parcial2/
-├── random.s
-├── so.s
-└── TEST
-    ├── test.py
-    └── input.txt
+$ tree
+Parcial3
+├── 1_main.s
+├── abs.s
+├── TEST1
+│   ├── abs_SOL.s
+│   ├── abs_TB.s
+│   ├── input.txt
+│   ├── servicios.s
+│   ├── system.h
+│   ├── test-1-a.py
+│   ├── test-1-b.py
+│   ├── test-1-c.py
+│   └── test.h
+├── TEST2
+│   ├── 2_main.s
+│   ├── linea.s
+│   ├── servicios.s
+│   ├── so.s
+│   ├── system.h
+│   ├── test-2-a.py
+│   ├── test-2-b.py
+│   ├── test.h
+│   └── triangulo_TB.s
+└── triangulo.s
 ```
 
-Ejecutamos el script **test.py**:
+Ejecutamos el script c**test.py**:
 
 ```bash
 obijuan@Hoth:~/Parcial2/TEST
 $ ./test.py 
 ────────────────────────────────────────
-ARQUI-BOT
+ARQUI-BOTor
 ────────────────────────────────────────
 > ❌️ RARS no existe
   > Descargando RARS desde la URL: https://github.com/TheThirdOne/rars/releases/download/v1.5/rars1_5.jar
