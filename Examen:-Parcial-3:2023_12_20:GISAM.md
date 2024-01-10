@@ -305,55 +305,44 @@ Parcial3
 └── triangulo.s
 ```
 
-Ejecutamos el script c**test.py**:
+Ejecutamos el script correspondiente al problema y apartado a probar. Por ejemplo, para probar el apartado a del problema 1 ejecutamos lo siguiente:
 
 ```bash
-obijuan@Hoth:~/Parcial2/TEST
-$ ./test.py 
+obijuan@Hoth:~/Parcial3/TEST1
+$ ./test-1-a.py 
 ────────────────────────────────────────
-ARQUI-BOTor
+ARQUI-BOT
 ────────────────────────────────────────
 > ❌️ RARS no existe
   > Descargando RARS desde la URL: https://github.com/TheThirdOne/rars/releases/download/v1.5/rars1_5.jar
   > OK!
 
 > ✅️ RARS EXISTE
-> ✅️ ../random.s existe
-> ✅️ ../so.s existe
-> Probando: ../random.s
-> Ejecutando: java -jar rars1_5.jar nc me ic 10000 dump 0x10010000-0x10010010 HexText data.hex dump .text HexText text.hex ../random.s
-> ✅️ data.hex generado
-> ✅️ 4 lineas de salida
-> ✅️ Mensaje para usuario ok
-> Numeros aleatorios:
-  🔹️297187962 
-  🔹️-575808710 
-  🔹️-2010833053 
-  🔹️-1829866429 
+> ✅️ abs_TB.s existe
+> Probando: abs_TB.s
+> Ejecutando: java -jar rars1_5.jar x10 nc me ic 10000 dump .text HexText text.hex abs_TB.s ../abs.s
+> ✅️ Convenio OK!
+> ✅️ ABS(-5)=5
+> ✅️ ABS(23)=23
+> ✅️ ABS(-23)=23
 > ✅️ El programa termina llamando a EXIT
-> Instrucciones totales: 23
-> Ciclos de ejecución: 56
-> Comprobando BONUS...
-  > ✅️ Entrada de usuario guardada en memoria
-  > ✅️ Menos de 24 instrucciones
-  > 🎖️  BONUS CONSEGUIDO!!!
+> Instrucciones totales: 147
+> Ciclos de ejecución: 134
+────────────────────────────────────────
 
 SALIDA programa:
- Cantidad de numeros aleatorios: 297187962
--575808710
--2010833053
--1829866429
+ Convenio OK!!
+OK!!
+OK!!
+OK!!
 
 Pulsa ENTER...
+
 ```
 
-Primero comprueba si en el directorio está el fichero rars_1.5.jar. Si no es así, se lo baja del repositorio. A continuación analiza el fichero `random.s` y muestra en la salida los resultados
+Primero comprueba si en el directorio está el fichero rars_1.5.jar. Si no es así, se lo baja del repositorio. A continuación analiza el fichero `abs.s` y muestra en la salida los resultados
 
-El script es muy básico, y no detecta toda la casuistica, pero sí permite detectar las **violaciones de las ESPECIFICACIONES**
-
-
----------
-TODO
+Los scripts son muy básicos, y no detectan toda la casuistica, pero sí permiten encontrar la mayoría de las **violaciones de las ESPECIFICACIONES**
 
 
 # Autores
