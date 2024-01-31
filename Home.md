@@ -123,8 +123,10 @@ Este es el primero. Haz click en la imagen para verlo
 
 # Profesores
 
-* [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
-* [Juan González-Gómez](https://github.com/Obijuan)
+* [Katia Leal Algara](https://gsyc.urjc.es/~katia/)  
+* Juan Ignacio Pérez
+* Miguel Ángel de Miguel Paraíso
+* [Juan González-Gómez](https://github.com/Obijuan)  
 
 # Bibliografía
 
