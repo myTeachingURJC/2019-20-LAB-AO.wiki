@@ -125,7 +125,7 @@ Este es el primero. Haz click en la imagen para verlo
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)  
 * Juan Ignacio Pérez
-* Miguel Ángel de Miguel Paraíso
+* [Miguel Ángel de Miguel Paraíso](https://github.com/midemig)  
 * [Juan González-Gómez](https://github.com/Obijuan)  
 
 # Bibliografía
