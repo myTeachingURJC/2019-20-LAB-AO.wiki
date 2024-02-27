@@ -38,13 +38,13 @@ Escribe un programa en ensamblador del RISC-V, `crc.s`, que calcule el Código d
 
 El contenido del mensaje es el siguiente:
 ```bash
-0xBEBECAFE
-0xBEBEBACA
+0xBEBE
+0xCAFE 
 0x01234567
-0xFF00FF00
+0x0000FF00
 ```
 
-La constante de control es 0x31313131
+La constante de control es 0x131
 
 **NOTA**: Envía el fichero `crc.s` con la solución como una entrega del laboratorio
 
