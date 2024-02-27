@@ -2,7 +2,7 @@
 
 # Examen Parcial 1: 2024-02-26. Robotica
 
-* **Tiempo**: 45 minutos 
+* **Tiempo**: 50 minutos 
 * **Descripción**: Examen Parcial 1. Laboratorio. Grado en Ingeniería de Robótica Software
 * **Fecha**: 2024/Feb/26
 * **Temario**: Sesiones L1-L4
