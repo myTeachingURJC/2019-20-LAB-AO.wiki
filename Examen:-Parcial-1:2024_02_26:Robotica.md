@@ -34,7 +34,7 @@ El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** 
 
 El código de redundancia cíclica (CRC) es un elemento de control para asegurar que el mensaje transmitido no se ha visto afectado en una comunicación. Para calcularlo hay que **sumar todas las palabras del mensaje** más una **constante de control**.
 
-Escribe un programa en ensamblador del RISC-V, `crc.s`, que calcule el Código de Redundancia Cíclica (CRC) de un mensaje que se encuentra almacenado en **las cuatro primeras palabras del segmento de datos** y que lo guarde en **una variable definida la quinta posición**.
+Escribe un programa en ensamblador del RISC-V, `crc.s`, que calcule el Código de Redundancia Cíclica (CRC) de un mensaje que se encuentra almacenado en **las cuatro primeras palabras del segmento de datos** y que lo guarde en **una variable definida en la quinta posición**.
 
 El contenido del mensaje es el siguiente:
 0xBEBECAFE
