@@ -44,7 +44,7 @@ El contenido del mensaje es el siguiente:
 0x0000FF00
 ```
 
-La constante de control es 0x131
+La **constante de control** es 0x131
 
 **NOTA**: Envía el fichero `crc.s` con la solución como una entrega del laboratorio
 
