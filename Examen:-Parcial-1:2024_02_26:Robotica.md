@@ -37,10 +37,12 @@ El código de redundancia cíclica (CRC) es un elemento de control para asegurar
 Escribe un programa en ensamblador del RISC-V, `crc.s`, que calcule el Código de Redundancia Cíclica (CRC) de un mensaje que se encuentra almacenado en **las cuatro primeras palabras del segmento de datos** y que lo guarde en **una variable definida en la quinta posición**.
 
 El contenido del mensaje es el siguiente:
+```bash
 0xBEBECAFE
 0xBEBEBACA
 0x01234567
 0xFF00FF00
+```
 
 La constante de control es 0x31313131
 
