@@ -61,12 +61,124 @@ Como siempre ocurre al programar, existen **infinitas soluciones**. Pero en toda
 Este es el contenido del fichero **cuenta.s**:
 
  ```asm
+# Programa de examen
+# Pide dos numeros al usuario e imprime la secuencia entre ellos indicando si es ascendente o descendente.
 
+	#syscalls
+	.eqv EXIT 10
+	.eqv PRINT_CHAR 11
+	.eqv PRINT_INT 1
+	.eqv READ_INT 5
+	.eqv PRINT_STRING 4
+	
+	.eqv SPACE 0x20
+
+	.data
+num1_intro:	 
+	.string "Primer numero: "
+num2_intro:	
+	.string "Segundo numero: "
+str_iguales:
+	.string "Iguales\n"
+str_cuentaascendente:
+	.string "Cuenta hacia delante\n"
+str_cuentadescendente:
+	.string "Cuenta atras\n"		
+			
+	.text
+	# pide primer numero (imprime string de introduccion, lee numero y lo guarda en t0)
+	li a7, PRINT_STRING
+	la a0, num1_intro
+	ecall
+	
+	li a7, READ_INT
+	ecall
+	mv t0, a0
+	
+	# pide segundo numero (imprime string de introduccion, lee numero y lo guarda en t1)
+	li a7, PRINT_STRING
+	la a0, num2_intro
+	ecall
+	
+	li a7, READ_INT
+	ecall
+	mv t1, a0
+	
+	# compara los valores leidos
+	
+	beq t0, t1, iguales
+
+	bge t1, t0, ascendente
+		
+	#segundo numero es menor que primero =>  cuenta atras
+
+		#imprime mensaje de cuenta atras
+	li a7, PRINT_STRING
+	la a0, str_cuentadescendente
+	ecall
+	
+	#bucle para imprimir iterando t1 hasta llegar a t0
+
+bucle_descendente:				
+	
+	mv a0, t0
+	li a7, PRINT_INT
+	ecall
+	
+	li a0, SPACE
+	li a7, PRINT_CHAR
+	ecall
+	
+	addi t0, t0, -1
+
+	bge t0, t1, bucle_descendente								
+
+	
+	b fin #saltamos a fin
+
+ascendente:
+
+	#imprime mensaje de cuenta hacia delante
+	li a7, PRINT_STRING
+	la a0, str_cuentaascendente
+	ecall
+	
+	#bucle para iterar hasta llegar a t1
+
+bucle_ascendente:				
+	
+	mv a0, t0
+	li a7, PRINT_INT
+	ecall
+	
+	li a0, SPACE
+	li a7, PRINT_CHAR
+	ecall
+	
+	addi t0, t0, 1
+	
+	blt t0, t1, bucle_ascendente								
+
+	mv a0, t1
+	li a7, PRINT_INT
+	ecall											
+
+	b fin #salta a fin
+																																		
+iguales:
+	li a7, PRINT_STRING
+	la a0, str_iguales
+	ecall
+		
+	
+	#fin de programa
+fin:
+	li a7,EXIT
+	ecall
 ```
 
-TODO
 
-Además este programa tiene **13 instrucciones**. Se cumple el BONUS! (13 < 16)
+Este programa tiene **51 instrucciones**. Se cumple el BONUS! (51 < 52)
 
 
 ## Evaluación
