@@ -34,9 +34,10 @@ El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** 
 
 Escribe un programa en ensamblador del RISC-V, en un fichero llamado `cuenta.s`, que pida al usuario de la aplicación dos números enteros:
 
+```
 Primer numero: <input>
-
 Segundo numero: <input>
+```
 
 La lógica de la aplicación será la siguiente: 
 * En el caso de que sea el mismo número, la aplicación deberá imprimir el mensaje "Iguales" en una línea
