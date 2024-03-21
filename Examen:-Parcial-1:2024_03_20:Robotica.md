@@ -47,7 +47,7 @@ La lógica de la aplicación será la siguiente:
 
 Ejemplo de tres ejecuciones consecutivas en RARS:
 
-(Figure)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2024-03-20-P2-Robotica/pantallazo.png)  
 
 Bonus
 
