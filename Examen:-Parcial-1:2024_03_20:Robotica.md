@@ -32,6 +32,33 @@ El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** 
 
 ### Programa (5 ptos)
 
+Escribe un programa en ensamblador del RISC-V, en un fichero llamado cuenta.s, que pida al usuario de la aplicación dos números enteros:
+
+Primer numero: <input>
+
+Segundo numero: <input>
+
+La lógica de la aplicación será la siguiente:
+
+    En el caso de que sea el mismo número, la aplicación deberá imprimir el mensaje "Iguales" en una línea
+
+    En el caso de que el segundo número sea mayor que el primero, se imprimirá a continuación en una nueva línea un mensaje que diga: "Cuenta hacia delante" y en la siguiente línea la secuencia de números desde el primero hasta el segundo ambos incluidos separados por espacios.
+    En el caso contrario en el que el segundo es menor que el primero, se imprimirá un mensaje en una nueva línea que diga: "Cuenta atrás" y en la siguiente línea la secuencia de números desde el primero hasta el segundo, ambos incluidos,  separados por espacios.
+
+Ejemplo de tres ejecuciones consecutivas en RARS:
+
+(Figure)  
+
+Bonus
+
+El programa completo debe ocupar menos de 52 instrucciones
+
+NOTA: Define todas las constantes de los servicios del sistema operativo dentro del propio fichero cuenta.s
+
+
+
+
+-------
 El código de redundancia cíclica (CRC) es un elemento de control para asegurar que el mensaje transmitido no se ha visto afectado en una comunicación. Para calcularlo hay que **sumar todas las palabras del mensaje** más una **constante de control**.
 
 Escribe un programa en ensamblador del RISC-V, `crc.s`, que calcule el Código de Redundancia Cíclica (CRC) de un mensaje que se encuentra almacenado en **las cuatro primeras palabras del segmento de datos** y que lo guarde en **una variable definida en la quinta posición**.
