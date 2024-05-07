@@ -79,6 +79,9 @@ Se debe implementar una subrutina `print_box` para imprimir la cadena leída en 
 
 ## Solución
 
+El fichero solución no está especificado, por lo que se puede usar el nombre que se quiera, por ejemplo: `cli.asm`
+
+* Fichero: [cli.asm](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2024-05-06-P3-Robotica/cli.asm)
 
 ```s
 #Programa linea de comandos
