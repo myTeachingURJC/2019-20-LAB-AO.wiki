@@ -50,7 +50,7 @@ numero> q
 <fin>
 ```
 
-* **Consideraciones adicionales**
+### Consideraciones adicionales
 
 Se adjuntan dos librerías que incluyen funciones de soporte para la realización del ejercicio (se recomienda la utilización de todas) que no se pueden modificar:
 
@@ -73,7 +73,9 @@ Se debe implementar una subrutina `print_box` para imprimir la cadena leída en 
 - Se entregará al menos un fichero main.s que contiene el inicio del programa, pudiendo incluirse más ficheros con subrutinas y/o definiciones.
 
 * **Ficheros entregados**:
-  * [postivive_integer.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2024-05-06-P3-Robotica/positive_integer.s) 
+  * [postivive_integer.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2024-05-06-P3-Robotica/positive_integer.s)
+  * [print_helper.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2024-05-06-P3-Robotica/print_helper.s)   
+  * [syscalls.asm](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2024-05-06-P3-Robotica/syscalls.asm)  
 
 
 * Enunciado (PDF): [Enunciado.pdf](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/794f0e3435b291dc8a91e9d7611715ca88e3862a/wiki/Examenes/2023-05-08-P3-Robotica/Enunciado.pdf)
