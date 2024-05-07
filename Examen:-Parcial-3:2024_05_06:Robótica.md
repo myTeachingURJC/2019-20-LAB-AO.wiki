@@ -10,7 +10,7 @@
 ## Contenido
 
 * [Enunciado](#enunciado)  
-* [Soluciones](#soluciones)  
+* [Soluciones](#soluci%C3%B3n)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
