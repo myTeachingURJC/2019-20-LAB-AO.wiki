@@ -84,122 +84,100 @@ Se pide:
 
 ### Solución al programa 1
 
-* Fichero **01_fib.s**:
+* Fichero **trunc255.s**:
 
 ```asm
-#------------------------------------------------
-#-- Funcion de fibonacci
-#-- ENTRADA:
-#--   a0:  Termino a calcular (n > 1)
+#---------------------------------------
+#-- Funcion trunc(n)
+#-- Truncar el valor positivo n a 255. Se devuelve el siguiente valor:
+#--    * n, si n < 255
+#--    * 255, si n >= 255
 #--
+#-- ENTRADA:
+#--   a0: (n): Numero positivo a truncar
 #-- SALIDA:
-#--   a0: Termino de fibonacci pedido fib(n)
-#------------------------------------------------
+#--   a0: trunc255(n): Valor truncado
+#--------------------------------------------------
 
-    .globl fib
+	.globl trunc255
+
 	.text
-	
-fib:
-	#-- Meter en t6 el termino a calcular
-	mv t6, a0  
-	
-	#-- El registro t5 se usa para indicar el numero del termino 
-	#-- de fibonacci actual (n)
-	li t5, 1  #-- Termino final a calcular
-	
-	
-	#-- Los registros t0 y t1 contienen fib(n) y fib(n+1)
-	li t0, 0
-	li t1, 1
 
-bucle:		
-	#-- Comprobar si hemos calculado el termino pedido
-	beq t5,t6, fin
-	
-	#-- Calcular el siguiente termino: t2 = t1 + t0
-	add t2, t1, t0
-	
-	#-- Actualizar los valores recordados
-	mv t0, t1   #-- t0 = t1 (termino anterior)
-	mv t1, t2   #-- t1 = t2 (nuevo termino)
-	
-	#-- Incrementar el termino actual
-	addi t5, t5, 1
-	
-	#-- Repetir bucle
-	b bucle
-	
-	
-	#-- Devolver el numero de fibonacci
-	#-- calculado
+trunc255:
+
+	#-- Meter en t0 el valor para truncar
+	li t0, 255
+
+	#-- Si el numero es menor a 255...
+	#-- devolver el mismo numero (no hacer nada)
+	blt a0, t0, fin
+
+	#-- El numero es >= 255: hay que devolver 255
+	mv a0, t0
+
+	#-- Hemos acabado. Devolver lo que haya en a0
 fin:
-	mv a0, t2
-	
 	ret
+	
+
 ```
 
 * Fichero **01_main.s**:
 
 ```asm
-#---------------------------
-#-- Sucesion de Fibonacci
-#-- Calcular el término n
-#---------------------------
-#-- fib(0) = 0
-#-- fib(1) = 1
-#-- fib(2) = 1
-#-- fib(3) = 2
-#-- fib(4) = 3
-#-- fib(5) = 5
-#-- fib(6) = 8
-#-- fib(n) = fib(n-1) + fib(n-2)
+#--------------------------------------
+#-- Programa principal
+#--
+#-- Comprobar el funcionamiento de la  
+#-- funcion trunc(n)
+#----------------------------------------
 
 	#-- Servicios del sistema operativo
-  	.eqv PRINT_INT    1
 	.eqv PRINT_STRING 4
-	.eqv EXIT         10
-	
-	#-- Termino de fibonacci a Calcular: fib(N)
-	#-- (Debe ser > 1)
-	.eqv N 7
+	.eqv READ_INT  5
+	.eqv PRINT_INT 1
+	.eqv EXIT 10
 
 	.data
-msg1: .string "\nFibonacci de "
-msg2: .string " ---> "
+msg1:	.string "\nIntroduce numero: "
+msg2:   .string "Valor truncado: "
+
 
 	.text
-	
-	#-- Calcular el termino N de fibonacci
-	li a0, N
-	jal fib
-	
-	#-- a0 contiene fib(N)
-	#-- Guadar a0 en t0
-	mv t0, a0
-	
-	
-	#-- Mostrar el termino calculado
-fin:
-	#-- Imprimir mensaje en consola
+
+bucle:
+	#-- Imprimir mensaje
 	la a0, msg1
 	li a7, PRINT_STRING
 	ecall
 	
-	#-- Imprimir n
-	li a0, N
-	li a7, PRINT_INT
+	#-- Pedir entero al usuario
+	li a7, READ_INT
 	ecall
 	
-	#-- Mensaje 2
+	#-- Si el numero introducido es 0 terminamos
+	beq a0, zero, fin
+	
+	#-- Calcular valor truncado
+	jal trunc255
+	
+	#-- a0 contiene el valor truncado
+	mv t0, a0
+	
+	#-- Imprimir mensaje 2
 	la a0, msg2
 	li a7, PRINT_STRING
-	ecall 
+	ecall
 	
-	#-- Imprimir el numero de fibonacci
-	mv a0, t0
+	#-- Imprimir el valor truncado
+	mv a0,t0
 	li a7, PRINT_INT
 	ecall
 	
+	#-- Repetir
+	b bucle
+	
+fin:	
 	#-- Terminar
 	li a7, EXIT
 	ecall
