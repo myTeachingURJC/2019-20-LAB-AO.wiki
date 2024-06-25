@@ -12,8 +12,8 @@
 ## Contenido
 
 * [Enunciado](#enunciado)  
-  * [ejercicio 1 (6 ptos)](#ejercicio-1-6-ptos)  
-  * [Programa 2 (5 Ptos)](#programa-2-5-ptos)  
+  * [Ejercicio 1 (6 ptos)](#ejercicio-1-6-ptos)  
+  * [Ejercicio 2 (4 ptos)](#ejercicio-2-4-ptos)  
 * [Solución del examen](#soluci%C3%B3n-del-examen)  
   * [Solución al Programa 1](#soluci%C3%B3n-al-programa-1)  
   * [Solución al Programa 2](#soluci%C3%B3n-al-programa-2)  
