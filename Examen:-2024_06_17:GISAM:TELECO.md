@@ -117,172 +117,119 @@ trunc255:
 	#-- Hemos acabado. Devolver lo que haya en a0
 fin:
 	ret
-	
-
 ```
 
-* Fichero **01_main.s**:
+* Fichero **rect.s**:
 
 ```asm
-#--------------------------------------
-#-- Programa principal
-#--
-#-- Comprobar el funcionamiento de la  
-#-- funcion trunc(n)
-#----------------------------------------
-
-	#-- Servicios del sistema operativo
-	.eqv PRINT_STRING 4
-	.eqv READ_INT  5
-	.eqv PRINT_INT 1
-	.eqv EXIT 10
-
-	.data
-msg1:	.string "\nIntroduce numero: "
-msg2:   .string "Valor truncado: "
-
-
-	.text
-
-bucle:
-	#-- Imprimir mensaje
-	la a0, msg1
-	li a7, PRINT_STRING
-	ecall
-	
-	#-- Pedir entero al usuario
-	li a7, READ_INT
-	ecall
-	
-	#-- Si el numero introducido es 0 terminamos
-	beq a0, zero, fin
-	
-	#-- Calcular valor truncado
-	jal trunc255
-	
-	#-- a0 contiene el valor truncado
-	mv t0, a0
-	
-	#-- Imprimir mensaje 2
-	la a0, msg2
-	li a7, PRINT_STRING
-	ecall
-	
-	#-- Imprimir el valor truncado
-	mv a0,t0
-	li a7, PRINT_INT
-	ecall
-	
-	#-- Repetir
-	b bucle
-	
-fin:	
-	#-- Terminar
-	li a7, EXIT
-	ecall
-```
-
-### Solución al programa 2
-
-* Fichero **02_bloque.s**:
-
-```asm
-#--------------------------------------------------
-#-- Funcion bloque(car, lineas)
+#-----------------------------------------------------------
+#-- rect: Dibujar un rectangulo de 5 lineas
 #--
 #-- ENTRADAS:
-#--
-#--   a0: (car) Caracter a usar en la linea
-#--   a1: (lineas) Numero de lineas del bloque
-#--
-#-- SALIDAS:
 #--   Ninguna
-#--------------------------------------------------
+#-- SALIDA:
+#--   Ninguna
+#----------------------------------------------------------
 
-	.globl bloque
-
+	.globl rect
+	
+	.eqv MAX 5    #-- Lineas del rectangulo
+	.eqv WIDTH 20 #-- Anchura del rectangulo
+	
 	.text
 	
-bloque:
-	#-- Es una funcion intermedia
-	#-- Hay que crear la pila para guardar la direccion de retorno
+rect:
+
+	#-- Añade aquí lo que consideres necesario
+	
+
+	#-- Reservar espacio para la pila
 	addi sp,sp,-16
 	
 	#-- Guardar la direccion de retorno
 	sw ra, 12(sp)
 	
-	#-- Usamos registros estaticos para no perder la informacion
-	#-- al llamar a la funcion linea
-	#-- Para cumplir el convenio guardamos estos registros
-	#-- en la pila
+	#-- Guardar el registro s0 en la pila para
+	#-- respetar el convenio de uso de registros
 	sw s0, 0(sp)
-	sw s1, 4(sp)
-	sw s2, 8(sp)
+	
+	#---------------------------------------
+	#-- CODIGO ORIGINAL: NO CAMBIAR NADA
+	#--------------------------------------
 
-
-	mv s0,a0  #-- Guardar el caracter de la linea
-	mv s1,a1  #-- Guardar el numero de lineas
+	#-- Inicializar contador de lineas
+	li s0,1
 	
-	#-- Contador de lineas
-	li s2,0  
-	
-bucle:
-	#-- Comprobar si se han impreso todas las lineas del bloque
-	beq s2,s1,fin
-	
-	#-- Imprimir la linea
-	mv a0,s0
+bucle:	
+	#-- Dibujar linea de WIDTH caracteres
+	li a0, WIDTH
 	jal linea
 	
-	#-- Incrementar contador de linea
-	addi s2,s2,1
+	#-- Incrementar contador de linea 
+	addi s0,s0,1
 	
-	b bucle
+	#-- Si hemos completado la cantidad de lineas: terminar
+	li t0,MAX
+	ble s0,t0,bucle
+	
+	#-- Fin.... Hemos terminado
 
-fin:
-
-	#-- Recuperar los registros estáticos para no violar
-	#-- el convenio de uso de registros
+	#--------------------------
+	#--  FIN DEL CODIGO ORIGINAL
+	#-------------------------
+	
+	
+	#-- Añade aqui lo que consideres necesario
+	
+	#-- Recuperar s0
 	lw s0, 0(sp)
-	lw s1, 4(sp)
-	lw s2, 8(sp)
-
-	#-- Recueprar la direccion de retorno
+	
+	#-- Recuperar la direccion de retorno
 	lw ra, 12(sp)
 	
-    #-- Recuperar la pila
+	#-- Liberar la pila
 	addi sp,sp,16
+
 	ret
 ```
 
-* Fichero **02_main.s**:
+### Solución al programa 2
+
+* Fichero **2_main.s**:
 
 ```asm
-	#-- Servicios del sistema operativo
-	.eqv PRINT_CHAR   11
-	.eqv EXIT         10
+#--------------------------
+#-- Programa principal
+#-- Imprimir dos rectangulos de asteriscos
+#-- en la consola
+#--------------------------
 
+	.include "so.s"
+	
 	.text
 	
-	#-- Imprimir primer bloque
-	li a0, '*'
-	li a1, 3
-	jal bloque
+	#-- Dibujar un rectangulo
+	jal rect
 	
-	#-- Imprimir salto de linea
+	#-- Salto de linea
 	li a0, '\n'
 	li a7, PRINT_CHAR
 	ecall
 	
-	#-- Imprimir segundo bloque
-	li a0, 'X'
-	li a1, 4
-	jal bloque
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
 	
+	#-- Dibujar otro rectangulo
+	jal rect
+
+fin:
 	#-- Terminar
-	li a7,EXIT
+	li a7, EXIT
 	ecall
 ```
+
 
 ## Evaluación
 
