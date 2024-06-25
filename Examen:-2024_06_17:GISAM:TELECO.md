@@ -12,7 +12,6 @@
 ## Contenido
 
 * [Enunciado](#enunciado)  
-  * [Aviso](#aviso)  
   * [Programa 1 (5 ptos)](#programa-1-5-ptos)  
   * [Programa 2 (5 Ptos)](#programa-2-5-ptos)  
 * [Solución del examen](#soluci%C3%B3n-del-examen)  
