@@ -324,38 +324,38 @@ Para hacer ejecutar los scripts de prueba se deben descomprimir los ficheros tes
 Por ejemplo, supongamos que tenemos los ficheros el programa 1 en la carpeta `programa-1`. Para comprobar el apartado a ejecutamos este comando:
 
 ```bash
-obijuan@Hoth:~/Examen/Programa-1/TEST1$ bash TEST-a.sh
+obijuan@Hoth:~/Programa-1/TEST1
+$ ./test-1-a.py 
 ```
 
 La salida que aparecerá en la pantalla, si el fichero del apartado a es correcto, será similar a esta:
 
 ```bash
------Ejecutando TEST-a-1-----
-> ✅️ rars1_5.jar existe
-> ✅️ 01_fib.s existe
-
-> ➡️  PROBANDO: 01_fib.s
-java -jar rars1_5.jar nc me ic 10000 01_main_TB.s ../01_fib.s
-
-> COMPROBANDO VALORES recibidos
-> ✅️ Fib(3)=2. OK!
+obijuan@Hoth:~/Programa-1/TEST1
+$ ./test-1-a.py 
+────────────────────────────────────────
+ARQUI-BOT
+────────────────────────────────────────
+> ✅️ RARS EXISTE
+> ✅️ trunc255_TB.s existe
+> Probando: trunc255_TB.s
+> Ejecutando: java -jar rars1_5.jar x10 nc me ic 10000 dump .text HexText text.hex trunc255_TB.s ../trunc255.s
 > ✅️ Convenio OK!
-> ✅️ Fib(6)=8. OK!
-> ✅️ Convenio OK!
-> ✅️ Fib(10)=55. OK!
-> ✅️ Convenio OK!
-
-> Salida en consola: 
-2
-Convenio OK!!
-8
-Convenio OK!!
-55
-Convenio OK!!
-> Ciclos de ejecución: 407
+> ✅️ TRUNC255(5)=5
+> ✅️ TRUNC(300)=255
+> ✅️ TRUNC255(250)=250
 > ✅️ El programa termina llamando a EXIT
+> Instrucciones totales: 148
+> Ciclos de ejecución: 136
+────────────────────────────────────────
 
-------FIN-------
+SALIDA programa:
+ Convenio OK!!
+OK!!
+OK!!
+OK!!
+
+Pulsa ENTER...
 ```
 
 
