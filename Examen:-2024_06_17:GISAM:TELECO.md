@@ -35,6 +35,8 @@ El examen se ha realizado a través de Aula virtual. Consta de **dos programas**
   * Del ejercicio 2:
     - **rect.s**
 
+Bájate el [fichero ZIP adjunto](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2024-06-17-Extra-GISAM/Plantilla/Plantillas.zip), con los ficheros plantilla para hacer el examen  
+
 ### Ejercicio 1 (6 ptos)
 
 Implementar la función **trunc255(n)** en ensamblador de un RV32I. Esta función trunca un número entero positivo. Si el número n es menor a 255, devuelve el propio número n, pero si es mayor o igual a 255, entonces devuelve 255. Matemáticamente la definimos así:
