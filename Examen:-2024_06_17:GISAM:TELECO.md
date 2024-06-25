@@ -61,7 +61,7 @@ Se pide:
 
 **b)** (3 ptos) Implementar el **programa principal** en el fichero `1_main.s`. Todas las constantes necesarias para acceder a los servicios del sistema operativo deben estar definidas dentro de este fichero
 
-# Ejercicio 2 (4 ptos)
+### Ejercicio 2 (4 ptos)
 
 Nuestro jefe de proyecto nos ha proporcionado dos funciones y un programa principal, situados en ficheros separados:
 
