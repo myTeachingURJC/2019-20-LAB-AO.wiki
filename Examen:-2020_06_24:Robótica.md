@@ -9,8 +9,6 @@
 ## Contenido
 
 * [Enunciado](#enunciado)  
-* [Solución comentada](#soluci%C3%B3n-comentada) 
-  * TODO
 * [Solución](#soluci%C3%B3n)
 * [Autores](#autores)
 * [Licencia](#licencia)
