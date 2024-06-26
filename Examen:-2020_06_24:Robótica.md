@@ -18,12 +18,8 @@
 
 ## Enunciado
 
-* Aquí está disponible el [Enunciado en PDF](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2020-07-13-Robotica-Extra/2020-07-13-exam-Enunciado.pdf)
-
-
-## Solución comentada
-
-(Por hacer)
+* Aquí está disponible el [Enunciado en PDF](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2024-06-24-Extra-Robotica/Enunciado.pdf)
+* Descarga la plantilla: [Plantilla.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2024-06-24-Extra-Robotica/Plantilla.zip)
 
 ## Solución
 
