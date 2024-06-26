@@ -23,301 +23,226 @@
 
 Como siempre ocurre al programar, existen **infinitas soluciones**. Pero en todas ellas se debe **respetar la especificación** y **no violar** el convenio de uso de registros
 
-Estos son los **cuatro ficheros** de una posible solución:
-
-* **Fichero sum10.s**
+* **Fichero dni.asm**
 
 ```asm
+#Programa que determina si un DNI español es correcto
 
-	.globl sum10
-	
-	.text	
-#-------------------------------------------------------------------------------------------
-#-- sum10: Suma de un conjutno de 10 numeros enteros situados a partir de una posicion de memoria
-#-- ENTRADAS:
-#--    a0: Puntero al primer numero
-#-- SALIDAS:
-#--    a0: Resultado de la suma
-#-------------------------------------------------------------------------------------------	
-sum10:	
-	
-	#--- t0: Suma acumulada
-	li t0, 0
-	
-	#-- Contador de iteraciones
-	li t1, 0
-	
-bucle:	
-	
-	# -- Leer numero
-	lw t2, 0(a0)
-	
-	#-- Sumarlo a t0
-	add t0,t0, t2
-	
-	#-- Apuntar al siguiente numero
-	addi a0, a0, 4
-	
-	#-- Incrementar contador de iteraciones
-	addi t1, t1, 1
-	
-	#-- Si contador de iteraciones < 10: repetir
-	li t3, 10
-	blt t1, t3, bucle
-	
-	#-- Devolver el resultado
-	mv a0, t0
-	ret
-```
-
-	
-* **Fichero test-sum10.s**
-
-```asm
-# Realizar la suma de los numeros de cada uno de 
-# los dos conjuntos situados en la memoria
-	
-	#-- Servicios del sistema operativo
+	.eqv PRINT_STRING 4
+	.eqv READ_STRING 8
 	.eqv EXIT 10
-	.eqv PRINT_INT 1
-	.eqv PRINT_STRING 4
-	
-	#-- Constante: Numero de conjuntos a los que calcular su suma
-	.eqv MAX 2
 
+#######################################################################################
 	.data
-	
-	#-- Puntero al numero del primer numero del primer conjunto
-conjuntos:	
-	#-- Primer conjunto de numeros
-        .word 100, 50, 288, 99, 3000, 1528, 927, 318, 99, 2020
-        
-        #-- Segundo conjunto de numeros
-        .word 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+msgInicio:	.string "Bienvenidos a comprobador de DNIs"
+msgPrompt:	.string "\nDNI: "
+msgCorrecto:	.string "CORRECTO\n"
+msgError1:	.string "ERROR DE FORMATO\n"
+msgError2:	.string "LETRA DE CONTROL INCORRECTA\n"
 
-msg1:   .string "\nSuma del conjunto de numeros:  "
+#**bloque de datos*******************************
+ 		.eqv MAX_DNI_BUFFER 20
+dniBuffer:	.space MAX_DNI_BUFFER 
 	
+restoLetraControl:
+	.string "TRWAGMYFPDXBNJZSQVHLCKE"
+#*********************************************
 	
+#######################################################################################	
 	.text
 	
-	
-	#---- s0: Puntero al primer numero del primer conjunto
-	la s0, conjuntos
-	
-	#---- Contador de iteraciones
-	#---- Va desde 1 hasta MAX
-	li s1, 0
-	
-	
-next:	
-	#-- Imprimir mensaje 
-	la a0, msg1
+	#mensaje de bienvenida
+	la a0, msgInicio
+	li a7, PRINT_STRING
+	ecall			
+
+#**bloque 1 *******************************************
+mainLoop:	
+	# Prompt:
+	la a0, msgPrompt
 	li a7, PRINT_STRING
 	ecall
 	
-	#-- Llamar a sum10(): realizar la suma del conjunto actual
-	mv a0, s0
-	jal sum10
+	# Lee DNI
+	la a0, dniBuffer
+	li a1, MAX_DNI_BUFFER
+	li a7, READ_STRING
+	ecall
 	
-	#-- En a0 tenemos la suma de los numeros
+	#Procesar primer caracter
+	# Comprueba comando de salida
+	lb t0, 0(a0)
 	
-	#-- Imprimir resultado en la consola
-	li a7, PRINT_INT
-	ecall 
+	li t1, 'q'
+	beq t0, t1, mainExit
+#*********************************************
+	#descomentado (ejercicio 2)
+	jal chequeaFormatoDNI
+#**bloque 2*******************************************
+	bne a0, zero, imprimeFormatoError	
+	# Comprueba si letra de control es correcta
+	la a0, dniBuffer
+#*********************************************
+	jal chequeaLetraControlDNI
+#**bloque 3*******************************************
+	bne a0, zero, imprimeLetraIncorrecta
+
+	la a0, msgCorrecto
+	li a7, PRINT_STRING
+	ecall	
+			
+	b mainLoop
+
+imprimeLetraIncorrecta:
+	la a0, msgError2
+	li a7, PRINT_STRING
+	ecall	
 	
-	#-- El siguiente conjunto de numeros esta situado 10 palabras (40 bytes)
-	#-- mas arriba en la memoria. Justo a continuación del anterior conjunto
-	addi s0, s0, 40
+	b mainLoop
+
+imprimeFormatoError:
+	la a0, msgError1
+	li a7, PRINT_STRING
+	ecall	
 	
-	#-- Incrementar contador de iteraciones
-	addi s1, s1, 1
-	
-	#-- Comprobar si hemos terminado
-	li t0, MAX
-	blt s1,t0, next
-	
-	#-- TErminar
+	b mainLoop
+
+mainExit:
+#*********************************************
+	#Terminacion del programa		
 	li a7, EXIT
 	ecall
-```
 
-* **Fichero usersuma10.s**
+#######################################################################################	
 
-```asm
 
-	.globl usersuma10
-	
-	.eqv PRINT_STRING 4
-        .eqv READ_INT 5
-	
-	
-	.data
-msg1:	.string "Introduce numero: "	
-	
-	.text
-#-------------------------------------------
-#- Funcion usersum10: Pedir al usuario que introduzca 10 
-#- numeros enteros consecutivos, almacenarlos en la memoria y 
-#- realizar su suma
-#- ENTRADAS:
-#-   a0: Puntero para situar los numeros introducidos por el usuario
-#- SALIDAS:
-#-   a0: Suma de los numeros
-#---------------------------------------------------------------	
-usersuma10:
-	
-	#-- Se trata de una funcion intermedia por lo que 
-	#-- hay que guardar la direccion de retorno en la pila
+# Subrutina que chequea si la letra de control de un DNI es correcta (partiendo de un identificador de DNI correctamente formado)
+# Entrada
+# a0 : Direccion de memoria que apunta a string (cadena de caracteres) que contiene un DNI con formato correcto
+# Salida
+# a0 = 0 si es correcto, otro valor si error
+chequeaLetraControlDNI:
+
+#**bloque 4*******************************************	
+
+	# manejo de pila 
 	addi sp, sp, -16
-	sw ra, 12(sp)
-	
-		
-	#-- t0: Puntero del conjunto de numeros
-	mv t0, a0 
-	
-	#-- Guardar el valor inicial del puntero en la pila, para usarlo
-	#-- despues al hacer la suma
-	sw a0, 8(sp)
-	
-	#-- t1: Contador de numeros introducidos
-	li t1, 0
-	
-bucle:	
-	#-- Imprimir mensaje
-	la a0, msg1
-	li a7, PRINT_STRING
-	ecall				
-	
-	#-- Pedir numero al usuario
-	li a7, READ_INT
-	ecall
-	
-	
-	#-- Guardar numero en la memoria
-	sw a0, 0(t0)
-	
-	# -- Incrementar puntero para apuntar al siguiente numero
-	addi t0, t0, 4
-	
-	#-- Incrementar contador de numeros
-	addi t1, t1 , 1
-	
-	#-- Mientras sea menor a 10, repetimos
-	li t2, 10
-	blt t1, t2, bucle
-	
-	#-- Ya estan todos los numeros en la memoria
-	#-- Recuperar el puntero inicial del conjunto
-	lw a0, 8(sp)
-	
-	#-- Llamar a sum10() para sumarlos
-	jal sum10
-	
-	#-- En a0 tenemos el resultado de la 
-	#-- suma, que se devuelve
-		
-	#-- Recuperar la direccion de retorno
-	lw ra, 12(sp)
-	
-	#-- Recuperar valor del puntero de pila
-	addi sp, sp, 16	
-	
-	#-- Retornar
-		
-	ret	
-```
+	sw ra, 12(sp) #guarda registro RA
+	sw a0, 8(sp) #guarda direccion de memoria de string de entrada
 
-* **Fichero: test-usersuma10.s**
+	li t6, 'X'
+	li t5, 'Z'
+	li t4, '0'
+	#transforma primer caracter (X, Y, Z) en digito
+	lb t0, 0(a0) #lee caracter
+		#comprueba que es X, Y o Z
+	blt t0, t6, chequeaLetraControlCambiado
+	bgt t0, t5, chequeaLetraControlCambiado
+		#transforma primer caracter
+	sub t0,t0,t6
+	add t0, t0, t4
+	sb t0, 0(a0) #modifica string de entrada
 
-```asm
+chequeaLetraControlCambiado:
 
+#*********************************************	
+	jal string8ToInt #transforma string a int
+#**bloque 5*******************************************	
+	bne a1,zero,chequeaLetraControlError
+	
+	#a0 contiene el entero
+	li t0, 23
+	rem t1, a0, t0 # guarda en t1 el resto de la division
+	
+	#traduce resto a letra
+	la t2, restoLetraControl
+	add t2, t2,t1
+	
+	lb t3, 0(t2) #Obtiene letra que corresponde al digito (guarda en t3)
+	
+	#lee letra de control de string de entrada
+	lw t2, 8(sp)
+	lb t4, 8(t2) #lee letra de control de string de entrada
+	bne t3, t4, chequeaLetraControlError
+	li a0, 0
+	b chequeaLetraControlFin
 
-	.eqv EXIT        10
-	.eqv PRINT_INT    1
-	.eqv PRINT_STRING 4
-	.eqv PRINT_CHAR   11
+chequeaLetraControlError:
+	li a0, 1 #error
 
-	
-	.data
-	
-	#-- Conjunto donde se almacenaran los numeros
-	#-- introducidos por el usuario
-conjunto: 
-        .word 0,0,0,0,0,0,0,0,0,0 	
-	
+chequeaLetraControlFin:
+ 	lw ra, 12(sp)
+ 	addi sp, sp, 16		
+#*********************************************			
+	ret
 
-msg2:   .string "\nSuma: "
-msg3:   .string "\n\nConjunto de numeros: "
+#######################################################################################	
+
+# Si ejercicio 2 se implementa
+# Funcion que chequea que un identificador de DNI tiene un formato correcto.
+# El primer caracter puede ser un digito (0-9), X, Y o Z
+# Del segundo al octavo puede ser un digito (0-9)
+# El noveno caracter tiene que ser alfabetico (A-Z)
+# Entrada
+# a0. String (cadena de caracteres) con el supuesto identificador de DNI
+# Salida
+# a0 = 0. formato de DNI correcto. Otro valor, formato no correcto.
+#
+chequeaFormatoDNI:
+
+#**bloque 5*******************************************	
+	li t5, '0'
+	li t6, '9'
+	li t3, 'X'
+	li t4, 'Z'
 	
-	.text
+	#comprueba primer caracter
+	lb t0, 0(a0)
+	blt t0,t5,chequeaFormatoDNIError
+	bgt t0,t4,chequeaFormatoDNIError
+	bge t0,t3,chequeaFormatoDNI_initLoop
+	bgt t0,t6,chequeaFormatoDNIError
+
+chequeaFormatoDNI_initLoop:
+	addi a0,a0,1 #mueve puntero a siguiente posicion
 	
-	
-	la s0, conjunto
-	
-	#-- Llamar a usersuma10 para pedir los 10 numeros al usuario
-	#-- y guardarlos en memoria
-	mv a0, s0
-	jal usersuma10
-	
-	#-- s1: Resultado de la suma
-	mv s1, a0
-	
-	#-- Imprimir mensaje 3
-	la a0, msg3
-	li a7, PRINT_STRING
-	ecall 
-	
-	#------ Recorrer el conjunto de numeros e imprimirlos
-	#-- t1: contador de numeros
-	li t1, 0
-next:	
-	#-- Leer numero
-	lw t0, 0(s0)
-	
-	#-- Imprimirlo
-	mv a0, t0
-	li a7, PRINT_INT
-	ecall 
-	
-	#-- Imprimir un espacio
-	li a0, ' '
-	li a7, PRINT_CHAR
-	ecall 
-	
-	#-- Incrementar contador de numero
+	#comprueba siete digitos siguienes
+	li t1,0
+	li t2,7 # fin de bucle
+chequeaFormatoDNI_7digits:	
+	lb t0, 0(a0)
+	blt t0,t5,chequeaFormatoDNIError
+	bgt t0,t6,chequeaFormatoDNIError
+
 	addi t1, t1, 1
+	addi a0, a0, 1
+	blt t1,	t2, chequeaFormatoDNI_7digits	
 	
-	#-- Incrementar puntero
-	addi s0, s0, 4
+	#comprueba letra de control
+	li t2, 'A'
+	lb t0, 0(a0)
+	blt t0, t2, chequeaFormatoDNIError
+	bgt t0, t4, chequeaFormatoDNIError
+
+	#comprueba fin de string
+	lb t0, 1(a0)
+	beq t0,zero, chequeaFormatoDNIError
+
+	li a0,0 #devuelve valor correcto
+	b chequeaFormatoDNIFin
 	
-	#-- Si t0<10 repetir
-	li t2, 10
-	blt t1,t2, next
+chequeaFormatoDNIError:
+	li a0,1	
+chequeaFormatoDNIFin:	
+#*********************************************	
 	
-	
-	# ---- Imprimir la suma total 
-	
-	#-- Imprimir mensaje
-	la a0, msg2
-	li a7, PRINT_STRING
-	ecall 
-	
-	
-	#-- Imprimir resultado en la consola
-	mv a0, s1
-	li a7, PRINT_INT
-	ecall 
-	
-	#-- Terminar
-	li a7, EXIT
-	ecall
+	ret	
 ```
 
 
 # Autores
 
-* [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
-* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+* Juan Ignacio Pérez
 
 ![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
