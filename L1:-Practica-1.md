@@ -95,7 +95,7 @@ Para conectarte haz lo siguiente:
 * Selecciona el **protocolo VNC** (si no lo estaba ya)
 * Pincha en **Buscar**: Aparecerán todos los equipos a los que te podrás conectar. Busca uno en el que ponga **Escritorio remoto de Obijuan**
 * Pincha en **Aceptar**
-* y por último en **Conectar**,en la parte inferior derecha
+* y por último en **Conectar**, en la parte inferior derecha
 
 En este GIF animado se resume todo el proceso
 
@@ -225,7 +225,7 @@ Usando la opción **File/Open** abrimos el fichero **hola_mundo.asm**
 
 Esta acción **analiza** el programa en **ensamblador** y genera el **código máquina**. Esto ya lo veremos, pero el código máquina es el verdadero programa que entiende el procesador, y que se **almacena en memoria**
 
-Para ensamblar pinchamos en la herramienta **Assemble**. Si todo ha ido bien, y el programa no tiene errores de sintáxis, se nos cambia automáticamente a la **pestaña Execute** donde podemos ver el contenido de la **memoria** (aunque ahora no entendemos nada todavía)
+Para ensamblar pinchamos en la herramienta **Assemble**. Si todo ha ido bien, y el programa no tiene errores de sintáxis, se nos cambia automáticamente a la **pestaña Execute** donde podemos ver el contenido de la **memoria** (aunque por ahora no entendamos nada)
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-06.gif)
 
@@ -285,8 +285,8 @@ Todavía sabemos muy poco del RISC-V. No sabemos programar ni entendemos las ins
 * ¿Qué instrucción es la que hace que el programa termine?
 * ¿Sabes cuál es el código máquina de esta instrucción?
 * ¿Cuantos bits tiene esta instrucción?
-* ¿Cuantos instrucciones se ejecuten hasta que el programa termina?
-* ¿Cual crees que es la dirección donde está situada la primera instrucción?
+* ¿Cuántas instrucciones se ejecuten hasta que el programa termina?
+* ¿Cuál crees que es la dirección donde está situada la primera instrucción?
 
 ### Registros
 
@@ -298,7 +298,7 @@ Los **registros** se encuentran en la **parte derecha** del simulador. Podemos v
 
 #### El registro x0
 
-El **registro x0** es especial. Siempre **vale 0** y NO le podemos asignar otro valor. Lo utilizamos para inicializar otros registros a 0, ó cuando no queremos alterar otros registros al hacer operaciones de suma
+El **registro x0** es especial. Siempre **vale 0** y NO le podemos asignar otro valor. Lo utilizamos para inicializar otros registros a 0, o cuando no queremos alterar otros registros al hacer operaciones de suma
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-08.png)
 
@@ -400,7 +400,7 @@ Para comenzar a escribir un programa **pinchamos** en el icono superior izquierd
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/addi-02.png)
 
-Se crea una pestaña nueva con el nombre **riscv1.asm**, que es el nombre que le da el simular por defecto a los nuevos programas
+Se crea una pestaña nueva con el nombre **riscv1.asm**, que es el nombre que le da el simulador por defecto a los nuevos programas
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/addi-03.png)
 
@@ -460,7 +460,7 @@ Para terminar pichamos en el icono de STOP. Esto para la simulación
 
 ## Actividades NO guiadas
 
-Estas actividades están pensadas para que las **hagas por tu cuenta**, sin guía del profesor. Queremos que **pienses**. Habrá muchas cosas que no sepas, o que no entiendas: Investiga, lee, prueba, practica
+Estas actividades están pensadas para que las **hagas por tu cuenta**, sin guía del profesor. Queremos que **pienses**. Habrá muchas cosas que no sepas, o que no entiendas: investiga, lee, prueba, practica
 
 **Recuerda**: El objetivo es que aprendas. No tienes que entregar nada
 
@@ -482,7 +482,7 @@ Estas actividades están pensadas para que las **hagas por tu cuenta**, sin guí
   * Inicializar el registro 6 a 0
   * Restarle 1
   * Terminar
-  ¿Cual es el valor hexadecimal del registro 6 al terminar el programa?
+  ¿Cuál es el valor hexadecimal del registro 6 al terminar el programa?
 
 ### Ejercicio 5
 
