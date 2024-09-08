@@ -103,13 +103,13 @@ Este es un ejemplo de un **circuito digital**, hecho con **puertas lógicas** y 
 
 ### Máquina universal: el procesador
 
-Sim embargo, con estos circuitos lógicos podemos construir una **máquina más general**. Una máquina cuya función no esté determinada a priori por sus componentes internos, sino por las **instrucciones** que **ejecute**. Así, la misma máquina física funcionará de una forma u otra según el **programa** que ejecute. Es el mismo hardware, pero cambiando el programa, hacemos que realice **funciones diferentes**. ¡Bienvenidos al mundo del **software**!
+Sin embargo, con estos circuitos lógicos podemos construir una **máquina más general**. Una máquina cuya función no esté determinada a priori por sus componentes internos, sino por las **instrucciones** que **ejecute**. Así, la misma máquina física funcionará de una forma u otra según el **programa** que ejecute. Es el mismo hardware, pero cambiando el programa, hacemos que realice **funciones diferentes**. ¡Bienvenidos al mundo del **software**!
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/cpu-01.png)
 
 [Alan Turing](https://es.wikipedia.org/wiki/Alan_Turing) bautizó a esta máquina como [La máquina universal](https://es.wikipedia.org/wiki/M%C3%A1quina_de_Turing_universal), ya que se puede **programar** para comportarse como se quiera
 
-El funcionamiento del procesador es muy sencillo. Las **instrucciones** son **números** que se encuentran almacenados en una **memoria**, en direcciones consecutivas. El procesador **lee** de esta memoria una instrucción, **la ejecuta** y **pasa a la siguiente**. El proceso se repite **indefinidamente**: Leer instrucción, ejecutar instrucción, leer instrucción, ejecutar instrucción, leer instrucción, ejecutar instrucción...
+El funcionamiento del procesador es muy sencillo. Las **instrucciones** son **números** que se encuentran almacenados en una **memoria**, en direcciones consecutivas. El procesador **lee** de esta memoria una instrucción, **la ejecuta** y **pasa a la siguiente**. El proceso se repite **indefinidamente**: leer instrucción, ejecutar instrucción, leer instrucción, ejecutar instrucción, leer instrucción, ejecutar instrucción...
 
 En esta **animación** se muestra el funcionamiento. En la **memoria** hay **4 instrucciones**, en posiciones consecutivas: 20, 21, 22 y 23. El procesador accede a cada una de ellas secuencialmente, una detrás de otra, ejecutándolas
 
@@ -187,9 +187,9 @@ Lo **ensamblamos**. En la pestaña **Execute**, vemos en las dos columnas de la 
 
 Viendo esta **información** podemos responder a preguntas de este tipo:
 
-* ¿Cuántas instrucciones en código máquina tiene este programa?. Respueta: 3
-* ¿Cuanto espacio ocupa este programa en memoria?. Respuesta: Tiene 3 instrucciones. Cada una ocupa 4 bytes, por tanto en total ocupa: 4*3 = 12 bytes
-* ¿Cuál es la dirección de la primera instrucciónn?. Respuesta: 0x00400000
+* ¿Cuántas instrucciones en código máquina tiene este programa? Respuesta: 3
+* ¿Cuánto espacio ocupa este programa en memoria? Respuesta: tiene 3 instrucciones. Cada una ocupa 4 bytes, por tanto en total ocupa: 4*3 = 12 bytes
+* ¿Cuál es la dirección de la primera instrucción? Respuesta: 0x00400000
 
 ### El mapa de memoria
 
@@ -197,9 +197,9 @@ El RISC-V es de **32 bits**. Eso significa que podemos **acceder** hasta 2 eleva
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/mapa-memoria2.png)
 
-Siempre que trabajemos con direcciones usaremos la **notación hexadeciamal**. Así, la dirección inicial es  **0x00000000** y la final **0xFFFFFFFF**  (que se puede pronunciar con el sonido "fffffffff", indicando que es una dirección muy alta :joy::joy::joy::joy:)
+Siempre que trabajemos con direcciones usaremos la **notación hexadecimal**. Así, la dirección inicial es  **0x00000000** y la final **0xFFFFFFFF**  (que se puede pronunciar con el sonido "fffffffff", indicando que es una dirección muy alta :joy::joy::joy::joy:)
 
-Hay una zona especial, denominada **segmento de código** o **segmento de texto** (text). Es ahí donde se **almacena nuestro programa**. En el simulador RARs empieza en la dirección **0x00400000**. Esa será la dirección de comienzo SIEMPRE. Existen más zonas de la memoria que iremos aprendiendo. El conjunto de todas las direcciones disponibles, y el uso que se hace de ellas se denomina **mapa de memoria**
+Hay una zona especial, denominada **segmento de código** o **segmento de texto** (text). Es ahí donde se **almacena nuestro programa**. En el simulador RARs empieza en la dirección **0x00400000**. Esa será la dirección de comienzo SIEMPRE. Existen más zonas de la memoria que iremos aprendiendo. El conjunto de todas las direcciones disponibles, y el uso que se hace de ellas, se denomina **mapa de memoria**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/mapa-memoria.png)
 
@@ -249,16 +249,16 @@ Lo **ensamblamos** y echamos un primer vistazo al resultado obtenido:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/seg-text-01.png)
 
-Nos fijamos en el **título de la ventana** debajo de la pestaña **Execute**: Dice **Text Segment**. Efectivamente, ahí encontraremos **información** sobre el **segmento de código**: Direcciones, código máquina, Instrucciones en ensamblador, etc...
+Nos fijamos en el **título de la ventana** debajo de la pestaña **Execute**: dice **Text Segment**. Efectivamente, ahí encontraremos **información** sobre el **segmento de código**: direcciones, código máquina, instrucciones en ensamblador, etc.
 
 **Responde** a las siguientes preguntas:
 
 * ¿Cuántas instrucciones tiene ahora nuestro programa?
-* ¿Cual el programa en código máquina?
-* ¿Cuantos bytes de memoria ocupa nuestro programa?
-* ¿Cual es la dirección de la primera instrucción?
+* ¿Cuál el programa en código máquina?
+* ¿Cuántos bytes de memoria ocupa nuestro programa?
+* ¿Cuál es la dirección de la primera instrucción?
 * ¿Cuál es la dirección de la última instrucción?
-* ¿Cual es el último dígito hexadecimal de la dirección de cada instrucción?
+* ¿Cuál es el último dígito hexadecimal de la dirección de cada instrucción?
 
 Esta última pregunta es muy interesante... Vamos a fijarnos en el **último dígito** de la **dirección** de cada **instrucción**:
 
@@ -268,7 +268,7 @@ Son **0**, **4**, **8**, **C**, y **0**... **¡Todos múltiplos de 4!** (Recorde
 
 ### La directiva .text
 
-En los programas que hemos probado hasta ahora, además de los **comentarios** y las **instrucciones**, aparecen unas palabras de color fuxia:
+En los programas que hemos probado hasta ahora, además de los **comentarios** y las **instrucciones**, aparecen unas palabras de color fucsia:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/seg-text-03.png)
 
@@ -309,7 +309,7 @@ Nos aparecerá una ventana donde elegimos el formato para el fichero ejecutable.
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-02.png)
 
-Pinchamos en el botón **Dump to file**. Nos pedirá el nombre (y directorio) del fichero. Escribirmos **contador.hex** y pinchamos en **SAVE**
+Pinchamos en el botón **Dump to file**. Nos pedirá el nombre (y directorio) del fichero. Escribimos **contador.hex** y pinchamos en **SAVE**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-03.png)
 
@@ -331,7 +331,7 @@ Las **instrucciones** ocupan **4 bytes**, y sabemos que **SIEMPRE** están en po
 
 Sin embargo, las **direcciones de memorias** se **refieren** a **1 Byte**, pero las instrucciones ocupan **4 bytes**. Si tomamos como ejemplo la **primera instrucción**, que es **0x00128293**. ¿Cuál de esos cuatro bytes está almacenado en la dirección 0x00400000 y cuáles en las siguientes? 
 
-Esto es una cuestión de **convenio**. Cualquier orden sería válido. El **criterio** que usa el RISC-V es el de [Little endian](https://es.wikipedia.org/wiki/Endianness), que se resumen así: **El byte de menor peso se sitúa SIEMPRE en la dirección menor (la alineada)**
+Esto es una cuestión de **convenio**. Cualquier orden sería válido. El **criterio** que usa el RISC-V es el de [Little endian](https://es.wikipedia.org/wiki/Endianness), que se resume así: **El byte de menor peso se sitúa SIEMPRE en la dirección menor (la alineada)**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/little-endian-02.png)
 
@@ -391,13 +391,13 @@ Ahora **analizamos** los bytes. Buscamos las instrucciones, para ver cómo se ha
 
 Al programar el procesador RISC-V, utilizamos instrucciones en **lenguaje ensamblador**, en vez de usar el **código máquina**. Somos humanos, qué le vamos a hacer :blush: 
 
-Con las **direcciones de memoria** ocurre lo mismo. El procesador usa **direcciones numéricas**, pero son muy complicadas para los humanos. Por ello, cuando nos referimos a **direcciones de memoria** en nuestros programas en ensamblador utilizaremos **etiquetas**, en vez de números
+Con las **direcciones de memoria** ocurre lo mismo. El procesador usa **direcciones numéricas**, pero son muy complicadas para los humanos. Por ello, cuando nos referimos a **direcciones de memoria** en nuestros programas en ensamblador, utilizaremos **etiquetas** en vez de números
 
 En el **programa de ejemplo** del **contador** hemos usado nuestra **primera etiqueta**, aunque no lo sabíamos:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-01.png)
 
-Las **etiquetas** se **definen** poniendo un **nombre** en la parte izquierda terminado en **dos puntos** (:). Cuando el ensamblador encuentra la definición de una **etiqueta nueva**, calcula la **dirección de memoria** de la instrucción a continuacíon de la etiqueta y se la asigna
+Las **etiquetas** se **definen** poniendo un **nombre** en la parte izquierda terminado en **dos puntos** (:). Cuando el ensamblador encuentra la definición de una **etiqueta nueva**, calcula la **dirección de memoria** de la instrucción a continuación de la etiqueta y se la asigna
 
 La etiqueta **bucle** del **ejemplo** del contador  hace referencia a la **dirección de memoria** donde se encuentra la instrucción **addi x5, x5, 1**. Vamos a **ensamblar el programa** y **obtener** empíricamente cuál es esta dirección:
 
@@ -461,7 +461,7 @@ Para **ver** los **valores** de cada etiqueta, **ensamblamos** el programa y le 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-04.png)
 
-En la derecha de la ventana del segmento de código nos aparece una nueva, llamada **Labels**, que contiene las **etiquetas** que hemos definido, junto a sus **direcciones equivalente**
+En la derecha de la ventana del segmento de código nos aparece una nueva, llamada **Labels**, que contiene las **etiquetas** que hemos definido, junto a sus **direcciones equivalentes**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-05.png)
 
@@ -471,7 +471,7 @@ A partir de ahora, si desde el código necesitamos acceder a alguna dirección d
 
 ### Sumando registros. Instrucción add
 
-Vamos a **aprender** nuestra segunda instrucción: **add**. Con ella podemos realizar **sumas entre registros**. La **sintáxis** es:
+Vamos a **aprender** nuestra segunda instrucción: **add**. Con ella podemos realizar **sumas entre registros**. La **sintaxis** es:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/add-01.png)
 
@@ -497,7 +497,7 @@ add x8, x8, x3  #-- x8 = x8 + x3
 * **Multiplicar** por dos el registro x9
 
 ```asm
-add x9,x9,x9  #-- x9 = x9 + x9 = 2 * x9
+add x9, x9, x9  #-- x9 = x9 + x9 = 2 * x9
 ```
 #### Ejemplo: Calcular la suma de los números enteros: 1+2+3+4+...
 
@@ -535,7 +535,7 @@ Lo **ensamblamos**. Vamos a probarlo para comprobar que funciona. **Ejecutamos p
 
 Hemos completado el cálculo del primer término de la serie. El contador (x5) vale 1, y la serie (x6) vale también 1. Hasta aquí todo correcto. Activamos la visualización de los números en **decimal**
 
-Para facilitar la **depuración del código**, vamos establecer un **punto de rupturo** (Breakpoint) en el lugar en el que estamos parados ahora (la instrucción b bucle). De esta forma podemos ejecutar el programa, y cada vez que llegue a ese punto la ejecución se detiene, permitiéndonos analizar la situación. Para **activar el Breakpoin**t hay que pulsar sobre la **casilla de verificación** de la izquierda de la **instrucción b bucle**
+Para facilitar la **depuración del código**, vamos establecer un **punto de ruptura** (Breakpoint) en el lugar en el que estamos parados ahora (la instrucción b bucle). De esta forma podemos ejecutar el programa y, cada vez que llegue a ese punto, la ejecución se detiene, permitiéndonos analizar la situación. Para **activar el Breakpoin**t hay que pulsar sobre la **casilla de verificación** de la izquierda de la **instrucción b bucle**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-02.png)
 
@@ -543,7 +543,7 @@ Ahora pulsamos el **botón de play** para ejecutar el programa. Se ejecuta la si
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-03.png)
 
-**Analizamos** los valores de los registros. El **contador** vale 2 (es el segundo término), y la **suma acumulada** es 3 (1 + 2 = 3). **Repetimos** el proceso varias veces, pulsando el **botón de play** hasta detenermos en un valor cualquiera, por ejemplo cuando el contador vale **10**:
+**Analizamos** los valores de los registros. El **contador** vale 2 (es el segundo término), y la **suma acumulada** es 3 (1 + 2 = 3). **Repetimos** el proceso varias veces, pulsando el **botón de play** hasta detenernos en un valor cualquiera, por ejemplo cuando el contador vale **10**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-04.png)
 
@@ -598,9 +598,9 @@ sub x7, x6, x0  #-- x6 = x6 - 0 = x6
 sub x8, x8, x3  #-- x8 = x8 - x3
 ```
 
-#### Ejemplo: Calcular la serie de los números enteros con signos alternados: 1-2+3-4+5-...
+#### Ejemplo: Calcular la suma de la serie de los números enteros con signos alternados: 1-2+3-4+5-...
 
-Calcularemos la [serie de los enteros con signos alternnados](https://es.wikipedia.org/wiki/1_%E2%88%92_2_%2B_3_%E2%88%92_4_%2B_%C2%B7_%C2%B7_%C2%B7): 1-2+3-4+5-....  Usaremos el mismo enfoque que en el ejemplo anterior: un bucle infinito. En cada vuelta incrementamos el contador, hacemos la suma, volvemos a incrementar el contador y lo restamos. Usaremos el **registro x5** como contador y el **registro x6** es el resultado parcial de la serie
+Calcularemos la [serie de los enteros con signos alternados](https://es.wikipedia.org/wiki/1_%E2%88%92_2_%2B_3_%E2%88%92_4_%2B_%C2%B7_%C2%B7_%C2%B7): 1-2+3-4+5-....  Usaremos el mismo enfoque que en el ejemplo anterior: un bucle infinito. En cada vuelta incrementamos el contador, hacemos la suma, volvemos a incrementar el contador y lo restamos. Usaremos el **registro x5** como contador y el **registro x6** es el resultado parcial de la serie
 
 ```asm
 #-- Programa para calcular la serie infinita de los enteros con signos
@@ -636,7 +636,7 @@ Igual que con el ejemplo anterior, **ensamblamos** y ponemos un **punto de ruptu
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-resta-01.png)
 
-Realizamos **10 iteraciones**, por ejemplo (hasta que x5 valga 20,porque se incrementa de 2 en dos en cada pasada). Obtenemos el resultado **-10**
+Realizamos **10 iteraciones**, por ejemplo (hasta que x5 valga 20, porque se incrementa de 2 en 2 en cada pasada). Obtenemos el resultado **-10**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-resta-02.png)
 
@@ -659,7 +659,7 @@ Con las tres instrucciones que ya conocemos: **addi**, **add** y **sub**, podemo
 f = (a + b) - c + d + 50
 ```
 
-donde las letras *a*, *b*, *c* y *d* representan **variables**, y *f* es el **resultado** 
+donde las letras *a*, *b*, *c*, *d* y *f* representan **variables**, siendo *f* en la que se almacena el **resultado** 
 
 Lo primero que hacemos es elegir qué **registros** van a representar a **cada variable**, incluida la del resultado final *f*:
 
@@ -760,8 +760,8 @@ Es el momento de que **practiques** los conceptos. Resuleve los siguientes ejerc
 ### Ejercicio 1
 
 Abre en el simulador **el programa de la suma de los números enteros**: [suma-enteros.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/download/suma-enteros.s) Responde a las siguientes preguntas:
-1. ¿Cuantas instrucciones en código máquina tiene?
-2. ¿Cuantos bytes de memoria ocupa el programa?
+1. ¿Cuántas instrucciones en código máquina tiene?
+2. ¿Cuántos bytes de memoria ocupa el programa?
 3. **Completa esta tabla**, indicando la instrucción en código máquina y su dirección (alineada)
 
 |  Dirección (alineada) | Instrucción en código máq. |
@@ -808,9 +808,9 @@ Abre en el simulador **el programa de la suma de los números enteros**: [suma-e
 
 1. **Modifica** el programa de la suma de los números enteros ([suma-enteros.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/download/suma-enteros.s)) para realizar la suma de los números pares: 2 + 4 + 6 + 8 + 10 + ....
 
-2. ¿Cuantas instrucciones en código máquina tiene?
+2. ¿Cuántas instrucciones en código máquina tiene?
 
-3. ¿Cuantos bytes de memoria ocupa el programa?
+3. ¿Cuántos bytes de memoria ocupa el programa?
 
 4. **Completa esta tabla**, indicando la instrucción en código máquina y su dirección (alineada)
 
@@ -841,7 +841,7 @@ Abre en el simulador **el programa de la suma de los números enteros**: [suma-e
 
 3. ¿Cuántas instrucciones en código máquina tiene?
 
-4. ¿Cuantos bytes de memoria ocupa el programa?
+4. ¿Cuántos bytes de memoria ocupa el programa?
 
 5. **Completa esta tabla**, indicando la instrucción en código máquina y su dirección (alineada)
 
@@ -900,11 +900,11 @@ Comprueba el resultado para los valores de las variables: a=2, b=4, c=6, d=8, e=
 
 2. ¿Para qué valores se prueba?
 
-3. ¿Cuanto vale el resultado
+3. ¿Cuánto vale el resultado
 
 4. ¿Cuál es el valor del byte de la posición de memoria 0x00400015
 
-5. ¿Cuantos bytes de memoria ocupa este programa?
+5. ¿Cuántos bytes de memoria ocupa este programa?
 
 ### Ejercicio 6
 
@@ -932,7 +932,7 @@ addi x31, x0, 0
 
 ### Ejercicio 7
 
-¿Qué dirección le corresponde a cada etiqueta en este programa?. Completa la tabla
+¿Qué dirección le corresponde a cada etiqueta en este programa? Completa la tabla
 
 ```asm
 	.text 
@@ -973,7 +973,7 @@ last:
 
 ### Ejercicio 8
 
-Sabiendo que el **PC** tiene el valor **0x0040000C**. ¿Qué instrucción de este program es la siguiente que se va a ejecutar?
+Sabiendo que el **PC** tiene el valor **0x0040000C**, ¿qué instrucción de este programa es la siguiente que se va a ejecutar?
 
 ```asm
 
@@ -1003,11 +1003,11 @@ last:
 
 ### Ejercicio 9 
 
-Sabiendo que la **etiqueta b** tiene el valor **0x00502020**. ¿Cual es el valor del resto de etiquetas de este fragmento de programa?. Commpleta la tabla
+Sabiendo que la **etiqueta b** tiene el valor **0x00502020**. ¿Cuál es el valor del resto de etiquetas de este fragmento de programa?. Completa la tabla
 
 ```asm
 
-#----- Fragmento de codigo (No es el principio)
+#----- Fragmento de codigo (no es el principio)
 b:
 	addi x8, x8, 9  
 		
@@ -1048,7 +1048,7 @@ para los siguientes valores de las **variables**:
  
 Así, en la primera iteración se calcula f para los valores: a=1, b=2, c=3, d=4. En la siguiente para a=2, b=3, c=4, d=5...
 
-* ¿Cuánto vale la expresión en la iteración 10?. Simúlalo con breakpoints para comprobarlo
+* ¿Cuánto vale la expresión en la iteración 10? Simúlalo con breakpoints para comprobarlo
 
 # Notas para el profesor:
 * Título informal de la clase: "Calculando expresiones"
