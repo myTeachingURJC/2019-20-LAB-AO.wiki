@@ -166,7 +166,7 @@ Vamos a **revisar** todos estos conceptos usando el simulador RARs
 
 ```asm
 #-- Programa contador
-#-- El registro x5 se incremeta indefinidamente
+#-- El registro x5 se incrementa indefinidamente
 
 	.text
 	
@@ -274,7 +274,7 @@ En los programas que hemos probado hasta ahora, además de los **comentarios** y
 
 Se denominan **directivas**. **NO son instrucciones** para el procesador. Es decir, no generan código máquina. Son **comandos** para dar **información** al programa **ensamblador**
 
-La **directiva .text** sirve para indicar al ensamblador que todo lo que venga a continución se deberá **situar en el segmento de código**. Vamos a probar este programa, que NO tiene instrucciones, sólo comentarios y la directiva .text
+La **directiva .text** sirve para indicar al ensamblador que todo lo que venga a continuación se deberá **situar en el segmento de código**. Vamos a probar este programa, que NO tiene instrucciones, sólo comentarios y la directiva .text
 
 ```
 #-- Probando la directiva .text
@@ -293,11 +293,11 @@ Ahora lo ensamblamos...
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/seg-text-05.png)
 
-**¡¡El segmento de código está vacio!!!** Claro, no hay instrucciones. La directiva .text **NO es una instrucción** del procesador. **NO** genera código máquina
+**¡¡El segmento de código está vacío!!!** Claro, no hay instrucciones. La directiva .text **NO es una instrucción** del procesador. **NO** genera código máquina
 
 ### Obteniendo el código máquina en un fichero
 
-El **codigo máquina** de nuestros programas lo podemos **exportar** a un **fichero**. Esto es muy útil al trabajar con **sistemas reales**, a los que hay que cargarles el código máquina (el programa ejecutable) para que lo ejecuten
+El **código máquina** de nuestros programas lo podemos **exportar** a un **fichero**. Esto es muy útil al trabajar con **sistemas reales**, a los que hay que cargarles el código máquina (el programa ejecutable) para que lo ejecuten
 
 Si tenemos **una placa con un procesador RISC-V** podremos ejecutar nuestros programas en ella. Primero **simulamos** con el RARs para comprobar que todo funciona bien, luego **exportamos** el código máquina y lo **cargamos** en la placa
 
@@ -535,7 +535,7 @@ Lo **ensamblamos**. Vamos a probarlo para comprobar que funciona. **Ejecutamos p
 
 Hemos completado el cálculo del primer término de la serie. El contador (x5) vale 1, y la serie (x6) vale también 1. Hasta aquí todo correcto. Activamos la visualización de los números en **decimal**
 
-Para facilitar la **depuración del código**, vamos establecer un **punto de ruptura** (Breakpoint) en el lugar en el que estamos parados ahora (la instrucción b bucle). De esta forma podemos ejecutar el programa y, cada vez que llegue a ese punto, la ejecución se detiene, permitiéndonos analizar la situación. Para **activar el Breakpoin**t hay que pulsar sobre la **casilla de verificación** de la izquierda de la **instrucción b bucle**
+Para facilitar la **depuración del código**, vamos establecer un **punto de ruptura** (Breakpoint) en el lugar en el que estamos parados ahora (la instrucción b bucle). De esta forma podemos ejecutar el programa y, cada vez que llegue a ese punto, la ejecución se detiene, permitiéndonos analizar la situación. Para **activar el Breakpoint** hay que pulsar sobre la **casilla de verificación** de la izquierda de la **instrucción b bucle**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-02.png)
 
@@ -575,7 +575,7 @@ En esta **animación** vemos el proceso completo de prueba de nuestro programa
 
 ### Restando registros. Instrucción sub
 
-La instrucción para **restar registros** tiene la **misma sintáxis** que la instrucción add:
+La instrucción para **restar registros** tiene la **misma sintaxis** que la instrucción add:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/sub-01.png)
 
@@ -755,7 +755,7 @@ f = (a + b) - c + d + 50
 
 ## Actividades NO guiadas
 
-Es el momento de que **practiques** los conceptos. Resuleve los siguientes ejercicios **utilizando sólo** las instrucciones en ensamblador que conocemos: **add**, **sub**, **addi** y **b**. Como ocurre siempre en programación, la solución de muchos ejercicios no es única. Se puede implementar de múltiples formas
+Es el momento de que **practiques** los conceptos. Resuelve los siguientes ejercicios **utilizando sólo** las instrucciones en ensamblador que conocemos: **add**, **sub**, **addi** y **b**. Como ocurre siempre en programación, la solución de muchos ejercicios no es única. Se puede implementar de múltiples formas
 
 ### Ejercicio 1
 
@@ -863,7 +863,7 @@ Abre en el simulador **el programa de la suma de los números enteros**: [suma-e
 
 ### Ejercicio 4
 
-**Escribe** un programa en **ensamblado**r para calcular la **expresión**:
+**Escribe** un programa en **ensamblador** para calcular la **expresión**:
 
 ```
 f = (a + b + c) - [(d - a) + (e + 3) - 30]
