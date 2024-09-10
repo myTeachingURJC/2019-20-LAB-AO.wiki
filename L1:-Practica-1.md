@@ -40,7 +40,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [Registros](#registros)
     * [El registro x0](#el-registro-x0)
     * [El registro PC: Contador de programa](#el-registro-pc-contador-de-programa)
-  * [Nuestra primera intrucción: addi](#nuestra-primera-intrucci%C3%B3n-addi)
+  * [Nuestra primera instrucción: addi](#nuestra-primera-instrucci%C3%B3n-addi)
   * [Nuestro primero programa](#nuestro-primer-programa)
   * [Un programa contador](#un-programa-contador)
 * [Recopilación de instrucciones hasta el momento](#recopilaci%C3%B3n-de-instrucciones-hasta-el-momento)  
@@ -81,7 +81,7 @@ Estas **actividades** se realizan en vivo. Sigue las **indicaciones del profesor
 share-screen
 ```
 Para visualizar el **escritorio del profesor** ejecutar la aplicación **visor de escritorio**
-* Pincha en el menu superior: **Actividades**
+* Pincha en el menú superior: **Actividades**
 * En la **caja de búsqueda** escribe "Visor": En la izquierda verás el icono: Pínchalo
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-01.png)
@@ -225,7 +225,7 @@ Usando la opción **File/Open** abrimos el fichero **hola_mundo.asm**
 
 Esta acción **analiza** el programa en **ensamblador** y genera el **código máquina**. Esto ya lo veremos, pero el código máquina es el verdadero programa que entiende el procesador, y que se **almacena en memoria**
 
-Para ensamblar pinchamos en la herramienta **Assemble**. Si todo ha ido bien, y el programa no tiene errores de sintáxis, se nos cambia automáticamente a la **pestaña Execute** donde podemos ver el contenido de la **memoria** (aunque por ahora no entendamos nada)
+Para ensamblar pinchamos en la herramienta **Assemble**. Si todo ha ido bien, y el programa no tiene errores de sintaxis, se nos cambia automáticamente a la **pestaña Execute** donde podemos ver el contenido de la **memoria** (aunque por ahora no entendamos nada)
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-06.gif)
 
@@ -324,9 +324,9 @@ Por defecto, los registros los vemos en **hexadecimal**. Pero lo puedes cambiar 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-05.png)
 
-### Nuestra primera intrucción: addi
+### Nuestra primera instrucción: addi
 
-Vamos a estudiar nuestra **primera intrucción** del RISC-V: **addi**. Sirve para asignar a un registro la **suma** de otro registro con una constante. La **sintáxis** de la instrucción es:
+Vamos a estudiar nuestra **primera instrucción** del RISC-V: **addi**. Sirve para asignar a un registro la **suma** de otro registro con una constante. La **sintaxis** de la instrucción es:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/addi-01.png)
 
@@ -450,7 +450,7 @@ Si ejecutamos el programa, sin paso a paso, no veremos nada en el registro, porq
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-07.gif)
 
-Para terminar pichamos en el icono de STOP. Esto para la simulación
+Para terminar pinchamos en el icono de STOP. Esto para la simulación
 
 ## Recopilación de instrucciones hasta el momento
 
@@ -547,8 +547,8 @@ fin:
 # Notas para el profesor
 * Título informal de la clase: "Comienza la aventura..."
 * Nos interesa que tenga una visión física, y de bajo nivel, del computador: La cpu es un chip (que se puede tocar). La memoria también. La E/S en los sistemas empotrados es rudimentaria (ejemplo del contador binario en los LEDs)
-* Para aprener usaremos un simulador, que nos permite "parar el tiempo" y ejecutar instrucciones paso a paso
-* En los sistemas (empotrados) reales el procesador ejecuta millones de instruciones por segundo. Depurar es un infierno...
+* Para aprender usaremos un simulador, que nos permite "parar el tiempo" y ejecutar instrucciones paso a paso
+* En los sistemas (empotrados) reales el procesador ejecuta millones de instrucciones por segundo. Depurar es un infierno...
 
 # Autores
 
