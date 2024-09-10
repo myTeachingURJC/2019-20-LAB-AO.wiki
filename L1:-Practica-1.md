@@ -422,7 +422,7 @@ El siguiente programa implementa un **contador de 32 bits** en el **registro x5*
 
 ```asm
 #-- Programa contador
-#-- El registro x5 se incremeta indefinidamente
+#-- El registro x5 se incrementa indefinidamente
 
 	.text
 	
