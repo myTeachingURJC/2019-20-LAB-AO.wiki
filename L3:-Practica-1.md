@@ -93,7 +93,7 @@ Hemos aprendido que para **cargar un dato** en cualquier registro lo hacemos con
 ```asm
 addi x5, x0, 30   #-- x5 = 30
 ```
-Esta operación de cargar datos en un registro es **MUY HABITUAL**. Por eso se ha creado una **pseudoinstrucción** para ello: **li** (load inmediate). Tiene el siguiente formato:
+Esta operación de cargar datos en un registro es **MUY HABITUAL**. Por eso se ha creado una **pseudoinstrucción** para ello: **li** (load immediate). Tiene el siguiente formato:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/li-01.png)
 
@@ -177,7 +177,7 @@ El RISC-V consigue disminuir el número de instrucciones mediante **dos enfoques
 
 2. **Muchas instrucciones son genéricas**, y agrupan varios casos particulares, dependiendo de los registros usados. Es el caso de *addi* y *add*, que nos permiten hacer **transferencias** entre registros, e **inicializaciones**, además de sumas
 
-En el caso 2, en vez de implementar las **instrucciones particulares**, lo que incrementaría el tamañao del procesador, se ha optado por incluir las **pseudo-instrucciones**, que en realidad son para el **ensamblador**. Desde un punto de vista del programador, son instrucciones "normales". Pero unas se ejecutan directamente en el procesador, y otras las transforma el programa ensamblador en instrucciones reales
+En el caso 2, en vez de implementar las **instrucciones particulares**, lo que incrementaría el tamaño del procesador, se ha optado por incluir las **pseudo-instrucciones**, que en realidad son para el **ensamblador**. Desde un punto de vista del programador, son instrucciones "normales". Pero unas se ejecutan directamente en el procesador, y otras las transforma el programa ensamblador en instrucciones reales
 
 ## El segmento de datos (data)
 
@@ -232,7 +232,7 @@ Lo **ensamblamos** y nos fijamos en la ventana del **segmento de datos**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/data-02.png)
 
-Vemos que las palabras introducidas están **situadas una a continuación de otra**. Como son palabras, están en direcciones de **memoria alinedas**: siempre comienzan en **direcciones múltiplo de 4**:
+Vemos que las palabras introducidas están **situadas una a continuación de otra**. Como son palabras, están en direcciones de **memoria alineadas**: siempre comienzan en **direcciones múltiplo de 4**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/data-03.png)
 
@@ -287,7 +287,7 @@ datos:
 codigo:
 ```
 
-Al ensamblar el programa vemos en la **tabla de símbolo**s que efectivamente la **etiqueta datos** contiene la dirección del **segmento de datos** y la **etiqueta código** la del **segmento de código**
+Al ensamblar el programa vemos en la **tabla de símbolos** que efectivamente la **etiqueta datos** contiene la dirección del **segmento de datos** y la **etiqueta código** la del **segmento de código**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/segmentos.png)
 
@@ -311,7 +311,7 @@ Si observamos el fichero **binario**, desde el terminal con la utilidad **hd**, 
 
 Nuestros programas usan el **segmento de datos** para **leer datos** y **almacenar resultados**. Sólo se puede acceder a memoria usando dos tipos de instrucciones, denominadas **load** y **store**. Los **valores transferidos** pueden ser **palabras** (32 bits), **medias palabras** (16 bits) o **bytes**
 
-* **Instrucciones de load**: Se usan para leer de la memoria un valor y guardarlo en un registroes
+* **Instrucciones de load**: Se usan para leer de la memoria un valor y guardarlo en un registro
   * **lw** (load word): Leer una palabra
   * **lh** (load half-word): Leer una media palabra
   * **lb** (load byte): Leer un byte
@@ -368,7 +368,7 @@ Así, si bien en el programa fuente tenemos **3 instrucciones en ensamblador**, 
 
 ### La instrucción lw
 
-Con esta intrucción **leemos** una palabra de la **memoria** y se almacena en el registro destino indicado. El **formato** es el siguiente:
+Con esta instrucción **leemos** una palabra de la **memoria** y se almacena en el registro destino indicado. El **formato** es el siguiente:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/lw-03.png)
 
@@ -423,7 +423,7 @@ Ahora **ejecutamos** el programa, bien a paso a paso o bien del tirón (porque n
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/lw-02.png)
 
-Efectivamente en el **registro x6** tenemos el valor de la **variable var1**: 0xCAFEBACA. Y el registro x5 tiene su dirección. **¡Ya hemos leido nuestra primera variable!** :smiley:
+Efectivamente en el **registro x6** tenemos el valor de la **variable var1**: 0xCAFEBACA. Y el registro x5 tiene su dirección. **¡Ya hemos leído nuestra primera variable!** :smiley:
 
 ### Suma de dos variables
 
@@ -461,8 +461,8 @@ Lo **ensamblamos** y lo **ejecutamos**. Vemos que en el registro x12 tenemos la 
 
 **RESPONDE A ESTAS PREGUNTAS**:
 
-* ¿Cuantas instrucciones tiene este programa?
-* ¿Cuantos bytes ocupa el código en memoria?
+* ¿Cuántas instrucciones tiene este programa?
+* ¿Cuántos bytes ocupa el código en memoria?
 * ¿Cuántos bytes ocupan las variables?
 
 ### Suma de dos variables (Versión 2)
@@ -501,8 +501,8 @@ b:      .word 30
 
 **RESPONDE A ESTAS PREGUNTAS**:
 
-* ¿Cuantas instrucciones tiene este programa?
-* ¿Cuantos bytes ocupa el código en memoria?
+* ¿Cuántas instrucciones tiene este programa?
+* ¿Cuántos bytes ocupa el código en memoria?
 * ¿Cuántos bytes hemos ahorrado con respecto a la versión anterior?
 
 ### La instrucción sw
@@ -519,7 +519,7 @@ Se accede a la dirección de memoria indicada en el **registro fuente** (RS2) al
   ##-- Almacenar el registro x3 en la dirección x2 + 0
   sw x3, 0(x2)
 
-  ##-- Almacenar el registro x4 en la direcciónn x4 + 4
+  ##-- Almacenar el registro x4 en la dirección x4 + 4
   sw x4, 4(x2)
 ```
 
@@ -554,7 +554,7 @@ suma:   .word 0
 	#-- Leer la variable b
 	lw x11, 4(x5)  #-- x11 = b
 	
-	#-- Hacer la suma y dejar el resutlado en x12
+	#-- Hacer la suma y dejar el resultado en x12
 	add x12, x10, x11  #-- x12 = a + b
 	
 	#-- llevar el resultado a la variable suma
@@ -671,7 +671,7 @@ En esta **animación** se muestra en funcionamiento:
 
 ## Actividades NO guiadas
 
-Para aprender es necesario **practicar**. Es necesario **pensar**. Y cuando una cosa no te salga a la primera, es el momento de volver a pensar. Y volver a intentarlo. Estos ejericios son **muy fáciles**. Están pensados para que organices las ideas. Pero es necesario que los hagas. Tienes que asimilar los conceptos
+Para aprender es necesario **practicar**. Es necesario **pensar**. Y cuando una cosa no te salga a la primera, es el momento de volver a pensar. Y volver a intentarlo. Estos ejercicios son **muy fáciles**. Están pensados para que organices las ideas. Pero es necesario que los hagas. Tienes que asimilar los conceptos
 
 En los ejercicios en los que haya que hacer un programa que **termine**, se deben utilizar las instrucciones:
 
@@ -680,13 +680,13 @@ li a7, 10
 ecall
 ```
 
-Ten en cuenta que estas instrucciones **modifican** el contenido del **registro x17** (ya veremos por qué). Si usas el registro x17 comprueba su valor antes de llamar a estas instrucciones. Todavía no hemos visto qué significa esto (aunque lo podemos intuir), pero hay que usarlar siempre para terminar nuestros programas
+Ten en cuenta que estas instrucciones **modifican** el contenido del **registro x17** (ya veremos por qué). Si usas el registro x17 comprueba su valor antes de llamar a estas instrucciones. Todavía no hemos visto qué significa esto (aunque lo podemos intuir), pero hay que usarla siempre para terminar nuestros programas
 
-Cuando se pide calcular el **tamaño de un programa** en memoria, siempre nos referimos al **código** y No a los datos. Cuando se quiera saber el **tamaño de los datos** se mencionará explícitamente
+Cuando se pide calcular el **tamaño de un programa** en memoria, siempre nos referimos al **código** y NO a los datos. Cuando se quiera saber el **tamaño de los datos** se mencionará explícitamente
 
 ### Ejercicio 1
 
-1. **Escribe** un programa en ensamblador (**init.s**) para inicializar los registros *x5*, *x6*, *x7* y *x8* con los valores *5*, *6*, *7* y *8* respectivamente. Utiliza **li**. Además, estos valores se deben **transferir** a los registros *x15*, *x16*, *x17* y *x18* respectivamente: x15 = x5, x16 = x6, x17 = x7 y x18 = x8. Usa **mv**. Por último el programa termina
+1. **Escribe** un programa en ensamblador (**init.s**) para inicializar los registros *x5*, *x6*, *x7* y *x8* con los valores *5*, *6*, *7* y *8* respectivamente. Utiliza **li**. Además, estos valores se deben **transferir** a los registros *x15*, *x16*, *x17* y *x18* respectivamente: x15 = x5, x16 = x6, x17 = x7 y x18 = x8. Usa **mv**. Por último, el programa termina
 
 2. ¿Cuántas **instrucciones** tiene el programa?
 
@@ -774,7 +774,7 @@ e:
 
 ### Ejercicio 6
 
-1. Haz una **nueva versión** del programa anterior (vardir3.s) que haga lo mismo PERO usando sólo el **registro x5** con la **dirección de la variable a**. Este registro NO se puede modificar, siempre debe contener la dirección de a, y es el **único** que se puede usar para acceder al **resto de variables**. En los registros x10-x13 se deben cargar los valores de las variables a,b,c y d (que valen 1,2,3 y 4) (Igual que en la versión anterior)
+1. Haz una **nueva versión** del programa anterior (vardir3.s) que haga lo mismo PERO usando sólo el **registro x5** con la **dirección de la variable a**. Este registro NO se puede modificar, siempre debe contener la dirección de a, y es el **único** que se puede usar para acceder al **resto de variables**. En los registros x10-x13 se deben cargar los valores de las variables a,b,c y d (que valen 1,2,3 y 4, igual que en la versión anterior)
 
 2. ¿Cuántos bytes ocupa este nuevo programa?
 
@@ -796,9 +796,9 @@ Las variables *a*,*b*,*c*,*d* y *f* están en la memoria, inicializadas con los 
 
 1. **Escribe** un programa (fibonacci.s) que calcule la [sucesión de Fibonacci](https://es.wikipedia.org/wiki/Sucesi%C3%B3n_de_Fibonacci). En las variables **fib0** y **fib1** se deben almacenar los valores iniciales: **0** y **1** y a partir de ellos se calculan el resto de los términos de la sucesión, que se irán almacenando en **palabras consecutivas** de la memoria
 
-El cálculo se realiza **indefinidamente**, usando un **bucle infinito**. Para probarlo coloca un **Breakpoint** y ejecuta el programa manualmente para comprobar que en la memoria aparecen los términos de la sucesión
+El cálculo se realiza **indefinidamente**, usando un **bucle infinito**. Para probarlo, coloca un **Breakpoint** y ejecuta el programa manualmente para comprobar que en la memoria aparecen los términos de la sucesión
 
-2. Quita el breakpoint y dale a **ejecutar**... (Deja configurada el simulador para funcionar a la máxima velocidad). Espera unos 10 segundos. ¿Qué sucede? ¿Sabrías explicar qué ha pasado?
+2. Quita el breakpoint y dale a **ejecutar**... (deja configurada el simulador para funcionar a la máxima velocidad). Espera unos 10 segundos. ¿Qué sucede? ¿Sabrías explicar qué ha pasado?
 
 ### Ejercicio 9 
 
@@ -820,14 +820,14 @@ Las direcciones a comprobar son  4, correspondientes a las palabras 1, 4,5 y 8 d
 
 # Notas para el profesor
 * Título informal de la clase: "Sumando variables..."
-* Nuestro objetivo es entender cómo se realiza la operacion c = a + b, donde a,b y c son VARIABLES almacenadas en memoria
+* Nuestro objetivo es entender cómo se realiza la operación c = a + b, donde a,b y c son VARIABLES almacenadas en memoria
 * Ya sabemos cómo hace el procesador para calcular una expresión sencilla con variables matemáticas: hay que descomponerla en operaciones más sencillas ENTRE REGISTROS
-* ¿Y si estamos programando un juego como el Fornite donde hay que hacer calculos con millones de datos?
+* ¿Y si estamos programando un juego como el Fornite donde hay que hacer cálculos con millones de datos?
 * La información no nos cabe en los registros (sólo hay 32)... necesitamos guardarlo en memoria. Son nuestras variables
-* Ahora la memoria contiene el programa, y también los datos
+* Ahora la memoria contiene el programa y, también, los datos
 * Eso sí, los datos, para usarlos, hay que llevarlos de memoria a registros, realizar el cálculo, y situarlos de vuelta en la memoria... ¡Hay mucho trasiego de datos entre los registros y la memoria!
 * En esta sesión se introducen TODOS los conceptos necesarios para realizar esta transferencia entre memoria y registros 
-* Estos mecanismos nos permite alcanzar nuestro objetivo de realizar el cálculo c = a + b. ¡Cuántas cosas ocurren para que esto se realice! ¡Cuántos conceptos hay involucrados en esta operación tan básica!!
+* Estos mecanismos nos permite alcanzar nuestro objetivo de realizar el cálculo c = a + b. ¡Cuántas cosas ocurren para que esto se realice! ¡Cuántos conceptos hay involucrados en esta operación tan básica!
 
 # Autores
 
