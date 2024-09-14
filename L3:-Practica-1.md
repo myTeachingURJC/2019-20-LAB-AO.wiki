@@ -84,7 +84,7 @@ En el RISC-V todos los cálculos se hacen usando sus **32 registros internos**. 
 
 ## Pseudoinstrucciones li y mv
 
-Para **facilitar** la labor del programador, además de las **instruccions básicas**, se definen **pseudoinstrucciones**. Se trata de instrucciones que el **programa ensamblador** convierte a instrucciones reales del RISC-V. Hay dos que utilizaremos mucho: **li** y **mv**
+Para **facilitar** la labor del programador, además de las **instrucciones básicas**, se definen **pseudoinstrucciones**. Se trata de instrucciones que el **programa ensamblador** convierte a instrucciones reales del RISC-V. Hay dos que utilizaremos mucho: **li** y **mv**
 
 ### li: Carga de un dato inmediato
 
@@ -208,11 +208,11 @@ En este **programa de ejemplo** se inicializa la **primera posición** del **seg
 	.word 0xBEBECAFE
 ```
 
-Este programa **NO** tiene código, por lo que **NO** se generará ningún código máquina. Pero **SI** tiene datos, que deberán estar en el segmento de datos. Cargamos el programa en el **simulador** y le damos a **ensamblar**
+Este programa **NO** tiene código, por lo que **NO** se generará ningún código máquina. Pero **SÍ** tiene datos, que deberán estar en el segmento de datos. Cargamos el programa en el **simulador** y le damos a **ensamblar**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/data-01.png)
 
-En la ventana con la información del **segmento de código** vemos que efectivamente **NO hay nada**. Está vacio. Nos fijamos en la ventana que está debajo: es la **ventana del segmento de datos**. La identificamos porque tiene el título **Data segment**
+En la ventana con la información del **segmento de código** vemos que efectivamente **NO hay nada**. Está vacío. Nos fijamos en la ventana que está debajo: es la **ventana del segmento de datos**. La identificamos porque tiene el título **Data segment**
 
 En la **izquierda** están las **direcciones**, empezando en la **0x10010000**, que ya sabemos que es la **dirección inicial** del **segmento de datos**. En la derecha se encuentran las palabras (de 32 bits) almacenadas en esas posiciones de memoria. Identificamos la que hemos colocado: **0xBEBECAFE**
 
