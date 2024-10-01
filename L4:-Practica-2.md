@@ -64,7 +64,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 ## Introducción
 
-**Nuestros programas** se dividen en **código** y **datos**, ambos almacenados en la **memoria**. Cada uno en su segmento: de código o de datos. Las **instrucciones** del programa se almacenan en el **segmento de código**, y las **variables** en el **segmento de datos**. Nos falta una parte muy importante. ¿Cómo se comunica el procesador con el exterior?. Necesitamos una forma de realizar la **Entrada/Salida** de datos (E/S)
+**Nuestros programas** se dividen en **código** y **datos**, ambos almacenados en la **memoria**. Cada uno en su segmento: de código o de datos. Las **instrucciones** del programa se almacenan en el **segmento de código**, y las **variables** en el **segmento de datos**. Nos falta una parte muy importante. ¿Cómo se comunica el procesador con el exterior? Necesitamos una forma de realizar la **Entrada/Salida** de datos (E/S)
 
 ## Definiendo constantes: Directiva .eqv
 
@@ -108,7 +108,7 @@ bucle:
 	
 ```
 
-**Ensamblamos** el programa, y nos fijamos en la ventana del segmeno de código. Vemos que la instrucción de inicilización que aparece es **li x5, 20**
+**Ensamblamos** el programa, y nos fijamos en la ventana del segmento de código. Vemos que la instrucción de inicialización que aparece es **li x5, 20**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/constante-01.png)
 
@@ -128,7 +128,7 @@ Una manera muy utilizada para **enviar información** hacia el **exterior** es m
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/es-02.png)
 
-El **puerto de salida** del [RISC-V que tenemos en la FPGA](https://github.com/Obijuan/RISC-V-FPGA) está en la dirección **0xFFFF0000**, y los **8 LEDs** están conectados a este puerto. De esta forma, al escribir un valor de 8 bits en esa dirección, aparece en binario en los LEDs. Cada **bit a 1** se correponde con un **LED encendido**, y cada **bit a 0** con un **LED apagado**
+El **puerto de salida** del [RISC-V que tenemos en la FPGA](https://github.com/Obijuan/RISC-V-FPGA) está en la dirección **0xFFFF0000**, y los **8 LEDs** están conectados a este puerto. De esta forma, al escribir un valor de 8 bits en esa dirección, aparece en binario en los LEDs. Cada **bit a 1** se corresponde con un **LED encendido**, y cada **bit a 0** con un **LED apagado**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/es-03.png)
 
@@ -172,7 +172,7 @@ stop:   b stop
 
 Para acceder al puerto de salida definimos el **identificador LEDS**, asociado a la **dirección**. Somos humanos, trabajamos mejor con letras que con números. También definimos otro identificador para el valor a enviar: **VALOR**
 
-El programa funcionaría igual sin estos identifadores, sin embargo es una **buena práctica de programación**: hacen el programa **más legible** y **más fácil** de modificar
+El programa funcionaría igual sin estos identificadores, sin embargo es una **buena práctica de programación**: hacen el programa **más legible** y **más fácil** de modificar
 
 Fíjate en el **final del programa**. En vez de terminar como normalmente hacemos, invocando a las instrucciones "mágicas" de terminación, que veremos más adelante, usamos un **bucle infinito** que **no hace nada**
 
@@ -237,7 +237,7 @@ A través del **puerto de salida** hemos controlado **8 LEDs** que estaban coloc
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/display-01.jpg)
 
-Se inventaron en la **década de los 60s** para mostrar números en las primeras calculadoras electrónicas. Con ellos "dibujamos" los dígitos del **0** al **9**, usando luz. Según qué segmentos se iluminen (1) ó cuales estén apagados (0), se muestran unos dígitos u otros
+Se inventaron en la **década de los 60s** para mostrar números en las primeras calculadoras electrónicas. Con ellos "dibujamos" los dígitos del **0** al **9**, usando luz. Según qué segmentos se iluminen (1) o cuáles estén apagados (0), se muestran unos dígitos u otros
 
 Aunque actualmente tenemos modos más sofisticados de mostrar la información, los **displays de 7 segmentos** se siguen **usando muchísimo** en aparatos electrónicos, como electrodomésticos, despertadores, etc.
 
@@ -411,7 +411,7 @@ La **práctica** hace al ingeniero. Para **dominar** algo, hay que practicarlo. 
  
 ### Ejercicio 2
 
-Los identificadores **definidos** mediante la directiva **.eqv** son muy útiles. Nos permite por ejemplo assignar un **identificador** a un **desplazamiento** de una tabla, para acceder de una forma sencilla a sus elementos. En este programa se define una **tabla de 4 palabra**, con unos valores iniciales
+Los identificadores **definidos** mediante la directiva **.eqv** son muy útiles. Nos permite por ejemplo asignar un **identificador** a un **desplazamiento** de una tabla, para acceder de una forma sencilla a sus elementos. En este programa se define una **tabla de 4 palabra**, con unos valores iniciales
 
 ```asm
 	.eqv E1 0
@@ -444,7 +444,7 @@ tabla:	.word 0xBEBECAFE, 0xFACEB00C, 0x00FABADA, 0xCACABACA
 
 ### Ejercicio 4
 
-**Modifica** el programa del contador del ejercicio 1 para que en vez de almacenar la cuenta en la variale contador, se **envíe** por el **puerto de salida** de la dirección **0xFFFF0000**. Símulalo, coloca un Breakpoint en el bucle principal, y comprueba que en esa dirección se van almacenando los valores de contador
+**Modifica** el programa del contador del ejercicio 1 para que en vez de almacenar la cuenta en la variable contador, se **envíe** por el **puerto de salida** de la dirección **0xFFFF0000**. Simúlalo, coloca un Breakpoint en el bucle principal, y comprueba que en esa dirección se van almacenando los valores de contador
 
 Si este programa se ejecutase en el **RISC-V real** se vería la cuenta en binario en los LEDs (Bueno, en realidad habría que añadir una pausa para ralentizar el micro, pero ya veremos cómo se hace)
 
@@ -458,7 +458,7 @@ Si este programa se ejecutase en el **RISC-V real** se vería la cuenta en binar
 
 ### Ejercicio 7
 
-**Escribe** un programa, similar al del ejercicio 2, donde se defina una tabla con 4 palabras, accesible mediante los identificadores *E1*, *E2*, *E3* y *E4*.  Esta tabla deberá estar inicializada con los valores que hacen aparecer los dígitos 1,2,3 y 4 en el display de 7 segmentos (calculados en el ejericico anterior). El valor de estos dígitos estará definido también con identificadores: DIG1, DIG2, DIG3 y DIG4
+**Escribe** un programa, similar al del ejercicio 2, donde se defina una tabla con 4 palabras, accesible mediante los identificadores *E1*, *E2*, *E3* y *E4*.  Esta tabla deberá estar inicializada con los valores que hacen aparecer los dígitos 1,2,3 y 4 en el display de 7 segmentos (calculados en el ejercicio anterior). El valor de estos dígitos estará definido también con identificadores: DIG1, DIG2, DIG3 y DIG4
 
 El programa leerá cada uno de estos valores de la tabla y los **enviará al display**, uno detrás de otro, de forma que al **simularlo paso a paso** veremos los dígitos 1,2,3 y 4
 
