@@ -32,8 +32,71 @@ El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** 
 
 ### Programa (5 ptos)
 
+Escribe un programa en ensamblador del RISC-V, en el fichero **memory.s**, que calcule la siguiente expresión:
+
+```
+f = x + 2y + 4z
+```
+
+donde `x`,`y`,`z` y `f` son VARIABLES almacenadas en memoria, en el segmento de datos, en ese mismo orden. En la primera dirección del segmento de datos está `x`, luego `y`, seguida de `z` y de `f`.  Las variables `x`,`y` y `z` están inicializadas al valor `1` (Es su valor al arrancar el programa)  
+
+El programa deberá leer las variables `x`, `y`, y `z` de memoria, calcular la expresión, y depositar el resultado en la variable `f` en memoria. Además, deberá sacar este valor por el Display de 7 segmentos derecho, situado en la dirección 0xFFFF0010
+
+## BONUS
+
+Conseguirás este bonus si has obtenido la máxima puntuación (programa perfecto) y si tu programa tiene menos de 16 instrucciones
 
 ## Solución al programa
+
+```asm
+#-- Calcular la expresion: f = x + 2y + 4z
+#-- x,y,z son variables inicializadas a 1 en el segmento de datos
+#-- f es otra variable
+
+	.data
+	
+	#-- Variables (ESPECIFICACIONES)
+x:	.word 1  #-- Inicializada a 1 por ESPECIFICACIONES
+y:	.word 1  #-- Inicializada a 1 por ESPECIFICACIONES
+z:	.word 1  #-- Inicializada a 1 por ESPECIFICACIONES
+f:	.word 0
+
+	.text
+	
+	#-- x1 contiene la direccion de la variable x
+	#-- se usa para acceder a todas ellas
+	la x1,x
+	
+	#-- f = x  + 2y + 4z
+	#  x10  x2   x3   x4
+	
+	#-- Leer x
+	lw x2,0(x1)  #-- x2 = x
+	
+	#-- Leer y. Calcular 2y
+	lw x3,4(x1)  #-- x3 = y
+	add x3,x3,x3 #-- x3 = 2y
+	
+	#-- Leer z. Calcular 4z
+	lw x4,8(x1)  #-- x4 = z
+	add x4,x4,x4 #-- x4 = 2z
+	add x4,x4,x4 #-- x4 = 4z
+	
+	#-- Calculo final: f = x2 + x3 + x4  (x + 2y + 4z)
+	add x10,x2,x3
+	add x10,x10,x4
+	
+	#-- Almacenar la variable f en memoria (12 bytes más arriba de x)
+	sw x10,0xC(x1)
+	
+	#-- Mostrar f en el display de 7 segmentos
+	li x2,0xFFFF0010
+	sw x10,0(x2) 
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
 
 ## Evaluación
 
