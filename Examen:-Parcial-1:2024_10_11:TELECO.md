@@ -1,0 +1,70 @@
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-12-11-Examen-practicas-ASA2/Portada/Portada.png)
+
+# Examen Parcial 1: 2024-10-11. Teleco
+
+* **Tiempo**: 50 minutos 
+* **Descripción**: Examen Parcial 1. Laboratorio. Grados de Telecomunicaciones
+* **Fecha**: 2024/Oct/11
+* **Temario**: Sesiones L1-L4
+  
+## Contenido
+
+* [Enunciado](#enunciado)  
+  * [Test (5 Ptos)](#test-5-ptos)  
+  * [Programa (5 Ptos)](#programa-5-ptos)  
+* [Solución al programa](#soluci%C3%B3n-al-programa)  
+* [Evaluación](#evaluaci%C3%B3n)  
+  * [Test automático](#test-autom%C3%A1tico)  
+* [Autores](#autores)
+* [Licencia](#licencia)
+* [Enlaces](#enlaces)
+
+## Enunciado
+
+El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** y un **programa**
+
+### Test (5 ptos)
+
+* Realizado a través de Aula virtual
+* 10 preguntas tipo test
+* Las respuesats incorrectas restan un 25% del valor de la pregunta
+* Solución disponible en Aula virtual
+
+### Programa (5 ptos)
+
+
+
+
+## Evaluación
+
+La **evaluación** del programa se hace en **dos fases**:
+
+* **Funcionalidad** (2.5 ptos): Se comprueba si el programa funciona, y si **cumple con las especificaciones** (Nombre del fichero correcto, ensablado sin errores, sin errores en tiempo de ejecución, resultado correcto, variables definidas en sus posiciones de memoria especificadas, etc). Esto se hace mediante un **script de test**, que automatiza el proceso. Se quitan puntos según los errores encontrados:
+  * Violación de especificaciones: -0.5
+  * Programa no ensambla: -0.5
+  * Error en tiempo de ejecución al pasar las pruebas: Runtime error: -0.5
+  * Retraso en la entrega: -0.5 
+
+
+* **Código** (2.5 ptos): Se inspecciona visualmente cómo está hecho el código: código limpio, claro, con comentarios, instrucciones correctas, fallos de programación, etc...
+
+### TEST automático
+
+🚧 TODO 🚧
+
+
+# Autores
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Enlaces
+
+* [Documentación de la ABI del RISCV](https://github.com/riscv/riscv-elf-psabi-doc/blob/master/riscv-elf.md)
+* [Simulador RARS, en github](https://github.com/TheThirdOne/rars)
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
