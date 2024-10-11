@@ -44,7 +44,7 @@ El programa deberá leer las variables `x`, `y`, y `z` de memoria, calcular la e
 
 #### BONUS
 
-Conseguirás este bonus si has obtenido la máxima puntuación (programa perfecto) y si tu programa tiene menos de 16 instrucciones
+Conseguirás este bonus si has obtenido la máxima puntuación (programa perfecto) y si tu programa tiene **menos de 16 instrucciones**
 
 ## Solución al programa
 
