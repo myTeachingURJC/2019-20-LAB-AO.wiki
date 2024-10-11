@@ -1,10 +1,10 @@
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-12-11-Examen-practicas-ASA2/Portada/Portada.png)
 
-# Examen Parcial 1: 2024-10-11. Teleco
+# Examen Parcial 1: 2024-10-10. Teleco
 
 * **Tiempo**: 50 minutos 
 * **Descripción**: Examen Parcial 1. Laboratorio. Grados de Telecomunicaciones
-* **Fecha**: 2024/Oct/11
+* **Fecha**: 2024/Oct/10
 * **Temario**: Sesiones L1-L4
   
 ## Contenido
