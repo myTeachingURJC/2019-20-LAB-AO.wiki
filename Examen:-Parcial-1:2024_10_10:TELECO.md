@@ -42,7 +42,7 @@ donde `x`,`y`,`z` y `f` son VARIABLES almacenadas en memoria, en el segmento de 
 
 El programa deberá leer las variables `x`, `y`, y `z` de memoria, calcular la expresión, y depositar el resultado en la variable `f` en memoria. Además, deberá sacar este valor por el Display de 7 segmentos derecho, situado en la dirección 0xFFFF0010
 
-## BONUS
+#### BONUS
 
 Conseguirás este bonus si has obtenido la máxima puntuación (programa perfecto) y si tu programa tiene menos de 16 instrucciones
 
