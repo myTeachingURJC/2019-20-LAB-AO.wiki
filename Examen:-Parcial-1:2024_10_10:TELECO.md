@@ -101,6 +101,7 @@ f:	.word 0
 	li a7, 10
 	ecall
 ```
+Este programa tiene **16 instrucciones**. ¡Cumple el Bonus! 🏅
 
 ## Evaluación
 
