@@ -46,7 +46,9 @@ El programa deberá leer las variables `x`, `y`, y `z` de memoria, calcular la e
 
 Conseguirás este bonus si has obtenido la máxima puntuación (programa perfecto) y si tu programa tiene **menos de 17 instrucciones**
 
-> [!note]
+> ![NOTE]
+> En el enunciado había una errata. Decía **Menos de 16 instrucciones**. Debería decir **Menus de 17 instrucciones**
+> Se tendrá en cuenta en las correcciones
 
 
 ## Solución al programa
