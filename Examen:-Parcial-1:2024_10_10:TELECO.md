@@ -107,7 +107,7 @@ Este programa tiene **16 instrucciones**. ¡Cumple el Bonus! 🏅
 
 La **evaluación** del programa se hace en **dos fases**:
 
-* **Funcionalidad** (2.5 ptos): Se comprueba si el programa funciona, y si **cumple con las especificaciones** (Nombre del fichero correcto, ensablado sin errores, sin errores en tiempo de ejecución, resultado correcto, variables definidas en sus posiciones de memoria especificadas, etc). Esto se hace mediante un **script de test**, que automatiza el proceso. Se quitan puntos según los errores encontrados:
+* **Funcionalidad** (2.5 ptos): Se comprueba si el programa funciona, y si **cumple con las especificaciones** (Nombre del fichero correcto, ensablado sin errores, sin errores en tiempo de ejecución, resultado correcto, variables definidas en sus posiciones de memoria especificadas, etc). Esto se hace mediante un **script de test**, que automatiza el proceso. Se quitan puntos según los **errores** encontrados:
   * Violación de especificaciones: -0.5
   * Programa no ensambla: -0.5
   * Error en tiempo de ejecución al pasar las pruebas: Runtime error: -0.5
@@ -117,7 +117,7 @@ La **evaluación** del programa se hace en **dos fases**:
   * El programa no termina (-0.5): No se llama al servicio exit del sistema operativo para terminar el programa de forma controlada
 
 
-* **Código** (2.5 ptos): Se inspecciona visualmente cómo está hecho el código: código limpio, claro, con comentarios, instrucciones correctas, fallos de programación, etc... Se restan puntos por errores encontrados en el código:
+* **Código** (2.5 ptos): Se inspecciona visualmente cómo está hecho el código: código limpio, claro, con comentarios, instrucciones correctas, fallos de programación, etc... Se restan puntos por **errores** encontrados en el código:
   * No hay instrucción sw para escribir en variable (-0.5)
   * Registros inicializados con CONSTANTES cuando el enunciado pide leerlos de memoria (variables) (-0.5)
   * Código sin sentido (-0.5): Se ha introducido una instrucción, o directiva, que no tiene relación con el enunciado y no se da una explicación explícita de porqué se ha puesto
