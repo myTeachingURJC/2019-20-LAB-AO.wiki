@@ -144,6 +144,7 @@ Parcial1/
 Ejecutamos el script **test.py**:
 
 ```bash
+obijuan@JANEL:~/test/Parcial1/TEST$ python3 test.py
 ────────────────────────────────────────
 ARQUI-BOT
 ────────────────────────────────────────
@@ -152,28 +153,29 @@ ARQUI-BOT
   > OK!
 
 > ✅️ RARS EXISTE
-> ✅️ ../calculo.s existe
-> Probando: ../calculo.s
-> Ejecutando: java -jar rars1_5.jar x10 nc me ic 10000 dump 0x10010000-0x10010010 HexText data.hex dump .text HexText text.hex ../calculo.s
+> ✅️ ../memory.s existe
+> Probando: ../memory.s
+> Ejecutando: java -jar rars1_5.jar x10 nc me ic 10000 dump 0x10010000-0x10010010 HexText data.hex dump .text HexText text.hex ../memory.s
 > ✅️ data.hex generado
-> ✅️ f: 0x1a
-> ✅️ g: 0x17
+> ✅️ x: 0x1
+> ✅️ y: 0x1
+> ✅️ z: 0x1
+> ✅️ f: 0x7
+> Instrucciones totales: 16
 > ✅️ El programa termina llamando a EXIT
-> Instrucciones totales: 14
-> Ciclos de ejecución: 13
+> Ciclos de ejecución: 15
 > Comprobando BONUS...
-  > ✅️ Menos de 15 instrucciones
+  > ✅️ Menos de 17 instrucciones
   > 🎖️  BONUS CONSEGUIDO!!!
 ────────────────────────────────────────
 
+Pulsa ENTER...
+
 ```
 
-Primero comprueba si en el directorio está el fichero rars_1.5.jar. Si no es así, se lo baja del repositorio. A continuación analiza el fichero `calculo.s` y muestra en la salida los resultados
+Primero comprueba si en el directorio está el fichero rars_1.5.jar. Si no es así, el script de test se lo baja del repositorio. A continuación analiza el fichero `memory.s` y muestra en la salida los resultados
 
 El script es muy básico, y no detecta toda la casuistica, pero sí permite detectar las **violaciones de las ESPECIFICACIONES**
-
-🚧 TODO 🚧
-
 
 # Autores
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
