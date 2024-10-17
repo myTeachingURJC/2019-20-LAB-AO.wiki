@@ -120,7 +120,7 @@ La **evaluación** del programa se hace en **dos fases**:
 
 El script de test está disponible, por si quieres probarlo con tus programas para practicar
 
-* **Script de Test**: [test.py](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2024-10-10-P1-TELECO/test.py)  
+* **Script de Test**: [test.py](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2024-10-10-P1-TELECO/test.py)  
 
 #### Preparando el entorno
 
