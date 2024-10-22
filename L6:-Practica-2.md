@@ -89,7 +89,7 @@ Las **cadenas de caracteres** son importantísimas. Toda nuestra comunicación c
 
 ## Definiendo cadenas
 
-Las **cadenas** son **secuencias de caracteres** almacenados en posiciones **consecutivas** de memoria. En las cadenas que utilizaremos cada carácter ocupa **un byte**, y será almacenado por su **código ASCII**. Por tanto, **no usaremos** la letra **ñ** ni vocales son acentos: á, é, í, ó, ú: sólo los caracteres de la **tabla ASCII**
+Las **cadenas** son **secuencias de caracteres** almacenados en posiciones **consecutivas** de memoria. En las cadenas que utilizaremos cada carácter ocupa **un byte**, y será almacenado por su **código ASCII**. Por tanto, **no usaremos** la letra **ñ** ni vocales con acentos: á, é, í, ó, ú: sólo los caracteres de la **tabla ASCII**
 
 Las cadenas las definimos mediante la directiva **.string** (que es un alias de la directiva .asciiz) y su **último elemento** debe ser siempre el **byte 00**. Esto nos permite detectar **dónde** acaba una cadena. Como el resto de datos, las cadenas se almacenan en el **segmento de datos**
 
@@ -116,11 +116,11 @@ Estas cadenas están definidas en **tiempo de compilación**. Es decir, que cuan
 
 ## Almacenamiento de las cadenas en memoria
 
-Las cadenas son **secuencias de bytes**, que se almacenan consecutivamente. Los 8 primeros bytes de la cadena definida en el apartado anterior está almacenada en memoria así:
+Las cadenas son **secuencias de bytes**, que se almacenan consecutivamente. Los 8 primeros bytes de la cadena definida en el apartado anterior están almacenados en memoria así:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/string-02.png)
 
-Cuando lo vemos como **palabras** es cuando el orden nos parece extraño, ya que se utiliza la organización little-endian. Pero esto no es un problema ya que... ¡Las cadenas siempre las trataremos como bytes independientes!
+Cuando lo vemos como **palabras** es cuando el orden nos parece extraño, ya que se utiliza la organización little-endian. Pero esto no es un problema ya que... ¡las cadenas siempre las trataremos como bytes independientes!
 
 Si **volcamos** el segmento de dato en formato **ASCII TEXT**
 
@@ -130,7 +130,7 @@ veremos la memoria volcada como **palabras**. Nos fijamos en que ambas cadenas a
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/string-04.png)
 
-Si lo **exportamos a Binario** y lo vemos con las aplicaciones adecuadas (por ejemplo GHEX o hd en el terminal), como los **datos** se tratan como **bytes** podremos leer los cadenas tal cual están guardadas en memoria
+Si lo **exportamos a Binario** y lo vemos con las aplicaciones adecuadas (por ejemplo GHEX o hd en el terminal), como los **datos** se tratan como **bytes**, podremos leer los cadenas tal cual están guardadas en memoria
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/string-05.png)
 
@@ -175,7 +175,7 @@ Lo **ensamblamos** y lo **ejecutamos**. En la consola vemos la cadena "En un lab
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L06/string-06.png)
 
-**¡¡Ahora ya entendemos totalmente el [ejemplo "Hola Mundo"](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1#probando-el-hola-mundo) que simulamos en la sesión 1!!**. El círculo se ha cerrado, mi joven Padawan... (Recuerda que .asciiz es un alias de .string)
+**¡¡Ahora ya entendemos totalmente el [ejemplo "Hola Mundo"](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1#probando-el-hola-mundo) que simulamos en la sesión 1!!**. El círculo se ha cerrado, mi joven Padawan... (recuerda que .string es un alias de .asciiz)
 
 ## Leyendo cadenas introducidas por el usuario
 
@@ -210,7 +210,7 @@ Vamos a echar un vistazo a **cómo queda** organizado el **segmento de datos**. 
 
 En los **primeros 18 bytes** encontramos que no hay nada: Es el **espacio reservado** para almacenar la cadena que pediremos al usuario. A continuación comienza la cadena que hemos definido en **tiempo de compilación**. Las cadenas son bytes, por lo que pueden comenzar en **cualquier dirección** (no tienen que comenzar en direcciones alineadas)
 
-En esta **figura** se ha representado la memoria **byte** a **byte**, para ver cómo están los datos en el **segmento de datos**: Los primeros 18 bytes están a cero. A partir de la dirección **0x10010012** empieza la cadena **"Nombre?: \0"**
+En esta **figura** se ha representado la memoria **byte** a **byte**, para ver cómo están los datos en el **segmento de datos**: los primeros 18 bytes están a cero. A partir de la dirección **0x10010012** empieza la cadena **"Nombre?: \0"**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/space-02.png)
 
@@ -220,7 +220,7 @@ Para **solicitar una cadena al usuario** invocamos el **servicio ReadString** de
 * **a0**: Dirección de memoria donde situar el primer carácter de la cadena
 * **a1**: Tamaño máximo de la cadena que el usuario puede introducir
 
-Al **invocarlo**, se le solicita la entrada de datos al usuario. Si está activada la opción **Settings/Pop up dialog for syscals** aparecerá una ventana emergente piendo explícitamente la cadena. Si no, aparecerá un cursos parpadeando en la consola. Al devolvernos el control, podremos ver en la memoria lo que ha introducido el usuario
+Al **invocarlo**, se le solicita la entrada de datos al usuario. Si está activada la opción **Settings/Pop up dialog for syscalls** aparecerá una ventana emergente pidiendo explícitamente la cadena. Si no, aparecerá un cursos parpadeando en la consola. Al devolvernos el control, podremos ver en la memoria lo que ha introducido el usuario
 
 En este **programa de ejemplo** se solicita al usuario que **introduzca su nombre**, almacenándose en la cadena **cad1**
 
@@ -271,11 +271,11 @@ cad2:   .string "Nombre?: "
 	ecall
 ```
 
-Lo **ensamblamos** y lo **probamos**. Al ejecutarlo nos pide que **introduzcamos el nombre**. Fíjate que nos dice que la **cantidad máxima de caracteres** a introducir es **17**. Nosotros hemos reservado 18, y se lo hemos pasado como argumento en a1. Hay que tener en cuenta que el **carácter de fin de cadana**: '\0' **FORMA PARTE DE LA CADENA**. Y hay que incluirlo. Por tanto, la cadena sólo puede tener como máximo 17 caracteres y el '\0' (Total: 18 bytes)
+Lo **ensamblamos** y lo **probamos**. Al ejecutarlo nos pide que **introduzcamos el nombre**. Fíjate que nos dice que la **cantidad máxima de caracteres** a introducir es **17**. Nosotros hemos reservado 18, y se lo hemos pasado como argumento en a1. Hay que tener en cuenta que el **carácter de fin de cadena**: '\0' **FORMA PARTE DE LA CADENA**. Y hay que incluirlo. Por tanto, la cadena sólo puede tener como máximo 17 caracteres y el '\0' (Total: 18 bytes)
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/read-string-01.png)
 
-Introducimos el nombre del usuario y **pinchamos en OK** (o si lo hemos hecho desde la consola pulsamos Enter). En el **segmento de datos** veremos que aparece el nombre introducido. Observamos también que se ha **añadido el carácter '\n'** (y por supuesto termina con un '\0')
+Introducimos el nombre del usuario y **pinchamos en OK** (o si lo hemos hecho desde la consola, pulsamos Enter). En el **segmento de datos** veremos que aparece el nombre introducido. Observamos también que se ha **añadido el carácter '\n'** (y por supuesto termina con un '\0')
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/read-string-02.png)
 
@@ -286,7 +286,7 @@ En esta **animación** se muestra el **funcionamiento**:
 
 ## Errores de alineamiento de palabras
 
-Para trabajar con **variables** que son **palabras**, usamos las instrucciones lw/sw. Debe estar situadas en **direcciones alineadas**, o de lo contrario se produce un **error de acceso a memoria**
+Para trabajar con **variables** que son **palabras**, usamos las instrucciones lw/sw. Deben estar situadas en **direcciones alineadas**, o de lo contrario se produce un **error de acceso a memoria**
 
 En este ejemplo se **define** primero una **cadena**, y luego se **reservan 4 bytes** para almacenar una palabra
 
@@ -336,7 +336,7 @@ lw t1, 0(t0)
 ```
 ### Solucionando problemas de alineamiento
 
-Estos **problemas de alineamiento** se solucionas de manera sencilla. Tenemos **varias soluciones**:
+Estos **problemas de alineamiento** se solucionan de manera sencilla. Tenemos **varias soluciones**:
 
 * **Solución 1**: Usar **.word** para definir las palabras
 
@@ -370,7 +370,7 @@ v1:     .word 4
 
 * **Solución 2**: Usar **.align 2** antes de definir la palabra
 
-La directiva .align le dice al ensamblador que la siguiente direción esté alineada. Los distintos tipos de alineamiento se especifican mediante el parámetro de .align (consultar el manual). Así, con 
+La directiva .align le dice al ensamblador que la siguiente dirección esté alineada. Los distintos tipos de alineamiento se especifican mediante el parámetro de .align (consultar el manual). Así, con 
 
 ```asm
    .align 2
@@ -407,7 +407,7 @@ v1:     .space 4
 
 ## Trabajando con bytes
 
-Para trabajar con **cadenas** tenemos que leer **bytes** de memoria, y escribir **bytes** en ella. Los **acceso a memoria** de **tipo byte** los hacemos con las instrucciones **lb** y **sb** (load-byte, store-byte). Son iguales que lw y sw, pero los accesos son sólo a bytes
+Para trabajar con **cadenas**, tenemos que leer **bytes** de memoria y escribir **bytes** en ella. Los **acceso a memoria** de **tipo byte** los hacemos con las instrucciones **lb** y **sb** (load-byte, store-byte). Son iguales que lw y sw, pero los accesos son sólo a bytes
 
 Cuando trabajamos con bytes, las **direcciones puedes ser cualesquiera**, no tienen que estar alineadas
 
@@ -453,7 +453,7 @@ Lo **ensamblamos** y lo **ejecutamos**. Vemos cómo en la consola se imprime una
 
 ### Escritura de bytes: Instrucción sb
 
-La **escribura de un byte** en memoria se hace con la **instrucción sb** (store-byte). En este ejemplo **definimos una cadena**, la **imprimimos**, modificamos su primer carácter y la volvermos a imprimir, para comprobar que efectivamente hemos ***escrito un byte**
+La **escritura de un byte** en memoria se hace con la **instrucción sb** (store-byte). En este ejemplo **definimos una cadena**, la **imprimimos**, modificamos su primer carácter y la volvemos a imprimir, para comprobar que, efectivamente, hemos **escrito un byte**
 
 ```asm
 #-- Ejemplo de escritura de un byte
@@ -523,7 +523,7 @@ Es necesario que las **medias palabras** estén almacenadas en **direcciones mú
 
 ### La directiva .half
 
-Para **definir variables** de tipo **media-palabra** usamos la directiva **.half**. El ensambaldor se encarga de que estén **correstamente alineadas**. En este ejemplo definimos **3 medias palabras**:
+Para **definir variables** de tipo **media-palabra** usamos la directiva **.half**. El ensamblador se encarga de que estén **correctamente alineadas**. En este ejemplo definimos **3 medias palabras**:
 
 ```asm
 #-- Ejemplo de definicion de
@@ -541,14 +541,14 @@ Lo **ensamblamos** y miramos el **segmento de datos**. Ahí están nuestras **me
 
 ### Lectura de medias palabras: Instrucción lh
 
-Para leer una media palabra en un registro usamos la **insrucción lh**. En este ejemplo se **leen 3 medias palabras** y se almacenan en los registros **t1**, **t2** y **t3**
+Para leer una media palabra en un registro usamos la **instrucción lh**. En este ejemplo se **leen 3 medias palabras** y se almacenan en los registros **t1**, **t2** y **t3**
 
 ```asm
 #-- Ejemplo de lectura de medias
 #-- palabras
 
 
-	#-- Código de los servivios del S.O
+	#-- Código de los servicios del S.O
 	.eqv EXIT 10
 
 	.data
@@ -579,7 +579,7 @@ datos:
 	ecall
 ```
 
-Lo **ensamblamos** y lo **ejecutamos**. Vemos que efectivamente, los 16-bits de menor peso de los registros t1,t2 y t3 contienen los valores de las medias palabras que se habían almaceando en memoria: 0xCAFE, 0xBACA y 0xCACA
+Lo **ensamblamos** y lo **ejecutamos**. Vemos que efectivamente, los 16-bits de menor peso de los registros t1,t2 y t3 contienen los valores de las medias palabras que se habían almacenando en memoria: 0xCAFE, 0xBACA y 0xCACA
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/halt-load-1.png)
 
@@ -592,7 +592,7 @@ Para **almacenar** una **media-palabra** se usa la **instrucción sh**. En este 
 #-- palabras en memoria
 
 
-	#-- Código de los servivios del S.O
+	#-- Código de los servicios del S.O
 	.eqv EXIT 10
 
 	.data
@@ -624,7 +624,7 @@ Lo **ensamblamos** y **ejecutamos**. Vemos que se ha transferido la media palabr
 
 Los **periféricos** que tenemos disponibles en la **herramienta Tools/Digital Labs Sim** son **dos displays de 7** segmentos y un **teclado hexadecimal**. Ya sabemos cómo acceder al display derecho. Lo hemos usado con la intrucción sw.  En realidad, el acceso a estos periféricos se hace mediante **4 puertos de tipo byte**. Cada byte tiene una función diferente
 
-En esta figura se muestra el **esquema general**. Hay **3 puertos de salida**, y uno de **entrada**. Todos son de **tipo byte**, accessibles en las direcciones indicadas
+En esta figura se muestra el **esquema general**. Hay **3 puertos de salida**, y uno de **entrada**. Todos son de **tipo byte**, accesibles en las direcciones indicadas
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/perif-01.png)
 
@@ -681,11 +681,11 @@ Se **accede** a ambos displays usando la **dirección base** 0xFFFF0010, y defin
 
 El **teclado** dispone de **dos puertos** de acceso (de 1 byte). Con el puerto de salida (0xFFFF0012) se selecciona la **fila** del teclado que se quiere comprobar. Leyendo del **puerto de entrada** (0xFFFF0014) se obtiene el **código de la tecla** pulsada, ó **0** si no hay ninguna apretada
 
-Para **seleccionar** la fila a comprobar, se usan los **códigos** 1,2,4,y 8, correspondietes a las filas de la **1** a la **4**.  En este ejemplo se lee la **primera fila** del teclado y se carga en el **registro t2** el **código** de la tecla pulsada
+Para **seleccionar** la fila a comprobar, se usan los **códigos** 1,2,4,y 8, correspondientes a las filas de la **1** a la **4**.  En este ejemplo se lee la **primera fila** del teclado y se carga en el **registro t2** el **código** de la tecla pulsada
 
 ```asm
 #-- Ejemplo de lectura de las teclas
-#-- de la primera fila delt eclado
+#-- de la primera fila del teclado
 
 	#-- Direccion BASE
 	.eqv BASE 0xFFFF0010
@@ -723,11 +723,11 @@ bucle:
 	b bucle
 ```
 
-Para **probarlo** lo **ensamblamos**, y **bajamos la velocidad** (Si está a su máxima velocidad el teclado NO funcionará). Le damos al **play** y nos fijamos en el **registro t2**. Cuando no hay ninguna tecla apretada, su valor es **0**. Cuando hay una tecla pulsada (la tecla está en verde) veremos su código
+Para **probarlo** lo **ensamblamos**, y **bajamos la velocidad** (si está a su máxima velocidad el teclado NO funcionará). Le damos al **play** y nos fijamos en el **registro t2**. Cuando no hay ninguna tecla apretada, su valor es **0**. Cuando hay una tecla pulsada (la tecla está en verde) veremos su código
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/perif-03.gif)
 
-Como sólo se está seleccionando la **primera fila**, si se aprieta cualquier tecla que NO esté en esta fila el código leido será 0
+Como sólo se está seleccionando la **primera fila**, si se aprieta cualquier tecla que NO esté en esta fila el código leído será 0
 
 ## La directiva .include
 
@@ -797,13 +797,13 @@ msg1:   .string "HOLA!!"
 
 Presta atención a los **detalles**. Lee los **manuales**. Comprende el **porqué** de las cosas. **Modifica** aquí y allá para ver qué ocurre. No hay código mágico: debes entender lo que significa cada una de las instrucciones que usas. Sólo así lograrás ser un **buen ingeniero**. Un ingeniero al que todos llamen para resolver sus problemas
 
-Y sobre todo. **Practica**. **Practica**. **Practica***
+Y sobre todo. **Practica**. **Practica**. **Practica**
 
 ### Ejercicio 1
 
 1. **Escribe** un programa que almacene, en **tiempo de compilación**, las siguientes tres cadenas en el **segmento de datos**: "Cadena 1", "Cadena 2" y "Cadena 3"
 
-2. ¿Cual es el contenido de la **segunda palabra** del segmento de datos, en ASCII?
+2. ¿Cuál es el contenido de la **segunda palabra** del segmento de datos, en ASCII?
 
 3. ¿Cuántos **bytes** del **segmento de datos** se están usando?
 
@@ -864,9 +864,9 @@ v1:	.byte 0xAA
 ```
 
 
-1. ¿Cual es el **tamaño total** en **bytes** de los **datos** almacenados en el **segmento de datos**?  
+1. ¿Cuál es el **tamaño total** en **bytes** de los **datos** almacenados en el **segmento de datos**?  
 2. ¿Cuántas **palabras** del segmento de datos se están usando?  
-3. ¿Cuales son los **bytes** almacenados?  
+3. ¿Cuáles son los **bytes** almacenados?  
 4. **Ejecuta** el programa. ¿Qué ocurre?  
 5. **Soluciona** el error, pero sólo modificando el **segmento de datos**  
 6. A partir del código original, **soluciona** el error pero sólo modificando el **segmento de código**  
@@ -893,7 +893,7 @@ Para **incrementar** cada carácter hay que cargarlo en un **registro**, sumarle
 
 ### Ejercicio 8
 
-**Escribir** un programa que defina tres variales en la memoria, en este orden. Primero una **palabra** (v1), después una **media palabra** (v2) y finalmente un **byte** (v3). Deben estar **inicializados** con los valores 0xCADACAFE, 0xBACA y 0xEA respectivamente. El programa deberá **incrementar en una unidad** cada una de estas variables, y terminar
+**Escribir** un programa que defina tres variables en la memoria, en este orden. Primero una **palabra** (v1), después una **media palabra** (v2) y finalmente un **byte** (v3). Deben estar **inicializados** con los valores 0xCADACAFE, 0xBACA y 0xEA respectivamente. El programa deberá **incrementar en una unidad** cada una de estas variables, y terminar
 
 ### Ejercicio 9 
 
