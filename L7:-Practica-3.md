@@ -6,7 +6,7 @@
 * **Objetivos de la sesión**:
   * Comprender el concepto de "salto"
   * Aprender cómo el procesador toma decisiones
-  * Saber aplicar las intrustrucciones de salto condicional para:
+  * Saber aplicar las instrucciones de salto condicional para:
     * Hacer bucles que terminen cuando se cumple una condición
     * Comparar valores en los registros
   * Practicar. Practicar. Practicar
@@ -149,7 +149,7 @@ El **funcionamiento** de la **instrucción b** se muestra en este dibujo, donde 
 
 El microprocesador ejecuta las instrucciones desde arriba hasta abajo, comenzando en la dirección **0x00400000**. Al llegar a la dirección **0x00400010** ejecuta el **salto**, por lo que continúa con la ejecución de la instrucción que está en la dirección **0x00400020** (que se corresponde con la etiqueta salta)
 
-Las instrucciones de salto realizan un **salto relativo**, en el que tienen un campo **offset** que indica **cuánto** moverse **hacia adelante**, o **hacia atras** (offset negativo). En el ejemplo 1, el procesador **ha saltado 4 instrucciones** hacia adelante. Como cada instrucción es una **palabra**, se ha hecho un salto hacia adelante de **4 palabras**. Sin embargo, en la **instrucción jal** (que es la que hace realmente el salto), se ha utilizado el offset con valor 0x08. En realidad, la cuenta del offset en el RISC-V se hace en medias-palabras (16 bits). De esta forma, el salto de **4 palabras hacia adelante**, es el mismo que un **salto de 8 medias-palabras**
+Las instrucciones de salto realizan un **salto relativo**, en el que tienen un campo **offset** que indica **cuánto** moverse **hacia adelante**, o **hacia atrás** (offset negativo). En el ejemplo 1, el procesador **ha saltado 4 instrucciones** hacia adelante. Como cada instrucción es una **palabra**, se ha hecho un salto hacia adelante de **4 palabras**. Sin embargo, en la **instrucción jal** (que es la que hace realmente el salto), se ha utilizado el offset con valor 0x08. En realidad, la cuenta del offset en el RISC-V se hace en medias-palabras (16 bits). De esta forma, el salto de **4 palabras hacia adelante**, es el mismo que un **salto de 8 medias-palabras**
 
 ### Juego de instrucciones comprimido
 
@@ -187,11 +187,11 @@ bucle:
 	#-- El codigo que hay aqui nunca se ejecuta
 ```
 
-En esta **animación** se muestra el programa en funcionamiento. El micro ejecuta las instrucciones, una detrás de otra. Al llegar a la última **retrocede 2 instrucciones**, y continua ejecutando
+En esta **animación** se muestra el programa en funcionamiento. El micro ejecuta las instrucciones, una detrás de otra. Al llegar a la última **retrocede 2 instrucciones**, y continúa ejecutando
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-04.gif)
 
-En la **tabla de simbolos podemos** ver la dirección asignada a la **etiqueta bucle**: 0x00400008
+En la **tabla de símbolos** podemos ver la dirección asignada a la **etiqueta bucle**: 0x00400008
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-05.png)
 
@@ -333,7 +333,7 @@ En esta **animación** se muestra el funcionamiento. Primero se asigna el mismo 
 
 La condición de que **dos registros sean diferentes** se comprueba con la **instrucción bne** que realiza un salto si NO son iguales. Es justo la **contraria** de beq
 
-Como **ejemplo** haremos el **mismo ejemplo anterio**r de comparación de dos números, pero usando **bne** en lugar de beq. Si los números son **diferentes**, se imprime el mensaje "DIFERENTES" y si son iguales se imprime "IGUALES"
+Como **ejemplo** haremos el **mismo ejemplo anterior** de comparación de dos números, pero usando **bne** en lugar de beq. Si los números son **diferentes**, se imprime el mensaje "DIFERENTES" y si son iguales se imprime "IGUALES"
 
 Si lo expresásemos en un **lenguaje de alto nivel**, este sería el código:
 
@@ -556,7 +556,7 @@ Al ejecutar el programa obtenemos **16**, que es efectivamente la longitud de la
 
 ### Ejercicio 3
 
-La operación de **comparación de registros** (beq) es muy útil para comprobar si un carácter es uno u otro. En este ejericicio la utilizaremos para comprobar si el **carácter** introducido por el usuario es el '1' ó el '2', y realizar un operacion diferente según su valor
+La operación de **comparación de registros** (beq) es muy útil para comprobar si un carácter es uno u otro. En este ejercicio la utilizaremos para comprobar si el **carácter** introducido por el usuario es el '1' ó el '2', y realizar un operación diferente según su valor
 
 **Escribe** un programa que presente el siguiente **menú**, con dos opciones:
 
@@ -564,7 +564,7 @@ La operación de **comparación de registros** (beq) es muy útil para comprobar
 Menu de opciones
 ================
 1. Incrementar contador
-2.Exit
+2. Exit
 
 Opcion? :
 ```
@@ -589,7 +589,7 @@ Si el usuario introduce el **carácter '2'**, el programa **terminará**, imprim
 EXIT: Terminando el programa
 ```
 
-Si se introduce una **opción no conocida**, se mostrará el sigueinte **mensaje de error**, y se volverá a mostrar el menú de opciones:
+Si se introduce una **opción no conocida**, se mostrará el siguiente **mensaje de error**, y se volverá a mostrar el menú de opciones:
 
 ```
 ERROR: Opcion invalida
@@ -601,7 +601,7 @@ En esta **animación** se muestra el **programa en funcionamiento**. En este eje
 
 ### Ejercicio 4
 
-**Escribe** un programa que pida al usuario que introduzca un **número entero** (n), se **impriman** en pantalla los números de **1** hasta **n**, separados por una el carácter ','y termine. En esta **animación** se muestra un **ejemplo** de funcionamiento del programa. Se ejecuta dos veces. En la primera se introduce **n=5**, y e la segunda **n=10**:
+**Escribe** un programa que pida al usuario que introduzca un **número entero** (n), se **impriman** en pantalla los números de **1** hasta **n**, separados por una el carácter ','y termine. En esta **animación** se muestra un **ejemplo** de funcionamiento del programa. Se ejecuta dos veces. En la primera se introduce **n=5**, y en la segunda **n=10**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/Ej04-1.gif)
 
@@ -631,7 +631,7 @@ En esta **animación** se muestra un ejemplo de funcionamiento
 
 ### Ejercicio 8
 
-**Escribe** un programa para calcular todos los **términos de la serie de fibonacci** hasta el **N**, donde N es una **constante** con el **valor 10**. Los dos primeros términos 0 y 1, se imprimen directamente (como la cadena "0,1,") y el resto los calcula el programa
+**Escribe** un programa para calcular todos los **términos de la serie de Fibonacci** hasta el **N**, donde N es una **constante** con el **valor 10**. Los dos primeros términos 0 y 1, se imprimen directamente (como la cadena "0,1,") y el resto los calcula el programa
 
 Para un valor de la constante **N = 10**, la **salida** del programa es:
 
@@ -641,7 +641,7 @@ Para un valor de la constante **N = 10**, la **salida** del programa es:
 
 **Escribe** un programa que pida al usuario una cadena (de tamaño máximo 1024 bytes) y cuente la cantidad de caracteres 'a' que hay en ella. Ese resultado lo debe mostrar en la consola
 
-Este es una **aminación** con el **funcionamiento** del programa:
+Esta es una **animación** con el **funcionamiento** del programa:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/Ej09-1.gif)
 
@@ -659,12 +659,12 @@ Alguien ha escrito un programa en el simulador RARs, que al ensamblarlo produce 
 
 # Notas para el profesor
 
-* Título informal de la clase: "Esta sí, esta no...." (de la mítica canción de chimo Bayo)
+* Título informal de la clase: "Esta sí, esta no...." (de la mítica canción de Chimo Bayo)
 * Una calculadora hace cálculos
 * Un computador sabemos intuitivamente que "hace más " cosas que una calculadora
-* ¿Qué diferencia a un computador de una calculadora?. Por qué un computador es más "potente" que una calculadora?
-* Un computador tiene la potencia para ejecutar CUALQUIER ALGORITMOS
-* Para ejecutar cualquier algoritmo necesitamos los siguiente:
+* ¿Qué diferencia a un computador de una calculadora? ¿Por qué un computador es más "potente" que una calculadora?
+* Un computador tiene la potencia para ejecutar CUALQUIER ALGORITMO
+* Para ejecutar cualquier algoritmo necesitamos lo siguiente:
 1. Capacidad de hacer cálculos: + (a partir de la operación de suma se obtienen todas las demás)
 2. Capacidad para tener variables: Almacenar en memoria y recuperar de ella 
 3. Entrada/salida (que para nosotros es lo mismo que acceder a "variables" especiales)
@@ -674,7 +674,7 @@ Alguien ha escrito un programa en el simulador RARs, que al ensamblarlo produce 
 1. +: add, addi
 2. var: lw, sw
 3. IF: ?
-* En esta sesión se ven todos los conceptos necesarios para entender cómo los procesadores implementan la instrucción IF, para así tomar decisiones y convertirse en máquinas de turing (es decir, tener la suficiente potencia para ejecutar CUALQUIER ALGORITMO!)
+* En esta sesión se ven todos los conceptos necesarios para entender cómo los procesadores implementan la instrucción IF, para así tomar decisiones y convertirse en máquinas de Turing (es decir, tener la suficiente potencia para ejecutar CUALQUIER ALGORITMO!)
 
 # Autores
 
