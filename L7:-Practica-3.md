@@ -659,7 +659,7 @@ Alguien ha escrito un programa en el simulador RARs, que al ensamblarlo produce 
 
 # Notas para el profesor
 
-* Título informal de la clase: "Esta sí, esta no...." (de la mítica canción de Chimo Bayo)
+* Título informal de la clase: "Tomando decisiones: Esta sí, esta no...." 
 * Una calculadora hace cálculos
 * Un computador sabemos intuitivamente que "hace más " cosas que una calculadora
 * ¿Qué diferencia a un computador de una calculadora? ¿Por qué un computador es más "potente" que una calculadora?
