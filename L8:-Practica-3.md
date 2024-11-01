@@ -87,7 +87,7 @@ Cuando escribimos un caracter con sus **comillas**: 'g', en realidad nos estamos
 
 Desde nuestros programas en ensamblador podemos **referirnos** al código ASCII de cualquier carácter colocando las **comillas simples**. Así por ejemplo, si cargamos en el registro **t0** el valor 'g', el ensamblador sustituye 'g' por su valor ASCII (103 en decimal, 0x67 en hexa)
 
-En este **ejemplo** lo comprobamos. Cargamos en **registro t0** el carácter 'g' y luego llamamos al servicio **PRINT_CHAR** para imprimir el carácter y a **PRINT_INT** para imprimir su **código ASCII**
+En este **ejemplo** lo comprobamos. Cargamos en el **registro t0** el carácter 'g' y luego llamamos al servicio **PRINT_CHAR** para imprimir el carácter y a **PRINT_INT** para imprimir su **código ASCII**
 
 
 ```asm
@@ -108,7 +108,7 @@ msg2:   .string "\nCódigo ASCII: "
 	#--- Cargamos en t0 el código ASCII de un carácter
 	li t0, 'g'
 	
-	#-- En el registro t0 veremos su código ascii (el ensamblador lo convierte)
+	#-- En el registro t0 veremos su código ASCII (el ensamblador lo convierte)
 	#-- Llamamos al servicio PRINT_CHAR para imprimir el caracter
 	
 	#-- Imprimir mensaje 1
@@ -140,14 +140,14 @@ msg2:   .string "\nCódigo ASCII: "
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/ascii-01.png)
 
-En el programa fuente indicamos que queremos cargar en el registro t0 el carácter 'g'. El ensamblador lo convierte a ASCII, y lo que se **almacena en t0** es **103**. Según al servicio que se llame, este número se interpreta de una forma u otra. El servicio **PRINT_CHAR** lo **interpreta como ASCII**, e imprime su carácter equivalente: **'g'**. El servicio **PRINT_INT** lo **interpreta como un número enter**o, imprimiendo en la consola **103**. Pero en todo momento, lo que está almacenado en t0 es el numero 103 en binario **01100111** (0x67)
+En el programa fuente indicamos que queremos cargar en el registro t0 el carácter 'g'. El ensamblador lo convierte a ASCII, y lo que se **almacena en t0** es **103**. Según al servicio que se llame, este número se interpreta de una forma u otra. El servicio **PRINT_CHAR** lo **interpreta como ASCII**, e imprime su carácter equivalente: **'g'**. El servicio **PRINT_INT** lo **interpreta como un número entero**, imprimiendo en la consola **103**. Pero en todo momento, lo que está almacenado en t0 es el numero 103 en binario **01100111** (0x67)
 
 ### Conversión carácter - código ASCII en python
 
-El **intérprete de python** se pueden usar para obtener los códigos ASCII de un carácter, o lo contrarios: el carácter que se corresponde con un código ASCII. Simplemente abrimos el intérprete de python desde un terminal y ejecutamos las siguientes órdenes:
+El **intérprete de python** se pueden usar para obtener los códigos ASCII de un carácter, o lo contrario: el carácter que se corresponde con un código ASCII. Simplemente abrimos el intérprete de python desde un terminal y ejecutamos las siguientes órdenes:
 
 * **ord('g')** : Obtener el código ASCII del carácter g
-* **chr(103)** : Obtener el carácter cuyo código ascii es 103
+* **chr(103)** : Obtener el carácter cuyo código ASCII es 103
 
 ```python
 $ python3
@@ -167,7 +167,7 @@ En esta **animación** se muestra en funcionamiento, usando **ipython3**:
 
 ### Códigos ASCII de los dígitos decimales
 
-Los **dígitos decimales** 0, 1, 2 ... 9 también son **caracteres**. Y por tanto tienen un **código ASCII** asociado. Así, el número 2, es **diferente** del carácter '2'. El primero es un número (0x02) y el segundo es el código ascii asociado al carácter 2: 0x32
+Los **dígitos decimales** 0, 1, 2 ... 9 también son **caracteres**. Y por tanto tienen un **código ASCII** asociado. Así, el número 2, es **diferente** del carácter '2'. El primero es un número (0x02) y el segundo es el código ASCII asociado al carácter 2: 0x32
 
 Los **códigos ASCII** asociados los caracteres '0' al '9' se muestran en esta **tabla**:
 
@@ -235,7 +235,7 @@ Al **imprimir '2'** como número, obtenemos su código ASCII, que es **50** en d
 
 ## Conversiones entre cadenas y números
 
-Las **cadenas** pueden contener cualquier carácter. En muchas ocasiones **contienen dígitos decimales**. Así, por ejemplo, la **cadena "255"** está formada por **3 caracteres** más el '\0' final. NO ES UN NUMERO. En memoria está almacenada de esta forma:
+Las **cadenas** pueden contener cualquier carácter. En muchas ocasiones **contienen dígitos decimales**. Así, por ejemplo, la **cadena "255"** está formada por **3 caracteres** más el '\0' final. NO ES UN NÚMERO. En memoria está almacenada de esta forma:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/conversion-01.png)
 
@@ -273,7 +273,7 @@ Empezaremos primero con la **conversión de dígitos aislados** en sus **número
 
 Para convertir un **carácter ASCII numérico** en el número que representa sólo hay que restar el valor **0x30**, que se corresponde con el carácter ASCII '0'. Así, si queremos convertir el **carácter '1'** en el **número 1**, hay que hacer esta operación:  **'1' - '0'**, que representa la resta de sus códigos ascii: **49 - 48 = 1**
 
-En este programa en ensamblador se muestra un **ejemplo** de conversión del carácter '2' al número 2. El carácter '2' se introduce en el registro **t1** y en el regitros **t2** se deja el resultado de la conversión:
+En este programa en ensamblador se muestra un **ejemplo** de conversión del carácter '2' al número 2. El carácter '2' se introduce en el registro **t1** y en el regitro **t2** se deja el resultado de la conversión:
 
 ```asm
 #-- Ejemplo de conversión de un digito decimal ASCII
@@ -320,7 +320,7 @@ num = 10 * n1 + n0
 
 Donde **n1** es el dígito de las decenas convertido a número y **n0** dígito de las unidades también convertido a número. Por el apartado anterior ya sabemos convertir un dígito a su número
 
-La **operación de multiplicación** en el RISCV es **mul**, y tiene la **misma sintáxis** que la suma add
+La **operación de multiplicación** en el RISCV es **mul**, y tiene la **misma sintaxis** que la suma add
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/mul-01.png)
 
@@ -414,9 +414,9 @@ La **implementación** de este algoritmo se deja como ejercicio (Ejercicio 5)
 
 ## Operaciones con cadenas
 
-Con las **cadenas** se pueden realizar muchas **operaciones** como copiarlas de una parte de memoria a otra, realizar conversiones en ellas (paso a mayúsculas, encriptación...), búsquedas, comprobación de si cumplen alguna propiedad (Por ejemplo si son palíndromos), etc...
+Con las **cadenas** se pueden realizar muchas **operaciones** como copiarlas de una parte de memoria a otra, realizar conversiones en ellas (paso a mayúsculas, encriptación...), búsquedas, comprobación de si cumplen alguna propiedad (por ejemplo, si son palíndromos), etc.
 
-Para realizarlas se declaran uno o más **punteros**, que se van incrementando o decrementando para recorrer la cadena (hacia adelate o hacia atrás)
+Para realizarlas se declaran uno o más **punteros**, que se van incrementando o decrementando para recorrer la cadena (hacia delante o hacia atrás)
 
 ### Manipulación de caracteres
 
@@ -436,13 +436,13 @@ la t0, etiqueta_cadena
 addi t0, t0, 1
 ```
 
-3. **Leer carácter**: Para leer el carácter usamos **load-byte** (lb). Una vez leído en un registro ya podemos tomar decisiones con las instrucciones de **salto condicional** (beq, bne, bgt...)
+3. **Leer carácter**: Para leer el carácter usamos **load-byte** (lb). Una vez leído en un registro, ya podemos tomar decisiones con las instrucciones de **salto condicional** (beq, bne, bgt...)
 
 ```asm
 lb t1, 0(t0)  #-- Leer el caracter en t1
 ```
 
-4. **Modificación del carácter**: Para cambiar el carácter actual hay que hacer un store-byte (sb). Si en el registro t1 tenemos el nuevo carácter a escribir, usamos la instrucciónn:
+4. **Modificación del carácter**: Para cambiar el carácter actual hay que hacer un **store-byte** (sb). Si en el registro t1 tenemos el nuevo carácter a escribir, usamos la instrucciónn:
 
 ```asm
 sb t1, 0(t0) #-- Escribir el carácter de t1 en la posición actual de la cadena
@@ -533,7 +533,7 @@ El proceso de copia se **resume** en este dibujo
 
 Es **muy importante** copiar también el **caracter de terminación** '\0'
 
-Su implementación se deja como **ejericio** (Ejercicio 7)
+Su implementación se deja como **ejercicio** (Ejercicio 7)
 
 ### Palíndromos
 
@@ -669,7 +669,7 @@ En esta **animación** se muestra en funcionamiento. Al introducir la palabra "h
 
 ## Actividades NO guiadas
 
-**Estudia** los ejemplos presentados en esta sesió. **Compréndelos** muy bien. **Modifícalos**. Aplica lo aprendido a resolver los ejercicios. Algunos son muy sencillos, pero en otros tendrás que pensar más. Y tomar decisiones. Y resolver ambigüedades. Recuerda: hay infinitas soluciones. Los problemas se pueden resolver con programas diferentes
+**Estudia** los ejemplos presentados en esta sesión. **Compréndelos** muy bien. **Modifícalos**. Aplica lo aprendido a resolver los ejercicios. Algunos son muy sencillos, pero en otros tendrás que pensar más. Y tomar decisiones. Y resolver ambigüedades. Recuerda: hay infinitas soluciones. Los problemas se pueden resolver con programas diferentes
 
 ### Ejercicio 1
 
