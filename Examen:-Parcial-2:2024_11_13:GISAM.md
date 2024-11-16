@@ -55,7 +55,7 @@ Implementa el programa mediante el **siguiente algoritmo**
 	
 
 ## Bonus: Optimización en tiempo. 
-Suponiendo que cada instrucción tarda un ciclo en ejecutarse, obtendrás este bonus si consigues que el programa tarde **menos de 48 ciclos** al procesar la cadena `     HOLA` (con 5 espacios). Los ciclos los puedes ver en el registro `cycle` de la pestaña **Control and Status** en la parte de la derecha de Rars, al lado de los registros
+Suponiendo que cada instrucción tarda un ciclo en ejecutarse, obtendrás este bonus si consigues que el programa tarde **menos de 48 ciclos** al procesar la cadena "`     HOLA`" (con 5 espacios). Los ciclos los puedes ver en el registro `cycle` de la pestaña **Control and Status** en la parte de la derecha de Rars, al lado de los registros
 
 
 ## Solución
