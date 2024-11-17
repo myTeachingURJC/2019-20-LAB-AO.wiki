@@ -6,7 +6,7 @@
 * **Objetivos de la sesión**:
   * Comprender la división entre **programa principal** y **subrutina** (un nivel)
   * Entender el mecanismos **jal/ret** que permite hacer **subrutinas**
-  * Saber cómo escribir el **programa principal** y las **subrutinas** en **ficheros serparados**
+  * Saber cómo escribir el **programa principal** y las **subrutinas** en **ficheros separados**
   * Aprender a pasar parámetros en el programa principal y la subrutina
   * Conocer el convenio de uso de registros
   * Practicar, practicar, practicar
@@ -86,7 +86,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 ## Introducción
 
-Ya sabemos realizar saltos (condicionales o no) para lograr que el micropocesador ejecute instrucciones situadas en **otras posiciones de memoria**. En esta sesión aprenderemos a hacer **subrutinas**, que son trozos de código que realizan una **función específica**, y que al terminar **devuelven el control** a punto siguiente en el que **fueron invocadas**. Esto es importantísimo, porque nos permite **reutilizar** código fácilmente, y **organizar** nuestros programas. Para resolver un problema complejo, **dividimos** el código en trozos más pequeños: **las subrutinas**
+Ya sabemos realizar saltos (condicionales o no) para lograr que el microprocesador ejecute instrucciones situadas en **otras posiciones de memoria**. En esta sesión aprenderemos a hacer **subrutinas**, que son trozos de código que realizan una **función específica**, y que al terminar **devuelven el control** al punto siguiente en el que **fueron invocadas**. Esto es importantísimo, porque nos permite **reutilizar** código fácilmente, y **organizar** nuestros programas. Para resolver un problema complejo, **dividimos** el código en trozos más pequeños: **las subrutinas**
 
 Las subrutinas es lo que permite que en los **lenguajes de alto nivel** (python, C, Ada, C++...) se implementen **funciones**, **procedimientos** o **métodos**. Por eso usaremos indistintamente los términos **subrutina** o **función** para referirnos al mismo concepto
 
@@ -96,15 +96,15 @@ Las **funciones** tienen dos misiones fundamentales:
 
 * **Organizar y estructurar** nuestro código: Aplicamos la idea de "divide y vencerás". Para resolver un problema complejo lo dividimos en pequeños trozos (funciones). Cada función realiza una operación muy concreta
 
-* **Reutilizar el código**: El mismo código lo podemos invocar desde difentes partes de nuestro programa, ahorrando memoria, y haciendo más fácil el mantenimiento y depuración de los programas
+* **Reutilizar el código**: El mismo código lo podemos invocar desde diferentes partes de nuestro programa, ahorrando memoria, y haciendo más fácil el mantenimiento y depuración de los programas
 
 Esto es válido en **cualquier lenguaje de programación**. Cuando trabajamos en ensamblador, las funciones se llaman **subrutinas**
 
 ## Programa principal y una subrutina
 
-Para compreder el **mecanismo de funcionamiento de las subrutinas** partiremos de lo que ya conocemos e iremos introduciendo el resto de conceptos poco a poco. Partiremos de un **ejemplo** en el que hay que realizar una **tarea genérica** y terminar. Esta tarea puede ser cualquiera, pero la representaremos mediante la **impresión en la consola** del mensaje **"TAREA 1"**
+Para comprender el **mecanismo de funcionamiento de las subrutinas** partiremos de lo que ya conocemos e iremos introduciendo el resto de conceptos poco a poco. Partiremos de un **ejemplo** en el que hay que realizar una **tarea genérica** y terminar. Esta tarea puede ser cualquiera, pero la representaremos mediante la **impresión en la consola** del mensaje **"TAREA 1"**
 
-Vamos ir viendo las diferentes **formas de organizarlo**
+Vamos a ir viendo las diferentes **formas de organizarlo**
 
 ### Programa principal
 
@@ -226,7 +226,7 @@ Como se trata de un ejemplo muy sencillo, y la tarea 1 tiene muy pocas líneas d
 
 El **diseño correcto** es convertir la **tarea 1** en una **función** o **subrutina**: Es un fragmento de código que realiza una **tarea específica**, y que el programa principal debe invocar cuando considere necesario. El nuevo diseño de mi programa está dividido en **dos partes**:
 
-* **El programa principal**: Es el que se comienza a ejecutar, llama a la función tarea1 al comienzo realiza los calculos pertinentes, vuelve a invocar la tarea1 y termina (punto de salida)
+* **El programa principal**: Es el que se comienza a ejecutar, llama a la función tarea1 al comienzo, realiza los cálculos pertinentes, vuelve a invocar la tarea1 y termina (punto de salida)
 * **Una subrutina para realizar la tarea 1**
 
 El **esquema** es el siguiente:
@@ -239,7 +239,7 @@ El **programa principal** realiza el resto de operaciones. Y por último vuelve 
 
 Estas son las **ideas importantes**:
 
-* La **subrutina** tiene un **ÚNICO PUNTO DE ENTRADA**, y un **ÚNICO PUNTO DE SALIDA**.  Por supuesto, igual que ocurre con el programa principal, podría haber varios puntos de salida. Sin embargo, es una **buena práctica de programación** el tener sólo un único puento de salida
+* La **subrutina** tiene un **ÚNICO PUNTO DE ENTRADA**, y un **ÚNICO PUNTO DE SALIDA**.  Por supuesto, igual que ocurre con el programa principal, podría haber varios puntos de salida. Sin embargo, es una **buena práctica de programación** el tener sólo un único punto de salida
 
 * La **subrutina** devuelve el control al punto desde donde fue invocada. Por tanto, existe un mecanismo que debe **recordar** a qué dirección **retornar**. ¿Cuál es este mecanismo?
 
@@ -333,9 +333,9 @@ ret
 
 ### La magia de la instrucción ret
 
-**Ejecutamos** el programa anterior **paso a paso**. La **magia de las subrutina**s está en que al ejecutar la **instrucción ret**, siempre **se retorna a la instrucción siguiente al jal** usado para su invocación. Así, el primer jal está en la línea 19 (Dirección 0x00400000). Se invoca tarea1 y cuando termina devuelve el control a la siguiente instrucción, que está en la línea 27 (Dirección 0x00400004)
+**Ejecutamos** el programa anterior **paso a paso**. La **magia de las subrutinas** está en que al ejecutar la **instrucción ret**, siempre **se retorna a la instrucción siguiente al jal** usado para su invocación. Así, el primer jal está en la línea 19 (dirección 0x00400000). Se invoca tarea1 y cuando termina devuelve el control a la siguiente instrucción, que está en la línea 27 (dirección 0x00400004)
 
-La **siguente instrucción** es otro **jal**, que vuelve a llamar a la **subrutina tarea1**. Al ejecutar el ret, ahora se **devuelve el control** a la instrucción de la línea 30 (dirección 0x00400008)
+La **siguiente instrucción** es otro **jal**, que vuelve a llamar a la **subrutina tarea1**. Al ejecutar el ret, ahora se **devuelve el control** a la instrucción de la línea 30 (dirección 0x00400008)
 
 El **punto de entrada** de la subrutina está dado por la **etiqueta tarea1**, cuyo valor lo podemos ver en la **tabla de símbolos**: 0x00400010
 
@@ -347,7 +347,7 @@ En esta **animación** vemos el proceso de ejecución. Al ejecutar ret, en cada 
 
 ## El registro ra
 
-¿Cuál es el **mecanismo** que permite al procesador **recordar** la **dirección de retorno** al ejecutar ret?. Cada vez que se ejecuta la **instrucción jal**, se guarda la dirección de la siguiente instrucción en el **registro ra** (return address). Al ejecutarse la **instrucción ret**, el procesador salta a la dirección almacenada en ra
+¿Cuál es el **mecanismo** que permite al procesador **recordar** la **dirección de retorno** al ejecutar ret? Cada vez que se ejecuta la **instrucción jal**, se guarda la dirección de la siguiente instrucción en el **registro ra** (return address). Al ejecutarse la **instrucción ret**, el procesador salta a la dirección almacenada en ra
 
 El **registro ra** es en realidad el **registro x1**. Es un registro de propósito general, que se puede usar para cualquier otra cosa. Sin embargo, en la **ABI del RISCV** se ha establecido que **SOLO LO PODEMOS USAR** con este propósito de **almacenar la dirección de retorno**. Por ello, **NO DEBEMOS USARLO NUNCA CON OTROS FINES**
 
@@ -370,7 +370,7 @@ retorno:  #-- Aquí se retorna. Ponemos una etiqueta
 	li a7, EXIT
 	ecall
 	
-#-- PUnto de entrada de la subrutina	
+#-- Punto de entrada de la subrutina	
 subrutina:
 
 	#-- Punto de salida de la subrutina
@@ -379,12 +379,12 @@ subrutina:
 
 Lo **ensamblamos** y nos fijamos en la **tabla de símbolos**:
 
-| Etiqueta | Direccion | Descripción |
+| Etiqueta | Dirección | Descripción |
 |----------|-----------|-------------|
 | retorno  | 0x00400004 | Dirección de retorno (siguiente a jal) |
 | subrutina| 0x0040000c | Punto de entrada de la subrutina |
 
-Al **ejecutarlo paso a paso** vemos lo que ocurre: Con la instrucción **jal subrutina**, se almacena en **ra** la **dirección de retorno**, que es la **0x00400004**, la siguiente al jal
+Al **ejecutarlo paso a paso** vemos lo que ocurre: con la instrucción **jal subrutina**, se almacena en **ra** la **dirección de retorno**, que es la **0x00400004**, la siguiente al jal
 
 El procesador **salta** a la dirección **0x0040000c**, que es el **punto de entrada** de la subrutina. Ahí se encuentra la **instrucción ret**. Al ejecutarla, se realiza un salto a la dirección indicada por ra, con lo cual se retorna
 
@@ -401,14 +401,14 @@ El **salto a la subrutina** se hace mediante la instrucción:
 ```asm
 jal x1,6
 ```
-Esta instrucción significa: Saltar hacia adelante **6 medias palabras** (3 instrucciones) y almacenar en el **registro x1** (que es ra) la dirección siguiente a la propia instrucción jal
+Esta instrucción significa: saltar hacia adelante **6 medias palabras** (3 instrucciones) y almacenar en el **registro x1** (que es ra) la dirección siguiente a la propia instrucción jal
 
 La **instrucción ret** se ha sustituido por:
 
 ```asm
 jalr x0, x1, 0
 ```
-Su significado es: Salta a la dirección dada por el **registro x1 + 0**, y la dirección siguiente a jalr guardarla en x0 (es decir, ignorarla)
+Su significado es: salta a la dirección dada por el **registro x1 + 0**, y la dirección siguiente a jalr guardarla en x0 (es decir, ignorarla)
 
 En realidad, en "humano" la escribimos así:
 
@@ -576,7 +576,7 @@ incrementar:
 
 Sin embargo, tanto el **programa principal** como las subrutinas las podemos colocar en **ficheros separados**. El **ensamblado** se hace de **forma independiente**, cada fichero por separado y un programa llamado **enlazador** (linker) se encarga de unirlos y colocarlos correctamente en memoria
 
-Para realizar la separación en ficheros, hay que usar la **directiva .globl** en el fichero de la **subrutina** para que la etiqueta con su **punto de entrada** sea accesible desde el otro fichero. Así, el ejemplo anterior lo divimos en dos ficheros:
+Para realizar la separación en ficheros, hay que usar la **directiva .globl** en el fichero de la **subrutina** para que la etiqueta con su **punto de entrada** sea accesible desde el otro fichero. Así, el ejemplo anterior lo dividimos en dos ficheros:
 
 * Fichero **incrementar.s**:  contiene la subrutina
 
@@ -643,7 +643,7 @@ incrementar:
 	ecall
 ```
 
-Para que el **simulador** pueda **generar** correctamente el código máquina cuando hay **varios ficheros**, tennemos que **abrir todos los ficheros implicados** (y sólo esos ficheros) en las pestañas del editor y **activar** la opción: **settings/assemble all files currently open**
+Para que el **simulador** pueda **generar** correctamente el código máquina cuando hay **varios ficheros**, tenemos que **abrir todos los ficheros implicados** (y sólo esos ficheros) en las pestañas del editor y **activar** la opción: **settings/assemble all files currently open**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-12.png)
 
@@ -714,10 +714,10 @@ Bien lo podemos poner todo en el **mismo fichero**, o bien lo podemos **separar*
 Los registros **NO PODEMOS** usarlos como queramos, porque hay unos convenios para que podamos reutilizar los programas. La violación de estos convenios se considera un **ERROR GRAVE**, y aunque el programa realice su función correctamente, sería incompatible con el código hecho por otros miembros del equipo
 
 * Sólo se pueden **pasar parámetros** a nuestras subrutinas mediante los **registros a0-a7**. NUNCA lo haremos usando otros registros
-* El paso de parámetros a las subrutinas se hace en orden: El primer argumento se pasa por a0, el segundo por a1, el tercero por a2, etc.
+* El paso de parámetros a las subrutinas se hace en orden: el primer argumento se pasa por a0, el segundo por a1, el tercero por a2, etc.
 * Sólo se pueden **recibir valores de retorno** usando los **registros a0 y a1**
 * Los valores de retorno se hacen en orden. Si la función tiene un único valor de retorno se devuelve por a0. Si tiene dos, el segundo por a1
-* Los **registros s0-s11** son registros **estáticos**. Esto significa que NO se pueden modificar al ejecutar una subrutina: Su valor, antes y depués de llamar a una subrutina tiene que ser el mismo (no puede cambiar)
+* Los **registros s0-s11** son registros **estáticos**. Esto significa que NO se pueden modificar al ejecutar una subrutina: su valor, antes y después de llamar a una subrutina tiene que ser el mismo (no puede cambiar)
 * Los **registros del t0-t6** son **temporales**. Esto significa que tras la llamada a una subrutina debemos suponer que **HAN CAMBIADO**. O dicho de otra manera, si después de llamar a una subrutina usamos los registros temporales, es OBLIGATORIO inicializarlos con algún valor (no podemos dar por supuesto que tienen el mismo valor que antes de llamar a la subrutina)
 * La misma regla anterior se aplica a los **registros a0-a7**: Se consideran temporales, aunque su uso está establecido para el paso de parámetros
 
@@ -733,12 +733,12 @@ El **convenio de uso de registros** es muy sencillo, pero es **traicionero**. A 
 
 ## Actividades NO guiadas
 
-Los conceptos de **subrutina** y **programa principal** son muy importantes. Sólo se llega a comprenderlos correctamente haciendo ejericicios, y practicando mucho. Lo mismo con el **convenio de uso de los registros**. Recuerda: No los puedes usar de cualquier manera. Y es fácil violar estas reglas si no se han practicado mucho
+Los conceptos de **subrutina** y **programa principal** son muy importantes. Sólo se llega a comprenderlos correctamente haciendo ejercicios, y practicando mucho. Lo mismo con el **convenio de uso de los registros**. Recuerda: no los puedes usar de cualquier manera. Y es fácil violar estas reglas si no se han practicado mucho
 
 
 ### Ejercicio 1
 
-1. Se tiene este **programa principal** que imprime en la consola dos mensajes: Uno para indicar que comienza el programa y otro para saludar. Crea una subrutina llamada **saludar**, que se encargue de **imprimir el mensaje del saludo**. El programa principal debe imprimir el primer mensaje, llamar a la subrutina saludar para imprimir el segundo mensaje (el saludo) y terminar. Implementar la subrutina en el **mismo fichero** que el programa principal, con su punto de entrada después del punto de salida del programa principal. Las constantes con los códigos de los servicios del sistema operativo se ha colocado en el fichero **servicios.s**
+1. Se tiene este **programa principal** que imprime en la consola dos mensajes: uno para indicar que comienza el programa y otro para saludar. Crea una subrutina llamada **saludar**, que se encargue de **imprimir el mensaje del saludo**. El programa principal debe imprimir el primer mensaje, llamar a la subrutina saludar para imprimir el segundo mensaje (el saludo) y terminar. Implementar la subrutina en el **mismo fichero** que el programa principal, con su punto de entrada después del punto de salida del programa principal. Las constantes con los códigos de los servicios del sistema operativo se ha colocado en el fichero **servicios.s**
 
 ```asm
 	
@@ -767,17 +767,17 @@ msg_saludo: .string "Hola!\n"
 	ecall
 	#-----------------------------------------
 ```
-2. **Modificar** la implementación para que el **programa principal** se encuentre en un fichero: *Ej1-main1.s* y la **función saludar** en otro: *saludar.s*. Ejecutarlo y comprobar que el funcionamiento es igual. Ambos ficheros tiene que tener las direcivas **.text** y **.data** para indicar al ensamblador qué es **código** y qué son **datos** (dado que ambas partes tienen tanto código como datos) 
+2. **Modificar** la implementación para que el **programa principal** se encuentre en un fichero: *Ej1-main1.s* y la **función saludar** en otro: *saludar.s*. Ejecutarlo y comprobar que el funcionamiento es igual. Ambos ficheros tiene que tener las directivas **.text** y **.data** para indicar al ensamblador qué es **código** y qué son **datos** (dado que ambas partes tienen tanto código como datos) 
 
-3. **Modificar** el programa principal para que **llame a la función saludar 2 veces** y nos aparezca el saludo dos veces por tanto (no usar bucle, sino simplemente llamar a la función dos veces seguidas)
+3. **Modificar** el programa principal para que **llame a la función saludar dos veces** y nos aparezca el saludo dos veces por tanto (no usar bucle, sino simplemente llamar a la función dos veces seguidas)
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/Ej01-3.png)
 
 ### Ejercicio 2
 
-**Escribe** un programa que **pida al usuario** un **número entero**, al que llamaremos **x**. A continuación el programa imprimirán una lína con **x** caracteres '\*' (asteriscos). Así, si se introduce el 10, el programa imprimirá la cadena: "**********"
+**Escribe** un programa que **pida al usuario** un **número entero**, al que llamaremos **x**. A continuación el programa imprimirá una línea con **x** caracteres '\*' (asteriscos). Así, si se introduce el 10, el programa imprimirá la cadena: "**********"
 
-Este programa debe llamar a la **subrutina línea(x)** que recibe como **entrada** el parámetro x (número de asteriscos a imprimir) y no devuelve nada. El **programa principal** pide el número de caracteres al usuario, llama a la **función linea** y termina
+Este programa debe llamar a la **subrutina linea(x)** que recibe como **entrada** el parámetro x (número de asteriscos a imprimir) y no devuelve nada. El **programa principal** pide el número de caracteres al usuario, llama a la **función linea** y termina
 
 Tanto el **programa principal** como la subrutina deben estar en **ficheros separados**
 
@@ -787,9 +787,9 @@ En esta **animación** lo puedes ver en funcionamiento. Se ha ejecutado **2 vece
 
 ### Ejercicio 3
 
-**Modificar** el programa anterior, tanto el **principal** como la subrutina **línea** para que ahora la función línea admita dos parámetros: car,x, siendo *car* el carácter a repetir y *x* el número de repeticiones:
+**Modificar** el programa anterior, tanto el **principal** como la subrutina **linea** para que ahora la función linea admita dos parámetros: car,x, siendo *car* el carácter a repetir y *x* el número de repeticiones:
 
-Este sería el **propotitpo** de la nueva función:
+Este sería el **prototipo** de la nueva función:
 
 * *void linea (char car, int x)*
   El primer argumento es un carácter y el segundo un entero. La función No devuelve nada
@@ -800,7 +800,7 @@ El **programa principal** deberá pedir al usuario que introduzca el carácter y
 
 ### Ejercicio 4
 
-**Escribe** un programa para pedir al usuario una cadena y calcular su longitud. El programa principal pide la cadena al usuario, llama a la función **len**, que es la encargada de calcular la longitud, y se imprime su valor en la consola
+**Escribe** un programa para pedir al usuario una cadena y calcule su longitud. El programa principal pide la cadena al usuario, llama a la función **len**, que es la encargada de calcular la longitud, y se imprime su valor en la consola
 
 La **función len** tiene como **primer argumento** el puntero a la cadena a calcular su longitud y devuelve dicha longitud. El **prototipo** de la función es:
 
@@ -868,7 +868,7 @@ Hacer un **programa principal** que pida al usuario una cadena, llame a la funci
 
 ### Ejercicio 10
 
-**Escribir** la función *atoi*, a la que se le pasa como parámetro el puntero a la cadena, que convierte a número y lo devuelve. Supondremos que la cadena es correcta, y que está formada sólo por los caracteres '0' - '9' (No se hará control de errores). Deberá estar en un fichero separado. El prototipo de la función es:
+**Escribir** la función *atoi*, a la que se le pasa como parámetro el puntero a la cadena, que convierte a número y lo devuelve. Supondremos que la cadena es correcta, y que está formada sólo por los caracteres '0' - '9' (no se hará control de errores). Deberá estar en un fichero separado. El prototipo de la función es:
 
 * int atoi(*cad)
 
@@ -877,7 +877,7 @@ Hacer un **programa principal** que pida al usuario una cadena, llame a la funci
 ![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/L08/Ej05-1.gif)
 
 # Notas para el profesor:
-* Título informa de la clase: "Divide y Vencerás"
+* Título informal de la clase: "Divide y Vencerás"
 * En Ingeniería se usa la técnica de divide y vencerás para abordar proyectos complejos
 * Las cosas grandes se dividen en trocitos más pequeños hasta que son abordables
 * En ingeniería del software la unidad mínima para estructura el código es la función (subrutina)
