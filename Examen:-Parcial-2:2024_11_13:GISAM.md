@@ -151,8 +151,6 @@ La **evaluación** del programa se hace en **dos fases**:
 
 ### TEST automático
 
-🚧 TODO 🚧
-
 El script de test está disponible, por si quieres probarlo con tus programas para practicar
 
 * **Script de Test**: [TEST.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2024-11-13-P2-GISAM/TEST.zip)  
