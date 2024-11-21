@@ -59,6 +59,8 @@ Implementa el programa exclusivamente **siguiendo este algoritmo** (No te invent
 ## Bonus: Optimización en tiempo. 
 Suponiendo que cada instrucción tarda un ciclo en ejecutarse, obtendrás este bonus si consigues que el programa tarde **menos de 50 ciclos** al procesar la cadena "TEST     " (con 5 espacios). Los ciclos los puedes ver en el registro `cycle` de la pestaña **Control and Status** en la parte de la derecha de Rars, al lado de los registros
 
+## Solución
+
 
 ```asm
 # Programa para eliminar los espacios finales de una cadena
