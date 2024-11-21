@@ -32,6 +32,32 @@ El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** 
 
 ### Programa (5 ptos)
 
+Escribe un programa para el procesador RV32I, en el fichero **spacefin.s**. TODAS las constantes de los servicios del sistema operativo
+se deben situar en el fichero **ecall.s**. El resto de constantes, si se necesitan, se pondrán directamente en el archivo del programa
+
+El programa pide una cadena al usuario, elimina los espacios finales, imprime la cadena resultante dos veces seguidas, imprime un asterisco y 
+termina. En este pantallazo se muestra un ejemplo de funcionamiento. El usuario introduce la cadena "TEST    " (con espacios al final), y lo que se imprime es "TESTTEST*" (para verificar que efectivamente los espacios finales se han eliminado). En esta **animación** se muestra un ejemplo de su funcionamiento:
+
+![Animacion FIG](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2024-11-21-P2-TELECO/Animacion.gif)  
+
+Implementa el programa exclusivamente **siguiendo este algoritmo** (No te inventes nada. Céntrate en implementar únicamente lo que se indica en este algoritmo). Este algoritmo **sólo usa una cadena** (NO HAY dos cadenas, una cadena origen y otra destino)
+
+1. Imprimir mensaje para pedir cadena al usuario
+2. Pedir cadena al usuario
+3. Leer el siguiente caracter de la cadena (Inicialmente se lee el primer carácter)
+4. Si este caracter es '\n', saltar al punto 8
+5. Si este caracter es ' ' saltar al punto 8
+6. Pasar al siguiente caracter
+7. Repetir desde el punto 3
+8. Almacenar el caracter '\0' en la posicion actual de la cadena
+8. Imprimir mensaje para el usuario
+10. Imprimir la cadena original, dos veces (ya no tiene espacios finales)
+11. Imprimir un asterisco ('*')
+12. Terminar
+
+
+## Bonus: Optimización en tiempo. 
+Suponiendo que cada instrucción tarda un ciclo en ejecutarse, obtendrás este bonus si consigues que el programa tarde **menos de 50 ciclos** al procesar la cadena "TEST     " (con 5 espacios). Los ciclos los puedes ver en el registro `cycle` de la pestaña **Control and Status** en la parte de la derecha de Rars, al lado de los registros
 
 
 ## Evaluación
