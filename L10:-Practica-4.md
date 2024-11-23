@@ -87,23 +87,23 @@ Para completar el estudio de las **subrutinas**, necesitamos conocer el **mecani
 
 Ya sabemos **dividir** nuestros programas en **dos partes**: el **programa principal** y una **subrutina**, que podemos llamar tantas veces como queramos, y que nos **devolverá el control** al punto siguiente desde donde fue invocada
 
-Para abordar **problemas más complejos**, nos gustaría poder **dividir la subrutina**, a su vez, en **más subrutinas**. Así, tenemos una serie de **subrutinas encadenadas**, unas llamando a otras. Cada vez que llamamos a una subrutina, decimos que **descendemos un nivel de profundidad**. El **programa principal** está en el **Nivel de profundidad 0**. Al llamar a una subrutina, estamos en el **nivel 1**. Si desde el nivel 1, llamamos a otra subrutina, estaremos en el **nivel de pofundidad 2**. Y así sucesivamente
+Para abordar **problemas más complejos**, nos gustaría poder **dividir la subrutina**, a su vez, en **más subrutinas**. Así, tenemos una serie de **subrutinas encadenadas**, unas llamando a otras. Cada vez que llamamos a una subrutina, decimos que **descendemos un nivel de profundidad**. El **programa principal** está en el **Nivel de profundidad 0**. Al llamar a una subrutina, estamos en el **nivel 1**. Si desde el nivel 1, llamamos a otra subrutina, estaremos en el **nivel de profundidad 2**. Y así sucesivamente
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/niveles-01.png)
 
 El **número de niveles** depende del número total de funciones en las que se haya particionado el problema y de cómo están organizadas. Es algo que define el **jefe de proyecto**. Nosotros en esta asignatura nos limitaremos a implementar las subrutinas tal cual nos las pidan
 
-Según el **nivel de profundidad** dónde se encuentra cada función, establecemos la siguiente **clasificación**:
+Según el **nivel de profundidad** donde se encuentra cada función, establecemos la siguiente **clasificación**:
 
 * **Programa principal**: Es el que está en el **Nivel 0**. Se encarga de invocar al resto de funciones
 * **Subrutina Hoja** (o función Hoja): Es una subrutina que NO invoca a más subrutinas. Por tanto está en su último nivel de profundidad
-* **Subrutina intermedia**: Es una subrutina que **NO** es el programa principal **NI una subrutina hoja**. Se encuentran a partir del nivel 1 y relizan al menos una llamada a otra función (que estará en el nivel 2)
+* **Subrutina intermedia**: Es una subrutina que **NO** es el programa principal **NI una subrutina hoja**. Se encuentran a partir del nivel 1 y realizan al menos una llamada a otra función (que estará en el nivel 2)
 
 ## Registros preservados y NO preservados
 
 La **ABI del RISCV** divide los registros en **dos categorías**, según el **comportamiento** que tienen al **invocar** a las **subrutinas**:
 
-* **Registros preservados**:  Su **valor** debe ser el mismo **ANTES** y **DEPUÉS** de realizar la **llamada a la subrutina**. Es decir, son registros que está **prohibida su MODIFCACIÓN** en la subrutina. Se pueden usar dentro de la subrutina, pero sin alterar su valor. Antes de usarlos hay que **guardar su valor en memoria**, y **recuperarlo** antes de retornar de la subrutina. Así, el nivel superior los debe ver como si no se hubiesen modificado nunca
+* **Registros preservados**:  Su **valor** debe ser el mismo **ANTES** y **DESPUÉS** de realizar la **llamada a la subrutina**. Es decir, son registros que está **prohibida su MODIFICACIÓN** en la subrutina. Se pueden usar dentro de la subrutina, pero sin alterar su valor. Antes de usarlos hay que **guardar su valor en memoria**, y **recuperarlo** antes de retornar de la subrutina. Así, el nivel superior los debe ver como si no se hubiesen modificado nunca
 
 Los registros que se **preservan** son los **estáticos**: *s0-s11* y el **puntero de pila**: *sp*
 
@@ -156,13 +156,13 @@ Debido a la existencia de estos dos grupos de registros: los **estáticos** (cuy
 
 ### Trabajando en el programa principal
 
-Los **registros estáticos** los podemos usar a **discreción**. Los temporales también, pero teniendo en cuanta que los tenemos que **INICIALIZAR** siempre después de cada llamada a subrutina
+Los **registros estáticos** los podemos usar a **discreción**. Los temporales también, pero teniendo en cuenta que los tenemos que **INICIALIZAR** siempre después de cada llamada a subrutina
 
 #### Usando registros estáticos en el programa principal
 
 En el **programa principal**, al estar en el **nivel 0**, podemos usar los **registros estáticos** s0-s11 como queramos y cuando queramos. Tenemos garantizado que su valor **NO LO CAMBIARÁ** ninguna subrutina
 
-Así, el siguiente programa de **ejemplo** siempre debería escribir en la consola el **valor 25**, independietemente de cómo esté implementada la subrutina tarea1
+Así, el siguiente programa de **ejemplo** siempre debería escribir en la consola el **valor 25**, independientemente de cómo esté implementada la subrutina tarea1
 
 ```asm
 #-- Ejemplo de programa principal 
@@ -198,14 +198,14 @@ Así, el siguiente programa de **ejemplo** siempre debería escribir en la conso
 msg1:	.string "Tarea 1\n"
 
 	.text
-	#--- PUnto de entrada de la subrutia
+	#--- Punto de entrada de la subrutina
 tarea1:	
 	#-- Imprimir un mensaje
 	la a0, msg1
 	li a7, PRINT_STRING
 	ecall
 
-	#-- Punnto de salida
+	#-- Punto de salida
 	ret	
 ```
 
@@ -213,7 +213,7 @@ El **valor de s0** tras retornar de tarea1 **DEBERÁ SER SIEMPRE** 25. Si result
 
 #### Usando registros temporales el programa principal
 
-Los **registros temporales** (t0-t7, a0-a7) los podemos usar para cualquier **cálculo intermedio**. Lo único que tenemos que tener en cuenta es que **tras realizar una llamada a una subrutia**, el valor que contenían hay que **darlo por perdido**. EN TODOS LOS CASOS. Si no lo suponemos así, estamos violando el convenio (y es un error grave)
+Los **registros temporales** (t0-t7, a0-a7) los podemos usar para cualquier **cálculo intermedio**. Lo único que debemos tener en cuenta es que **tras realizar una llamada a una subrutina**, el valor que contenían hay que **darlo por perdido**. EN TODOS LOS CASOS. Si no lo suponemos así, estamos violando el convenio (y es un error grave)
 
 Este es un **ejemplo** igual que el anterior, pero usando el **registro t0** (que NO preserva su valor). Aunque el programa funciona... ¡ES INCORRECTO! ¡ESTAMOS VIOLANDO EL CONVENIO DE USO DE LOS REGISTROS!!
 
@@ -245,7 +245,7 @@ Este es un **ejemplo** igual que el anterior, pero usando el **registro t0** (qu
 	#--- NOTA: Si ejecutamos este programa, funciona correctamente
 	#-- Se imprime el valor 25
 	#-- Porque la subrutina tarea1 la hemos hecho nosotros 
-	#-- y no se está modificnado t0
+	#-- y no se está modificando t0
 	#-- Pero No podemos suponer que t0 preserva su valor
 	#-- (El convenio nos dice lo contrario)
 	#-- Si quieres tener garantizado que se preserve su valor...
@@ -266,14 +266,14 @@ Este es un **ejemplo** igual que el anterior, pero usando el **registro t0** (qu
 msg1:	.string "Tarea 1\n"
 
 	.text
-	#--- PUnto de entrada de la subrutia
+	#--- Punto de entrada de la subrutina
 tarea1:	
 	#-- Imprimir un mensaje
 	la a0, msg1
 	li a7, PRINT_STRING
 	ecall
 
-	#-- Punnto de salida
+	#-- Punto de salida
 	ret	
 ```
 
@@ -312,7 +312,7 @@ El siguiente código de la subrutina **tarea1** es **INCORRECTO**, porque está 
 msg1:	.string "Tarea 1\n"
 
 	.text
-	#--- PUnto de entrada de la subrutia
+	#--- Punto de entrada de la subrutina
 tarea1:	
 	#-- Imprimir un mensaje
 	la a0, msg1
@@ -327,11 +327,11 @@ tarea1:
 	ret	
 ```
 
-Si necesiamos usar s0 (en este ejemplo no hace falta), hay que guardarlo primero en memoria. La forma exacta de hacerlo será guardándolo en la **pila**. Aquí sólo indicamos en los comentarios lo que habría que hacer:
+Si necesitamos usar s0 (en este ejemplo no hace falta), hay que guardarlo primero en memoria. La forma exacta de hacerlo será guardándolo en la **pila**. Aquí sólo indicamos en los comentarios lo que habría que hacer:
 
 ```asm
 #-- Ejemplo de subrutina
-#-- que respeta el conveniod 
+#-- que respeta el convenio 
 #-- aunque no está implementada todavía
 #-- Es un boceto
 
@@ -349,7 +349,7 @@ Si necesiamos usar s0 (en este ejemplo no hace falta), hay que guardarlo primero
 msg1:	.string "Tarea 1\n"
 
 	.text
-	#--- PUnto de entrada de la subrutia
+	#--- Punto de entrada de la subrutina
 tarea1:	
 	#-- Imprimir un mensaje
 	la a0, msg1
@@ -361,20 +361,20 @@ tarea1:
 	
 	#-- GUARDA S0 EN LA PILA
 	
-	#-- USAR S0. Modifcarlo
+	#-- USAR S0. Modificarlo
 	addi s0,s0,1
 	
 	#-- RECUPERAR s0 de la PILA
 	
-	#-- De esta forma es como si no se hubisese modificado
+	#-- De esta forma es como si no se hubiese modificado
 
-	#-- Punnto de salida
+	#-- Punto de salida
 	ret	
 ```	
 
 #### Usando registros temporales
 
-Los **registros temporales** los usamos para cualquier uso en la subrutina, sin mayor preocupación. Sin embargo, si realizamos una **llamada a subrutia** y tenemos en algún registro temporal un valor que necesitamos más adelante, será necesario guardarlo en la pila, realizar la llamada, y luego recuperarlo de la pila
+Los **registros temporales** los usamos para cualquier uso en la subrutina, sin mayor preocupación. Sin embargo, si realizamos una **llamada a subrutina** y tenemos en algún registro temporal un valor que necesitamos más adelante, será necesario guardarlo en la pila, realizar la llamada, y luego recuperarlo de la pila
 
 Así, el siguiente ejemplo de **subrutina intermedia**, es **INCORRECTO**. El valor del registro t0 se **pierde** al invocar a la subrutina tarea2
 
@@ -396,7 +396,7 @@ Así, el siguiente ejemplo de **subrutina intermedia**, es **INCORRECTO**. El va
 msg1:	.string "Tarea 1\n"
 
 	.text
-	#--- PUnto de entrada de la subrutia
+	#--- Punto de entrada de la subrutina
 tarea1:	
 	#-- Imprimir un mensaje
 	la a0, msg1
@@ -413,7 +413,7 @@ tarea1:
 	#-- darlo por perdido!
 	addi t0,t0,1
 
-	#-- Punnto de salida
+	#-- Punto de salida
 	ret	
 ```
 La solución es **almacenar t0** en la **pila** antes de llamar a la función tarea2 y al retornar **recuperar** el valor de t0. Ya veremos cómo se hace. Pero la solución comentada sería así:
@@ -423,7 +423,7 @@ La solución es **almacenar t0** en la **pila** antes de llamar a la función ta
 #-- que respeta el convenio
 #-- No está implementada, es un boceto de
 #-- lo que se debería hacer para no violar
-#-- el convennio
+#-- el convenio
 	.globl tarea1
 
 	.include "servicios.asm"
@@ -438,7 +438,7 @@ La solución es **almacenar t0** en la **pila** antes de llamar a la función ta
 msg1:	.string "Tarea 1\n"
 
 	.text
-	#--- PUnto de entrada de la subrutia
+	#--- Punto de entrada de la subrutina
 tarea1:	
 	#-- Imprimir un mensaje
 	la a0, msg1
@@ -461,7 +461,7 @@ tarea1:
 	#-- Ahora ya podemos usar su valor normalente
 	addi t0,t0,1
 
-	#-- Punnto de salida
+	#-- Punto de salida
 	ret	
 ```
 
@@ -518,7 +518,7 @@ r0:
 #--------------------------------------------
 	.text
 	
-	#--- PUnto de entrada de la subrutia
+	#--- Punto de entrada de la subrutina
 tarea1:	
 
 	#-- Estamos en el nivel 1
@@ -546,13 +546,13 @@ tarea2:
 	#-- Punto de salida
 	ret
 ```
-Al **ensamblar** y **ejecutar** este programa, vemos que ¡se queda en un **bucle infinito**!. Al realizar la llamada a la segunda subrutina, su dirección de retorno se guarda en ra, **machacando** la anterior, por lo que **NUNCA**¡ retorna al programa principal
+Al **ensamblar** y **ejecutar** este programa, vemos que ¡se queda en un **bucle infinito**!. Al realizar la llamada a la segunda subrutina, su dirección de retorno se guarda en ra, **machacando** la anterior, por lo que **NUNCA** retorna al programa principal
 
 ### ¿Cómo lo solucionamos?
 
-En todas las **subrutinas INTERMEDIAS** (en las hojas no hace falta) hay que **guardar** el contenido del **registro ra** en la **pila** y recuperlo antes de ejecutar la instrucción RET.
+En todas las **subrutinas INTERMEDIAS** (en las hojas no hace falta) hay que **guardar** el contenido del **registro ra** en la **pila** y recuperarlo antes de ejecutar la instrucción RET.
 
-Así, la **plantilla** para que funcione el ejemplo anterior sería así: (no está implementada la solución todavía)
+Así, la **plantilla** para que funcione el ejemplo anterior sería así (no está implementada la solución todavía): 
 
 
 ```asm
@@ -594,11 +594,11 @@ r0:
 #--------------------------------------------
 	.text
 	
-	#--- PUnto de entrada de la subrutia
+	#--- Punto de entrada de la subrutina
 tarea1:	
 
 	#-- Como es una subrutina intermedia
-	#-- tennemos que guardar el regitro RA
+	#-- tenemos que guardar el registro RA
 	#-- en la pila para no perder la direccion 
 	#-- de retorno hacia el nivel anterior
 	
@@ -642,7 +642,7 @@ Este **trozo de memoria** asignado a cada subrutina lo podemos visualizar de est
 
 Sería una posible implementación. Sin embargo, es un gasto excesivo de memoria el asignar una zona a cada subrutina. Si tenemos muchas subrutinas, necesitaríamos mucha memoria
 
-¿Cómo podríamos asignar memoria a cada subrutiana, pero gastando menos? La solución es usar una **pila**. Las subrutinas que están en el mismo nivel pueden **reutilizan la memoria**, ya que mientras se ejecuta una subrutina, las otras de su nivel no tienen que almacenar nada
+¿Cómo podríamos asignar memoria a cada subrutina, pero gastando menos? La solución es usar una **pila**. Las subrutinas que están en el mismo nivel pueden **reutilizar la memoria**, ya que mientras se ejecuta una subrutina, las otras de su nivel no tienen que almacenar nada
 
 En esta figura está representada esta **idea** de un **trozo de memoria** por cada **nivel** de profundidad
 
@@ -656,23 +656,23 @@ Cuando una subrutina retorna, **incrementa** el puntero de pila para que vuelva 
 
 La **pila** es una **zona de memoria** disponible para asignar a las **subrutinas**. Cada subrutina tiene **su propia zona de pila** en exclusividad: una zona de memoria sólo para ella, para **almacenar** la **dirección de retorno**,  el contenido de los **registros** que se quieren preservar y las **variables locales**
 
-La pila se sitúa en las **zonas altas** de la memoria y crece hacia las direcciones bajas. Su **tamaño es variable**. Inicialmente es de 0 palabras. Cada vez que una subrutina necesita la pila, crea su zona en ella, incrementando el tamaño. Al terminar de ejecutarse la subrutina se recupera el espacio. Este es el **mapa de memoria**:
+La pila se sitúa en las **zonas altas** de la memoria y crece hacia las direcciones bajas. Su **tamaño es variable**. Inicialmente es de 0 palabras. Cada vez que una subrutina necesita la pila, crea su zona en ella, incrementando el tamaño. Al terminar de ejecutarse la subrutina, se recupera el espacio. Este es el **mapa de memoria**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/pila-01.png)
 
-Para **gestionar** la pila se usa el **registro sp** (stack pointer, X2). NO SE PUEDE USAR PARA OTRA COSA. Su uso es exclusivo para la pila. El registro sp apunta siempre a la **cima** de la pila: su último elemento introducido
+Para **gestionar** la pila se usa el **registro sp** (stack pointer, x2). NO SE PUEDE USAR PARA OTRA COSA. Su uso es exclusivo para la pila. El registro sp apunta siempre a la **cima** de la pila: su último elemento introducido
 
 ### Creación y liberación de la pila en las subrutinas
 
-Cada vez que una **subrutina** necesita usar la pila, tiene reservar espacio. Esto lo hace **decrementando el registro sp** en el **tamaño en bytes** que se quiere para su pila. Sólo se pueden usar valores **múltiplos de 16 bytes** (4 palabras). Típicamente usaremos pilas de **16 bytes** (4 palabras) ó **32 bytes** (8 palabras)
+Cada vez que una **subrutina** necesita usar la pila, tiene reservar espacio. Esto lo hace **decrementando el registro sp** en el **tamaño en bytes** que se quiere para su pila. Sólo se pueden usar valores **múltiplos de 16 bytes** (4 palabras). Típicamente usaremos pilas de **16 bytes** (4 palabras) o **32 bytes** (8 palabras)
 
 Así, si hay varias **subrutinas encadenadas**, la pila **crecerá**. Cada zona de la pila es exclusiva de cada subrutina. En este dibujo se muestra el crecimiento de la pila cuando se han **encadenado N subrutinas**
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L09/pila-02.png)
 
-El **esquema de creación** de la pila será siempre el mismo, aunque el **tamaño** se puede variar: Se decrementa el registro sp al comenzar, y se vuelve a su valor original antes de retornar
+El **esquema de creación** de la pila será siempre el mismo, aunque el **tamaño** se puede variar: se decrementa el registro sp al comenzar, y se vuelve a su valor original antes de retornar
 
-Este es un ejemplo en el que se **reserva** espacio para **4 palabras** (16 bytes). Pero se podría utilizar cualquier múltiplo de 16: 32, 48, 64.... según el espacio que necesitemos
+Este es un ejemplo en el que se **reserva** espacio para **4 palabras** (16 bytes). Pero se podría utilizar cualquier múltiplo de 16: 32, 48, 64... según el espacio que necesitemos
 
 ```asm
 #-- Comienzo de la subrutina
@@ -694,14 +694,14 @@ ret
 Una vez creada la pila, lo primero que se hace es **almacenar el registro ra**, que contiene la **dirección de retorno** a la subrutina anterior. Antes de terminar la subrutina, se **recupera** este valor y se retorna. Así, el esquema de uso de la pila queda así. Reservamos espacio para 4 palabras:
 
 ```asm
-#-- Comienzo subruina
+#-- Comienzo subrutina
 addi sp, sp, -16
 sw ra, 12(sp) #-- Guardar registro ra en la pila
 .
 #-- Instrucciones de la subrutina
 .
 #-- Fin de la subrutina
-lw ra, 12(sp) #-- Recurperar el registro ra de la pila
+lw ra, 12(sp) #-- Recuperar el registro ra de la pila
 addi sp, sp, 16
 ret
 ```
@@ -710,17 +710,17 @@ Este es el **aspecto de la pila** de una subrutina de **nivel 1**: tiene espacio
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/pila-02.png)
 
-Si necesitamos una pila de mayor tamaño, usamos unas de **32 bytes**:
+Si necesitamos una pila de mayor tamaño, usamos una de **32 bytes**:
 
 ```asm
-#-- Comienzo subruina
+#-- Comienzo subrutina
 addi sp, sp, -32
 sw ra, 28(sp) #-- Guardar registro ra en la pila
 .
 #-- Instrucciones de la subrutina
 .
 #-- Fin de la subrutina
-lw ra, 28(sp) #-- Recurperar el registro ra de la pila
+lw ra, 28(sp) #-- Recuperar el registro ra de la pila
 addi sp, sp, 32
 ret
 ```
@@ -731,7 +731,7 @@ El mapa de los offset es el siguiente. Ahora tenemos espacio para guardar **8 pa
 
 ### Ejemplo: Llamada a subrutina del nivel 2
 
-Ahora ya podemos **solucionar el problema** que nos encontramos anteriormente: Cómo invocar a la subrutina de nivel 2. Esta solución es válida para encadenar N subrutinas. Lo que tenemos que hacer es **crear una pila** para la subrutina del **nivel 1**, para almacenar el **registro ra**.  NO es necesario crearla para la subrutina de nivel 2, ya que es una **función hoja** y no llama a ninguna otra
+Ahora ya podemos **solucionar el problema** que nos encontramos anteriormente: cómo invocar a la subrutina de nivel 2. Esta solución es válida para encadenar N subrutinas. Lo que tenemos que hacer es **crear una pila** para la subrutina del **nivel 1**, para almacenar el **registro ra**.  NO es necesario crearla para la subrutina de nivel 2, ya que es una **función hoja** y no llama a ninguna otra
 
 ```asm
 #-- Ejemplo de profundidad 2
@@ -772,7 +772,7 @@ r0:
 #--------------------------------------------
 	.text
 	
-	#--- PUnto de entrada de la subrutia
+	#--- Punto de entrada de la subrutina
 tarea1:	
 
 	#-- Crear la pila mínima: 16 bytes
@@ -817,11 +817,11 @@ tarea2:
 	ret  
 ```
 
-**Ensamblamos** y **Ejecutamos** el programa paso a paso. Ahora ya finaliza correctamente. Retorna sin problemas al programa principal. Ya no hya bucle infinito
+**Ensamblamos** y **ejecutamos** el programa paso a paso. Ahora ya finaliza correctamente. Retorna sin problemas al programa principal. Ya no hay bucle infinito
 
 ## Ejemplo: Función de impresión de mensaje de error
 
-Partimos de la **función linea(num)** que imprime tantos caracteres **asterisco** (*) como indique su parámetro **num**. Esta función se propuso en el **ejericio 2** de la sesión anterior. La subrutina, guardada en su propio fichero, es esta:
+Partimos de la **función linea(num)** que imprime tantos caracteres **asterisco** (*) como indique su parámetro **num**. Esta función se propuso en el **ejercicio 2** de la sesión anterior. La subrutina, guardada en su propio fichero, es esta:
 
 ```asm
 #-----------------------------------------------------
@@ -870,7 +870,7 @@ fin:
 
 Definimos la subrutina *void print_error(pcad)* de forma que se **imprima el mensaje** apuntado por su parámetro **pcad**, enmarcado en una línea superior de 40 asteriscos y una línea inferior de también 40 asteriscos. Debe estar en su propio fichero
 
-Por último, el programa principa llama dos veces a la subrutina print_error(), con la cadena "MENSAJE DE ERROR". De esta forma, al ejecutar el programa principal, debe aparecer en la consola lo siguiente:
+Por último, el programa principal llama dos veces a la subrutina print_error(), con la cadena "MENSAJE DE ERROR". De esta forma, al ejecutar el programa principal, debe aparecer en la consola lo siguiente:
 
 ```
 ****************************************
@@ -899,7 +899,7 @@ Por ello, antes de llamar a linea() es necesario guardar a0 en la pila, o de lo 
 #--   Entrada:
 #--      a0: Puntero al mensaje de error a sacar
 #--
-#--   Salida: Ninguan
+#--   Salida: Ninguna
 #-----------------------------------------------------  
 
 	.globl print_error
@@ -910,7 +910,7 @@ Por ello, antes de llamar a linea() es necesario guardar a0 en la pila, o de lo 
 
 	.text
 	
-	#-- PUnto de entrada
+	#-- Punto de entrada
 print_error:	
 
 	#-- Necesitamos crear la pila para guardar la direccion de 
@@ -973,7 +973,7 @@ print_error:
 	ret
 ```
 
-Por último hacemos el **programa principal**. Hay que llamar **dos veces** a la función print_error(). PERO.... hay que tener cuidado. Uno estaría tentado de hacer esto:
+Por último hacemos el **programa principal**. Hay que llamar **dos veces** a la función print_error(). PERO... hay que tener cuidado. Uno estaría tentado de hacer esto:
 
 ```
 la a0, msg
@@ -1017,7 +1017,7 @@ Hay que tener un poco de **cuidado** al usar los registros. Por ello hay que **p
 
 ## Actividades NO guiadas
 
-Nos acercamos al final del laboratorio. En el **examen** tendréis que hacer programas desde cero que tengan **subrutinas** de varios niveles, **pila** y habrá que **preservar registros**. Para entenderlo bien es necesario **practicar**. Mucho. Haz los ejercicios. Cuantos más mejor
+Nos acercamos al final del laboratorio. En el **examen** tendréis que hacer programas desde cero que tengan **subrutinas** de varios niveles, **pila** y habrá que **preservar registros**. Para entenderlo bien es necesario **practicar**. Mucho. Haz los ejercicios. Cuantos más, mejor
 
 ### Ejercicio 1
 
@@ -1035,10 +1035,10 @@ mv a1, t0
 
 #....
 ```
-* ¿Cuanto vale a0?
-* ¿Cuanto vale a1?
+* ¿Cuánto vale a0?
+* ¿Cuánto vale a1?
 
-2. Este fragmento de **programa principal** llama a la **función print_int(num)**, que imprime en la connsola el número entero pasado como parámetro y no retorna ningún valor.  ¿Es correcto? ¿Qué numeros se imprimen en la consola?
+2. Este fragmento de **programa principal** llama a la **función print_int(num)**, que imprime en la consola el número entero pasado como parámetro y no retorna ningún valor.  ¿Es correcto? ¿Qué números se imprimen en la consola?
 
 ```asm
 #....
@@ -1050,7 +1050,7 @@ jal print_int
 #.....
 ```
 
-3. Este es un fragmento de código de un **programa principal**. ¿Cual es el valor del registro t0 al ejecutarse?
+3. Este es un fragmento de código de un **programa principal**. ¿Cuál es el valor del registro t0 al ejecutarse?
 
 ```asm
 li t0, 5
@@ -1095,7 +1095,7 @@ inc:
      ret
 ```
 
-6. Este es el un **fragmento** de la **función par()** que comprueba si el número de caracteres de una cadena es par. Si lo es, llama a la función mensaje_par() que imprime en la consola un mensaje indicando que es par. Luego devuelve por a0 el código 1. ¿Es correcto?
+6. Este es un **fragmento** de la **función par()** que comprueba si el número de caracteres de una cadena es par. Si lo es, llama a la función mensaje_par() que imprime en la consola un mensaje indicando que es par. Luego devuelve por a0 el código 1. ¿Es correcto?
 
 ```asm
 #-- Punto de entrada
@@ -1254,7 +1254,7 @@ El **ejecutar** el programa principal, se obtiene esto en la **consola**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/Ej03-02.png)
 
-Modificar la **función tarea1()** para que imprima el mensaje, llame a la **función tarea2()**, definida en otro fichero separado, imprima de nuevo el mensaje y termine. La función tarea2() imprime el mensaje "    Tarea2" y termina
+Modificar la **función tarea1()** para que imprima el mensaje, llame a la **función tarea2()**, definida en otro fichero separado, imprima de nuevo el mensaje y termine. La función tarea2() imprime el mensaje "Tarea2" y termina
 
 Al **ejecutar** el **nuevo programa**, la salida por **consola** debe ser como esta:
 
@@ -1273,17 +1273,17 @@ Esta es una **animación** del funcionamiento
 
 **Ampliar** el ejemplo anterior. La función print_int() debe imprimir un carácter '\n' al final. El programa pricipal debe invocar a la **función operar(num)** en vez de **print_int()** (el resto es igual).  La subrutina operar() tiene como parámetro de entrada un número entero y no devuelve nada. Debe imprimir el valor del número entero pasado, llamando a print_int(), luego debe **multiplicar** este número por dos, llamando a la **función mult2()**, y finalmente debe volver a imprimir el número original llamando otra vez a **print_int()**
 
-En esta **animació**n se muestra el fucionamiento:
+En esta **animación** se muestra el funcionamiento:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/EJ05-1.gif)
 
-La función **mult2(num)** tiene como **parámetro de entrada** el número que se quiere multiplicar por dos. Como **salida**, devuelve por a0 el número multplicado por dos
+La función **mult2(num)** tiene como **parámetro de entrada** el número que se quiere multiplicar por dos. Como **salida**, devuelve por a0 el número multiplicado por dos
 
 ### Ejercicio 6
 
 **Escribe** el siguiente programa, formado por tres ficheros independientes: el programa principal, la función operar() y la función print_vec()
 
-* La **función print_vect(x,y)** tiene **dos argumentos de entrada** que son números enteros: la coordenada x y la coordenada y. **No tiene** ningún parámetro de **salida**. Se imprime en la consola el vector de esta forma: "(x,y)"
+* La **función print_vect(x,y)** tiene **dos argumentos de entrada** que son números enteros: la coordenada *x* y la coordenada *y*. **No tiene** ningún parámetro de **salida**. Se imprime en la consola el vector de esta forma: "(x,y)"
 
 * La **función operar(x,y)** tiene los mismos argumentos que print_vec. Imprime en la consola el vector original (x,y), llamando a print_vec y otro debajo con las componentes incrementadas en una unidad (x+1, y+1) (también llamando a print_vec)
 
@@ -1304,11 +1304,11 @@ El **programa principal** llamará a la función **operar(x,y,10,100)**, usando 
 
 **Escribe** el siguiente programa, formado por tres ficheros independientes: el programa principal, la función box(car,anch,alt) y la función line(car,anch)
 
-* La **line(car,anch)** tiene **dos argumentos de entrada**. El primer es un caracter y el segundo un entero. No tiene ningún parámetro de salida. Se imprime una línea formada por el carácter *car* repetido *anch* veces
+* La **line(car,anch)** tiene **dos argumentos de entrada**. El primero es un caracter y el segundo un entero. No tiene ningún parámetro de salida. Se imprime una línea formada por el carácter *car* repetido *anch* veces
 
 * La **función box(car, anch, alt)** tiene tres argumentos de entrada: un carácter, la anchura y la altura. No tiene ningún parámetro de salida. Imprime un rectángulo en la consola formado por el carácter *car*, y con las dimensiones de altura y anchura indicadas en los parámetros
 
-* El **programa principal** pide al usuario que introduzca el carácter, la anchura y la altura. Luego llama a box() co nestos parámetros para imprimir el rectángulo en la consola. Por último termina
+* El **programa principal** pide al usuario que introduzca el carácter, la anchura y la altura. Luego llama a box() con estos parámetros para imprimir el rectángulo en la consola. Por último, termina
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/Ej08-1.gif)
 
@@ -1326,7 +1326,7 @@ El **programa principal** llamará a la función **operar(x,y,10,100)**, usando 
 
 **Escribe** el siguiente programa, formado por tres ficheros independientes: el programa principal, la función cifrar(pcad,k) y la función descifrar(pcad, k)
 
-* La función **cifrar(pcad,k)** tiene **dos argumentos de entrada**. El primer es un puntero a la cadena a cifrar y el segundo es la clave para cifrar. Es un número entero entre 1 y 255. Es el valor que se suma a cada carácter de la cadena original para cifrar
+* La función **cifrar(pcad,k)** tiene **dos argumentos de entrada**. El primero es un puntero a la cadena a cifrar y el segundo es la clave para cifrar. Es un número entero entre 1 y 255. Es el valor que se suma a cada carácter de la cadena original para cifrar
 
 * La **función descifrar(pcad, k)** tiene los mismos parámetros que la función cifrar() pero realiza el descifrado. Está implementanda llamando a la función de cifrar pero con la clave -k (la clave cambiada de signo)
 
@@ -1336,8 +1336,8 @@ El **programa principal** llamará a la función **operar(x,y,10,100)**, usando 
 
 # Nota para el profesor:
 * Título informal de la clase: "Hasta el infinito y ... stack overflow!"
-* Para aplicar la metodología de "Divide y vencerás", y descomponer nuestro programa en muchas subrutinas en diferenets niveles... necesitamos un componente nuevo: La pila
-* Al descomponer en niveles surgen 2 problemas principales: almacenar las direcciones de retorno, y cumplir LA LEY de la ABI. Necesitamos una zona segura de memoria para ello: La PILA
+* Para aplicar la metodología de "Divide y vencerás", y descomponer nuestro programa en muchas subrutinas en diferentes niveles... necesitamos un componente nuevo: La pila
+* Al descomponer en niveles surgen dos problemas principales: almacenar las direcciones de retorno, y cumplir LA LEY de la ABI. Necesitamos una zona segura de memoria para ello: la PILA
 
 
 # Autores
