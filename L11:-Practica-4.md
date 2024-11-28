@@ -70,9 +70,9 @@ La **recursividad** nos permite modelar patrones que se **repiten** a **diferent
 
 También pueden ser **estructurales**: estructuras similares dentro de una estructura, como por ejemplo las muñecas rusas.  O las cadenas de caracteres: dentro de una cadena de caracteres podemos tomar una subcadena, que también será una cadena de caracteres
 
-En informática la recursividad se utiliza un montón, especialmente en el area de **compiladores**. Cuando escribimos el **código fuente** de un programa, hay **muchas estructuras que se repiten** a diferentes niveles: En un **bloque** puede haber una sentencia if, que tiene en su interior otro **bloque** puede contener a su vez otras sentencias if...  Estos patrones de estructuras recurrentes se modelan de manera muy natural con **funciones recursivas**
+En informática la recursividad se utiliza un montón, especialmente en el área de **compiladores**. Cuando escribimos el **código fuente** de un programa, hay **muchas estructuras que se repiten** a diferentes niveles: en un **bloque** puede haber una sentencia if, que tiene en su interior otro **bloque** puede contener a su vez otras sentencias if...  Estos patrones de estructuras recurrentes se modelan de manera muy natural con **funciones recursivas**
 
-Aprenderemos los **mecanimos** que tenemos a **nivel de procesador** para implementar la **recursividad**
+Aprenderemos los **mecanismos** que tenemos a **nivel de procesador** para implementar la **recursividad**
 
 ## Funciones recursivas
 
@@ -108,7 +108,7 @@ La función fact1() devolverá 1, ya que el factorial de 1 es 1. Si representamo
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L11/niveles-01.png)
 
-En todos los niveles excepto el último se **multiplica un número constante** por lo que devuelve la **función de nivel inferior**. En el último caso sólo se devuelve la constante 1
+En todos los niveles, excepto el último, se **multiplica un número constante** por lo que devuelve la **función de nivel inferior**. En el último caso sólo se devuelve la constante 1
 
 Haremos que cada función **imprima un mensaje** para comprobar que se están ejecutando. 
 
@@ -338,14 +338,14 @@ El cálculo del factorial lo podemos simplificar mucho usando una **subrutina re
 
 * **int fact(int n)**
 
-Esta función **se llama a sí misma para realizar el cálculo**, pero en como si la hubiésemos implementado con varias subrutinas encadenadas, como en el ejemplo anterior. Dentro de ella hay que distinguir **dos casos**:
+Esta función **se llama a sí misma para realizar el cálculo**, pero es como si la hubiésemos implementado con varias subrutinas encadenadas, como en el ejemplo anterior. Dentro de ella hay que distinguir **dos casos**:
 
-* Si el **n es 1**, entonces la función simplemente deberá devolver el factorial de 1, que es 1
-* Si el **n es mayor a 1**, entonces deverá devolver el producto de n por el resultado de calcular fact(n-1): n * fact(n-1)
+* Si **n es 1**, entonces la función simplemente deberá devolver el factorial de 1, que es 1
+* Si **n es mayor a 1**, entonces deberá devolver el producto de n por el resultado de calcular fact(n-1): n * fact(n-1)
 
-Puesto que la función recibe por **a0** el número n, y tiene que llamar a una subruina con n-1, será necesario **guardar el valor n** en la **pila**, para no perderlo, y respetar el convenio
+Puesto que la función recibe por **a0** el número n, y tiene que llamar a una subrutina con n-1, será necesario **guardar el valor n** en la **pila**, para no perderlo, y respetar el convenio
 
-Exactametne igual que en el ejemplo anterior, para calcular fact(3) se realizan **dos llamadas** a subrutinas. Una para calcular fact(2) y la última a fact(1)
+Exactamente igual que en el ejemplo anterior, para calcular fact(3) se realizan **dos llamadas** a subrutinas. Una para calcular fact(2) y la última a fact(1)
 
 * **Función fact(n)**
 
@@ -533,9 +533,9 @@ def len(cad):
   else:
     return 1 + len(cad[1:])
 ```
-Usamos la propia función len() para impelmentar la función len()
+Usamos la propia función len() para implementar la función len()
 
-La **parte recursiva** representa el **caso general**: en el **patrón que se repite** en los diferentes niveles. Siempre hay un **caso particular**, **final**, que es diferente al general, donde la **recursividad deja de existir**. En el ejemplo de la longitud de la cadena es la **cadena nula: '\0'**. En ella ya no hay otra sub-cadena dentro. Por eso **NO es recursiva**. Hay que definir el valor de su longitud, que es 0
+La **parte recursiva** representa el **caso general**: el **patrón que se repite** en los diferentes niveles. Siempre hay un **caso particular**, **final**, que es diferente al general, donde la **recursividad deja de existir**. En el ejemplo de la longitud de la cadena es la **cadena nula: '\0'**. En ella ya no hay otra sub-cadena dentro. Por eso **NO es recursiva**. Hay que definir el valor de su longitud, que es 0
 
 ## Actividades NO guiadas
 
@@ -604,7 +604,7 @@ En esta **animación** se muestra en funcionamiento:
 
 **Escribe** un **programa principal** que pida al usuario un número, como cadena de caracteres, que lo convierta a su correspondiente número entero y que lo imprima. Se supondrá que el usuario sólo introduce los caracteres '0'-'9', de forma que **NO hay que gestionar errores**
 
-El programa principal deberá llamar a la función conv(pcad) que realiza la conversión. Esta función devuelve 2 parámetros de salida. El primero es el número convertido. Y el segundo es el peso del dígito de mayor peso: 1, 10, 100, 1000, etc... Como parámetro de entrada tiene el puntero a la cadena
+El programa principal deberá llamar a la función conv(pcad) que realiza la conversión. Esta función devuelve 2 parámetros de salida. El primero es el número convertido. Y el segundo es el peso del dígito de mayor peso: 1, 10, 100, 1000, etc. Como parámetro de entrada tiene el puntero a la cadena
 
 La **función conv(pcad)** se debe implementar usando el siguiente **algoritmo RECURSIVO**, descrito mediante este pseudocódigo en python:
 
@@ -627,7 +627,7 @@ La **subrutina conv()** debe estar en un **fichero separado**
 
 ### Ejercicio 5
 
-**Escribir** un programa principal para cifrar y descifrar una cadena introducida por el usuario. Primero se pide la cadena, luego la clave y se llama a la función cifrar(pcad1, pcad2, K) para cifrarla. Se imprime la cadena cifrada, se descifra llamando a la función cifrar con el parémtro -K y se imprime
+**Escribir** un programa principal para cifrar y descifrar una cadena introducida por el usuario. Primero se pide la cadena, luego la clave y se llama a la función cifrar(pcad1, pcad2, K) para cifrarla. Se imprime la cadena cifrada, se descifra llamando a la función cifrar con el parámetro -K y se imprime
 
 En total debe haber 3 cadenas definidas en tiempo de ejecución:
 
@@ -635,7 +635,7 @@ En total debe haber 3 cadenas definidas en tiempo de ejecución:
 * cad2: Contiene la cadena cifrada
 * cad3: Contiene la cadena descifrada a partir de cad2. Si todo ha ido bien, debe ser igual que la cadena cad1
 
-La **función cifrar(pcad1, pcad2, K)** tiene 3 parámetros de entrada. El primero es el puntero a la cadena origen. El segundo es el puntero a la cadena destino, donde almacenar la cadena cifrada. El tercer paráemtro es la clave: es el número que se suma a todos los caracteres para cifrarlos. Esta función NO devuelve ningún valor de retorno. Se debe implementar usando el siguiente **algoritmo RECURSIVO**, descrito mediante este pseudocódigo:
+La **función cifrar(pcad1, pcad2, K)** tiene 3 parámetros de entrada. El primero es el puntero a la cadena origen. El segundo es el puntero a la cadena destino, donde almacenar la cadena cifrada. El tercer parámetro es la clave: es el número que se suma a todos los caracteres para cifrarlos. Esta función NO devuelve ningún valor de retorno. Se debe implementar usando el siguiente **algoritmo RECURSIVO**, descrito mediante este pseudocódigo:
 
 ```
 función cifrar(cad1, cad2, K): 
@@ -690,7 +690,7 @@ def fibo(n):
     return fibo(n-1) + fibo(n-2) 
 ```
 
-Así, por ejempplo, si se introduce n=10, el resultado deberá ser 55
+Así, por ejemplo, si se introduce n=10, el resultado deberá ser 55
 
 La **subrutina fibo()** debe estar en un fichero separado
 
@@ -704,7 +704,7 @@ El objetivo es hacer un **programa principal** para evaluar expresiones que sean
 
 Se detectarán errores sencillos: Si donde debería haber un dígito hay otra cosa: se notificará un error. Si donde debería haber un simbolo '+' hay otra cosa, también se notificará el error
 
-Primero crearemos la **función is_digit(car)**, que comprueba si car es un número decimal de un dígito: '0'-'9'. La función devuelve 2 parámetros: El primer es el valor entero (car - '0') y el segundo será 0 si car es un dígito y 1 en caso de error
+Primero crearemos la **función is_digit(car)**, que comprueba si car es un número decimal de un dígito: '0'-'9'. La función devuelve 2 parámetros: el primer es el valor entero (car - '0') y el segundo será 0 si car es un dígito y 1 en caso de error
 
 ```python
 def is_digit(car): 
@@ -716,7 +716,7 @@ def is_digit(car):
 
 Para evaluar la expresión usaremos la **función evaluar(pcad)**, que tiene como parámetro un **puntero a la expresión** y devuelve dos parámetros: El primero con el valor de la expresión, si no ha habido errores, y el segundo indicando si ha habido error: 1 indica error, y 0 indica que todo ok
 
-La **función evaluar(pcad)** se deberá implementar usando un **algoritmo recursivo**, siguiente este pseudocódigo:
+La **función evaluar(pcad)** se deberá implementar usando un **algoritmo recursivo**, siguiendo este pseudocódigo:
 
 ```python
 def evaluar(cad): 
@@ -757,7 +757,7 @@ El **programa principal** imprimirá en la pantalla el valor: 36. Todas las func
 
 Queremos programar un **contador ascendente**, que vaya desde 1 hasta 9 en el **display de 7 segmentos** derecho (que se encuentra mapeado en la dirección 0xFFFF0010). Para ello necesitamos crear la **función print_display(n)** a la que se le pasa el número entero a mostrar en el display (0 - 9). No devuelve nada
 
-Para implementar esta función usar una **tabla de bytes** en memoria, con los valores a enviar para encender los segmentos correspondientes a los dígitos 0 - 9. El primer byte contiene el valor para el dígito 0, el siguiente para el 1, etc...  Si *n* es el número a mostrar, y *base* es la dirección del primer elemento de esta tabla, en **base + n** se encuentra el valor para representar el dígito n. Basta con hacer la suma y leer el valor de esa dirección
+Para implementar esta función usar una **tabla de bytes** en memoria, con los valores a enviar para encender los segmentos correspondientes a los dígitos 0 - 9. El primer byte contiene el valor para el dígito 0, el siguiente para el 1, etc. Si *n* es el número a mostrar, y *base* es la dirección del primer elemento de esta tabla, en **base + n** se encuentra el valor para representar el dígito n. Basta con hacer la suma y leer el valor de esa dirección
 
 La función **contar_up(n)** realiza la cuenta hasta el número n. Tiene un parámetro de entrada, n, que indica el número al que llegar y no devuelve nada. La cuenta actual se imprimirá tanto en la **consola** como en el display de 7 segmentos. Se implementará usando un **algoritmo recursivo**, cuyo pseudocódigo es:
 
@@ -772,7 +772,7 @@ def contar_up(n):
     print_display(n) 
 ```
 
-El **programa principal** inicializa el display a 0 llamando a la función **display_print(0)**, luego llamará a **contar_up(9)** y terminará. Todas las funcniones se implementarán en ficheros separados
+El **programa principal** inicializa el display a 0 llamando a la función **display_print(0)**, luego llamará a **contar_up(9)** y terminará. Todas las funciones se implementarán en ficheros separados
 
 ### Ejercicio 10
 
@@ -782,7 +782,7 @@ Su **algoritmo recursivo** es muy parecido al ascendente, pero con algún cambio
 
 La **función count_down(n)** muestra la cuenta actual en el display de 7 segmentos llamando a la misma función **print_display(n)** del ejercicio anterior
 
-El **programa principal** llama a count_down(9) y termina. Todas las funcniones se implementarán en ficheros separados
+El **programa principal** llama a count_down(9) y termina. Todas las funciones se implementarán en ficheros separados
 
 # Autores
 
