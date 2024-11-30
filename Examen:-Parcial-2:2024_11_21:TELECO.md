@@ -204,6 +204,7 @@ Parcial2/
 Ejecutamos el script **test.py**:
 
 ```bash
+obijuan@JANEL:~/Parcial2/TEST$ ./test.py 
 ────────────────────────────────────────
 ARQUI-BOT
 ────────────────────────────────────────
@@ -212,29 +213,27 @@ ARQUI-BOT
   > OK!
 
 > ✅️ RARS EXISTE
-> ✅️ ../spaceini.s existe
-> ✅️ ../sys.s existe
-> Probando: ../spaceini.s
-> Ejecutando: java -jar rars1_5.jar nc me ic 10000 dump 0x10010000-0x10010064 HexText data.hex dump .text HexText text.hex ../spaceini.s
+> ✅️ ../spacefin.s existe
+> ✅️ ../ecall.s existe
+> Probando: ../spacefin.s
+> Ejecutando: java -jar rars1_5.jar nc me ic 10000 dump 0x10010000-0x10010064 HexText data.hex dump .text HexText text.hex ../spacefin.s
 > ✅️ data.hex generado
-> Instrucciones totales: 25
+> Instrucciones totales: 32
 > ✅️ El programa termina llamando a EXIT
-> Ciclos de ejecución: 47
+> Ciclos de ejecución: 49
 > ✅️ ¡Salida exacta!
   Salida:
-  Introduce cadena:Cadena sin espacios iniciales:HOLA
-
+  Introduce cadena:Cadena sin espacios finales:TESTTEST*
 > Comprobando BONUS...
-  > ✅️ Menos de 47 ciclos
+  > ✅️ Menos de 50 ciclos
   > 🎖️  BONUS CONSEGUIDO!!!
 ────────────────────────────────────────
 Pulsa ENTER...
-
 ```
 
-Primero comprueba si en el directorio está el fichero rars_1.5.jar. Si no es así, se lo baja del repositorio. A continuación analiza el fichero `spaceini.s` y muestra en la salida los resultados
+Primero comprueba si en el directorio está el fichero rars_1.5.jar. Si no es así, se lo baja del repositorio. A continuación analiza el fichero `spacefin.s` y muestra en la salida los resultados
 
-El script es muy básico, y no detecta toda la casuistica, pero sí permite detectar las **violaciones de las ESPECIFICACIONES**
+El script es muy básico, y no detecta toda la casuística, pero sí permite detectar las **violaciones de las ESPECIFICACIONES**
 
 
 
