@@ -567,7 +567,7 @@ La **subrutina len()** debe estar en un **fichero separado**
 La función print_reverse(pcad) se debe implementar de manera **recursiva**, siguiendo este algoritmo, dado en pseudocódigo python
 
 ```python
-def printn_reverse(cad):
+def print_reverse(cad):
   if (cad == “”):
     return
    else:
