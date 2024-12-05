@@ -78,7 +78,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 ## Introducción
 
-Los programas utilizan **estructuras de datos** para implementar los **algoritmos** para realizan los cálculos. Mediante la **memoria dinámica** podemos crear estas estructuras, y hacer que vayan **creciendo dinámicamente**, según el programa lo vaya necesitando. Aprenderemos cómo utilizar la memoria dinámica en el RISC-V y veremos **ejemplos** de cómo implementar la estructura de datos más sencilla: la **lista enlazada**
+Los programas son implementaciones de **algoritmos** que ejecutan operaciones sobre **estructuras de datos** ([Algorithms + Data Structures = Programs](https://en.wikipedia.org/wiki/Algorithms_%2B_Data_Structures_%3D_Programs)). Mediante la **memoria dinámica** podemos crear estas estructuras, y hacer que vayan **creciendo dinámicamente**, según el programa lo vaya necesitando. Aprenderemos cómo utilizar la memoria dinámica en el RISC-V y veremos **ejemplos** de cómo implementar la estructura de datos más sencilla: la **lista enlazada**
 
 ## El montículo (Heap)
 
@@ -90,7 +90,7 @@ El montículo, en el simulador RARs, se encuentra situado a partir de la **direc
 
 ## Reserva dinámica de memoria
 
-Para **utilizar** la memoria disponible en el montículo se la tenemos que pedir al **sistema operativo**. Esta operación se conoce como **reserva de memoria**. La realizamos invocando el **servicio 9** del **sistema operativo**. Le pasamos como parámetro el **número de bytes** que queremos reservar, por **a0**, y devuelve la **dirección** de la zona asignada, también por a0
+Para **utilizar** la memoria disponible en el montículo se la tenemos que pedir al **sistema operativo**. Esta operación se conoce como **reserva de memoria**. La realizamos invocando el **servicio 9** del **sistema operativo**. Le pasamos como único parámetro el **número de bytes** que queremos reservar, y devuelve la **dirección** de la zona asignada
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/reserva-01.png)
 
@@ -129,7 +129,7 @@ Lo **ejecutamos** y observamos los **registros**. La dirección asignada la vemo
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/reserva-02.png)
 
-El servicio de reserva de memoria se denomina **SBRK**. A partir de ahora definiremos la **constante SBRK** con el **valor 9** y lo incluiremos en el fichero **servicios.asm** para usarlo en el resto de ejemplos y ejericicios
+El servicio de reserva de memoria se denomina **SBRK**. A partir de ahora definiremos la **constante SBRK** con el **valor 9** y lo incluiremos en el fichero **servicios.asm** para usarlo en el resto de ejemplos y ejercicios
 
 ```asm
 #-- Fichero servicios.asm
@@ -205,7 +205,7 @@ Así es como queda el **HEAP** al ejecutar el programa
 
 ### Liberando la memoria reservada
 
-Lo mismo que reservamos memoria para almacenar datos, también se puede **liberar esta memori**a para que el sistema oeprativa se la pueda asignar a otros procesos. Sin embargo, el sistema operativo del simulador RARs **NO dispone** de esta opción todavía. Así que en los ejemplos que hagamos **NO liberaremos la memoria**, aunque en **las aplicaciones reales sí que hay que hacerlo**
+Lo mismo que reservamos memoria para almacenar datos, también se puede **liberar esta memoria** para que el sistema operativo se la pueda asignar a otros procesos. Sin embargo, el sistema operativo del simulador RARs **NO dispone** de esta opción todavía. Así que en los ejemplos que hagamos **NO liberaremos la memoria**, aunque en **las aplicaciones reales sí que hay que hacerlo**
 
 ## Estructuras de datos
 
@@ -223,11 +223,11 @@ El sistema operativo nos devuelve la **dirección del bloque reservado** en a0. 
 
 Es muy importante **NO perder nunca el puntero a ese bloque**. Si lo perdemos, no tendremos ninguna manera de acceder a él, dado que el sistema operativo nos lo ha asignado y la dirección donde está no la hemos elegido nosotros: no la conocemos
 
-Por ello, si ahora **queremos crear otro bloque**, tendremos que **guardar** el puntero del bloque, que tenemos ahora en a0, en otro registro o en otra posición de memoria. Por ejemplo, vamos a guardarlo en s0. Esto lo representamos gráficamente así:
+Por ello, si ahora **queremos crear otro bloque**, tendremos que **guardar** primero el puntero del bloque, que tenemos ahora en a0, en otro registro o en otra posición de memoria. Por ejemplo, vamos a guardarlo en s0. Esto lo representamos gráficamente así:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-02.png)
 
-**Tenemos dos punteros**, que apuntan al **mismo bloque**. Ahora ya podemos reservar un **nuevo bloque** cuya dirección se guardará en a0. Como lo hemos copiado previamente, no lo perdemos. Ahora tenemos **dos bloques** con su **dos punteros** para acceder a ellos
+**Tenemos dos punteros**, que apuntan al **mismo bloque**. Ahora ya podemos reservar un **nuevo bloque** cuya dirección se guardará en a0. Como la hemos copiado previamente, no la perdemos. Ahora tenemos **dos bloques** con su **dos punteros** para acceder a ellos
  
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-03.png)
 
@@ -245,11 +245,11 @@ Si ahora usamos el registro a0 para otra cosa, perdemos una referencia, y la est
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-05.png)
 
-**Todos los nodos están referenciados**. Para acceder al nodo 1 hay que usar el registro s0. Y para acceder al nodo 2 la primera palabra del nodo 1
+**Todos los nodos están referenciados**. Para acceder al nodo 1 hay que usar el registro s0. Y, para acceder al nodo 2, la primera palabra del nodo 1
 
 ### Creando estructuras complejas
 
-**Combinando** estas dos acciones simples: **creación** de un bloque y **enlazado**, construimos estrucutras de datos mucho **más complejas**. En el caso más **general**, los nodos puedes ser todos diferentes entre sí, y estar enlazados con muchos otros nodos (no sólo con uno)
+**Combinando** estas dos acciones simples: **creación** de un bloque y **enlazado**, construimos estructuras de datos mucho **más complejas**. En el caso más **general**, los nodos puedes ser todos diferentes entre sí, y estar enlazados con muchos otros nodos (no sólo con uno)
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-06.png)
 
@@ -263,9 +263,9 @@ Este es un ejemplo de una **representación** de una lista simplemente enlazada,
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/lista-01.png)
 
-En todos los nodos hay un campo que contiene el **enlace al siguiente nodo**: es un **puntero**. Contiene la dirección de memoria en donde se encuentra almacenado el siguiente nodo. Un **valor de 0** (NULL) indica que es **el último**. Gráficamente lo indicamos con el **símbolo** de **conexión a tierra**
+En todos los nodos hay un campo que contiene el **enlace al siguiente nodo**: es un **puntero**. Contiene la dirección de memoria en donde se encuentra almacenado el siguiente nodo. Un **valor de 0** (NULL) indica que es **el último** (conocido como nodo cola de la lista). Gráficamente lo indicamos con el **símbolo** de **conexión a tierra**
 
-Accedemos al **primer elemento** de la lista mediante un **puntero de acceso**. A partir de acceder al primer nodo, ya podemos saltar a los siguientes nodos y leer información de ellos o modificarlos
+Accedemos al **primer elemento** (conocido como nodo cabeza de la lista) mediante un **puntero de acceso**. A partir de acceder al primer nodo, ya podemos saltar a los siguientes nodos y leer información de ellos o modificarlos
 
 ### Ejemplo: Lista de números enteros
 
@@ -279,7 +279,7 @@ Este es el aspecto que tiene la lista cuando hemos introducido los **valores 1, 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/lista-03.png)
 
-Para que sea más fácil su implementación, **esta lista crece hacia la izquierda**, de forma que el primer número introducido en realidad es el último en la lista, y el último introducido está en el primer nodo
+Para que sea más fácil su implementación, **esta lista crece por la cabeza**, de forma que el primer número que se introdujo es el que se encuentra al final de la lista (nodo cola), y el último introducido está el primero de la lista (nodo cabeza)
 
 ### Creando un nodo
 
@@ -374,7 +374,7 @@ El **nodo creado** lo representamos así:
 
 ### Creando la lista
 
-Como ejemplo, creamos una **lista con 3 nodos**, cuyos datos serán 1, 2 y 3. Basta con **llamar tres veces** consecutivas a la **función de crear nodo**, pasándolole como argumento del **campo NEXT** el puntero al nodo anteriormente creado, y como argumento para el **campo NUM** los números 1, 2 y 3 respectivamente
+Como ejemplo, creamos una **lista con 3 nodos**, cuyos datos serán 1, 2 y 3. Basta con **llamar tres veces** consecutivas a la **función de crear nodo**, pasándole como argumento del **campo NEXT** el puntero al nodo anteriormente creado, y como argumento para el **campo NUM** los números 1, 2 y 3 respectivamente
 
 ```asm
 #-- Ejemplo de creación de una lista enlazada
@@ -403,7 +403,7 @@ Como ejemplo, creamos una **lista con 3 nodos**, cuyos datos serán 1, 2 y 3. Ba
 	ecall
 ```
 
-Lo **ejecutamos**. Vemos en el HEAP cómo efectivamente están los **3 nodos**. El primer campo de cada nodo contiene la **dirección del siguiente nodo**, salvo el primero que contiene **0**
+Lo **ejecutamos**. Vemos en el HEAP cómo efectivamente están los **3 nodos**. El primer campo de cada nodo contiene la **dirección del siguiente nodo**, salvo el del nodo cola, que contiene **0**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/lista-06.png)
 
@@ -413,9 +413,9 @@ En este dibujo se muestra el **Heap**, y cómo la lista creada está **mapeada**
 
 ### Imprimiendo la lista
 
-Para **imprimir los valores** almacenados en la lista, hay que **visitar todos los nodos**, empezando por el apuntado por **puntero de acceso**. Esta operación se denomina **recorrer la lista**
+Para **imprimir los valores** almacenados en la lista, hay que **visitar todos los nodos**, empezando por el apuntado por **puntero de acceso** (cabeza). Esta operación se denomina **recorrer la lista**
 
-Como ejemplo, vamos a **imprimir la lista** creado en los apartados anteriores, que contiene los números 1, 2 y 3. Lo haremos usando un **algoritmo iterativo** y uno **recursivo**
+Como ejemplo, vamos a **imprimir la lista** creado en los apartados anteriores, que contiene (por este orden) los números 3, 2 y 1. Lo haremos usando un **algoritmo iterativo** y uno **recursivo**
 
 #### Algoritmo iterativo
 
@@ -511,13 +511,13 @@ Para probarlo ampliamos el **programa principal** que ya teníamos, para llamar 
 	li a7, EXIT
 	ecall
 ```
-Ahora lo **ejecutamos**. Vemos que se imprime en la consola, en orden inverso. Claro, es por el orden en el que hemos creado la lista (por la izquierda)
+Ahora lo **ejecutamos**. Vemos que se imprime en la consola, en orden inverso al que se han introducido los números. Esto es así porque hemos añadido los nuevos nodos por la cabeza de la lista
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/lista-08.png)
 
 #### Algoritmo recursivo
 
-Las **listas**, al igual que sucecía con las cadenas, son **elementos recursivos**. Dentro de ellas encontramos otras listas. Hay un patrón estructural que se repite en varios niveles. Por ello podemos utilizar también **algoritmos recursivos**
+Las **listas**, al igual que sucedía con las cadenas, son **elementos recursivos**. Dentro de ellas encontramos otras listas. Hay un patrón estructural que se repite en varios niveles. Por ello podemos utilizar también **algoritmos recursivos**
 
 En el ejemplo que estamos haciendo, según el **puntero de acceso** a la lista usado, tendremos una lista de tres elementos, de dos, de uno o una lista vacía. Estas sublistas están contenidas en la lista original
 
@@ -532,7 +532,7 @@ def print_list(l):
      #-- Si: terminar
      return
 
-   #-- No es una lista vaica
+   #-- No es una lista vacia
    else:
      #-- Imprimir el valor
      print(l[0])
@@ -571,7 +571,7 @@ print:
 
 	#-- No es una lista vacia
 	#-- Crear la pila para guardar la direccion de retorno
-	addi sp,sp,-16
+	addi sp, sp, -16
 	sw ra, 12(sp)
 	
 	#-- Usamos t0 para acceder al nodo
@@ -594,7 +594,7 @@ print:
 	jal print
 	
 	lw ra, 12(sp)
-	addi sp,sp,16
+	addi sp, sp, 16
 	
 fin:	
 	#-- Terminar
@@ -626,7 +626,7 @@ def print_inv(l):
      #-- Si: terminar
      return
 
-   #-- No es una lista vaica
+   #-- No es una lista vacia
    else:
      #-- Imprimir la sublista en orden inverso
      print_inv(l[1:])
@@ -694,7 +694,7 @@ Programa la subrutina **add()** para añadir un **número** al **final de la lis
 
 ### Ejercicio 8
 
-Implementar la **función append()** usando este **algoritmo recursivo**, descrito en pseudo-código python:
+Implementar la **función append()** usando este **algoritmo recursivo**, descrito en pseudocódigo python:
 
 ```python
 def append_list(l,n):
@@ -712,7 +712,7 @@ def append_list(l,n):
 
 Queremos trabajar con cadenas en vez de con números enteros. Para ello necesitamos crear una lista enlazada que contenga cadenas. Cada nodo tiene la siguiente estructura:
 
-* **Campo STR**: Contiene una cadena de caracteres como máximo. El offset del campo STR es 4
+* **Campo STR**: Contiene una cadena de caracteres (máximo: 19 caracteres). El offset del campo STR es 4
 * **Campo NEXT**: Puntero al siguiente nodo. El offset del campo NEXT es 0
 
 Así, el **tamaño** de cada nodo será de 24 bytes: 4 bytes para el campo NEXT (1 palabra>) y 20 bytes para el campo STR (5 palabras)
@@ -723,7 +723,7 @@ Así, el **tamaño** de cada nodo será de 24 bytes: 4 bytes para el campo NEXT 
 
 * Escribir el código de la **función print()** que imprime todas las cadenas contenidas en la lista. Como parámetro se le pasa el puntero a la lista, y no devuelve nada
 
-* Escribir un **programa principal** de prueba, que cree **dos nodos** enlazados de esta lista, llamando dos veces consecutivas a **create_str()**, y luego llamando a **print()** para imprimir la lista creada. La lista de dos nodos creada crece hacia la izquierda (igual que en la lista de números enteros usada en esta sesión)
+* Escribir un **programa principal** de prueba, que cree **dos nodos** enlazados de esta lista, llamando dos veces consecutivas a **create_str()**, y luego llamando a **print()** para imprimir la lista creada. La lista de dos nodos creada crece por la cabeza (igual que en la lista de números enteros usada en esta sesión)
 
 En esta **animación** se muestra el programa en funcionamiento
 
@@ -732,7 +732,7 @@ En esta **animación** se muestra el programa en funcionamiento
 
 ### Ejercicio 10
 
-Crear un **programa principal**, usando la lista del ejericicio 9, para pedir al usuario **nombres de personas** que se **almacenarán en la lista**. El usuario puede introducir todos los nombres que quiera. Finalizará cuando introduzca una **cadena nula** (Pulsando ENTER sin introducir ningún nombre).  El programa **imprimirá** la lista creada llamando a print()
+Crear un **programa principal**, usando la lista del ejercicio 9, para pedir al usuario **nombres de personas** que se **almacenarán en la lista**. El usuario puede introducir todos los nombres que quiera. Finalizará cuando introduzca una **cadena nula** (pulsando ENTER sin introducir ningún nombre).  El programa **imprimirá** la lista creada llamando a print()
 
 Un ejemplo de ejecución se muestra en esta **animación**:
 
