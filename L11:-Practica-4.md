@@ -571,7 +571,7 @@ def print_reverse(cad):
   if (cad == “”):
     return
    else:
-     print reverse(cad[1:])
+     print_reverse(cad[1:])
      print(cad[0])
 ```
 
