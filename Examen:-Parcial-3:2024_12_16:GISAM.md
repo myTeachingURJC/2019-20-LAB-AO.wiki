@@ -63,7 +63,122 @@ Se Pide:
 
 ## Solución
 
+* **Fichero so.s**
 
+```asm
+#-- Código de los servicios del sistema operativo
+#-- Incluir estos archivos en tus programas
+#-- para acceder a ellos fácilmente, y hacerlos más
+#-- legibles
+
+	.eqv PRINT_STRING 4
+	.eqv READ_STRING  8
+	.eqv READ_INT     5
+	.eqv PRINT_INT    1
+	.eqv PRINT_CHAR   11
+	.eqv READ_CHAR    12
+	.eqv EXIT         10
+```
+
+* **Fichero max.s**
+
+```asm
+#----------------------------------------------------------------
+#-- Funcion max(n1, n2): Calcular el valor maximo entre n1 y n2
+#-------------------------------
+#-- ENTRADAS:
+#--    * n1 (a0): Primer numero
+#--    * n2 (a1): Segundo numero
+#-- SALIDAS:
+#--    * Numero maximo (a0)
+#----------------------------------------------------------------
+
+	.globl max
+	
+	.text
+
+max:
+
+	#-- Si n1 > n2, max(n1,n2)=n1
+	bgt a0,a1, fin
+
+	#-- n2 >= n1, max(n1,n2)=n2
+	mv a0,a1
+
+fin:
+	ret
+```
+
+* **Fichero print_max.s**
+
+```asm
+	.include "so.s"
+	
+#-----------------------------
+#-- print_max(n1,n2,max)
+#--
+#-- Imprimir el mensaje: "MAX(n1, n2)=max"
+#--------------------------------------------
+#-- ENTRADA:
+#--  -n1 (a0): Primer numero
+#--  -n2 (a1): Segundo numero
+#--  -max (a2): Valor maximo
+#-- SALIDA:
+#--  -Ninguna
+#------------------------------------------------
+	.globl print_max
+	.data
+msg4:   .string "\nMax("
+msg5:   .string ", "
+msg6:   .string ")= "
+
+	.text
+	
+print_max:
+
+	#-- Guardar parametros en registros temporales
+	mv t0, a0
+	mv t1, a1
+	mv t2, a2
+
+	#-- Imprimir "Max("
+	la a0, msg4
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir primer numero
+	mv a0, t0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Imprimir ", "
+	la a0,msg5
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir segundo numero
+	mv a0, t1
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Imprimir ")= "
+	la a0,msg6
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir numero maximo
+	mv a0, t2
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Imprimir \n
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Terminar
+	ret
+```
 
 ## Evaluación
 
