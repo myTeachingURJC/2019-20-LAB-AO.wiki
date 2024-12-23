@@ -21,19 +21,45 @@
 
 ## Enunciado
 
-El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** y un **programa**
+El examen se ha realizado a través de Aula virtual
 
-### Test (5 ptos)
+### Programa (10 ptos)
 
-* Realizado a través de Aula virtual
-* 10 preguntas tipo test
-* Las respuesats incorrectas restan un 25% del valor de la pregunta
-* Solución disponible en Aula virtual
+Escribe un programa en ensamblador para un Riscv para calcular el número máximo entre dos números introducidos por el usuario. Este programa está compuesto por **un programa principal** y **2 funciones**
 
-### Programa (5 ptos)
+* Función max(n1,n2): Esta función calcula el valor máximo entre dos números enteros datos, y lo devuelve. Tiene, por tanto, dos parámetros de entrada y una salida
 
+* Función print_max(n1,n2,max). Función para imprimir una cadena formateada. Tiene 3 parámetros de entrada, el primer numero, el segundo y su valor máximo. No devuelve ningún valor de salida. La función imprime en la consola la siguiente cadena: "MAX(n1,n2)=max\n", donde n1,n2 y max son los 3 parámetros pasados. **NOTA**: Esta función NO calcula el valor máximo. Simplemente imprime los 3 parámetros con el formato indicado
 
+El programa principal implementa el siguiente algoritmo:
 
+1. Pedir primer numero al usuario
+2. Si este número es -1, terminar
+3. Pedir segundo numero al usuario
+4. Calcular el valor máximo
+5. Imprimir en la consola el valor máximo
+6. Llamar a la función print_max() para imprimir el valor máximo formateado
+7. Saltar al paso 1 
+
+En esta animación se muestra el funcionamiento:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2024-12-16-P3-GISAM/animacion.gif)  
+
+Se Pide:
+
+**a)** (3 ptos). Implementa la función **max(n1,n2)** en el fichero **max.s**
+
+**b)** (3 ptos). Implementa la función **print_max(n1,n2,max)** en el fichero **print_max.s**
+
+**c)** (4 ptos). Implementa el programa principal en el fichero **main.s**
+
+**NOTA**: Todas las constantes necesarias para los servicios del sistema operativo deberán estar en el fichero **so.s**
+
+**NOTA**: Ficheros a entregar:
+* so.s
+* max.s
+* print_max.s
+* main.s
 
 ## Solución
 
