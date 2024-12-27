@@ -214,45 +214,129 @@ Parcial3/
 ├── main.s
 ├── so.s
 └── TEST
-    ├── test.py
-    └── input.txt
+    ├── 01-TEST-max.py
+    ├── 02-TEST-print_max.py
+    ├── 03-TEST-main.py
+    ├── ansi.py
+    ├── arquibot.py
+    ├── input.txt
+    ├── main_TB.s
+    ├── max_SOL.s
+    ├── max_TB.s
+    ├── print_max_SOL.s
+    ├── print_max_TB.s
+    ├── rars.py
+    ├── servicios.s
+    ├── so.s
+    ├── system.h
+    └── test.h
 ```
 
-Ejecutamos el script **test.py**:
+Ejecutamos los scripts python **01-TEST-max.py**, **02-TEST-print_max.py** y **03-TEST-main.py** para probar respectivamente los apartados **a**, **b** y **c**:
 
 ```bash
-────────────────────────────────────────
+obijuan@JANEL:~/Parcial3/TEST$ ./01-TEST-max.py 
+══════════════════════════════════════════════════════════════════════
 ARQUI-BOT
-────────────────────────────────────────
+══════════════════════════════════════════════════════════════════════
+TESTING:  ../max.s
+───────────────────────────────────
 > ❌️ RARS no existe
   > Descargando RARS desde la URL: https://github.com/TheThirdOne/rars/releases/download/v1.5/rars1_5.jar
   > OK!
 
 > ✅️ RARS EXISTE
-> ✅️ ../spaceini.s existe
-> ✅️ ../sys.s existe
-> Probando: ../spaceini.s
-> Ejecutando: java -jar rars1_5.jar nc me ic 10000 dump 0x10010000-0x10010064 HexText data.hex dump .text HexText text.hex ../spaceini.s
-> ✅️ data.hex generado
-> Instrucciones totales: 25
+> ✅️ max_TB.s existe
+> ✅️ ../max.s existe
+> 🚧 Ejecutando: java -jar rars1_5.jar nc me ic 10000 dump .text HexText text.hex max_TB.s ../max.s
+> 🎫 Instrucciones totales: 148
 > ✅️ El programa termina llamando a EXIT
-> Ciclos de ejecución: 47
+> ⏱️  Ciclos de ejecución: 134
 > ✅️ ¡Salida exacta!
   Salida:
-  Introduce cadena:Cadena sin espacios iniciales:HOLA
+  Convenio OK!!
+OK!!
+OK!!
+OK!!
 
-> Comprobando BONUS...
-  > ✅️ Menos de 47 ciclos
-  > 🎖️  BONUS CONSEGUIDO!!!
-────────────────────────────────────────
+
+> 🧹️ Eliminado text.hex antiguo
+──────────────────────────────────────────────────────────────────────
 Pulsa ENTER...
-
 ```
 
-Primero comprueba si en el directorio está el fichero rars_1.5.jar. Si no es así, se lo baja del repositorio. A continuación analiza el fichero `spaceini.s` y muestra en la salida los resultados
+Primero comprueba si en el directorio está el fichero rars_1.5.jar. Si no es así, se lo baja del repositorio. A continuación prueba el fichero `max.s` utilizando como programa principal `max_TB.s`. Este programa principal realiza diferentes llamadas a la función max() para comprobar si funciona correctamente. También se comprueba el convenio de uso de los registros
 
-El script es muy básico, y no detecta toda la casuistica, pero sí permite detectar las **violaciones de las ESPECIFICACIONES**
+Este es el resultado de la ejecución del segundo test:
 
+```bash
+obijuan@JANEL:~/Parcial3/TEST$ ./02-TEST-print_max.py 
+══════════════════════════════════════════════════════════════════════
+ARQUI-BOT
+══════════════════════════════════════════════════════════════════════
+TESTING:  ../print_max.s
+───────────────────────────────────
+> ✅️ RARS EXISTE
+> ✅️ print_max_TB.s existe
+> ✅️ ../print_max.s existe
+> 🚧 Ejecutando: java -jar rars1_5.jar nc me ic 10000 dump .text HexText text.hex print_max_TB.s ../print_max.s
+> 🎫 Instrucciones totales: 141
+> ✅️ El programa termina llamando a EXIT
+> ⏱️  Ciclos de ejecución: 219
+> ✅️ ¡Salida exacta!
+  Salida:
+  
+Max(80, 100)= 100
+Convenio OK!!
+
+Max(1, 10)= 10
+
+Max(50, 4)= 50
+
+Max(70, 5)= 70
+
+
+> 🧹️ Eliminado text.hex antiguo
+──────────────────────────────────────────────────────────────────────
+Pulsa ENTER...
+```
+
+Ahora se prueba el fichero `print_max.s`, utilizando el programa principal `print_max_TB.s`. Se hacen diferentes llamadas a la función print_max() y se comprueba automáticamente su salida
+
+Este es el resultado del tercer test:
+
+```bash
+obijuan@JANEL:~/Parcial3/TEST$ ./03-TEST-main.py 
+══════════════════════════════════════════════════════════════════════
+ARQUI-BOT
+══════════════════════════════════════════════════════════════════════
+TESTING:  ../main.s
+───────────────────────────────────
+> ✅️ RARS EXISTE
+> ✅️ ../main.s existe
+> ✅️ max_SOL.s existe
+> ✅️ print_max_SOL.s existe
+> 🚧 Ejecutando: java -jar rars1_5.jar nc me ic 10000 dump .text HexText text.hex ../main.s max_SOL.s print_max_SOL.s
+> 🎫 Instrucciones totales: 65
+> ✅️ El programa termina llamando a EXIT
+> ⏱️  Ciclos de ejecución: 134
+> ✅️ ¡Salida exacta!
+  Salida:
+  
+Primer numero : Segundo numero: Valor maximo: 10
+Max(1, 10)= 10
+
+Primer numero : Segundo numero: Valor maximo: 50
+Max(50, 4)= 50
+
+Primer numero : 
+
+> 🧹️ Eliminado text.hex antiguo
+──────────────────────────────────────────────────────────────────────
+Pulsa ENTER...
+```
+
+Se comprueba el programa principal `main.s`, utilizando los ficheros `max_SOL.s` y `print_max_SOL.s` que contienen las funciones max() y print_max() respectivamente. Estas funciones cumplen todas las especificaciones y NO violan el convenio de uso de registros
 
 
 
