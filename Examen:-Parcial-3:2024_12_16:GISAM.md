@@ -190,11 +190,9 @@ La **evaluación** del programa se hace en **dos fases**:
 
 ### TEST automático
 
-🚧 TODO
-
 Los scripts de test está disponibles, por si quieres probarlos con tus programas para practicar
 
-* **Script de Test**: [TEST.zip]()  
+* **Script de Test**: [TEST.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2024-12-16-P3-GISAM/TEST.zip)  
 
 #### Preparando el entorno
 
@@ -202,17 +200,19 @@ El script de test se debe ejecutan en la terminal de **LINUX**
 
 Sigue lo siguientes pasos:
 
-* Crea un directorio donde se realizarán las pruebas. Por ejemplo **Parcial2**
-* Pon en ese directorio los ficheros del programa: `spaceini.s` y `sys.s`, o puedes bajarte los ficheros solucion:  [spaceini.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2024-11-13-P2-GISAM/spaceini.s) y [sys.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2024-11-13-P2-GISAM/sys.s)
-* Descarga el fichero con el escript de test: [TEST.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2024-11-13-P2-GISAM/TEST.zip)  
-* Cópialo en el directorio `Parcial2`
+* Crea un directorio donde se realizarán las pruebas. Por ejemplo **Parcial3**
+* Pon en ese directorio los ficheros solución del examen: `max.s`, `print_max.s`, `main.s` y `so.s`. Puedes bajarte los si quieres, para probar  [max.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2024-12-16-P3-GISAM/max.s), [print_max.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2024-12-16-P3-GISAM/print_max.s), [main.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2024-12-16-P3-GISAM/main.s) y [so.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2024-12-16-P3-GISAM/so.s)
+* Descarga el fichero con el escript de test: [TEST.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2024-12-16-P3-GISAM/TEST.zip)  
+* Cópialo en el directorio `Parcial3`
 * Descomprímelo
 
 La estructura queda así:
 ```
-Parcial2/
-├── spaceini.s
-├── sys.s
+Parcial3/
+├── max.s
+├── print_max.s
+├── main.s
+├── so.s
 └── TEST
     ├── test.py
     └── input.txt
