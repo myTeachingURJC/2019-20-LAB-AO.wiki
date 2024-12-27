@@ -192,6 +192,69 @@ La **evaluación** del programa se hace en **dos fases**:
 
 🚧 TODO
 
+Los scripts de test está disponibles, por si quieres probarlos con tus programas para practicar
+
+* **Script de Test**: [TEST.zip]()  
+
+#### Preparando el entorno
+
+El script de test se debe ejecutan en la terminal de **LINUX**
+
+Sigue lo siguientes pasos:
+
+* Crea un directorio donde se realizarán las pruebas. Por ejemplo **Parcial2**
+* Pon en ese directorio los ficheros del programa: `spaceini.s` y `sys.s`, o puedes bajarte los ficheros solucion:  [spaceini.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2024-11-13-P2-GISAM/spaceini.s) y [sys.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2024-11-13-P2-GISAM/sys.s)
+* Descarga el fichero con el escript de test: [TEST.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2024-11-13-P2-GISAM/TEST.zip)  
+* Cópialo en el directorio `Parcial2`
+* Descomprímelo
+
+La estructura queda así:
+```
+Parcial2/
+├── spaceini.s
+├── sys.s
+└── TEST
+    ├── test.py
+    └── input.txt
+```
+
+Ejecutamos el script **test.py**:
+
+```bash
+────────────────────────────────────────
+ARQUI-BOT
+────────────────────────────────────────
+> ❌️ RARS no existe
+  > Descargando RARS desde la URL: https://github.com/TheThirdOne/rars/releases/download/v1.5/rars1_5.jar
+  > OK!
+
+> ✅️ RARS EXISTE
+> ✅️ ../spaceini.s existe
+> ✅️ ../sys.s existe
+> Probando: ../spaceini.s
+> Ejecutando: java -jar rars1_5.jar nc me ic 10000 dump 0x10010000-0x10010064 HexText data.hex dump .text HexText text.hex ../spaceini.s
+> ✅️ data.hex generado
+> Instrucciones totales: 25
+> ✅️ El programa termina llamando a EXIT
+> Ciclos de ejecución: 47
+> ✅️ ¡Salida exacta!
+  Salida:
+  Introduce cadena:Cadena sin espacios iniciales:HOLA
+
+> Comprobando BONUS...
+  > ✅️ Menos de 47 ciclos
+  > 🎖️  BONUS CONSEGUIDO!!!
+────────────────────────────────────────
+Pulsa ENTER...
+
+```
+
+Primero comprueba si en el directorio está el fichero rars_1.5.jar. Si no es así, se lo baja del repositorio. A continuación analiza el fichero `spaceini.s` y muestra en la salida los resultados
+
+El script es muy básico, y no detecta toda la casuistica, pero sí permite detectar las **violaciones de las ESPECIFICACIONES**
+
+
+
 
 # Autores
 
