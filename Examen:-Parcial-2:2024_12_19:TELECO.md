@@ -24,6 +24,41 @@ El examen se ha realizado a través de Aula virtual
 
 ### Programa (10 ptos)
 
+Escribe un programa en ensamblador del Riscv para calcular el mínimo entre dos números introducidos por el usuario. Este programa está compuesto por **un programa principal** y **2 funciones**
+
+* Función **min(n1,n2)**: Esta función calcula el valor mínimo entre dos números enteros, y lo devuelve. Tiene, por tanto, dos parámetros de entrada y una salida. NO imprime nada en la consola
+
+* Función **print_min(n1,n2)**. Función para imprimir en la consola el valor mínimo de dos números, en el formato: "Min(n1,n2)=min\n", donde n1 es el primer número introducido por el usuario, n2 el segundo y min es el valor mínimo entre ambos.  Se debe llamar a la función min(n1,n2) para calcular el valor mínimo, y luego imprimirlo en la consola en el formato indicado. La función NO tiene ningún parámetro de salida
+
+El **programa principal** implementa el siguiente algoritmo:
+
+1. Pedir el primer numero al usuario (n1)
+2. Si este número es -1, terminar
+3. Pedir segundo numero al usuario (n2)
+4. Llamar a la funcion print_min(n1,n2) para imprimir el número mínimo
+5. Repetir desde el paso 1
+
+En este pantallazo se muestra el funcionamiento del programa cuando el usuario introduce tres pares de números y luego -1 para terminar
+
+🚧 TODO  🚧
+![alt text](pantallazo.png)
+
+Se Pide:
+
+**a)** (3 ptos). Implementa la función **min(n1,n2)** en el fichero **min.s**
+
+**b)** (3 ptos). Implementa la función **print_min(n1,n2)** en el fichero **print_min.s**
+
+**c)** (4 ptos). Implementa el programa principal en el fichero **main.s**
+
+**NOTA**: Todas las constantes necesarias para los servicios del sistema operativo deberán estar en el fichero **so.s**
+
+**NOTA**: Ficheros a entregar:
+* so.s
+* min.s
+* print_min.s
+* main.s
+
 
 
 ## Solución al programa
