@@ -3,7 +3,7 @@
 # Examen Parcial 2: 2024-11-21. Teleco
 
 * **Tiempo**: 50 minutos 
-* **Descripción**: Examen Parcial 1. Laboratorio. Grados de Telecomunicaciones
+* **Descripción**: Examen Parcial 2. Laboratorio. Grados de Telecomunicaciones
 * **Fecha**: 2024/Nov/21
 * **Temario**: Sesiones L5-L8
   
