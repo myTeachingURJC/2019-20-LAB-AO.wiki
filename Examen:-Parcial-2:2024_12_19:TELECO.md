@@ -40,7 +40,7 @@ El **programa principal** implementa el siguiente algoritmo:
 
 En este pantallazo se muestra el funcionamiento del programa cuando el usuario introduce tres pares de números y luego -1 para terminar
 
-![alt text](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2024-12-19-P3-TELECO/animacion.gif)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2024-12-19-P3-TELECO/pantallazo.png)  
 
 Se Pide:
 
