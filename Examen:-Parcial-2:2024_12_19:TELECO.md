@@ -268,11 +268,14 @@ La **evaluación** del programa se hace en **dos fases**:
 * **Funcionalidad** (2.5 ptos): Se comprueba si el programa funciona, y si **cumple con las especificaciones** (Nombre del fichero correcto, ensablado sin errores, sin errores en tiempo de ejecución, resultado correcto, variables definidas en sus posiciones de memoria especificadas, etc). Esto se hace mediante un **script de test**, que automatiza el proceso. Se quitan puntos según los **errores** encontrados:
   * Violación de especificaciones: -0.5
   * Programa no ensambla: -0.5
+  * Warning en el ensamblado (-0.5)
   * Error en tiempo de ejecución al pasar las pruebas: Runtime error: -0.5
   * Retraso en la entrega: -0.5 
   * No hay segmento de código: -0.5  
   * Variable no contiene el valor correcto: -0.5
   * El programa no termina (-0.5): No se llama al servicio exit del sistema operativo para terminar el programa de forma controlada
+  * VIOLACION DEL CONVENIO DE USO DE REGISTROS (-0.5). Algún registro estático se ha modificado al ejecutar la función
+  * La función no pasa ninguno de los test de funcionalidad (Nota 0 en apartado de funcionalidad)
   * ...
 
 
@@ -282,8 +285,15 @@ La **evaluación** del programa se hace en **dos fases**:
   * Comentarios no coherentes (-0.5): Se indica algo en los comentarios que no tiene nada que ver con el código que se está escribiendo
   * Uso de un registro NO inicializado (-0.5)
   * Violacion de especificaciones (-0.5)
+  * VIOLACION DEL CONVENIO DE USO DE REGISTROS (-0.5)
+  * Instrucción incorrecta (-0.5)
+  * Instrucción innecesaria (-0.5)
+  * Etiqueta no definida como global (-0.5)
   * Dato inventado (-0.5). El código añade algo, o supone algo que no tiene sentido según lo que dice el enunciado
   * No hay comentarios, o son muy escasos (-0.5)
+  * Función con 2 puntos de salida (-0.5)
+  * VIOLACION DE LA ABI: (-0.5)
+  * Uso de número mágico (-0.5)
   * ...
 
 ### TEST automático
