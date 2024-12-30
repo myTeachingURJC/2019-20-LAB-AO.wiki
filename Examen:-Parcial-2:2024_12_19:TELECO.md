@@ -273,6 +273,7 @@ La **evaluación** del programa se hace en **dos fases**:
   * No hay segmento de código: -0.5  
   * Variable no contiene el valor correcto: -0.5
   * El programa no termina (-0.5): No se llama al servicio exit del sistema operativo para terminar el programa de forma controlada
+  * ...
 
 
 * **Código** (2.5 ptos): Se inspecciona visualmente cómo está hecho el código: código limpio, claro, con comentarios, instrucciones correctas, fallos de programación, etc... Se restan puntos por **errores** encontrados en el código:
@@ -283,10 +284,166 @@ La **evaluación** del programa se hace en **dos fases**:
   * Violacion de especificaciones (-0.5)
   * Dato inventado (-0.5). El código añade algo, o supone algo que no tiene sentido según lo que dice el enunciado
   * No hay comentarios, o son muy escasos (-0.5)
+  * ...
 
 ### TEST automático
 
 🚧 TODO  🚧
+
+Los scripts de test están disponibles, por si quieres probarlos con tus programas para comprobar tu evaluación
+
+* **Script de Test**: [TEST.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2024-12-19-P3-TELECO/TEST.zip)  
+
+#### Preparando el entorno
+
+El script de test se debe ejecutan en la terminal de **LINUX**
+
+Sigue lo siguientes pasos:
+
+* Crea un directorio donde se realizarán las pruebas. Por ejemplo **Parcial3**
+* Pon en ese directorio los ficheros solución del examen: `min.s`, `print_min.s`, `main.s` y `so.s`. Puedes bajartelos si quieres, para probar  [min.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2024-12-19-P3-TELECO/min.s), [print_min.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2024-12-19-P3-TELECO/print_min.s), [main.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2024-12-19-P3-TELECO/main.s) y [so.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2024-12-19-P3-TELECO/so.s)
+* Descarga el fichero con el escript de test: [TEST.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2024-12-19-P3-TELECO/TEST.zip)  
+* Cópialo en el directorio `Parcial3`
+* Descomprímelo
+
+La estructura queda así:
+```
+Parcial3/
+.
+├── main.s
+├── min.s
+├── print_min.s
+├── so.s
+└── TEST
+    ├── 01-TEST-min.py
+    ├── 02-TEST-print_min.py
+    ├── 03-TEST-main.py
+    ├── ansi.py
+    ├── arquibot.py
+    ├── input.txt
+    ├── main_TB.s
+    ├── min_SOL.s
+    ├── min_TB.s
+    ├── print_min_SOL.s
+    ├── print_min_TB.s
+    ├── rars.py
+    ├── servicios.s
+    ├── so.s
+    ├── system.h
+    └── test.h
+```
+
+Ejecutamos los scripts python **01-TEST-min.py**, **02-TEST-print_min.py** y **03-TEST-main.py** para probar respectivamente los apartados **a**, **b** y **c**:
+
+```bash
+obijuan@JANEL:~/Parcial3/TEST$ ./01-TEST-max.py 
+══════════════════════════════════════════════════════════════════════
+ARQUI-BOT
+══════════════════════════════════════════════════════════════════════
+TESTING:  ../min.s
+───────────────────────────────────
+> ❌️ RARS no existe
+  > Descargando RARS desde la URL: https://github.com/TheThirdOne/rars/releases/download/v1.5/rars1_5.jar
+  > OK!
+
+> ✅️ RARS EXISTE
+> ✅️ min_TB.s existe
+> ✅️ ../min.s existe
+> 🚧 Ejecutando: java -jar rars1_5.jar nc me ic 10000 dump .text HexText text.hex min_TB.s ../min.s
+> 🎫 Instrucciones totales: 244
+> ✅️ El programa termina llamando a EXIT
+> ⏱️  Ciclos de ejecución: 230
+> ✅️ ¡Salida exacta!
+  Salida:
+  Convenio OK!!
+OK!!
+OK!!
+OK!!
+
+
+> 🧹️ Eliminado text.hex antiguo
+──────────────────────────────────────────────────────────────────────
+Pulsa ENTER...
+```
+
+Primero comprueba si en el directorio está el fichero rars_1.5.jar. Si no es así, se lo baja del repositorio. A continuación prueba el fichero `min.s` utilizando como programa principal `min_TB.s`. Este programa principal realiza diferentes llamadas a la función min() para comprobar si funciona correctamente. También se comprueba el convenio de uso de los registros
+
+Este es el resultado de la ejecución del segundo test:
+
+```bash
+══════════════════════════════════════════════════════════════════════
+ARQUI-BOT
+══════════════════════════════════════════════════════════════════════
+TESTING:  ../print_min.s
+───────────────────────────────────
+> ✅️ RARS EXISTE
+> ✅️ print_min_TB.s existe
+> ✅️ ../print_min.s existe
+> ✅️ min_SOL.s existe
+> 🚧 Ejecutando: java -jar rars1_5.jar nc me ic 10000 dump .text HexText text.hex print_min_TB.s ../print_min.s min_SOL.s
+> 🎫 Instrucciones totales: 449
+> ✅️ El programa termina llamando a EXIT
+> ⏱️  Ciclos de ejecución: 600
+> ✅️ ¡Salida exacta!
+  Salida:
+  
+Min(80, 100)= 80
+Convenio OK!!
+
+Min(1, 10)= 1
+Convenio OK!!
+
+Min(50, 4)= 4
+Convenio OK!!
+
+Min(70, 5)= 5
+Convenio OK!!
+
+
+> 🧹️ Eliminado text.hex antiguo
+──────────────────────────────────────────────────────────────────────
+Pulsa ENTER...
+```
+
+Ahora se prueba el fichero `print_min.s`, utilizando el programa principal `print_min_TB.s`. Se hacen diferentes llamadas a la función print_min() y se comprueba automáticamente su salida
+
+Este es el resultado del tercer test:
+
+```bash
+obijuan@JANEL:~/Parcial3/TEST$ ./03-TEST-main.py 
+══════════════════════════════════════════════════════════════════════
+ARQUI-BOT
+══════════════════════════════════════════════════════════════════════
+TESTING:  ../main.s
+───────────────────────────────────
+> ✅️ RARS EXISTE
+> ✅️ ../main.s existe
+> ✅️ min_SOL.s existe
+> ✅️ print_min_SOL.s existe
+> 🚧 Ejecutando: java -jar rars1_5.jar nc me ic 10000 dump .text HexText text.hex ../main.s min_SOL.s print_min_SOL.s
+> 🎫 Instrucciones totales: 79
+> ✅️ El programa termina llamando a EXIT
+> ⏱️  Ciclos de ejecución: 238
+> ✅️ ¡Salida exacta!
+  Salida:
+  
+Primer numero: Segundo numero: 
+Min(1, 2)= 1
+
+Primer numero: Segundo numero: 
+Min(2, 1)= 1
+
+Primer numero: Segundo numero: 
+Min(40, 100)= 40
+
+Primer numero: 
+
+> 🧹️ Eliminado text.hex antiguo
+──────────────────────────────────────────────────────────────────────
+Pulsa ENTER...
+```
+
+Se comprueba el programa principal `main.s`, utilizando los ficheros `min_SOL.s` y `print_min_SOL.s` que contienen las funciones min() y print_min() respectivamente. Estas funciones cumplen todas las especificaciones y NO violan el convenio de uso de registros
 
 
 # Autores
