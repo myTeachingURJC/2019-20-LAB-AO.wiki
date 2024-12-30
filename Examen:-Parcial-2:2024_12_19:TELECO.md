@@ -336,7 +336,7 @@ Parcial3/
 Ejecutamos los scripts python **01-TEST-min.py**, **02-TEST-print_min.py** y **03-TEST-main.py** para probar respectivamente los apartados **a**, **b** y **c**:
 
 ```bash
-obijuan@JANEL:~/Parcial3/TEST$ ./01-TEST-max.py 
+obijuan@JANEL:~/Parcial3/TEST$ ./01-TEST-min.py 
 ══════════════════════════════════════════════════════════════════════
 ARQUI-BOT
 ══════════════════════════════════════════════════════════════════════
