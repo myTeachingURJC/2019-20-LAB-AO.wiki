@@ -84,6 +84,7 @@
 [Datos. Parcial 3. 2023-Dic-20](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-3:2023_12_20:Datos)  
 [Datos. Parcial 1. 2024-Oct-09](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-1:2024_10_09:Datos)  
 [Datos. Parcial 2. 2024-Nov-13](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-2:2024_11_13:Datos)  
+[Datos. Parcial 3. 2025-Ene-17](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-3:2025_01_17:Datos)  
   
 
   
