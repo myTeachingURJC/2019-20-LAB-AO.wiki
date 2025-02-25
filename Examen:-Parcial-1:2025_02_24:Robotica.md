@@ -36,7 +36,7 @@ Los displays de 7 segmentos se utilizan para la escritura de mensajes mostrando 
 
 Escribir un programa en ensamblador del RISC-V, **ochos.s**, que realice una animación que dibuje ochos continuamente en un display de siete segmentos y que guarde en una variable localizada en la **primera posición** del segmento de datos el número de ochos dibujados
 
-Cada ocho se dibuja segmento a segmento. Sólo puede haber encendido un segmento cada vez. Se ha de empezar por el segmento *a*, seguido por los segmentos *b*, *g*, *e*, *d*, *c*, *g* y *f* para repetir de nuevo la secuencia infinitamente. En esta animación se muestra el comportamiento del display cuando se simula el código a baja velocidad
+Cada ocho se dibuja segmento a segmento. Sólo puede haber encendido un segmento cada vez. Se ha de empezar por el segmento *a*, seguido por los segmentos *b*, *g*, *e*, *d*, *c*, *g* y *f* para repetir de nuevo la secuencia infinitamente. En esta **animación** se muestra el comportamiento del display cuando se simula el código a baja velocidad
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2025-02-24-P1-ROBOTICA/animacion.gif)
 
