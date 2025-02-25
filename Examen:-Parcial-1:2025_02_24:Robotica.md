@@ -49,6 +49,7 @@ Conseguirás los bonus si el programa funciona correctamente utilizando **menos 
 
 ## Solución al programa
 
+* **Fichero**: ochos.s  (ESPECIFICACION)
 ```asm
 
 	#-- Direccion del display de 7 segmentos derecho
