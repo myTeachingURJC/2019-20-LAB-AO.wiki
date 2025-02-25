@@ -38,7 +38,7 @@ Escribir un programa en ensamblador del RISC-V, **ochos.s**, que realice una ani
 
 Cada ocho se dibuja segmento a segmento. Sólo puede haber encendido un segmento cada vez. Se ha de empezar por el segmento *a*, seguido por los segmentos *b*, *g*, *e*, *d*, *c*, *g* y *f* para repetir de nuevo la secuencia infinitamente. En esta animación se muestra el comportamiento del display cuando se simula el código a baja velocidad
 
-![](animacion.gif)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2025-02-24-P1-ROBOTICA/animacion.gif)
 
 El display de 7 segmentos está mapeado en la memoria principal, en la **dirección 0xFFFF0010**
 
