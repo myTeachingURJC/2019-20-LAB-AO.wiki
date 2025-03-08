@@ -43,7 +43,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [Llamando al sistema: ecall](#llamando-al-sistema-ecall)  
   * [Puntos de entrada y salida del programa principal](#puntos-de-entrada-y-salida-del-programa-principal)
   * [Terminando un programa: Llamada al sistema EXIT](#terminando-un-programa-llamada-al-sistema-exit)  
-  * [PrintInt: Imprimiento un número entero en la consola](#printint-imprimiendo-un-n%C3%BAmero-entero-en-la-consola)  
+  * [PrintInt: Imprimiendo un número entero en la consola](#printint-imprimiendo-un-n%C3%BAmero-entero-en-la-consola)  
   * [ReadInt: Leyendo un número entero de la consola](#readint-leyendo-un-n%C3%BAmero-entero-de-la-consola) 
     * [Activando el diálogo de entrada](#activando-el-di%C3%A1logo-de-entrada)  
   * [PrintChar: Imprimiendo un carácter](#printint-imprimiendo-un-n%C3%BAmero-entero-en-la-consola)
@@ -115,15 +115,15 @@ Usamos los **registros temporales**: t0 - t6. Podemos usar cualquier de ellos pa
 El **programa** para evaluar la expresión es:
 
 ```asm
-#-- Calculo de la expresion (a - b) + (c + 5)
+#-- Calculo de la expresión (a - b) + (c + 5)
 #-- Usamos los nombres ABI de los registros
-#-- Asignacion: t0 = a,  t1 = b,  t2 = c
+#-- Asignación: t0 = a,  t1 = b,  t2 = c
 #-- Resultado en t6
 #-- Evaluar para a=1, b=2, c=3
 
 	.text
 	
-	#-- Inicializacion de los registros
+	#-- Inicialización de los registros
 	#-- t0 = a = 1
 	li t0, 1
 	
@@ -133,7 +133,7 @@ El **programa** para evaluar la expresión es:
 	#-- t2 = c = 3
 	li t2, 3
 	
-	#-------- Realizar el calculo de la expresion
+	#-------- Realizar el calculo de la expresión
 	#-- t3 = (a - b)
 	sub t3, t0, t1  
 	
@@ -154,7 +154,7 @@ Lo **ensamblamos** y lo **ejecutamos**. Nos fijamos en la primera instrucción
 li t0, 1
 ```
 
-Sabemos que *li* es una **pseudo-instrucción**, y que el ensambaldor la transforma en *addi*. Pero además, el registro *t0* se convierte a su equivalente *x5*, por lo que la **instrucción real** en ensamblador es:
+Sabemos que *li* es una **pseudo-instrucción**, y que el ensamblador la transforma en *addi*. Pero además, el registro *t0* se convierte a su equivalente *x5*, por lo que la **instrucción real** en ensamblador es:
 
 ```asm
 addi x5, x0, 1
@@ -168,19 +168,19 @@ También observamos que en los registro **t0**, **t1** y **t2** contienen los va
 
 Hemos visto cómo **nuestros programas** se comunican con los **periféricos** mediante **entrada/salida mapeada**. Esto es típico de los sistema empotrados. Sin embargo, la mayoría de las veces existe un **sistema operativo** debajo que se encarga de la **gestión** de toda la **entrada/salida**, no teniendo que implementarla nosotros
 
-El **mecanismo** que tienen nuestros programas para utilizar **servicios** proporcionados por el **sistema opeativo** se denomina **llamadas al sistema**
+El **mecanismo** que tienen nuestros programas para utilizar **servicios** proporcionados por el **sistema operativo** se denomina **llamadas al sistema**
 
 Esta idea está esquematizada en la siguiente **figura**. Una vez que nuestro programa se **empieza a ejecutar**, en cualquier momento se puede realizar una **llamada al sistema** para **acceder** a uno de los servicios que ofrece, como por ejemplo imprimir un número en la consola, o leerlo de ella
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/ecall-01.png)
 
-En ese momento, el **control** lo toma el **sistema operativo**, que realiza la acción pedida. Una vez finalizada, **devuelve el contro**l a nuestro **programa**, que se sigue ejecutando hasta que se **termina**
+En ese momento, el **control** lo toma el **sistema operativo**, que realiza la acción pedida. Una vez finalizada, **devuelve el control** a nuestro **programa**, que se sigue ejecutando hasta que se **termina**
 
 El **sistema operativo**, en nuestro simulador, se encuentra en las **direcciones bajas**, mientras que nuestro **programa** está en el **segmento de código**. El esquema anterior lo podemos representar también de esta forma:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/ecall-02.png)
 
-**Arranca** nuestro programa(1), que se encuentra en el segmento de código (empieza en 0x00400000). En un momento determinado se realiza una **llamada al sistema**(2), por lo que el control se pasa al **sistema operativo**(3) (cuyo código está en la región debajo del segmento de código). Al finalizar **devuelvel** el control otra vez a nuestro programa (4).  Nuestro programa puede realizar **tantas llamadas al sistema como sea** conveniente, aunque en la figura, por simplicidad, sólo se ha esquematizado una. Por último nuestro programa **termina** (5) 
+**Arranca** nuestro programa(1), que se encuentra en el segmento de código (empieza en 0x00400000). En un momento determinado se realiza una **llamada al sistema**(2), por lo que el control se pasa al **sistema operativo**(3) (cuyo código está en la región debajo del segmento de código). Al finalizar **devuelve** el control otra vez a nuestro programa (4).  Nuestro programa puede realizar **tantas llamadas al sistema como sea** conveniente, aunque en la figura, por simplicidad, sólo se ha esquematizado una. Por último nuestro programa **termina** (5) 
 
 ### Llamando al sistema: ecall
 
@@ -247,7 +247,7 @@ En este **programa** estamos invocando el **servicio Exit**. Es un programa que 
 
 ```asm
 #-- Probando el servicio EXIT
-#-- Bueas prácticas de programación: definimos las
+#-- Buenas prácticas de programación: definimos las
 #-- constantes al comienzo del programa
 
         #-- Código del servicio Exit, para terminar
@@ -305,7 +305,7 @@ Vamos a probar ahora el servicio ReadInt, que nos permite leer un número entero
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/read_int-01.png)
 
-Su **código** es **5**. No hay que pasarle **ninún argumento de entrada**. El número introducido por el usuario se devuelve en el **registro a0**
+Su **código** es **5**. No hay que pasarle **ningún argumento de entrada**. El número introducido por el usuario se devuelve en el **registro a0**
 
 Para **probarlo** vamos a hacer un programa que almacene en el **registro t0** el valor introducido por el usuario. Igual que antes, definimos la constante **READ_INT** con el valor del código:
 
@@ -356,7 +356,7 @@ Ahora, al **ejecutar** el programa nos aparecerá la **ventana de diálogo** pid
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/read_int-06.png)
 
-El programa funciona exactmente igual, simplemente que la entrada de datos es más visual. En esta **animación** se muestra en **funcionamiento**
+El programa funciona exactamente igual, simplemente que la entrada de datos es más visual. En esta **animación** se muestra en **funcionamiento**
 
 ## PrintChar: Imprimiendo un caracter
 
@@ -364,7 +364,7 @@ Podemos **imprimir** cualquier **carácter ASCII** mediante el **servicio PrintC
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/print_char-01.png)
 
-El **código** de servicio es el **11**. En el **registro a0** se introduce el **valor ascii** del carácter a imprimir. Las **constantes ASCII** se pueden introducir bien con su número, decimal o hexadecimal, o bien directamete como el carácter entre **comillas simples**: *'a'*, *'\n'*, *'Z'*, etc...
+El **código** de servicio es el **11**. En el **registro a0** se introduce el **valor ascii** del carácter a imprimir. Las **constantes ASCII** se pueden introducir bien con su número, decimal o hexadecimal, o bien directamente como el carácter entre **comillas simples**: *'a'*, *'\n'*, *'Z'*, etc...
 
 En este **ejemplo** se imprime el **carácter 'A'**, pasándole su código ASCII hexadecimal (0x41) y luego un **salto de línea** usando como notación las comillas simples: '\n'. Como son dos caracteres, se invoca dos veces seguidas al **servicio PrintChar**
 
@@ -411,7 +411,7 @@ El programa se ensambla y se ejecuta. Vemos el resultado: aparece 200 en la cons
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/rars-consola-01.png)
 
-También podemos ejecutar el **ejemplo read_int**. En este caso, el programa se queda **esperando** a que introduzcamos el **valor** por la **consola**. Le pasamos el **parámetro t0** para que al terminar imprima el valor del registro t0. Y con el **parámetro dec** le decimos que lo muestre en decimal
+También podemos ejecutar el **ejemplo read_int**. En este caso, el programa se queda **esperando** a que introduzcamos el **valor** por la **consola**. Le pasamos el **parámetro t0** para que al terminar imprima el valor del registro t0. Y con el **parámetro dec** le decimos que lo muestre en decimal:
 
 ```
 java -jar rars1_5.jar t0 dec read_int.s
@@ -441,7 +441,7 @@ En esta **animación** se muestra su **funcionamiento**
 
 ## Actividades NO guiadas
 
-Practica. Piensa. Escribe código. Estúdialo. Modifícalo. Observa los errores. Solucionalos. Esa es la manera en que te conviertas en un/a ingeniero/a excepcional. Recuerda: como ingeniero/a te contratarán para que resuelvas problemas. Problemas nuevos. Para eso recurren a ti
+Practica. Piensa. Escribe código. Estúdialo. Modifícalo. Observa los errores. Soluciónalos. Esa es la manera en que te conviertas en un/a ingeniero/a excepcional. Recuerda: como ingeniero/a te contratarán para que resuelvas problemas. Problemas nuevos. Para eso recurren a ti
 
 **NOTA**: A partir de ahora usaremos los registros con sus **nombres de la ABI** (Salvo que nos indiquen expresamente lo contrario)
 
@@ -457,7 +457,7 @@ Practica. Piensa. Escribe código. Estúdialo. Modifícalo. Observa los errores.
 
 ### Ejercicio 3
 
-**Modifica** el programa anterior para que los valores leidos se almacenen primero en las **variables** *a* y *b*. Después se debe **realizar la suma leyendo estas variables**, depositar el resultado en la variable **f** y finalmente imprimirlo por la cosola. Usa como único puntero para acceder a las tres variables el **registro s0**. Ejecutar el programa y comprobar que las variables contienen los **valores correctos**, y que la suma es la que aparece en la **consola**
+**Modifica** el programa anterior para que los valores leídos se almacenen primero en las **variables** *a* y *b*. Después se debe **realizar la suma leyendo estas variables**, depositar el resultado en la variable **f** y finalmente imprimirlo por la consola. Usa como único puntero para acceder a las tres variables el **registro s0**. Ejecutar el programa y comprobar que las variables contienen los **valores correctos**, y que la suma es la que aparece en la **consola**
 
 ### Ejercicio 4
 
@@ -465,7 +465,7 @@ Practica. Piensa. Escribe código. Estúdialo. Modifícalo. Observa los errores.
 
 ### Ejercicio 5
 
-**Escribre** un programa para pedir un número entero (0 - 255) y escribirlo en el **puerto de salida** del **display de 7 segmentos** derecho. Comprueba que funciona bien introduciendo diferentes valores. Por ejemplo, con el 255 (0xFF) se deben encender todos los segmentos (**NOTA**: No se está pidiendo que se visualice el número que introduce el usuario, sino que este número se envíe al Display de 7 segmentos directamente) 
+**Escribe** un programa para pedir un número entero (0 - 255) y escribirlo en el **puerto de salida** del **display de 7 segmentos** derecho. Comprueba que funciona bien introduciendo diferentes valores. Por ejemplo, con el 255 (0xFF) se deben encender todos los segmentos (**NOTA**: No se está pidiendo que se visualice el número que introduce el usuario, sino que este número se envíe al Display de 7 segmentos directamente) 
 
 ### Ejercicio 6
 
@@ -475,30 +475,31 @@ Para probarlo, bajar la velocidad a **29 instrucciones por segundo**. De esta fo
 
 ### Ejercicio 7
 
-**Escribe** un programa que **recorra el segmento de datos** (con bucle infinito) leyendo cada palabra e imprimiéndola en la **consola**. Inicializar el segmento de datos con los valores 1,2,3,4,5,6,7,8,9 y 10. Se debe usar el **caracter de salto de línea** para separar los valores impresos en la consola. Para probar el programa baja la velocidad a 29 instrucciones/segundo o bien utiliza un Breakpoint
+**Escribe** un programa que **recorra el segmento de datos** (con bucle infinito) leyendo cada palabra e imprimiéndola en la **consola**. Inicializar el segmento de datos con los valores 1,2,3,4,5,6,7,8,9 y 10. Se debe usar el **carácter de salto de línea** para separar los valores impresos en la consola. Para probar el programa baja la velocidad a 29 instrucciones/segundo o bien utiliza un *Breakpoint*
 
 ### Ejercicio 8
 
-**Escribe** el programa del cálculo de la **secuencia de Fibonacci** , que ya has hecho en otros ejericicios, pero usando los registros con **nombres ABI** e **imprimiendo cada término** por la consola, separados por el **carácter ','**. No hay que imprimir los dos términos iniciales de fibonacci
+**Escribe** el programa del cálculo de la **secuencia de Fibonacci** , que ya has hecho en otros ejercicios, pero usando los registros con **nombres ABI** e **imprimiendo cada término** por la consola, separados por el **carácter ','**. No hay que imprimir los dos términos iniciales de Fibonacci
 
 ### Ejercicio 9 
 
-**Escribe** un programa para leer un caracter usando el **servicio ReadChar**. El programa se ejecuta en un bucle infinito. Lee el carácter, lo incrementa en una unidad , lo imprime en la consola (es un cifrado muy simple) e imprime un salto de línea
+**Escribe** un programa para leer un carácter usando el **servicio ReadChar**. El programa se ejecuta en un bucle infinito. Lee el carácter, lo incrementa en una unidad , lo imprime en la consola (es un cifrado muy simple) e imprime un salto de línea
 
 ### Ejercicio 10
 
-**Modifica** el programa del ejercicio 7 para que se impriman los valores del segmento de datos en **hexadecimal** usando el **servicio PrintHex**. Incializa el segmento de datos con las palabras: 10,11,12,13,14,15,127,255,0x00FABADA, 0xCAFEBACA
+**Modifica** el programa del ejercicio 7 para que se impriman los valores del segmento de datos en **hexadecimal** usando el **servicio PrintHex**. Inicializa el segmento de datos con las palabras: 10,11,12,13,14,15,127,255,0x00FABADA, 0xCAFEBACA
 
 # Notas para el profesor
 * Título informal de la clase: "No estamos solos..."
 * A partir de ahora ya no podemos hacer lo que queramos... hay que seguir unas REGLAS, para convivir con otros programas
 * El primer "programa" ajeno con el que convivimos es el Sistema Operativo
-* Cuando estamos sólos en casa, hacemos lo que queremos... es la anarquía... Si compartimos piso la cosa cambiar...
+* Cuando estamos solos en casa, hacemos lo que queremos... es la anarquía... Si compartimos piso la cosa cambiar...
 
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+* [Juan Ignacio Pérez-Andrés](https://github.com/jipandres)
 
 ![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
