@@ -61,6 +61,7 @@ Si se utiliza algún fichero auxiliar con definiciones, ha de ser entregado.
 
 Asume existencia de fichero servicios.asm con las definiciones de las llamadas al sistema (syscalls) de RISC-V
 
+```asm
 	   #-- Constantes del Sistema operativo
 	   .include "servicios.asm"
 	   
@@ -196,7 +197,7 @@ bucle3:
 	# salir
 	li a7, EXIT
 	ecall
-
+```
 
 ## Evaluación
 
