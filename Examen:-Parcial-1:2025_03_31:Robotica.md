@@ -44,6 +44,7 @@ Se ha de requerir al usuario final que inserte un nombre por consola (máximo 20
 
 Ejemplo de ejecución:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2025-03-31-P2-ROBOTICA/prog-1.png)  
 
 Consideraciones adicionales.
 Puede asumir que la cadena de texto a transformar no va a tener nunca más de **100** caracteres.
