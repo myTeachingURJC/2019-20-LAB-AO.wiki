@@ -74,7 +74,7 @@ Asume existencia de fichero servicios.asm con las definiciones de las llamadas a
 	  
 	  .data
 
-nombre:		.string "Introduzca el nombre: "
+nombre:     .string "Introduzca el nombre: "
 template:   .string "Estimado *n*:\nBienvenido al examen de Arquitectura de Computadores"
 input_name: .space 21   #-- Almacenamiento del nombre
 salida:     .space 121  #-- Cadena final de salida
