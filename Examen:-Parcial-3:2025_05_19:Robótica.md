@@ -31,10 +31,8 @@ Implementar en lenguaje ensamblador del RISC-V la subrutina **cambia_contrasena*
   * Ha de tener al menos una mayúscula (A-Z)
   * Ha de tener al menos una minúscula (a-z)
   * Ha de tener al menos un carácter especial ( !"#$%&'()*+,-./)
-
 * **Argumentos de entrada**
     * a0: (string) Contraseña antigua
-
 * **Argumentos de salida**
     * a0: (int) 1: Nueva contraseña disponible, 0: Error
     * a1: (string): Contraseña nueva
@@ -46,7 +44,6 @@ Es decir, ha de retornar la nueva contraseña en un string, siempre que sea corr
 La subrutina ha de hacer uso de las funciones proporcionadas en los siguientes ficheros, sin realizar **ninguna modificación** en los mismos
 
 * **Ficheros entregados**:
-
     * **main.asm**: Invoca a la subrutina **cambia_contrasena**, que en caso de retornar una nueva contraseña la escribe en la variable global donde se almacena
     * **servicios.asm**: Constantes definidas con las llamadas al sistema
     * **inputoutput.asm**: Incluye todas las subrutinas para escribir en consola (salida estándar) y leer entradas solicitadas al usuario
