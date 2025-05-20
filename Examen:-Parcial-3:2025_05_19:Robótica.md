@@ -4,7 +4,7 @@
 
 * **Tiempo**: 60 minutos 
 * **Descripción**: Examen Parcial 3. Laboratorio. Grado de Ingeniería en Robótica Software
-* **Fecha**: 2025/Mayo/6
+* **Fecha**: 2025/Mayo/19
 * **Temario**: Sesiones L8, L9 y L10
   
 ## Contenido
