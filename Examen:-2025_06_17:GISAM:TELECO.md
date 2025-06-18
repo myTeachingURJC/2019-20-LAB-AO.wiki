@@ -29,55 +29,57 @@ El examen se ha realizado a través de Aula virtual. Consta de **dos programas**
 
 * Ficheros a entregar:
   * Del ejercicio 1:
-    - **trunc255.s**
-    - **1_main.s**
+    - **dump4.s**
+    - **main1.s**
   * Del ejercicio 2:
-    - **rect.s**
+    - **view_text.s**
 
-Bájate el [fichero ZIP adjunto](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2024-06-17-Extra-GISAM/Plantilla/Plantillas.zip), con los ficheros plantilla para hacer el examen  
+Bájate el [fichero ZIP adjunto](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2025-06-17-Extra-GISAM/plantilla.zip), con los ficheros plantilla para hacer el examen  
 
-### Ejercicio 1 (6 ptos)
+# Ejercicio 1 (6 ptos)
 
-Implementar la función **trunc255(n)** en ensamblador de un RV32I. Esta función trunca un número entero positivo. Si el número n es menor a 255, devuelve el propio número n, pero si es mayor o igual a 255, entonces devuelve 255. Matemáticamente la definimos así:
+Implementar la función **dump4(addr)** en ensamblador de un RV32I. Esta función realiza un **volcado de 4 palabras de memoria** a partir de la dirección *addr*, pasada como parámetro. La operación de volcado consiste en imprimir en la consola las **4 palabras** que hay a partir de la dirección *addr*, en formato **hexadecimal**. Para que en un futuro este programa sea ampliable, la impresión de estas 4 palabras se debe hacer mediante un **bucle**. Para imprimir un número en **hexadecimal** usa la llamada al sistema oportuna
 
-* trunc255(n):
-  * Devuelve n si n < 255
-  * Devuelve 255 en caso contrario
+La función tiene un único argumento de entrada *addr*, que es la dirección de la primera palabra a volcar. No tiene ningún argumento de salida
 
-Así, por ejemplo, trunc255(34) = 34 y trunc255(300) = 255
+Para probar la función utilizamos un **programa principal** que define en el segmento de datos las siguientes 4 palabras de pruebas y llama a la función **dump4** para imprimirlas en la consola: 0xCAFEBACA, 0xBEBECAFE, 0x01234567, 0x89ABCDEF
 
-Esta función tiene un argumento de entrada: el número entero (n) y uno de salida: su valor truncado.
+En este pantallazo se muestra el resultado de la ejecución del programa principal. Asegúrate que tu programa principal produzca exactamente esta misma salida
 
-Para probar la función utilizamos un programa principal que pide al usuario un número entero, llama a trunc255() con este número para obtener su valor truncado, lo imprime en la consola y repite el proceso. Cuando el usuario introduce el número 0 el programa principal termina
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2025-06-17-Extra-GISAM/apartado-a.png)
 
-En esta animación se muestra un ejemplo de funcionamiento del programa principal. El usuario calcula los valores truncados de 34 y 300. Por último introduce 0 para terminar
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2024-06-17-Extra-GISAM/apartado-a.gif)
-
+Todas las constantes necesarias para acceder a los servicios del sistema operativo deben estar definidas en el fichero "so.s" (que se proporciona en la plantilla)
 
 Se pide:
 
-**a)** (3 ptos) Implementar la **función** *trunc255(n)* en el fichero `trunc255.s`
+**a)** (4 ptos) Implementar la **función** *dump4(addr)* en el fichero `dump4.s`
 
-**b)** (3 ptos) Implementar el **programa principal** en el fichero `1_main.s`. Todas las constantes necesarias para acceder a los servicios del sistema operativo deben estar definidas dentro de este fichero
+**b)** (2 ptos) Implementar el **programa principal** en el fichero `main1.s`
 
-### Ejercicio 2 (4 ptos)
+
+# Ejercicio 2 (4 ptos)
 
 Nuestro jefe de proyecto nos ha proporcionado dos funciones y un programa principal, situados en ficheros separados:
 
-* Función linea(n): Dibujar una linea de n asteriscos. Situado en el fichero `linea.s`
-* Función rect(): Dibujar un rectángulo de 5 líneas de altura. Situado en el fichero `rect.s`
-* Programa principal: Dibuja dos rectángulos, uno encima de otro. Situado en el fichero `2_main.s`
+* Función dump16_bytes(addr): Realiza un volcado de un bloque de 16 bytes, como caracteres. Situado en el fichero `dump16_bytes.s`
+* Función view_text(addr, n): Hacer un volcado de n bloques de 16 bytes. Situado en el fichero `view_text.s`
+* Programa principal: Define unos bytes de prueba en la memoria y llama a view_text() para visualizarlos en la consola. Situado en el fichero `main2.s`
 
-Tanto el programa principal como la función linea() funcionan correctamente. Sin embargo, la función rect() necesita que la modifiquemos para que funcione correctamente
+Tanto el **programa principal** como la función dump16_bytes() **funcionan correctamente**. Sin embargo, la función view_text() necesita que la modifiquemos, porque la versión actual hace que el programa se meta en un bucle infinito, y por tanto nunca termina
 
-La salida del programa principal, con la función rect() correcta, es la mostrada en esta figura:
+La salida del programa principal, con la función view_text() correcta, es la mostrada en esta figura:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2024-06-17-Extra-GISAM/apartado-b.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2025-06-17-Extra-GISAM/apartado-b.png)
+
+
+Tu misión como ingeniero es arreglarlo, y lograr que funcione correctamente, cumpliendo con las especificaciondes dadas
 
 Se pide:
 
-* (4 ptos) Modifica la función rect() para que el programa principal funcione correctamente. Sólo puedes añadir código en las zonas indicadas en los comentarios. No puedes modificar el CÓDIGO ORIGINAL
+* (4 ptos) Modifica la función view_text() para que el programa principal funcione correctamente. Sólo puedes añadir código en las zonas indicadas en los comentarios. No puedes modificar el CÓDIGO ORIGINAL. ¡OJO! Recuerda que si ejecutas el código tal cual está en la plantilla, provocarás un bucle infinito. Tomas las precauciones que consideres necesarias al probarlo para que no se te cuelgue el entorno de simulación (Rars)
+
+
 
 ## Solución del examen
 
