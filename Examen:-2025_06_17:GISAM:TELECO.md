@@ -294,11 +294,11 @@ fin:
 
 ## Evaluación
 
-La **evaluación** de cada apartado (2.5 ptos) de un programa se hace en **dos fases**:
+La **evaluación** de cada apartado de un programa se hace en **dos fases** (N son los puntos de apartado)
 
-* **Funcionalidad** (1 ptos): Se comprueba si el programa funciona, y si cumple con las especificaciones (Nombre del fichero correcto, ensablado sin errores, sin errores en tiempo de ejecución, resultado correcto, variables definidas en sus posiciones de memoria especificadas, etc). Esto se hace mediante un **script de test**, que automatiza el proceso  
+* **Funcionalidad** (N/2 puntos): Se comprueba si el programa funciona, y si cumple con las especificaciones (Nombre del fichero correcto, ensablado sin errores, sin errores en tiempo de ejecución, resultado correcto, variables definidas en sus posiciones de memoria especificadas, etc). Esto se hace mediante un **script de test**, que automatiza el proceso  
 
-* **Código** (1.5 ptos): Se inspecciona visualmente cómo está hecho el código: código limpio, claro, con comentarios, instrucciones correctas, fallos de programación, etc...
+* **Código** (N/2puntos): Se inspecciona visualmente cómo está hecho el código: código limpio, claro, con comentarios, instrucciones correctas, fallos de programación, etc...
 
 ### TEST automáticos
 
