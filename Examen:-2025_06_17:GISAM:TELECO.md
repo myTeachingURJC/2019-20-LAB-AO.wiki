@@ -85,213 +85,210 @@ Se pide:
 
 ### Solución al programa 1
 
-* Fichero **trunc255.s**:
+* Fichero **dump4.s**:
 
 ```asm
-#---------------------------------------
-#-- Funcion trunc(n)
-#-- Truncar el valor positivo n a 255. Se devuelve el siguiente valor:
-#--    * n, si n < 255
-#--    * 255, si n >= 255
-#--
-#-- ENTRADA:
-#--   a0: (n): Numero positivo a truncar
-#-- SALIDA:
-#--   a0: trunc255(n): Valor truncado
-#--------------------------------------------------
+#------------------------------------------------------
+#-- dump4(addr)  Funcion para volcar 4 palabras
+#--   a partir de la direccion addr
+#--   Se imprimen en HEXADECIMAL
+#------------------------------------------------------
 
-	.globl trunc255
+	.include "so.s"
+	
+	.globl dump4
+
+
+#-- Implementa la funcion
 
 	.text
+dump4:	
 
-trunc255:
+	#Volcamos las palabras en a0 y movemos los segmentos a t0
 
-	#-- Meter en t0 el valor para truncar
-	li t0, 255
+	mv t0, a0
+	
+	#Cantidad de palabras
+	
+	li t1, 4
+	
+bucle:
 
-	#-- Si el numero es menor a 255...
-	#-- devolver el mismo numero (no hacer nada)
-	blt a0, t0, fin
+	#-- Condicion de salida del bucle
+	#-- Si el contador es 0, terminar
+	beq t1, zero, fin
+	
 
-	#-- El numero es >= 255: hay que devolver 255
-	mv a0, t0
+	#-- Leer palabras
+	lw t2, 0(t0)
+	
+	# Se deberá imprimir en pantalla los datos según dump4 
+	mv a0, t2
+	li a7, PRINT_CHAR
+	ecall
+		
+	
+	cont:	
+	#-- Apuntar a la siguiente palabra
+	addi t0, t0, 4  #--- Cambiado por obijuan
+	
+	#-- Decrementar el contador de palabras
+	addi t1, t1, -1
 
-	#-- Hemos acabado. Devolver lo que haya en a0
+	#-- Repetir
+	b bucle
+
 fin:
+
+#-- Debe existir un bucle que se repita 4 veces
+#-- en cada vuelta del bucle se imprime una palabra en hexadecimal
+
+	
 	ret
 ```
 
-* Fichero **1_main.s**
+* Fichero **main1.s**
 
 ```asm
-#--------------------------------------
-#-- Programa principal
-#--
-#-- Comprobar el funcionamiento de la  
-#-- funcion trunc(n)
-#----------------------------------------
 
-	#-- Servicios del sistema operativo
-	.eqv PRINT_STRING 4
-	.eqv READ_INT  5
-	.eqv PRINT_INT 1
-	.eqv EXIT 10
+	#-- Incluye primero el fichero con las constantes de
+	#-- acceso al sistema operativo
+	
+	.include "so.s"
+	
 
+	# -- Define en el segmento de datos las 4 palabras
+	# -- usadas en la prueba del volcado
+	
 	.data
-msg1:	.string "\nIntroduce numero: "
-msg2:   .string "Valor truncado: "
 
 
+	# Datos aportados del propio enunciado
+hex:		
+	.word	0xCAFEBACA
+	.word	0xBEBECAFE
+	.word	0x01234567
+	.word	0x89ABCDEF	
+	.space 	4
+
+	#-- Segmento de código: Implementa el programa principal
+	
 	.text
 
-bucle:
-	#-- Imprimir mensaje
-	la a0, msg1
-	li a7, PRINT_STRING
-	ecall
+	la a0, hex
+	#-- Debe llamar a la funcion dump4, pasando como argumento
+	#-- la direccion a los datos
 	
-	#-- Pedir entero al usuario
-	li a7, READ_INT
-	ecall
+	jal dump4
 	
-	#-- Si el numero introducido es 0 terminamos
-	beq a0, zero, fin
 	
-	#-- Calcular valor truncado
-	jal trunc255
-	
-	#-- a0 contiene el valor truncado
-	mv t0, a0
-	
-	#-- Imprimir mensaje 2
-	la a0, msg2
-	li a7, PRINT_STRING
-	ecall
-	
-	#-- Imprimir el valor truncado
-	mv a0,t0
-	li a7, PRINT_INT
-	ecall
-	
-	#-- Repetir
-	b bucle
+
+	#-- Después debe terminar
 	
 fin:	
-	#-- Terminar
+
 	li a7, EXIT
 	ecall
+	
+
 ```
 
 ### Solución al programa 2
 
-* Fichero **rect.s**:
+* Fichero **view_text.s**:
 
 ```asm
-#-----------------------------------------------------------
-#-- rect: Dibujar un rectangulo de 5 lineas
-#--
-#-- ENTRADAS:
-#--   Ninguna
-#-- SALIDA:
-#--   Ninguna
-#----------------------------------------------------------
-
-	.globl rect
-	
-	.eqv MAX 5    #-- Lineas del rectangulo
-	.eqv WIDTH 20 #-- Anchura del rectangulo
-	
-	.text
-	
-rect:
-
-	#-- Añade aquí lo que consideres necesario
-	
-
-	#-- Reservar espacio para la pila
-	addi sp,sp,-16
-	
-	#-- Guardar la direccion de retorno
-	sw ra, 12(sp)
-	
-	#-- Guardar el registro s0 en la pila para
-	#-- respetar el convenio de uso de registros
-	sw s0, 0(sp)
-	
-	#---------------------------------------
-	#-- CODIGO ORIGINAL: NO CAMBIAR NADA
-	#--------------------------------------
-
-	#-- Inicializar contador de lineas
-	li s0,1
-	
-bucle:	
-	#-- Dibujar linea de WIDTH caracteres
-	li a0, WIDTH
-	jal linea
-	
-	#-- Incrementar contador de linea 
-	addi s0,s0,1
-	
-	#-- Si hemos completado la cantidad de lineas: terminar
-	li t0,MAX
-	ble s0,t0,bucle
-	
-	#-- Fin.... Hemos terminado
-
-	#--------------------------
-	#--  FIN DEL CODIGO ORIGINAL
-	#-------------------------
-	
-	
-	#-- Añade aqui lo que consideres necesario
-	
-	#-- Recuperar s0
-	lw s0, 0(sp)
-	
-	#-- Recuperar la direccion de retorno
-	lw ra, 12(sp)
-	
-	#-- Liberar la pila
-	addi sp,sp,16
-
-	ret
-```
-
-
-* Fichero **2_main.s**:
-
-```asm
-#--------------------------
-#-- Programa principal
-#-- Imprimir dos rectangulos de asteriscos
-#-- en la consola
-#--------------------------
 
 	.include "so.s"
 	
+	.globl view_text
+	
 	.text
 	
-	#-- Dibujar un rectangulo
-	jal rect
-	
-	#-- Salto de linea
-	li a0, '\n'
-	li a7, PRINT_CHAR
-	ecall
-	
-	#-- Salto de linea
-	li a0, '\n'
-	li a7, PRINT_CHAR
-	ecall
-	
-	#-- Dibujar otro rectangulo
-	jal rect
+#-------------------------------------------------------
+#-- view_text:
+#--   Funcion para hacer un volcado de memoria (en bytes)
+#--------------------------------------------------------
+#- ENTRADAS:
+#--   a0: Direccion de comienzo para el volcado
+#--   a1: Numero de bloques (de 16 bytes) a volcar
+#--------------------------------------------------------	
+view_text:
 
-fin:
-	#-- Terminar
-	li a7, EXIT
+# -- Añade aquí el código que consideres necesario
+# -- para solucionar el problema
+
+	#-- Es una funcion intermedia
+	#-- Hay que crear la pila para guardar la direccion
+	#-- de retorno
+	addi sp,sp, -16
+	sw ra, 12(sp)
+	
+	#-- Además, como en código original se usan los registros
+	#-- estáticos s0 y s1, tenemos que guardarlos en la pila
+	#-- para cumplir el convenio de uso de registros
+	sw s0, 0(sp)
+	sw s1, 4(sp)
+
+# --------------------------------------------------
+# ------ CODIGO ORIGINAL: NO LO PUEDES MODIFICAR
+# --------------------------------------------------
+
+
+	#-- Registro s0: Puntero a la siguiente direccion
+	mv s0, a0
+	
+	#-- Registro s1: Contador de bloques
+	mv s1, a1
+
+
+bucle:
+	#-- Comprobar si es el ultimo bloque
+	beq s1, zero, fin
+	
+	#-- No es el ultimo bloque. Volcar!
+
+	#-- Volcado de un bloque
+	mv a0, s0
+	mv a1, s1
+	jal dump16_bytes
+	
+	#-- Imprimir un salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
 	ecall
+	
+	#-- Apuntar al siguiente bloque
+	addi s0, s0, 16
+	
+	#-- Queda un bloque menos por imprimir
+	addi s1, s1, -1
+	
+	#-- Repetir
+	b bucle
+	
+fin:
+# --------------------------------------------------
+# ------ FIN DEL CODIGO ORIGINAL
+# --------------------------------------------------
+
+# -- Añade aquí el código que consideres necesario
+# -- para solucionar el problema
+
+	#-- Recuperar registros estáticos
+	lw s0, 0(sp)
+	lw s1, 4(sp)
+	
+	#-- Recuperar direccion de retorno
+	lw ra, 12(sp)
+	
+	#-- Restaurar la pila
+	addi sp, sp, 16
+	
+	#-- Ahora ya se puede retornar con seguridad
+	#-- El bucle infinito se produce si se ha recuperado
+	#-- la direccion de retorno
+	ret
 ```
 
 
@@ -305,67 +302,10 @@ La **evaluación** de cada apartado (2.5 ptos) de un programa se hace en **dos f
 
 ### TEST automáticos
 
-La comprobación de las especificaciones se hace mediante **programas de test independientes**. Cada apartado se prueba de forma independiente. Si por ejemplo en un apartado me piden que implemente una función, esta se prueba contra un programa principal de prueba (NO el proporcionado por el estudiante). Y al revés, si se pide un programa principal, se prueba contra las funciones correctas (no las proporcionadas por el estudiante). Esto permite determiar si la interfaz implementada es al correcta, así como si se ha violado algún convenio
-
-Para hacer ejecutar los scripts de prueba se deben descomprimir los ficheros test1.zip y test2.zip en el directorio donde están nuestros programas. La estrucutra de directorios será la siguiente:
-
-```
-> Mis programas.s
-  +-- TEST1
-  |   +-- Scripts de prueba para problema 1
-  +-- TEST2
-      +-- Scripts de prueba para problema 2
-```
-
-####  Ficheros a descargar:
-* [TEST1.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2024-06-17-Extra-GISAM/Solucion/TEST1.zip)
-* [TEST2.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2024-06-17-Extra-GISAM/Solucion/TEST2.zip)
-
-#### Ejemplo
-
-Por ejemplo, supongamos que tenemos los ficheros el programa 1 en la carpeta `programa-1`. Para comprobar el apartado a ejecutamos este comando:
-
-```bash
-obijuan@Hoth:~/Programa-1/TEST1
-$ ./test-1-a.py 
-```
-
-La salida que aparecerá en la pantalla, si el fichero del apartado a es correcto, será similar a esta:
-
-```bash
-obijuan@Hoth:~/Programa-1/TEST1
-$ ./test-1-a.py 
-────────────────────────────────────────
-ARQUI-BOT
-────────────────────────────────────────
-> ✅️ RARS EXISTE
-> ✅️ trunc255_TB.s existe
-> Probando: trunc255_TB.s
-> Ejecutando: java -jar rars1_5.jar x10 nc me ic 10000 dump .text HexText text.hex trunc255_TB.s ../trunc255.s
-> ✅️ Convenio OK!
-> ✅️ TRUNC255(5)=5
-> ✅️ TRUNC(300)=255
-> ✅️ TRUNC255(250)=250
-> ✅️ El programa termina llamando a EXIT
-> Instrucciones totales: 148
-> Ciclos de ejecución: 136
-────────────────────────────────────────
-
-SALIDA programa:
- Convenio OK!!
-OK!!
-OK!!
-OK!!
-
-Pulsa ENTER...
-```
-
-
-	
+🚧 TODO 🚧
 
 # Autores
 
-* [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
 ![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
