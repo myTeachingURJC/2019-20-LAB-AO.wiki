@@ -161,11 +161,11 @@ Estas son las **herramientas** que se han usado para la **preparación del curso
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Portada/Logo-urjc-gsyc.svg)  
 
 # Licencia
 
-![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+[![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Portada/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
 
 # Enlaces
 
