@@ -30,7 +30,7 @@ El curso lo debes seguir de manera **secuencial**, empezando por la [sesión 1](
 
 Antes de pasar a la siguiente sesión, intenta hacer los **ejercicios propuestos**. En el apartado de soluciones encuentrarás las soluciones, comentadas. Pero recuerda, para dominar algo y comprenderlo perfectamente hay que practicarlo. Y mucho. Haz los ejercicios
 
-Para los estudiantes de la [URJC](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion) las clases serán en vivo y en directo, y este material lo usaremos de apoyo
+Para los estudiantes de la [EIF-URJC](https://www.urjc.es/eif) las clases serán en vivo y en directo, y este material lo usaremos de apoyo
 
 Pero el curso está pensado para que **cualquier persona de habla hispana** lo pueda seguir, desde cualquier parte del mundo,  a su propio ritmo
 
