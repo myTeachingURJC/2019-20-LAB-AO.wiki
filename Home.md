@@ -8,11 +8,12 @@ Este curso está refenciado en el [índice de materiales educativos](https://git
 La asignatura de **arquitectura de computadores** de la [EIF-URJC](https://www.urjc.es/eif) se imparte en diferentes grados. El material es común para todas ellas
 
 * **Grados**:
-  * [Ingeniería de Sistemas Audiovisuales y Multimedia](https://www.urjc.es/estudios/grado/637-ingenieria-en-sistemas-audiovisuales-y-multimedia). 4º curso. 1er cuatrimestre (Q1). 6 créditos. Laboratorio: L3.207
-  * [Ingeniería en Tecnologías de la Telecomunicación](https://www.urjc.es/estudios/grado/635-ingenieria-en-tecnologias-de-la-telecomunicacion). 3er curso. 1er cuatrimestre (Q1). 6 créditos. L3.210
-  * [Ingeniería en Sistemas de Telecomunicación](https://www.urjc.es/estudios/grado/636-ingenieria-en-sistemas-de-la-telecomunicacion). 3er curso. 1er cuatrimestre (Q1). 6 créditos. L3.210
-  * [Ingeniería Telemática](https://www.urjc.es/estudios/grado/634-ingenieria-telematica). 3er curso. 1er cuatrimestre (Q1). 6 créditos. L3.210
-  * [Ingeniería de Robótica Software](https://www.urjc.es/estudios/grado/3099-ingenieria-de-robotica-software). 1er curso.  2º cuatrimestre (Q2). 6 créditos. L3.207
+  * [Ingeniería de Sistemas Audiovisuales y Multimedia](https://www.urjc.es/estudios/grado/637-ingenieria-en-sistemas-audiovisuales-y-multimedia). 4º curso. 1er cuatrimestre (Q1). 6 créditos. Troncal
+  * [Ingeniería en Tecnologías de la Telecomunicación](https://www.urjc.es/estudios/grado/635-ingenieria-en-tecnologias-de-la-telecomunicacion). 3er curso. 1er cuatrimestre (Q1). 6 créditos. Troncal
+  * [Ingeniería en Sistemas de Telecomunicación](https://www.urjc.es/estudios/grado/636-ingenieria-en-sistemas-de-la-telecomunicacion). 3er curso. 1er cuatrimestre (Q1). 6 créditos. Troncal
+  * [Ingeniería Telemática](https://www.urjc.es/estudios/grado/634-ingenieria-telematica). 3er curso. 1er cuatrimestre (Q1). 6 créditos. Troncal
+  * [Ingeniería de Robótica Software](https://www.urjc.es/estudios/grado/3099-ingenieria-de-robotica-software). 1er curso.  2º cuatrimestre (Q2). 6 créditos. Troncal
+  * [Ciencia e Ingeniería de Datos](https://www.urjc.es/iaa/7087-ciencia-e-ingenieria-de-datos). 2o curso. 1er cuatrimestre. 6 créditos. Troncal  
 * **Doble grados**:
   * [Ingeniería de Telecomunicación + Administración y Dirección de Empresas](https://www.urjc.es/estudios/doble-grado/1005-ingenieria-en-sistemas-de-telecomunicacion-administracion-y-direccion-de-empresas). 4º curso. 1er cuatrimestre (Q1). 6 créditos. L3.210
   * [Ingeniería en Tecnologías de la Telecomunicación + Ingeniería Aeroespacial en Aeronavegación](https://www.urjc.es/estudios/doble-grado/693-ingenieria-en-tecnologias-de-la-telecomunicacion-ingenieria-aeroespacial-en-aeronavegacion)
