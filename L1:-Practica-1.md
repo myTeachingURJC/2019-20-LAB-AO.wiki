@@ -67,6 +67,12 @@ Esta es la pinta que tiene un RISC-V, sintetizado en una **FPGA Libre**. Está e
 
 Los detalles de la implementación del RISC-V en la FPGA no son de esta asignatura, pero si tienes curiosidad e interés, puedes encontrar más información en este repositorio: [RISC-V-FPGA](https://github.com/Obijuan/RISC-V-FPGA) (Proyecto en construcción). También en esta sesión de la asignatura de Mecatrónica del Grado de Robótica Software: [Procesadores en FPGA: RISC-V](https://github.com/myTeachingURJC/Mecatronica/wiki/S7:-Procesadores-en-FPGA:-RISC-V)  
 
+La placa [Raspberry Pi Pico 2](https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html) incluye 2 cores de RISC-V. Es una placa ideal para aprender y utilizarla en sistemas reales. Normalmente se programa en lenguaje C, pero se puede programar también en ensamblador del RISC-V
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/intro-02-rasp-pico2.jpg)  
+
+En esta [Bitácora en sucio](https://github.com/Obijuan/Learn-raspberry-pico2/wiki) documenté las pruebas que hice. En cuanto pueda crearé un tutorial sobre ello
+
 ## Actividades guiadas
 
 Estas **actividades** se realizan en vivo. Sigue las **indicaciones del profesor**. Muchas de las cosas que se mostrarán en vivo también están documentadas aquí, para que las puedas repasar posteriormente o realizar por tu cuenta
