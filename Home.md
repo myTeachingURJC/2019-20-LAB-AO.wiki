@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Portada/portada.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Portada/Portada.svg)
 
 Este curso está refenciado en el [índice de materiales educativos](https://github.com/riscvarchive/educational-materials) de la [Fundación RISCV](https://riscv.org/) |
 |---|
