@@ -128,7 +128,7 @@ Este es el primero. Haz click en la imagen para verlo
 * [Juan Ignacio Pérez](https://github.com/jipandres)  
 * [Miguel Ángel de Miguel Paraíso](https://github.com/midemig)  
 * [Javier Macias del Campo](https://github.com/javierMaciasGMAIL)  
-* [Juan González-Gómez](https://github.com/Obijuan)  
+* [Juan González-Gómez](https://obijuan.github.io/) (Obijuan)
 
 # Bibliografía
 
