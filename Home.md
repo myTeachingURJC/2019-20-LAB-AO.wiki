@@ -5,7 +5,7 @@ Este curso está refenciado en el [índice de materiales educativos](https://git
 
 # Información
 
-La asignatura de **arquitectura de computadores** de la [EIF-URJC](https://www.urjc.es/universidad/facultades/escuela-de-ingenieria-de-fuenlabrada) se imparte en diferentes grados. El material es común para todas ellas
+La asignatura de **arquitectura de computadores** de la [EIF-URJC](https://www.urjc.es/eif) se imparte en diferentes grados. El material es común para todas ellas
 
 * **Grados**:
   * [Ingeniería de Sistemas Audiovisuales y Multimedia](https://www.urjc.es/estudios/grado/637-ingenieria-en-sistemas-audiovisuales-y-multimedia). 4º curso. 1er cuatrimestre (Q1). 6 créditos. Laboratorio: L3.207
