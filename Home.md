@@ -159,7 +159,7 @@ Estas son las **herramientas** que se han usado para la **preparación del curso
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
-* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+* [Juan González-Gómez](https://obijuan.github.io/) (Obijuan)
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Portada/Logo-urjc-gsyc.svg)  
 
