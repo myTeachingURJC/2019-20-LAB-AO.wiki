@@ -274,7 +274,7 @@ Una ventaja de usar el **simulador** es que podemos ejecutar las instrucciones *
 
 * Desde el editor (pestaña Edit) pinchamos en el **botón de ensamblar** (igual que antes)
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/rars-paso-paso-01.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/rars-paso-paso-01.png)
 
 Se resalta en **amarillo** la primera instrucción. Será la primera que se ejecute
 
