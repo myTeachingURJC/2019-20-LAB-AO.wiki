@@ -226,7 +226,7 @@ main:
 
 * **Paso 2**: Abrir el fichero desde el entorno
 
-Usando la opción **File/Open** abrimos el fichero **hola_mundo.asm**
+Usando la opción **File/Open** abrimos el fichero **hola_mundo.s**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/rars-05.gif)
 
