@@ -262,7 +262,7 @@ Hola mundo en RISC-V!
 
 Normalmente, para probar nuestros programas tendremos que **ejecutarlos varias veces**. Para volver a ejecutarlo **borramos la consola** inferior (opcional) pulsando el **botón Clear**. A continuación pinchamos en el **botón RESET memory and registers**, en la parte superior, y volvemos a **ejecutar el programa** como en el paso anterior
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-08.gif)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/regs-08.gif)
 
 #### Reto 1: Modificar el texto a imprimir
 
