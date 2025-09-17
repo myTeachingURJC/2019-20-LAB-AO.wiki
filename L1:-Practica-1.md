@@ -236,19 +236,19 @@ Para ensamblar pinchamos en la herramienta **Assemble**. Si todo ha ido bien, y 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/rars-06.gif)
 
-🚧 (DEBUG)  🚧
-
 Podemos volver a la pestaña donde estaba nuestro **programa original** pinchando en **Edit**. En la consola en la parte inferior nos aparece un **mensaje** indicando que el **ensamblado** se ha realizado **correctamente**:
 
 ```
 Assemble: operation completed successfully.
 ```
 
+🚧 (DEBUG)  🚧
+
 * **Paso 4**: Ejecutar el programa
 
 Para ejecutar el programa pinchamos en el botón de **Run** en la parte superior. En la parte inferior nos aparecen **dos mensajes**, uno que lo ha generado **nuestro programa**, y otro del simulador indicando que el **programa se ha terminado de ejecutar**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/regs-07.gif)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/rars-07.gif)
 
 Sí, efectivamente, este programa Hola mundo **saca por pantalla** la cadena: 
 
