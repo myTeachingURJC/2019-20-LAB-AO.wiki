@@ -230,13 +230,13 @@ Usando la opción **File/Open** abrimos el fichero **hola_mundo.s**
 
 * **Paso 3**: Ensamblamos el programa
 
-🚧 (DEBUG)  🚧
-
 Esta acción **analiza** el programa en **ensamblador** y genera el **código máquina**. Esto ya lo veremos, pero el código máquina es el verdadero programa que entiende el procesador, y que se **almacena en memoria**
 
 Para ensamblar pinchamos en la herramienta **Assemble**. Si todo ha ido bien, y el programa no tiene errores de sintaxis, se nos cambia automáticamente a la **pestaña Execute** donde podemos ver el contenido de la **memoria** (aunque por ahora no entendamos nada)
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/rars-06.gif)
+
+🚧 (DEBUG)  🚧
 
 Podemos volver a la pestaña donde estaba nuestro **programa original** pinchando en **Edit**. En la consola en la parte inferior nos aparece un **mensaje** indicando que el **ensamblado** se ha realizado **correctamente**:
 
