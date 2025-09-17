@@ -284,11 +284,11 @@ Se resalta en **amarillo** la primera instrucción. Será la primera que se ejec
 
 En esta **animación** se muestra el proceso completo de ejecución paso a paso
 
-🚧 (DEBUG)  🚧
-
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/rars-paso-paso-03.gif)
 
 #### Reto 2
+
+🚧 (DEBUG)  🚧
 
 Todavía sabemos muy poco del RISC-V. No sabemos programar ni entendemos las instrucciones... Ejecuta de nuevo el programa hola mundo, paso a paso, y trata de responder las siguientes preguntas:
 
