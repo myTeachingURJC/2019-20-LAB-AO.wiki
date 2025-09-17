@@ -248,7 +248,7 @@ Assemble: operation completed successfully.
 
 Para ejecutar el programa pinchamos en el botón de **Run** en la parte superior. En la parte inferior nos aparecen **dos mensajes**, uno que lo ha generado **nuestro programa**, y otro del simulador indicando que el **programa se ha terminado de ejecutar**
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-07.gif)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/regs-07.gif)
 
 Sí, efectivamente, este programa Hola mundo **saca por pantalla** la cadena: 
 
