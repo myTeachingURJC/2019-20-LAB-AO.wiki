@@ -221,6 +221,9 @@ main:
 	ecall
 ```
 
+🚧 (DEBUG)  🚧
+
+
 * **Paso 2**: Abrir el fichero desde el entorno
 
 Usando la opción **File/Open** abrimos el fichero **hola_mundo.asm**
