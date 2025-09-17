@@ -225,7 +225,7 @@ main:
 
 Usando la opción **File/Open** abrimos el fichero **hola_mundo.asm**
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-05.gif)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/rars-05.gif)
 
 * **Paso 3**: Ensamblamos el programa
 
