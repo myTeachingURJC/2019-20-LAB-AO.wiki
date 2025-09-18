@@ -147,7 +147,7 @@ El RARs está programado en **Java**, y se ejecuta en la **máquina virtual de j
 
 Los **pasos** para la instalación son:
 
-1. Descargar el rars: [rars1_5.jar](https://github.com/TheThirdOne/rars/releases/download/v1.6/rars1_6.jar)
+1. Descargar el rars: [rars1_6.jar](https://github.com/TheThirdOne/rars/releases/download/v1.6/rars1_6.jar)
 2. Instalar JAVA. Aunque es muy probable que en tu ordenador ya lo tengas instalado
 3. Arrancar RARs
 
