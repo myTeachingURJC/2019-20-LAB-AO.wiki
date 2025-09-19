@@ -80,9 +80,8 @@ La información de este apartado concierne únicamente al **estudiantado** y al 
 
 Las prácticas se realizan en los [Laboratorios Linux](https://labs.eif.urjc.es/)
 
-(Imagen) 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/labs-urjc-01.jpg)  
 
-Esto concierne 
 
 🚧 TODO 🚧  
 
