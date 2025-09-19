@@ -82,10 +82,21 @@ Las prácticas se realizan en los [Laboratorios Linux](https://labs.eif.urjc.es/
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/labs-urjc-01.jpg)  
 
+## Profesorado
 
 🚧 TODO 🚧  
 
-## Actividades guiadas
+## Personas estudiantes
+
+Para realizar las prácticas deberás entrar con tu **usuario** y **constraseña** específicos de este laboratorio (Que es diferente del que usas para acceder a Aula virtual). Si eres de **primero** y NO tienes la cuenta creada, **deberás crearte una**. Lo puedes hacer fácilmente desde este enlace: [Crear cuenta en los laboratorios Linux](https://labs.eif.urjc.es/cuentas/crea/)
+
+Si llevas más de un año sin usar la cuenta linux, tendrás que **renovarla**: [Renovación de tu cuenta Linux](https://labs.eif.urjc.es/cuentas/renueva/)
+
+Entra en tu escritorio linux, introduciendo tu usuario y contraseña. 
+
+🚧 TODO 🚧  
+
+# Actividades guiadas
 
 Estas **actividades** se realizan en vivo. Sigue las **indicaciones del profesor**. Muchas de las cosas que se mostrarán en vivo también están documentadas aquí, para que las puedas repasar posteriormente o realizar por tu cuenta
 
