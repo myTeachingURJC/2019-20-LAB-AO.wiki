@@ -25,6 +25,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)
+* [Trabajando en los laboratorios de la EIF-URJC](#trabajando-en-los-laboratorios-de-la-eif-urjc)  
 * [Actividades guiadas](#actividades-guiadas)
   * [Previo: Ver la ventana del profesor](#previo-ver-la-ventana-del-profesor)
   * [El simulador RARS](#el-simulador-rars)
