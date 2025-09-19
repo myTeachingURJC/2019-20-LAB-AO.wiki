@@ -76,6 +76,14 @@ En esta [Bitácora en sucio](https://github.com/Obijuan/Learn-raspberry-pico2/wi
 
 # Trabajando en los laboratorios de la EIF-URJC
 
+La información de este apartado concierne únicamente al **estudiantado** y al **profesorado** de la URJC de la [Escuela de Ingeniería de Fuenlabrada](https://www.urjc.es/eif) de la URJC
+
+Las prácticas se realizan en los [Laboratorios Linux](https://labs.eif.urjc.es/)
+
+(Imagen) 
+
+Esto concierne 
+
 🚧 TODO 🚧  
 
 ## Actividades guiadas
