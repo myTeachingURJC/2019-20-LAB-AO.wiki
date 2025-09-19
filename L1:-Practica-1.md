@@ -85,6 +85,20 @@ Las prácticas se realizan en los [Laboratorios Linux](https://labs.eif.urjc.es/
 
 ## Profesorado
 
+Esta información sólo concierne al **profesorado**
+
+La sesión la puedes dar a tu manera, como mejor te venga. Puedes utilizar **un ordenador portátil** conectado al proyector, o bien puedes usar **el ordenador Linux del profesor**
+
+Yo (Obijuan) normalmente utilizo este ordenador porque me permite **exportar mi pantalla** en sus ordenadores. De esta formas, las personas estudiantes pueden ver en detalle qué es lo que estoy haciendo, además de verlo proyectado en la pantalla grande
+
+Para **exportar la pantalla** basta con abrir un terminal y ejecutar este comando en la shell:
+
+```bash
+share-screen
+```
+
+El ordenador del puesto del profesorado ya está configurado para realizar correctamente la exportación. Sin embargo, si es la primera vez que lo haces, **asegúrate** de que la sesión que tienes abierta está usando el sistema gráfico **X windows** (Con wayland hay problemas de momento). Esto lo puedes **verificar** fácilmente desde tu escritorio accediendo al **menú de configuración**: 
+
 🚧 TODO 🚧  
 
 ## Personas estudiantes
