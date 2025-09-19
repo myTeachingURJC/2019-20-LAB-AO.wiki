@@ -57,7 +57,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 * [Enlaces](#enlaces)
 
 
-## Introducción
+# Introducción
 
 En esta asignatura vamos a programar los [procesadores RISC-V](https://es.wikipedia.org/wiki/RISC-V) en **lenguaje ensamblador**, para entender su funcionamiento y su arquitectura. En las prácticas del laboratorio utilizaremos un **simulador** que ejecutaremos en el PC. Sin embargo, no hay que perder de vista que **estamos programando un procesador**, a bajo nivel
 
@@ -72,6 +72,10 @@ La placa [Raspberry Pi Pico 2](https://www.raspberrypi.com/documentation/microco
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/intro-02-rasp-pico2.jpg)  
 
 En esta [Bitácora en sucio](https://github.com/Obijuan/Learn-raspberry-pico2/wiki) documenté las pruebas que hice. En cuanto pueda crearé un tutorial sobre ello
+
+# Trabajando en los laboratorios de la EIF-URJC
+
+🚧 TODO 🚧  
 
 ## Actividades guiadas
 
