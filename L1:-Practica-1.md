@@ -97,7 +97,12 @@ Para **exportar la pantalla** basta con abrir un terminal y ejecutar este comand
 share-screen
 ```
 
+(Imagen!)
+🚧 TODO 🚧  
+
 El ordenador del puesto del profesorado ya está configurado para realizar correctamente la exportación. Sin embargo, si es la primera vez que lo haces, **asegúrate** de que la sesión que tienes abierta está usando el sistema gráfico **X windows** (Con wayland hay problemas de momento). Esto lo puedes **verificar** fácilmente desde tu escritorio accediendo al **menú de configuración**: 
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/labs-urjc-02.png)  
 
 🚧 TODO 🚧  
 
