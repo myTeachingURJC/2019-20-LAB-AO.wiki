@@ -87,7 +87,7 @@ Las prácticas se realizan en los [Laboratorios Linux](https://labs.eif.urjc.es/
 
 Esta información sólo concierne al **profesorado**
 
-La sesión la puedes dar a tu manera, como mejor te venga. Puedes utilizar **un ordenador portátil** conectado al proyector, o bien puedes usar **el ordenador Linux del profesor**
+La sesión la puedes dar a tu manera, como mejor te venga. Puedes utilizar **un ordenador portátil** conectado al proyector, o bien puedes usar **el ordenador Linux del puesto del profesorado**
 
 Yo (Obijuan) normalmente utilizo este ordenador porque me permite **exportar mi pantalla** en sus ordenadores. De esta formas, las personas estudiantes pueden ver en detalle qué es lo que estoy haciendo, además de verlo proyectado en la pantalla grande
 
