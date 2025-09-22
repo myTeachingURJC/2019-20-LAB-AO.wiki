@@ -133,13 +133,6 @@ Estas **actividades** se realizan en vivo. Sigue las **indicaciones del profesor
 
 ### Previo: Ver la ventana del profesor
 
-* Todo lo que realiza el profesor lo puedes ver en el **proyector** en cualquier momento
-* Sin embargo es más cómodo **verlo** directamente en **tu monitor**
-* **Profesor**: Ejecuta el siguiente comando en el terminal:
-
-```
-share-screen
-```
 Para visualizar el **escritorio del profesor** ejecutar la aplicación **visor de escritorio**
 * Pincha en el menú superior: **Actividades**
 * En la **caja de búsqueda** escribe "Visor": En la izquierda verás el icono: Pínchalo
