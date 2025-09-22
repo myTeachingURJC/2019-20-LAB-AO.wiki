@@ -129,9 +129,32 @@ Entra en tu escritorio linux, introduciendo tu usuario y contraseña.
 
 Para visualizar el **escritorio del ordenador del profesorado** siguen los siguientes pasos:
 
-* Ejecuta el programa **Visor de escritorio**
+* Ejecuta el programa **Visor de escritorio**:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/vnc-01-arranque.gif)  
+
+* Introduce la dirección IP del ordenador del profesora. Sigue estos pasos:
+  * Pincha en **Conectar**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/vnc-02-conexion1.png)  
+
+  * Selecciona el **protocolo VNC**
+  * Introduce la dirección IP en la caja que dice **Equipos**. Esta dirección te la tiene que decir el profesora la primera vez, luego se te quedará guardada y la podrás obtener simplemente pinchando en la flecha que apunta hacia abajo situado a la derecha del cajetín
+  * Pincha en el botón **Conectar** en la parte inferior derecha
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/vnc-03-conexion2.png)  
+
+En esta animación se muestra el proceso:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/vnc-04-conexion.gif)  
+
+En la ventana aparecerá el **escritorio del profesorado**. Podrás ver todo lo que está realizando la persona docente
+ Mi recomendación es que dejes la ventana con el escritorio del profesorado a tu derecha, a **tamaño real** y que uses la parte izquierda para trabajar. El escritorio remoto es de baja resolución, por estar conectado al proyector. De esta forma verás claramente todos los detalles, y no te perderás nada 🙂
+
+¡¡Ya está todo listo para que puedas seguir la clase!!😎
 
 🚧 TODO 🚧  
+(Dibujo conexión a escritorio remoto)  
 
 # Actividades guiadas
 
@@ -139,28 +162,7 @@ Estas **actividades** se realizan en vivo. Sigue las **indicaciones del profesor
 
 ### Previo: Ver la ventana del profesor
 
-Para visualizar el **escritorio del profesor** ejecutar la aplicación **visor de escritorio**
-* Pincha en el menú superior: **Actividades**
-* En la **caja de búsqueda** escribe "Visor": En la izquierda verás el icono: Pínchalo
-
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-01.png)
-
-* Aparece el **visor de escritorio** en blanco:
-
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-02.png)
-
-Para conectarte haz lo siguiente:
-* Pincha en **Conectar** (en la parte superior)
-* Selecciona el **protocolo VNC** (si no lo estaba ya)
-* Pincha en **Buscar**: Aparecerán todos los equipos a los que te podrás conectar. Busca uno en el que ponga **Escritorio remoto de Obijuan**
-* Pincha en **Aceptar**
-* y por último en **Conectar**, en la parte inferior derecha
-
-En este GIF animado se resume todo el proceso
-
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-03.gif)
-
-**¡Ya ves la pantalla del profesor en tu escritorio!** Mi recomendación es que dejes la ventana del profesor a tu derecha, a **tamaño real** y que uses la parte izquierda para trabajar. El escritorio del profesor es de baja resolución, por estar conectado al proyector. De esta forma verás claramente todos los detalles, y no te perderás nada :-)
+🚧 TODO 🚧  
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-04.png)
 
