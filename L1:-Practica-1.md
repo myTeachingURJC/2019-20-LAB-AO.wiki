@@ -103,7 +103,19 @@ El ordenador del puesto del profesorado ya está configurado para realizar corre
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/labs-urjc-02.png)  
 
-🚧 TODO 🚧  
+Desde ese menú pincha en la opción **System** y luego **About**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/labs-urjc-04.png)  
+
+Ahora selecciona **System details** para ver todos los detalles
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/labs-urjc-05.png)  
+
+Verificamos que estamos usando el sistema gráfico de las X windows (x11)
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/labs-urjc-06.png)  
+
+Si tienes las X11 y has ejecutado el script anterior `share-screen`, todas las personas de sala que estén en los ordenadores podrán ver tu pantalla si se conectan
 
 ## Personas estudiantes
 
