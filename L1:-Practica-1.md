@@ -125,6 +125,12 @@ Si llevas más de un año sin usar la cuenta linux, tendrás que **renovarla**: 
 
 Entra en tu escritorio linux, introduciendo tu usuario y contraseña. 
 
+### Ver la pantalla del puesto del profesorado
+
+Para visualizar el **escritorio del ordenador del profesorado** siguen los siguientes pasos:
+
+* Ejecuta el programa **Visor de escritorio**
+
 🚧 TODO 🚧  
 
 # Actividades guiadas
