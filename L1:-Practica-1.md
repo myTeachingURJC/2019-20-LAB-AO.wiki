@@ -567,7 +567,7 @@ Bajamos la velocidad a **2 instrucciones por segundo** y ejecutamos el programa.
 
 En esta **animación** vemos el funcionamiento
 
-(Animacion)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/prog-contador-03.gif)  
 
 ## Recopilación de instrucciones hasta el momento
 
