@@ -34,7 +34,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
     * [Instalando RARs en el ordenador de mi casa](#instalando-rars-en-el-ordenador-de-mi-casa)
         * [Instalación en ubuntu 24.04](#instalaci%C3%B3n-en-ubuntu-2404)
         * [Instalación en windows 10](#instalaci%C3%B3n-en-windows-10)
-  * [Probando el hola mundo](#probando-el-hola-mundo)
+* [Probando el hola mundo](#probando-el-hola-mundo)
     * [Reto 1: Modificar el texto a imprimir](#reto-1-modificar-el-texto-a-imprimir)
   * [Ejecutando el programa hola mundo paso a paso](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1#ejecutando-el-programa-hola-mundo-paso-a-paso)
     * [Reto 2](#reto-2)
@@ -237,7 +237,9 @@ Puedes [instalar JAVA desde este enlace](https://www.java.com/es/download/win10.
 
 ¡Ya lo tienes operativo y listo para funcionar!
 
-### Probando el "Hola mundo"
+🚧 (DEBUG)  🚧
+
+# Probando el "Hola mundo"
 
 Arrancamos el simulador. Todavía **NO lo sabemos manejar**, ni sabemos nada del **procesador RISC-V**, pero vamos a **ejecutar nuestro primer programa** para comprobar que todo está funcionando, y **familiarizarnos** un poco con el entorno
 
@@ -340,8 +342,6 @@ Todavía sabemos muy poco del RISC-V. No sabemos programar ni entendemos las ins
 * ¿Cuál crees que es la dirección donde está situada la primera instrucción?
 
 ### Registros
-
-🚧 (DEBUG)  🚧
 
 El **RISC-V** que usamos en las prácticas es de **32-bits**. En su interior tiene **32 registros de propósito general**, de 32-bits. Se numeran desde el **0** al **31** y de forma genérica se denotan por la **letra x**. Así, el registro **x5** es el registro número 5
 
