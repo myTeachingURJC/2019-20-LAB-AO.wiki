@@ -453,11 +453,11 @@ Para comenzar a escribir un programa **pinchamos** en el icono superior izquierd
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/addi-02.png)
 
-🚧 (DEBUG)  🚧
-
 Se crea una pestaña nueva con el nombre **riscv1.asm**, que es el nombre que le da el simulador por defecto a los nuevos programas
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/addi-03.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/addi-03.png)
+
+🚧 (DEBUG)  🚧
 
 ¡Ya podemos empezar a escribir nuestro primer programa!
 
