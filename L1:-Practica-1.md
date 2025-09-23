@@ -671,6 +671,8 @@ fin:
 	ecall
 ```
 
+🚧(DEBUG)🚧
+
 # Notas para el profesor
 
 * Título informal de la clase: "Comienza la aventura..."
