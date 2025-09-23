@@ -181,8 +181,6 @@ En los laboratorios también lo podemos arrancar desde el **terminal de Linux**.
 
 ## Instalando RARs en el ordenador de mi casa
 
-🚧(DEBUG)🚧
-
 Las **últimas versiones** del RARs las puedes descargar desde esta [página de github](https://github.com/TheThirdOne/rars/releases). Los vídeos de este curso se hicieron con la versión 1.1. Sin embargo ya van por la **versión 1.6**, que es la que instalaremos y utilizaremos nosotros
 
 El RARs está programado en **Java**, y se ejecuta en la **máquina virtual de java**, por lo que el **archivo ejecutable** es el mismo para todas las plataformas: linux, Mac o Windows. 
@@ -201,17 +199,19 @@ Los **pasos** para la instalación son:
 sudo apt install default-jdk
 ```
 
-* **Dar permisos de ejecución** al fichero rars.jar que hemos descargado antes y haz **doble click**. Aparecerá la ventana principal del simulador
+* **Dar permisos de ejecución** al fichero rars.jar que hemos descargado antes 
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-04.gif)
+```
+chmod +x rars1_6.jar
+```
 
-* Otra posibilidad es ejecutarlo desde la **terminal**, mediante este comando:
+* **Arranca el rars desde el terminal**:
 
 ```
 java -jar rars.jar
 ```
 
-##### Instalación en Windows 10
+### Instalación en Windows 10
 
 Puedes [instalar JAVA desde este enlace](https://www.java.com/es/download/win10.jsp). Descarga el instalador pinchando en el botón rojo. Se bajará el fichero **JavaSetup8u221.exe**. 
 
