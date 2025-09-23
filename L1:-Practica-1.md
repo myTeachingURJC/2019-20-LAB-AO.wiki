@@ -309,7 +309,7 @@ Normalmente, para probar nuestros programas tendremos que **ejecutarlos varias v
 
 Todavía no conoces las instrucciones del RISC-V, ni entiendes apenas nada del código del "Hola mundo"... pero... ¿Serías capaz de **modificar el programa** para que saque por pantalla **otra cadena diferente**? 
 
-## Ejecutando el programa "hola mundo" paso a paso
+## Ejecución paso a paso
 
 🚧 (DEBUG)  🚧
 
