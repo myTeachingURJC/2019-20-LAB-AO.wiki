@@ -461,8 +461,6 @@ Se crea una pestaña nueva con el nombre **riscv1.asm**, que es el nombre que le
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/addi-04.gif)
 
-🚧 (DEBUG)  🚧
-
 Una vez terminado pinchamos en el **icono de grabar**. Si no lo tenemos grabado no podremos ejecutarlo
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/addi-06.png)
@@ -471,7 +469,9 @@ Ahora lo **ejecutamos paso a paso** y comprobamos que efectivamente al ejecutar 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/addi-05.gif)
 
-### Un programa contador
+### Programa: un contador
+
+🚧 (DEBUG)  🚧
 
 El siguiente programa implementa un **contador de 32 bits** en el **registro x5**. Bájalo de este enlace: [contador.asm](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/downloads/contador.asm) o escríbelo directamente en el simulador
 
