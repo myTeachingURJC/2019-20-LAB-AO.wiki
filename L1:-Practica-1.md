@@ -502,33 +502,55 @@ En esta **animación** se muestra su funcionamiento
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/prog-cont3.gif)  
 
-### Programa: un contador
+### Programa: un contador infinito
 
 🚧 (DEBUG)  🚧
 
-El siguiente programa implementa un **contador de 32 bits** en el **registro x5**. Bájalo de este enlace: [contador.asm](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/downloads/contador.asm) o escríbelo directamente en el simulador
+En el programa anterior hemos utilizado la misma instrucción `addi x5, x5, 1` varias veces. En el siguiente programa repetimos esta operación **indefinidamente**, creando lo que llamamos un **bucle infinito**: la instrucción se repite hasta que se haga un reset de la placa, o se le quite la alimentación
+
+Los bucles los veremos más adelante ([Sesión L7](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L7:-Practica-3)). Se presenta este ejemplo aquí para practicar con el **simulador rars**, y en las siguientes sesiones aprender a poner **puntos de ruptura** 
+
+* **Programa**: [contador.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/downloads/contador.s)
 
 ```asm
-#-- Programa contador
-#-- El registro x5 se incrementa indefinidamente
+# --- Programa contador
+# --- Se implementa un contador en el registro x5
+# --- que se ejecuta indefinidamente
+# --- El contador se inicializa con el valor 1
 
 	.text
 	
-	#-- Inicializar el registro x5 a 0
-	addi x5, x0, 0
+	#-- Inicializar contador
+	addi x5, x0, 1  #-- x5 = 1
 	
+	# -- Repetir indefinidamente las siguientes
+	# -- instrucciones	
 bucle:
-	#-- Incrementar el registro x5 en una unidad
-	addi x5, x5, 1  #-- x5 = x5 + 1
+
+	#-- Incrementar contador
+	addi x5, x5, 1
 	
-	#-- Repetir indefinidamente		
-	b bucle
+	#-- Repetir!
+	j bucle
 ```
 
-Este programa **no termina nunca**. La última instrucción hace que se vuelva a repetir el bucle indefinidamente. Esta instrucción la veremos más adelante
+Como este programa **NO TERMINA NUNCA**, no hemos añadido al final las instrucciones para que termine:
+
+```asm
+  li a7, 10
+  ecall
+```
+
+Pero esto es un caso especial. En todos los programas que hagamos tiene **que haber SIEMPRE un final** usando estas instrucciones. Ahora no entendemos qué es lo que hacen, pero lo sabremos más adelante ([Sesión L5](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L5:-Practica-2)). Para los más curiosos, su misión es llamar al sistema operativo para indicar que el programa ha terminado
+
+Vamos a **comprobar el funcionamiento** del programa:
 
 * Ejecuta el programa paso a paso
 * Observa cómo el registro 5 se incrementa cada vez
+
+El resultado lo vemos en esta **animación**:
+
+(Animacion)  
 
 Configuramos el simulador para ver los registros en **decimal**
 
