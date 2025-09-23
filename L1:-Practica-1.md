@@ -605,10 +605,10 @@ Estas actividades están pensadas para que las **hagas por tu cuenta**, sin guí
 ## Ejercicio 4
 
 **Escribe** un programa que ejecute las siguientes acciones:
-  * Inicializar el registro 6 a 0
+  * Inicializar el registro x6 a 0
   * Restarle 1
   * Terminar
-  ¿Cuál es el valor hexadecimal del registro 6 al terminar el programa?
+  ¿Cuál es el valor hexadecimal del registro x6 al terminar el programa?
 
 ## Ejercicio 5
 
