@@ -44,7 +44,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [El registro x0](#el-registro-x0)
   * [El registro PC: Contador de programa](#el-registro-pc-contador-de-programa)
   * [Mostrando los registros en decimal/hexadecimal](#mostrando-los-registros-en-decimalhexadecimal)  
-  * [Nuestra primera instrucción: addi](#nuestra-primera-instrucci%C3%B3n-addi)
+* [Nuestra primera instrucción en ensamblador: addi](#nuestra-primera-instrucci%C3%B3n-en-ensamblador-addi)  
   * [Nuestro primero programa](#nuestro-primer-programa)
   * [Un programa contador](#un-programa-contador)
 * [Recopilación de instrucciones hasta el momento](#recopilaci%C3%B3n-de-instrucciones-hasta-el-momento)  
