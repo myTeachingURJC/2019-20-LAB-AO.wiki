@@ -612,7 +612,7 @@ Estas actividades están pensadas para que las **hagas por tu cuenta**, sin guí
 
 ## Ejercicio 5
 
-**Ejecuta** este código paso a paso. ¿Qué es lo que hace?
+**Ejecuta** este código paso a paso. ¿Qué es lo que hace?. No te preocupes por las instrucciones que no conozcas. Intenta deducir el funcionamiento del programa a partir de su ejecución
 
 ```asm
 	.text
@@ -628,7 +628,7 @@ a:
 
 ## Ejercicio 6
 
-**Ejecuta** este código paso a paso. ¿Qué es lo que hace?
+**Ejecuta** ahora este otro código paso a paso. ¿Qué es lo que hace?
 
 ```asm
 	.text
@@ -648,7 +648,7 @@ fin:
 
 ## Ejercicio 7
 
-El siguiente código **NO** se ensambla correctamente porque tiene **errores**. Introdúcelo en el simulador y soluciona los programas para que ensamble correctamente y se pueda ejecutar paso a paso. ¿Qué hace?
+El siguiente código **NO** se ensambla correctamente porque tiene **errores**. Introdúcelo en el simulador y soluciona los programas para que ensamble correctamente y se pueda ejecutar paso a paso. ¿Qué es lo que hace?
 
 ```asm
 
@@ -664,7 +664,7 @@ a:
 	
 	;-- repetir 
 	
-	b hola
+	j hola
 	
 fin:
 	li a7, 10
