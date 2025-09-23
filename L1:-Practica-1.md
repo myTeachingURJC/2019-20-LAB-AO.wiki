@@ -449,11 +449,11 @@ Vamos a escribir nuestro primero programa **desde 0**. Será muy sencillo. Simpl
 	ecall
 ```
 
-🚧 (DEBUG)  🚧
-
 Para comenzar a escribir un programa **pinchamos** en el icono superior izquierdo: "Create a new file for editing"
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/addi-02.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/addi-02.png)
+
+🚧 (DEBUG)  🚧
 
 Se crea una pestaña nueva con el nombre **riscv1.asm**, que es el nombre que le da el simulador por defecto a los nuevos programas
 
