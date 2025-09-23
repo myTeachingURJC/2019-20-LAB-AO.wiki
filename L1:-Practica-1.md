@@ -469,7 +469,7 @@ Una vez terminado pinchamos en el **icono de grabar**. Si no lo tenemos grabado 
 
 Ahora lo **ejecutamos paso a paso** y comprobamos que efectivamente al ejecutar la instrucción **addi** el registro x3 cambia su valor a 30 (0x1e en hexadecimal)
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/addi-05.gif)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/addi-05.gif)
 
 ### Un programa contador
 
