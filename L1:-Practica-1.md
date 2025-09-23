@@ -41,8 +41,8 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [Ejecución paso a paso](#ejecuci%C3%B3n-paso-a-paso)  
   * [Reto 2](#reto-2)
 * [Los registros de la CPU](#los-registros-de-la-cpu)  
-    * [El registro x0](#el-registro-x0)
-    * [El registro PC: Contador de programa](#el-registro-pc-contador-de-programa)
+  * [El registro x0](#el-registro-x0)
+  * [El registro PC: Contador de programa](#el-registro-pc-contador-de-programa)
   * [Nuestra primera instrucción: addi](#nuestra-primera-instrucci%C3%B3n-addi)
   * [Nuestro primero programa](#nuestro-primer-programa)
   * [Un programa contador](#un-programa-contador)
@@ -362,8 +362,6 @@ Arrancamos la ejecución del "hola mundo", paso a paso. Antes de ejecutar ningun
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/regs-02.png)
 
-🚧 (DEBUG)  🚧
-
 Ejecutamos la instrucción (damos un paso). Ahora el PC tiene la dirección de la siguiente instrucción a ejecutar:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/regs-03.png)
@@ -372,7 +370,9 @@ Repetimos el proceso hasta llegar a la **última instrucción**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/regs-04.png)
 
-#### Mostrando los registros en decimal/hexadecimal
+### Mostrando los registros en decimal/hexadecimal
+
+🚧 (DEBUG)  🚧
 
 Por defecto, los registros los vemos en **hexadecimal**. Pero lo puedes cambiar a decimal desde el menú, en la opción **Settings/Values displayed in hexadecimal**
 
