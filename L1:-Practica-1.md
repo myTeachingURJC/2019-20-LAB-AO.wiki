@@ -307,11 +307,11 @@ Normalmente, para probar nuestros programas tendremos que **ejecutarlos varias v
 
 ## Reto 1: Modificar el texto a imprimir
 
-🚧 (DEBUG)  🚧
-
 Todavía no conoces las instrucciones del RISC-V, ni entiendes apenas nada del código del "Hola mundo"... pero... ¿Serías capaz de **modificar el programa** para que saque por pantalla **otra cadena diferente**? 
 
-### Ejecutando el programa "hola mundo" paso a paso
+## Ejecutando el programa "hola mundo" paso a paso
+
+🚧 (DEBUG)  🚧
 
 Una ventaja de usar el **simulador** es que podemos ejecutar las instrucciones **paso a paso** y entender todo lo que está ocurriendo. Para ejecutar paso a paso hacemos lo siguiente:
 
