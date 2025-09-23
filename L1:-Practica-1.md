@@ -31,7 +31,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 * [El simulador RARS](#el-simulador-rars)
     * [Arrancando el simulador](#arrancando-el-simulador-en-el-laboratorio)  
       * [Arrancando RARs desde el terminal de Linux](#arrancando-rars-desde-el-terminal-de-linux)
-      * [Instalando RARs en el ordenador de mi casa](#instalando-rars-en-el-ordenador-de-mi-casa)
+    * [Instalando RARs en el ordenador de mi casa](#instalando-rars-en-el-ordenador-de-mi-casa)
         * [Instalación en ubuntu 22.04](#instalaci%C3%B3n-en-ubuntu-2204)
         * [Instalación en windows 10](#instalaci%C3%B3n-en-windows-10)
   * [Probando el hola mundo](#probando-el-hola-mundo)
@@ -175,13 +175,13 @@ Nos aparecerá una **pantalla** como la siguiente
 
 ### Arrancando rars desde el terminal de linux
 
+En los laboratorios también lo podemos arrancar desde el **terminal de Linux**. Abre un terminal y escribe el comando *rars*:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/rars-01.png)
+
+## Instalando RARs en el ordenador de mi casa
+
 🚧(DEBUG)🚧
-
-También lo podemos arrancar desde el **terminal de Linux**. Sólo hay que escribir el comando *rars*:
-
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/rars-01.png)
-
-#### Instalando RARs en el ordenador de mi casa
 
 Las **últimas versiones** del RARs las puedes descargar desde esta [página de github](https://github.com/TheThirdOne/rars/releases). Los vídeos y pantallazos de este curso se hicieron con la versión 1.1. Sin embargo ya van por la **versión 1.6**, que es la que instalaremos y utilizaremos nosotros
 
