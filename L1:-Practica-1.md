@@ -48,6 +48,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [Programa: Asignar un valor a un registro](#programa-asignar-un-valor-a-un-registro)  
   * [Programa: Incrementando un registro](#programa-incrementando-un-registro)  
   * [Programa: Un contador infinito](#programa-un-contador-infinito)  
+    * [Ejecución a baja velocidad](#ejecuci%C3%B3n-a-baja-velocidad)  
 * [Recopilación de instrucciones hasta el momento](#recopilaci%C3%B3n-de-instrucciones-hasta-el-momento)  
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
