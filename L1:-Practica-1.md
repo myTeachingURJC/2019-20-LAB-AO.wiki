@@ -350,13 +350,13 @@ Los **registros** se encuentran en la **parte derecha** del simulador. Podemos v
 
 ### El registro x0
 
-🚧 (DEBUG)  🚧
-
 El **registro x0** es especial. Siempre **vale 0** y NO le podemos asignar otro valor. Lo utilizamos para inicializar otros registros a 0, o cuando no queremos alterar otros registros al hacer operaciones de suma
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/regs-08.png)
 
-#### El registro PC: Contador de programa
+### El registro PC: Contador de programa
+
+🚧 (DEBUG)  🚧
 
 Además, hay un registro especial llamado **PC**, que se encuentra abajo del todo. Este registro se denomina **contador de programa** (program counter) y contiene la **dirección** de la **siguiente instrucción a ejecutar**
 
