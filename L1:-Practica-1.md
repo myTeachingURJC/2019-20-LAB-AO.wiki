@@ -286,8 +286,6 @@ Assemble: operation completed successfully.
 
 * **Paso 4**: Ejecutar el programa
 
-🚧 (DEBUG)  🚧
-
 Para ejecutar el programa pinchamos en el botón de **Run** en la parte superior. En la parte inferior nos aparecen **dos mensajes**, uno que lo ha generado **nuestro programa**, y otro del simulador indicando que el **programa se ha terminado de ejecutar**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/rars-07.gif)
@@ -300,7 +298,9 @@ Hola mundo en RISC-V!
 
 **¡Hemos ejecutado nuestro primer programa en el procesador RISC-V!**
 
-* **Paso 5**: Volver a ejecutar el programa
+## Volver a ejecutar el programa
+
+🚧 (DEBUG)  🚧
 
 Normalmente, para probar nuestros programas tendremos que **ejecutarlos varias veces**. Para volver a ejecutarlo **borramos la consola** inferior (opcional) pulsando el **botón Clear**. A continuación pinchamos en el **botón RESET memory and registers**, en la parte superior, y volvemos a **ejecutar el programa** como en el paso anterior
 
