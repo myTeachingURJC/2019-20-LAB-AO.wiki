@@ -40,6 +40,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [Reto 1: Modificar el texto a imprimir](#reto-1-modificar-el-texto-a-imprimir)
   * [Ejecución paso a paso](#ejecuci%C3%B3n-paso-a-paso)  
   * [Reto 2](#reto-2)
+* [Los registros de la CPU](#los-registros-de-la-cpu)  
   * [Registros](#registros)
     * [El registro x0](#el-registro-x0)
     * [El registro PC: Contador de programa](#el-registro-pc-contador-de-programa)
