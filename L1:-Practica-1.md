@@ -183,7 +183,7 @@ En los laboratorios también lo podemos arrancar desde el **terminal de Linux**.
 
 🚧(DEBUG)🚧
 
-Las **últimas versiones** del RARs las puedes descargar desde esta [página de github](https://github.com/TheThirdOne/rars/releases). Los vídeos y pantallazos de este curso se hicieron con la versión 1.1. Sin embargo ya van por la **versión 1.6**, que es la que instalaremos y utilizaremos nosotros
+Las **últimas versiones** del RARs las puedes descargar desde esta [página de github](https://github.com/TheThirdOne/rars/releases). Los vídeos de este curso se hicieron con la versión 1.1. Sin embargo ya van por la **versión 1.6**, que es la que instalaremos y utilizaremos nosotros
 
 El RARs está programado en **Java**, y se ejecuta en la **máquina virtual de java**, por lo que el **archivo ejecutable** es el mismo para todas las plataformas: linux, Mac o Windows. 
 
@@ -193,7 +193,7 @@ Los **pasos** para la instalación son:
 2. Instalar JAVA. Aunque es muy probable que en tu ordenador ya lo tengas instalado
 3. Arrancar RARs
 
-##### Instalación en Ubuntu 22.04
+### Instalación en Ubuntu 24.04
 
 * Instala **Java 11**. Desde un terminal ejecuta:
 
