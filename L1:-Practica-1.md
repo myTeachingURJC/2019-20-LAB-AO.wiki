@@ -379,8 +379,6 @@ Por defecto, los registros los vemos en **hexadecimal**. Pero lo puedes cambiar 
 
 # Nuestra primera instrucción en ensamblador: addi
 
-🚧 (DEBUG)  🚧
-
 Vamos a estudiar nuestra **primera instrucción** del RISC-V: **addi**. Sirve para asignar a un registro la **suma** de otro **registro** con **una constante**. La **sintaxis** de la instrucción es:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/addi-01.png)
@@ -419,7 +417,9 @@ addi x5, x5, -2
 addi x6, x0, 30
 ```
 
-### Nuestro primer programa
+## Programa: Asignar un valor a un registro
+
+🚧 (DEBUG)  🚧
 
 Vamos a escribir nuestro primero programa **desde 0**. Será muy sencillo. Simplemente **asignaremos** el **valor 30** al **registro x3** y terminaremos. El programa se muestra a continuación, pero en vez de hacer copy & paste, vamos a **escribirlo** directamente en el simulador
 
