@@ -555,8 +555,6 @@ Configuramos el simulador para ver los registros en **decimal**, y así entender
 
 #### Ejecución a baja velocidad
 
-🚧 (DEBUG)  🚧
-
 Para ver el contador en funcionamiento tenemos otra posibilidad: **Ejecutar el programa a baja velocidad**, en vez de a paso a paso. Como se trata de un bucle infinito, si le damos al botón de ejecutar, el programa se ejecuta a su máxima velocidad, y **el simulador NO REFRESCA los registros**. El registro x5 sí que está cambiando, pero el simulador no lo muestra
 
 La mejor alternativa es **bajar la velocidad** de ejecución desplazando el deslizador de la parte superior derecha, donde pone **run speed**
@@ -568,6 +566,10 @@ Bajamos la velocidad a **2 instrucciones por segundo** y ejecutamos el programa.
 En esta **animación** vemos el funcionamiento
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/prog-contador-03.gif)  
+
+# Conclusiones
+
+🚧 (DEBUG)  🚧
 
 ## Recopilación de instrucciones hasta el momento
 
