@@ -570,7 +570,11 @@ En esta **animación** vemos el funcionamiento
 
 # Conclusiones
 
-🚧 (DEBUG)  🚧
+Ya sabemos manejar el **simulador del RISC-V**. Somos capaces de **ensamblar** un programa, **ejecutarlo** completamente, ejecutarlo **paso a paso** o a **baja velocidad**. El RISC-V que veremos en el laboratorio es de **32-Bits**. Esto significa que **sus registros internos** son de 32-bits. En total tiene **32 registros de 32-bits**, que se denominan x0, x1, x2...x31. Además dispone del **registro PC** que contiene la dirección de la instrucción a ejecutar
+
+También hemos aprendido nuestra primera instrucción: `addi`, que nos permite **sumar** un **registro** con un **valor constante**, y el resultado asignárselo a otro registro
+
+En la siguiente sesión aprenderemos más sobre la memoria, e introduciremos nuevas instrucciones que nos permitirán calcular expresiones sencillas
 
 ## Recopilación de instrucciones hasta el momento
 
@@ -578,25 +582,25 @@ En esta **animación** vemos el funcionamiento
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/instrucciones.png)
 
-## Actividades NO guiadas
+# Actividades NO guiadas
 
 Estas actividades están pensadas para que las **hagas por tu cuenta**, sin guía del profesor. Queremos que **pienses**. Habrá muchas cosas que no sepas, o que no entiendas: investiga, lee, prueba, practica
 
 **Recuerda**: El objetivo es que aprendas. No tienes que entregar nada
 
-### Ejercicio 1
+## Ejercicio 1
 
 **Escribe** un programa para RISC-V que asigne los siguientes valores a los registros indicados: x3=3, x4=4, x5=5, x6=6, x7=7 y x8=8. **Ejecútalo paso a paso** y comprueba que funciona correctamente
 
-### Ejercicio 2
+## Ejercicio 2
 
 **Modifica** el [programa del contador](#un-programa-contador) de las actividades guiadas para que se incremente el registro x5 de dos en dos. Ejecútalo paso a paso para comprobar que funciona bien. ¿Cuál es la dirección de la primera instrucción?
 
-### Ejercicio 3
+## Ejercicio 3
 
 **Escribe** un programa para el RISC-V para que el registro x3 tome los valores 0,1,2,3,4,5..., el x4 0,3,6,9,12,15... y el x5 0,5,10,15,20,25.... indefinidamente. Ejecútalo paso a paso para comprobarlo
 
-### Ejercicio 4
+## Ejercicio 4
 
 **Escribe** un programa que ejecute las siguientes acciones:
   * Inicializar el registro 6 a 0
@@ -604,7 +608,7 @@ Estas actividades están pensadas para que las **hagas por tu cuenta**, sin guí
   * Terminar
   ¿Cuál es el valor hexadecimal del registro 6 al terminar el programa?
 
-### Ejercicio 5
+## Ejercicio 5
 
 **Ejecuta** este código paso a paso. ¿Qué es lo que hace?
 
@@ -620,7 +624,7 @@ a:
 	ecall
 ```
 
-### Ejercicio 6
+## Ejercicio 6
 
 **Ejecuta** este código paso a paso. ¿Qué es lo que hace?
 
@@ -640,7 +644,7 @@ fin:
 	ecall
 ```
 
-### Ejercicio 7
+## Ejercicio 7
 
 El siguiente código **NO** se ensambla correctamente porque tiene **errores**. Introdúcelo en el simulador y soluciona los programas para que ensamble correctamente y se pueda ejecutar paso a paso. ¿Qué hace?
 
@@ -664,7 +668,9 @@ fin:
 	li a7, 10
 	ecall
 ```
+
 # Notas para el profesor
+
 * Título informal de la clase: "Comienza la aventura..."
 * Nos interesa que tengan una visión física, y de bajo nivel, del computador: La cpu es un chip (que se puede tocar). La memoria también. La E/S en los sistemas empotrados es rudimentaria (ejemplo del contador binario en los LEDs)
 * Para aprender usaremos un simulador, que nos permite "parar el tiempo" y ejecutar instrucciones paso a paso
