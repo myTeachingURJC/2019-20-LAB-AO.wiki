@@ -163,12 +163,11 @@ Los programas los ejecutaremos en el [simulador RARS](https://github.com/TheThir
 
 ## Arrancando el simulador
 
-En los laboratorios ya está todo listo para ejecutar el simulador. Pincha en la parte superior en **Actividades**, teclea **rars** y pincha en el icono
+En los laboratorios ya está todo listo para ejecutar el simulador. Pincha en la parte superior izquierda, teclea **rars** y pincha en el icon de la aplicación
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/rars-00-arranque.gif)
 
 🚧(DEBUG)🚧
-
-
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-02.gif)
 
 Nos aparecerá una **pantalla** como la siguiente
 
