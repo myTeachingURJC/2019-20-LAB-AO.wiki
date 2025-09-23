@@ -469,6 +469,38 @@ Ahora lo **ejecutamos paso a paso** y comprobamos que efectivamente al ejecutar 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/addi-05.gif)
 
+### Programa: Incrementando un registro
+
+En el siguiente programa inicializamos el **registro x5** a 1, y lo incrementamos varias veces, para practicar. La operación de **incremento** la realizamos con la instrucción `addi x5, x5, 1`. El programa lo puedes bajar de este enlace: [cont3.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/downloads/cont3.s)
+
+```asm
+# --- Incrementar el registro x5 varias veces
+
+	.text
+	
+	#-- Inicializar contador
+	addi x5, x0, 1  #-- x5 = 1
+	
+	#-- Primer incremento
+	addi x5, x5, 1
+	
+	#-- Segundo incremento
+	addi x5, x5, 1
+	
+	#-- Tercer incremento
+	addi x5, x5, 1
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
+
+Ensambla este programa, **ejecútalo paso a paso** y comprueba que el **registro x5** se **incrementa en una unidad** cada vez que se ejecuta la instrucción `addi x5, x5, 1`
+
+En esta **animación** se muestra su funcionamiento
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/prog-cont3.gif)  
+
 ### Programa: un contador
 
 🚧 (DEBUG)  🚧
