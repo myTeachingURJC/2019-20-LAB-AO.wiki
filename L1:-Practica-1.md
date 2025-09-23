@@ -540,7 +540,7 @@ Como este programa **NO TERMINA NUNCA**, no hemos añadido al final las instrucc
   ecall
 ```
 
-Pero esto es un caso especial. En todos los programas que hagamos tiene **que haber SIEMPRE un final** usando estas instrucciones. Ahora no entendemos qué es lo que hacen, pero lo sabremos más adelante ([Sesión L5](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L5:-Practica-2)). Para los más curiosos, su misión es llamar al sistema operativo para indicar que el programa ha terminado
+Pero esto es un caso especial. En todos los programas que hagamos tiene **que haber SIEMPRE un final** usando estas instrucciones. Ahora no entendemos qué es lo que hacen, pero lo sabremos más adelante ([Sesión L5](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L5:-Practica-2)). Para las personas más curiosas, su misión es llamar al sistema operativo para indicar que el programa ha terminado
 
 🚧 (DEBUG)  🚧
 
