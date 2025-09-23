@@ -43,6 +43,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 * [Los registros de la CPU](#los-registros-de-la-cpu)  
   * [El registro x0](#el-registro-x0)
   * [El registro PC: Contador de programa](#el-registro-pc-contador-de-programa)
+  * [Mostrando los registros en decimal/hexadecimal](#mostrando-los-registros-en-decimalhexadecimal)  
   * [Nuestra primera instrucción: addi](#nuestra-primera-instrucci%C3%B3n-addi)
   * [Nuestro primero programa](#nuestro-primer-programa)
   * [Un programa contador](#un-programa-contador)
