@@ -370,7 +370,7 @@ Ejecutamos la instrucción (damos un paso). Ahora el PC tiene la dirección de l
 
 Repetimos el proceso hasta llegar a la **última instrucción**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-04.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/regs-04.png)
 
 #### Mostrando los registros en decimal/hexadecimal
 
