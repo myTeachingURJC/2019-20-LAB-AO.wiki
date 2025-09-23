@@ -266,13 +266,11 @@ Lo normal es que NO ENTENDAMOS prácticamente nada. No pasa nada. Para ponerlo e
 
 * **Paso 1:** Descargar el fichero en ensamblador con el programa hola mundo: [hola_mundo.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/L01/downloads/hola_mundo.s) (Pulsar el botón derecho y la opción "Save Link as..."). Los ficheros con programas en ensamblador tienen la **extensión** `.s` o `.asm`
 
-* **Paso 2**: Abrir el fichero desde el entorno
-
-🚧 (DEBUG)  🚧
-
-Usando la opción **File/Open** abrimos el fichero **hola_mundo.s**
+* **Paso 2**: Abrir el fichero desde el entorno. Usamos la opción **File/Open** para cargar el fichero **hola_mundo.s** en el **editor** del simulador
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/rars-05.gif)
+
+🚧 (DEBUG)  🚧
 
 * **Paso 3**: Ensamblamos el programa
 
