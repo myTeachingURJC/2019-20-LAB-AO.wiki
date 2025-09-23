@@ -505,8 +505,6 @@ En esta **animación** se muestra su funcionamiento
 
 ### Programa: un contador infinito
 
-🚧 (DEBUG)  🚧
-
 En el programa anterior hemos utilizado la misma instrucción `addi x5, x5, 1` varias veces. En el siguiente programa repetimos esta operación **indefinidamente**, creando lo que llamamos un **bucle infinito**: la instrucción se repite hasta que se haga un reset de la placa, o se le quite la alimentación
 
 Los bucles los veremos más adelante ([Sesión L7](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L7:-Practica-3)). Se presenta este ejemplo aquí para practicar con el **simulador rars**, y en las siguientes sesiones aprender a poner **puntos de ruptura** 
@@ -544,10 +542,12 @@ Como este programa **NO TERMINA NUNCA**, no hemos añadido al final las instrucc
 
 Pero esto es un caso especial. En todos los programas que hagamos tiene **que haber SIEMPRE un final** usando estas instrucciones. Ahora no entendemos qué es lo que hacen, pero lo sabremos más adelante ([Sesión L5](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L5:-Practica-2)). Para los más curiosos, su misión es llamar al sistema operativo para indicar que el programa ha terminado
 
+🚧 (DEBUG)  🚧
+
 Vamos a **comprobar el funcionamiento** del programa:
 
 * Ejecuta el programa paso a paso
-* Observa cómo el registro 5 se incrementa cada vez
+* Observa cómo el registro x5 se incrementa cada vez
 
 El resultado lo vemos en esta **animación**:
 
