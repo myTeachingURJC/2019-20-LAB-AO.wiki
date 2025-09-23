@@ -151,7 +151,7 @@ En la ventana aparecerá el **escritorio del profesorado**. Podrás ver todo lo 
  Mi recomendación es que dejes la ventana con el escritorio del profesorado a tu derecha, a **tamaño real** y que uses la parte izquierda para trabajar. El escritorio remoto es de baja resolución, por estar conectado al proyector. De esta forma verás claramente todos los detalles, y no te perderás nada 🙂
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/vnc-05-pantalla-estudiante.png)  
-(Pantallazo proporcionado por el estudiante Plablo Gutierrez Tenorío. ¡Muchas gracias!)  
+(Pantallazo proporcionado por el estudiante **Pablo Gutierrez Tenorío***. ¡Muchas gracias!)  
 
 ¡¡Ya está todo listo para que puedas seguir la clase!!😎
 
