@@ -35,6 +35,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
         * [Instalación en ubuntu 24.04](#instalaci%C3%B3n-en-ubuntu-2404)
         * [Instalación en windows 10](#instalaci%C3%B3n-en-windows-10)
 * [Mi primer programa: Hola mundo](#mi-primer-programa-hola-mundo)
+  * [Ejecutando el Hola mundo](#ejecutando-el-hola-mundo)  
     * [Reto 1: Modificar el texto a imprimir](#reto-1-modificar-el-texto-a-imprimir)
   * [Ejecutando el programa hola mundo paso a paso](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1#ejecutando-el-programa-hola-mundo-paso-a-paso)
     * [Reto 2](#reto-2)
