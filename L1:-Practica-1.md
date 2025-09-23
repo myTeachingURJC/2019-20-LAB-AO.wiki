@@ -243,9 +243,7 @@ Puedes [instalar JAVA desde este enlace](https://www.java.com/es/download/win10.
 
 ## Ejecutando el "Hola mundo"
 
-* **Paso 1:** Descargar el fichero en ensamblador con el programa hola mundo: [hola_mundo.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/L01/downloads/hola_mundo.s) (Pulsar el botón derecho y la opción "Save Link as...")
-
-El **programa** es este:
+Nuestro primer programa se muestra a continuacion:
 
 ```asm
 #-- Programa hola mundo en RISC-V
@@ -254,9 +252,7 @@ El **programa** es este:
 str: .string "Hola mundo en RISC-V!\n"
 	
 	 .text
-	
 main:	
-	
 	la a0, str
 	li a7, 4   
 	ecall
@@ -264,6 +260,16 @@ main:
 	li a7, 10
 	ecall
 ```
+
+Lo normal es que NO ENTENDAMOS prácticamente nada. No pasa nada. 
+
+* **Paso 1:** Descargar el fichero en ensamblador con el programa hola mundo: [hola_mundo.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/L01/downloads/hola_mundo.s) (Pulsar el botón derecho y la opción "Save Link as...")
+
+🚧 (DEBUG)  🚧
+
+El **programa** es este:
+
+
 
 
 * **Paso 2**: Abrir el fichero desde el entorno
@@ -307,8 +313,6 @@ Normalmente, para probar nuestros programas tendremos que **ejecutarlos varias v
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/rars-08.gif)
 
 #### Reto 1: Modificar el texto a imprimir
-
-🚧 (DEBUG)  🚧
 
 Todavía no conoces las instrucciones del RISC-V, ni entiendes apenas nada del código del "Hola mundo"... pero... ¿Serías capaz de **modificar el programa** para que saque por pantalla **otra cadena diferente**? 
 
