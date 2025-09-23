@@ -270,8 +270,6 @@ Lo normal es que NO ENTENDAMOS prácticamente nada. No pasa nada. Para ponerlo e
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/rars-05.gif)
 
-🚧 (DEBUG)  🚧
-
 * **Paso 3**: Ensamblamos el programa
 
 Esta acción **analiza** el programa en **ensamblador** y genera el **código máquina**. Esto ya lo veremos, pero el código máquina es el verdadero programa que entiende el procesador, y que se **almacena en memoria**
@@ -287,6 +285,8 @@ Assemble: operation completed successfully.
 ```
 
 * **Paso 4**: Ejecutar el programa
+
+🚧 (DEBUG)  🚧
 
 Para ejecutar el programa pinchamos en el botón de **Run** en la parte superior. En la parte inferior nos aparecen **dos mensajes**, uno que lo ha generado **nuestro programa**, y otro del simulador indicando que el **programa se ha terminado de ejecutar**
 
