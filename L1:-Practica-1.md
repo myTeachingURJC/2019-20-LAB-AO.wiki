@@ -237,11 +237,11 @@ Puedes [instalar JAVA desde este enlace](https://www.java.com/es/download/win10.
 
 ¡Ya lo tienes operativo y listo para funcionar!
 
-# Probando el "Hola mundo"
-
-🚧 (DEBUG)  🚧
+# Mi primer programa: "Hola mundo"
 
 ¡Comenzamos nuestra aventura!. Primero arrancamos el simulador. Todavía **NO lo sabemos manejar**, ni sabemos nada del **procesador RISC-V**, pero vamos a **ejecutar nuestro primer programa** para comprobar que todo está funcionando, y **familiarizarnos** un poco con el entorno
+
+## Ejecutando el "Hola mundo"
 
 * **Paso 1:** Descargar el fichero en ensamblador con el programa hola mundo: [hola_mundo.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/L01/downloads/hola_mundo.s) (Pulsar el botón derecho y la opción "Save Link as...")
 
@@ -307,6 +307,8 @@ Normalmente, para probar nuestros programas tendremos que **ejecutarlos varias v
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/rars-08.gif)
 
 #### Reto 1: Modificar el texto a imprimir
+
+🚧 (DEBUG)  🚧
 
 Todavía no conoces las instrucciones del RISC-V, ni entiendes apenas nada del código del "Hola mundo"... pero... ¿Serías capaz de **modificar el programa** para que saque por pantalla **otra cadena diferente**? 
 
