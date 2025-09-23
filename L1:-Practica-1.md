@@ -37,7 +37,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 * [Mi primer programa: Hola mundo](#mi-primer-programa-hola-mundo)
   * [Ejecutando el Hola mundo](#ejecutando-el-hola-mundo)  
   * [Volver a ejecutar el programa](#volver-a-ejecutar-el-programa)  
-    * [Reto 1: Modificar el texto a imprimir](#reto-1-modificar-el-texto-a-imprimir)
+  * [Reto 1: Modificar el texto a imprimir](#reto-1-modificar-el-texto-a-imprimir)
   * [Ejecutando el programa hola mundo paso a paso](#ejecutando-el-programa-hola-mundo-paso-a-paso)  
     * [Reto 2](#reto-2)
   * [Registros](#registros)
@@ -301,13 +301,13 @@ Hola mundo en RISC-V!
 
 ## Volver a ejecutar el programa
 
-🚧 (DEBUG)  🚧
-
 Normalmente, para probar nuestros programas tendremos que **ejecutarlos varias veces**. Para volver a ejecutarlo **borramos la consola** inferior (opcional) pulsando el **botón Clear**. A continuación pinchamos en el **botón RESET memory and registers**, en la parte superior, y volvemos a **ejecutar el programa** como en el paso anterior
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/rars-08.gif)
 
-#### Reto 1: Modificar el texto a imprimir
+## Reto 1: Modificar el texto a imprimir
+
+🚧 (DEBUG)  🚧
 
 Todavía no conoces las instrucciones del RISC-V, ni entiendes apenas nada del código del "Hola mundo"... pero... ¿Serías capaz de **modificar el programa** para que saque por pantalla **otra cadena diferente**? 
 
