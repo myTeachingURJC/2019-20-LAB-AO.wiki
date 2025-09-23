@@ -542,8 +542,6 @@ Como este programa **NO TERMINA NUNCA**, no hemos añadido al final las instrucc
 
 Pero esto es un caso especial. En todos los programas que hagamos tiene **que haber SIEMPRE un final** usando estas instrucciones. Ahora no entendemos qué es lo que hacen, pero lo sabremos más adelante ([Sesión L5](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L5:-Practica-2)). Para las personas más curiosas, su misión es llamar al sistema operativo para indicar que el programa ha terminado
 
-🚧 (DEBUG)  🚧
-
 Vamos a **comprobar el funcionamiento** del programa:
 
 * Ejecuta el programa paso a paso
@@ -556,6 +554,8 @@ El resultado lo vemos en esta **animación**:
 Configuramos el simulador para ver los registros en **decimal**, y así entender mejor el contador
 
 #### Ejecución a baja velocidad
+
+🚧 (DEBUG)  🚧
 
 Para ver el contador en funcionamiento tenemos otra posibilidad: **Ejecutar el programa a baja velocidad**, en vez de a paso a paso. Como se trata de un bucle infinito, si le damos al botón de ejecutar, el programa se ejecuta a su máxima velocidad, y **el simulador NO REFRESCA los registros**. El registro x5 sí que está cambiando, pero el simulador no lo muestra
 
