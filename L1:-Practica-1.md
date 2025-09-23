@@ -377,7 +377,7 @@ Por defecto, los registros los vemos en **hexadecimal**. Pero lo puedes cambiar 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/regs-05.png)
 
-### Nuestra primera instrucción: addi
+# Nuestra primera instrucción en ensamblador: addi
 
 🚧 (DEBUG)  🚧
 
