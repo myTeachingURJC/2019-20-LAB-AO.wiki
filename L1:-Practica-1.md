@@ -594,7 +594,7 @@ Estas actividades están pensadas para que las **hagas por tu cuenta**, sin guí
 
 ## Ejercicio 2
 
-**Modifica** el [programa del contador](#un-programa-contador) de las actividades guiadas para que se incremente el registro x5 de dos en dos. Ejecútalo paso a paso para comprobar que funciona bien. ¿Cuál es la dirección de la primera instrucción?
+**Modifica** el [programa del contador infinito](#programa-un-contador-infinito) de las actividades guiadas para que se incremente el registro x5 de dos en dos. Ejecútalo paso a paso para comprobar que funciona bien. ¿Cuál es la dirección de la primera instrucción?
 
 ## Ejercicio 3
 
