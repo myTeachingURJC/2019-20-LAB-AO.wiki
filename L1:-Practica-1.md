@@ -261,18 +261,15 @@ main:
 	ecall
 ```
 
-Lo normal es que NO ENTENDAMOS prácticamente nada. No pasa nada. 
+Lo normal es que NO ENTENDAMOS prácticamente nada. No pasa nada. Para ponerlo en marcha **seguimos estos pasos**:
 
 * **Paso 1:** Descargar el fichero en ensamblador con el programa hola mundo: [hola_mundo.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/L01/downloads/hola_mundo.s) (Pulsar el botón derecho y la opción "Save Link as...")
 
-🚧 (DEBUG)  🚧
-
-El **programa** es este:
-
-
-
+Los ficheros con programas en ensamblador tienen la extensión `.s` o `.asm`
 
 * **Paso 2**: Abrir el fichero desde el entorno
+
+🚧 (DEBUG)  🚧
 
 Usando la opción **File/Open** abrimos el fichero **hola_mundo.s**
 
