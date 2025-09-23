@@ -28,9 +28,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 * [Trabajando en los laboratorios de la EIF-URJC](#trabajando-en-los-laboratorios-de-la-eif-urjc)  
   * [Profesorado](#profesorado)  
   * [Personas estudiantes](#personas-estudiantes)  
-* [Actividades guiadas](#actividades-guiadas)
-  * [Previo: Ver la ventana del profesor](#previo-ver-la-ventana-del-profesor)
-  * [El simulador RARS](#el-simulador-rars)
+* [El simulador RARS](#el-simulador-rars)
     * [Arrancando el simulador](#arrancando-el-simulador)
       * [Arrancando RARs desde el terminal de Linux](#arrancando-rars-desde-el-terminal-de-linux)
       * [Instalando RARs en el ordenador de mi casa](#instalando-rars-en-el-ordenador-de-mi-casa)
@@ -157,11 +155,7 @@ En la ventana aparecerá el **escritorio del profesorado**. Podrás ver todo lo 
 
 ¡¡Ya está todo listo para que puedas seguir la clase!!😎
 
-# Actividades guiadas
-
-Estas **actividades** se realizan en vivo. Sigue las **indicaciones del profesor**. Muchas de las cosas que se mostrarán en vivo también están documentadas aquí, para que las puedas repasar posteriormente o realizar por tu cuenta
-
-### El simulador RARS
+# El simulador RARS
 
 En esta asignatura trabajaremos con el [procesador RISC-V](https://es.wikipedia.org/wiki/RISC-V), aprendiendo a programarlo en **ensamblador** para comprender su **arquitectura interna**
 
