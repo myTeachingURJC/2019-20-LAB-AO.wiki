@@ -550,17 +550,23 @@ Vamos a **comprobar el funcionamiento** del programa:
 
 El resultado lo vemos en esta **animación**:
 
-(Animacion)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/prog-contador-01.gif)  
 
-Configuramos el simulador para ver los registros en **decimal**
+Configuramos el simulador para ver los registros en **decimal**, y así entender mejor el contador
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-06.png)
+#### Ejecución a baja velocidad
 
-Si ejecutamos el programa, sin paso a paso, no veremos nada en el registro, porque el programa se ejecuta muy rápido y el simulador no lo refresca. Pero podemos **bajar la velocidad de ejecución** y entonces sí veremos cómo cuenta
+Para ver el contador en funcionamiento tenemos otra posibilidad: **Ejecutar el programa a baja velocidad**, en vez de a paso a paso. Como se trata de un bucle infinito, si le damos al botón de ejecutar, el programa se ejecuta a su máxima velocidad, y **el simulador NO REFRESCA los registros**. El registro x5 sí que está cambiando, pero el simulador no lo muestra
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-07.gif)
+La mejor alternativa es **bajar la velocidad** de ejecución desplazando el deslizador de la parte superior derecha, donde pone **run speed**
 
-Para terminar pinchamos en el icono de STOP. Esto para la simulación
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/prog-contador-02.png)  
+
+Bajamos la velocidad a **2 instrucciones por segundo** y ejecutamos el programa. En cualquier momento podemos pinchar en el botón de **pausa** para **volver** al modo de ejecución **paso a paso**. Pinchando en **Run** continuamos la ejecución, a baja velocidad. Por último, si pinchamos en el botón de **Stop**, detenemos la ejecución
+
+En esta **animación** vemos el funcionamiento
+
+(Animacion)
 
 ## Recopilación de instrucciones hasta el momento
 
