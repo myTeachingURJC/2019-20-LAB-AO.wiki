@@ -120,7 +120,7 @@ Si tienes las X11 y has ejecutado el script anterior `share-screen`, todas las p
 
 ## Personas estudiantes
 
-Para realizar las prácticas deberás entrar con tu **usuario** y **constraseña** específicos de este laboratorio (Que es diferente del que usas para acceder a Aula virtual). Si eres de **primero** y NO tienes la cuenta creada, **deberás crearte una**. Lo puedes hacer fácilmente desde este enlace: [Crear cuenta en los laboratorios Linux](https://labs.eif.urjc.es/cuentas/crea/)
+Para realizar las prácticas deberás entrar con tu **usuario** y **contraseña** específicos de este laboratorio (Que es diferente del que usas para acceder a Aula virtual). Si eres de **primero** y NO tienes la cuenta creada, **deberás crearte una**. Lo puedes hacer fácilmente desde este enlace: [Crear cuenta en los laboratorios Linux](https://labs.eif.urjc.es/cuentas/crea/)
 
 Si llevas más de un año sin usar la cuenta linux, tendrás que **renovarla**: [Renovación de tu cuenta Linux](https://labs.eif.urjc.es/cuentas/renueva/)
 
