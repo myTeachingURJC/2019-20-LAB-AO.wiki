@@ -161,21 +161,21 @@ En esta asignatura trabajaremos con el [procesador RISC-V](https://es.wikipedia.
 
 Los programas los ejecutaremos en el [simulador RARS](https://github.com/TheThirdOne/rars), que es **libre** y **multiplataforma**
 
-## Arrancando el simulador
+## Arrancando el simulador en el laboratorio
 
 En **los laboratorios** ya está todo listo para ejecutar el simulador. Pincha en la parte superior izquierda, teclea **rars** y clica en el icono de la aplicación
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/rars-00-arranque.gif)
 
-🚧(DEBUG)🚧
-
 Nos aparecerá una **pantalla** como la siguiente
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-03.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/rars-03.png)
 
 ¡Listos para empezar a trabajar!
 
-##### Arrancando rars desde el terminal de linux
+### Arrancando rars desde el terminal de linux
+
+🚧(DEBUG)🚧
 
 También lo podemos arrancar desde el **terminal de Linux**. Sólo hay que escribir el comando *rars*:
 
