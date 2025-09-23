@@ -29,7 +29,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [Profesorado](#profesorado)  
   * [Personas estudiantes](#personas-estudiantes)  
 * [El simulador RARS](#el-simulador-rars)
-    * [Arrancando el simulador](#arrancando-el-simulador)
+    * [Arrancando el simulador](#arrancando-el-simulador-en-el-laboratorio)  
       * [Arrancando RARs desde el terminal de Linux](#arrancando-rars-desde-el-terminal-de-linux)
       * [Instalando RARs en el ordenador de mi casa](#instalando-rars-en-el-ordenador-de-mi-casa)
         * [Instalación en ubuntu 22.04](#instalaci%C3%B3n-en-ubuntu-2204)
