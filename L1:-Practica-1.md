@@ -47,7 +47,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 * [Nuestra primera instrucción en ensamblador: addi](#nuestra-primera-instrucci%C3%B3n-en-ensamblador-addi)  
   * [Programa: Asignar un valor a un registro](#programa-asignar-un-valor-a-un-registro)  
   * [Programa: Incrementando un registro](#programa-incrementando-un-registro)  
-  * [Programa: Un contador](#programa-un-contador)  
+  * [Programa: Un contador infinito](#programa-un-contador-infinito)  
 * [Recopilación de instrucciones hasta el momento](#recopilaci%C3%B3n-de-instrucciones-hasta-el-momento)  
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
