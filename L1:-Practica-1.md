@@ -152,24 +152,14 @@ En esta animación se muestra el proceso:
 En la ventana aparecerá el **escritorio del profesorado**. Podrás ver todo lo que está realizando la persona docente
  Mi recomendación es que dejes la ventana con el escritorio del profesorado a tu derecha, a **tamaño real** y que uses la parte izquierda para trabajar. El escritorio remoto es de baja resolución, por estar conectado al proyector. De esta forma verás claramente todos los detalles, y no te perderás nada 🙂
 
-¡¡Ya está todo listo para que puedas seguir la clase!!😎
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/vnc-05-pantalla-estudiante.png)  
+(Pantallazo proporcionado por el estudiante Plablo Gutierrez Tenorío. ¡Muchas gracias!)  
 
-🚧 TODO 🚧  
-(Dibujo conexión a escritorio remoto)  
+¡¡Ya está todo listo para que puedas seguir la clase!!😎
 
 # Actividades guiadas
 
 Estas **actividades** se realizan en vivo. Sigue las **indicaciones del profesor**. Muchas de las cosas que se mostrarán en vivo también están documentadas aquí, para que las puedas repasar posteriormente o realizar por tu cuenta
-
-### Previo: Ver la ventana del profesor
-
-🚧 TODO 🚧  
-
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-04.png)
-
-El tener la ventana de profesor en tu escritorio también te permite **tomar pantallazos** en cualquier momento (tecla fn + Impr-Pant), o incluso **grabar vídeos**. ¡Tú decides! :-)
-
-¡Listos para empezar nuestro viaje!
 
 ### El simulador RARS
 
