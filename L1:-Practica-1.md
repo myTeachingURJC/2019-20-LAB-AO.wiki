@@ -373,13 +373,13 @@ Repetimos el proceso hasta llegar a la **última instrucción**:
 
 ### Mostrando los registros en decimal/hexadecimal
 
-🚧 (DEBUG)  🚧
+Por defecto, los registros los vemos en **hexadecimal**. Pero lo puedes cambiar a decimal desmarcando la casilla **Hexadecimal Value**, o bien desde el menú, en la opción **Settings/Values displayed in hexadecimal**
 
-Por defecto, los registros los vemos en **hexadecimal**. Pero lo puedes cambiar a decimal desde el menú, en la opción **Settings/Values displayed in hexadecimal**
-
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-05.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/regs-05.png)
 
 ### Nuestra primera instrucción: addi
+
+🚧 (DEBUG)  🚧
 
 Vamos a estudiar nuestra **primera instrucción** del RISC-V: **addi**. Sirve para asignar a un registro la **suma** de otro registro con una constante. La **sintaxis** de la instrucción es:
 
