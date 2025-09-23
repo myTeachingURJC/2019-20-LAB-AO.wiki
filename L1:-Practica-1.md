@@ -39,7 +39,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [Volver a ejecutar el programa](#volver-a-ejecutar-el-programa)  
   * [Reto 1: Modificar el texto a imprimir](#reto-1-modificar-el-texto-a-imprimir)
   * [Ejecución paso a paso](#ejecuci%C3%B3n-paso-a-paso)  
-    * [Reto 2](#reto-2)
+  * [Reto 2](#reto-2)
   * [Registros](#registros)
     * [El registro x0](#el-registro-x0)
     * [El registro PC: Contador de programa](#el-registro-pc-contador-de-programa)
@@ -311,8 +311,6 @@ Todavía no conoces las instrucciones del RISC-V, ni entiendes apenas nada del c
 
 ## Ejecución paso a paso
 
-🚧 (DEBUG)  🚧
-
 Una ventaja de usar el **simulador** es que podemos ejecutar las instrucciones **paso a paso** y entender todo lo que está ocurriendo. Para ejecutar paso a paso hacemos lo siguiente:
 
 * Desde el editor (pestaña Edit) pinchamos en el **botón de ensamblar** (igual que antes)
@@ -331,7 +329,9 @@ En esta **animación** se muestra el proceso completo de ejecución paso a paso
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/rars-paso-paso-03.gif)
 
-#### Reto 2
+## Reto 2
+
+🚧 (DEBUG)  🚧
 
 Todavía sabemos muy poco del RISC-V. No sabemos programar ni entendemos las instrucciones... Ejecuta de nuevo el programa hola mundo, paso a paso, y trata de responder las siguientes preguntas:
 
