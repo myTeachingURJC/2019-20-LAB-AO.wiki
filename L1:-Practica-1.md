@@ -594,7 +594,9 @@ Estas actividades están pensadas para que las **hagas por tu cuenta**, sin guí
 
 ## Ejercicio 2
 
-**Modifica** el [programa del contador infinito](#programa-un-contador-infinito) de las actividades guiadas para que se incremente el registro x5 de dos en dos. Ejecútalo paso a paso para comprobar que funciona bien. ¿Cuál es la dirección de la primera instrucción?
+**Modifica** el [programa del contador infinito](#programa-un-contador-infinito) para que se incremente el registro x5 en dos unidades, en vez de en una. Haz que el contador comience en 0. Ejecútalo paso a paso para comprobar que funciona bien. Como empieza en 0 y se incrementa en 2 unidades cada vez, lo que se debe ver es que x5 toma los valores de los **números pares**: 0, 2, 4...
+
+¿Cuál es la dirección de la primera instrucción?
 
 ## Ejercicio 3
 
