@@ -161,9 +161,12 @@ En esta asignatura trabajaremos con el [procesador RISC-V](https://es.wikipedia.
 
 Los programas los ejecutaremos en el [simulador RARS](https://github.com/TheThirdOne/rars), que es **libre** y **multiplataforma**
 
-#### Arrancando el simulador
+## Arrancando el simulador
 
 En los laboratorios ya está todo listo para ejecutar el simulador. Pincha en la parte superior en **Actividades**, teclea **rars** y pincha en el icono
+
+🚧(DEBUG)🚧
+
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-02.gif)
 
