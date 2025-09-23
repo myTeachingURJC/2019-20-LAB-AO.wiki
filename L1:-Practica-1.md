@@ -331,8 +331,6 @@ En esta **animación** se muestra el proceso completo de ejecución paso a paso
 
 ## Reto 2
 
-🚧 (DEBUG)  🚧
-
 Todavía sabemos muy poco del RISC-V. No sabemos programar ni entendemos las instrucciones... Ejecuta de nuevo el programa hola mundo, paso a paso, y trata de responder las siguientes preguntas:
 
 * ¿Qué instrucción es la que hace que aparezca el mensaje de texto en la consola?
@@ -342,7 +340,9 @@ Todavía sabemos muy poco del RISC-V. No sabemos programar ni entendemos las ins
 * ¿Cuántas instrucciones se ejecuten hasta que el programa termina?
 * ¿Cuál crees que es la dirección donde está situada la primera instrucción?
 
-### Registros
+## Los registros de la CPU
+
+🚧 (DEBUG)  🚧
 
 El **RISC-V** que usamos en las prácticas es de **32-bits**. En su interior tiene **32 registros de propósito general**, de 32-bits. Se numeran desde el **0** al **31** y de forma genérica se denotan por la **letra x**. Así, el registro **x5** es el registro número 5
 
