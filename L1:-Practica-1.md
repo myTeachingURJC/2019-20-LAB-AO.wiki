@@ -356,17 +356,17 @@ El **registro x0** es especial. Siempre **vale 0** y NO le podemos asignar otro 
 
 ### El registro PC: Contador de programa
 
-🚧 (DEBUG)  🚧
-
 Además, hay un registro especial llamado **PC**, que se encuentra abajo del todo. Este registro se denomina **contador de programa** (program counter) y contiene la **dirección** de la **siguiente instrucción a ejecutar**
 
 Arrancamos la ejecución del "hola mundo", paso a paso. Antes de ejecutar ninguna instrucción, el PC tiene la dirección de la **primera instrucción**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/regs-02.png)
 
+🚧 (DEBUG)  🚧
+
 Ejecutamos la instrucción (damos un paso). Ahora el PC tiene la dirección de la siguiente instrucción a ejecutar:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-03.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/regs-03.png)
 
 Repetimos el proceso hasta llegar a la **última instrucción**:
 
