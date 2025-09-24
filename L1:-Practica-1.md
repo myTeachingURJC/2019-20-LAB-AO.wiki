@@ -596,6 +596,8 @@ Estas actividades están pensadas para que las **hagas por tu cuenta**, sin guí
 ## Ejercicio 1
 
 **Escribe** un programa para RISC-V que asigne los siguientes valores a los registros indicados: x3=3, x4=4, x5=5, x6=6, x7=7 y x8=8. **Ejecútalo paso a paso** y comprueba que funciona correctamente
+([Ver solución](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-SOLUCIONES#ejercicio-1))  
+
 
 ## Ejercicio 2
 
