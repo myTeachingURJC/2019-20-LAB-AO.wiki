@@ -44,9 +44,9 @@
 
 ## Práctica 4
 
-### Sesión 9
+### Soluciones 9
 
-Solución a los ejercicios de la [Sesión de laboratorio L9:4-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L9:-Practica-4)
+Solución a los ejercicios de la [Sesión L9](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L9:-Practica-4)
 
 #### Ejercicio 1
 
@@ -1269,9 +1269,9 @@ msg2:   .string "\nNumero: "
 	ecall
 ```
 
-### Sesión 10  
+### Soluciones L10
 
-Solución a los ejercicios de la [Sesión de laboratorio L10:4-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L10:-Practica-4)
+Solución a los ejercicios de la [Sesión laboratorio L10](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L10:-Practica-4)
 
 #### Ejercicio 1
 
@@ -2591,9 +2591,9 @@ descifrar:
 	ret
 ```
 
-### Sesión 11
+### Soluciones L11
 
-Solución a los ejercicios de la [Sesión de laboratorio L11:4-3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L11:-Practica-4#ejercicio-1)
+Solución a los ejercicios de la [Sesión L11](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L11:-Practica-4#ejercicio-1)  
 
 #### Ejercicio 1
 
