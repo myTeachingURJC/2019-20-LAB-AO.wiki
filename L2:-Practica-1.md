@@ -599,7 +599,7 @@ sub x8, x8, x3  #-- x8 = x8 - x3
 ```
 
 
-* **Cabiar el signo** del registro **x9** (multiplicar x -1)
+* **Cambiar el signo** del registro **x9** (multiplicar x9 por -1)
 ```asm
 sub x9, x0, x9  #-- x9 = -x9 
 ```
