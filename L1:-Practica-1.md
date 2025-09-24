@@ -691,18 +691,20 @@ Ten también en cuenta que ¡¡Hay múltiples soluciones!!. Nosotros te proponem
 * En los sistemas (empotrados) reales el procesador ejecuta millones de instrucciones por segundo. Depurar es un infierno...
 
 # Autores
-
+* [Juan González-Gómez](https://obijuan.github.io/) (Obijuan)
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
-* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+* [Miguel Ángel de Miguel Paraíso](https://github.com/midemig)  
+* [Javier Macias del Campo](https://github.com/javierMaciasGMAIL)  
 
-![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Portada/Logo-urjc-gsyc.svg)  
 
 # Licencia
 
-![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+[![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Portada/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
 
 # Enlaces
 
-* [Simulador RARS, en github](https://github.com/TheThirdOne/rars)
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
-* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
+* [Escuela de Ingeniería de Fuenlabrada (URJC)](https://www.urjc.es/eif)  
+
+
