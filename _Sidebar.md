@@ -40,9 +40,8 @@
 [Sesión L4](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-2:-Soluciones-a-los-ejercicios#soluciones-l4)  
 [Sesión L5](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-2:-Soluciones-a-los-ejercicios#soluciones-l5)  
 [Sesión L6](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-2:-Soluciones-a-los-ejercicios#soluciones-l6)  
-
-#### Práctica 3
-[Práctica 3: Sesiones 7 y 8](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-3:-Soluciones-a-los-ejercicios)  
+[Sesión L7](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-3:-Soluciones-a-los-ejercicios#soluciones-l7)  
+[Sesión L8](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-3:-Soluciones-a-los-ejercicios#soluciones-l8)  
 
 #### Práctica 4
 [Práctica 4: Sesiones 9, 10 y 11](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-4:-Soluciones-a-los-ejercicios)  
