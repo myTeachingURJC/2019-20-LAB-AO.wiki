@@ -170,8 +170,9 @@ Estas son las **herramientas** que se han usado para la **preparación del curso
 
 # Enlaces
 
-* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
-* [Escuela de Ingeniería de Fuenlabrada (URJC)](https://www.urjc.es/eif)  
+* [Escuela de Ingeniería de Fuenlabrada](https://www.urjc.es/eif)  
+* [URJC](https://www.urjc.es/)  
+
 
 
 
