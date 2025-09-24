@@ -124,11 +124,11 @@ Este es el primero. Haz click en la imagen para verlo
 
 # Profesores
 
-* [Katia Leal Algara](https://gsyc.urjc.es/~katia/)  
-* [Juan Ignacio Pérez](https://github.com/jipandres)  
+* [Juan González-Gómez](https://obijuan.github.io/) (Obijuan)
 * [Miguel Ángel de Miguel Paraíso](https://github.com/midemig)  
 * [Javier Macias del Campo](https://github.com/javierMaciasGMAIL)  
-* [Juan González-Gómez](https://obijuan.github.io/) (Obijuan)
+* [Juan Ignacio Pérez](https://github.com/jipandres)  
+* [Katia Leal Algara](https://gsyc.urjc.es/~katia/)  
 
 # Bibliografía
 
