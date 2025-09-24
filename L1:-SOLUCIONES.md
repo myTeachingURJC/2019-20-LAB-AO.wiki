@@ -87,7 +87,7 @@ El resultado es exactamente el mismo que con la solución anterior
 
 # Ejercicio 2
 
-Para que el contador cuente de 2 en 2 basta con **sustituir** la instrucción *addi x5, x5, 1* por **addi x5, x5, 2**. De esta forma en cada vuelta del bucle se realizará la operación x5 = x5 + 2, en vez de x5 = x5 + 1. Para inicializar el registro x5 a `0` utilizamos `addi x5, x0, 0`
+Para que el contador cuente de 2 en 2 basta con **sustituir** la instrucción `addi x5, x5, 1` por `addi x5, x5, 2`. De esta forma en cada vuelta del bucle se realizará la operación x5 = x5 + 2, en vez de x5 = x5 + 1. Para inicializar el registro x5 a `0` utilizamos `addi x5, x0, 0`
 
 * **Fichero**: [L1-sol-02.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/Soluciones/L1-sol-02.s)
 
