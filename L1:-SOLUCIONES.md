@@ -120,6 +120,9 @@ Lo simulamos para comprobar que funciona correctamente. Nos fijamos en el regist
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/Soluciones/Ej-02-01.gif)
 
+La **dirección de la primera instrucción** la vemos directamente en la columna **address**. Su valor es: `0x00400000`
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/Soluciones/Ej-02-02.png)  
 
 # Ejercicio 3
 
