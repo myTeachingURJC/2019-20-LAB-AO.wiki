@@ -167,7 +167,7 @@ Al **simularlo** comprobamos que efectivamente está funcionando correctamente. 
 
 # Ejercicio 4
 
-([Ver enunciado](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1))  
+([Ver enunciado](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1#ejercicio-4))  
 Las dos acciones que nos piden, inicializar y restar 1, las realizamos con la operacion de suma **addi**
 
 * **Fichero**: [L1-sol-04.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/Soluciones/L1-sol-04.s)  
