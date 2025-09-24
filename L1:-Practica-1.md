@@ -617,7 +617,8 @@ Estas actividades están pensadas para que las **hagas por tu cuenta**, sin guí
   * Inicializar el registro x6 a 0
   * Restarle 1
   * Terminar  
-  ¿Cuál es el valor hexadecimal del registro x6 al terminar el programa?
+  ¿Cuál es el valor hexadecimal del registro x6 al terminar el programa?  
+([Ver solución](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-SOLUCIONES#ejercicio-4))  
 
 ## Ejercicio 5
 
