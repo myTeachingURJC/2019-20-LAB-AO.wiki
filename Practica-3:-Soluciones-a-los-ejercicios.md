@@ -35,9 +35,9 @@
 
 ## Práctica 3
 
-### Sesión 7
+### Soluciones L7
 
-Solución a los ejercicios de la [Sesión de laboratorio L7:3-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L7:-Practica-3)
+Solución a los ejercicios de la [Sesión L7](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L7:-Practica-3)
 
 #### Ejercicio 1
 
@@ -764,9 +764,9 @@ next:	li t5, 5
       ecall
 ```
 
-### Sesión 8
+### Soluciones L8
 
-Solución a los ejercicios de la Sesión de laboratorio L8:3-2
+Solución a los ejercicios de la [Sesión L8](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L8:-Practica-3)  
 
 #### Ejercicio 1
 
