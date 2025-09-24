@@ -33,10 +33,21 @@
 [VÍDEO DE DESPEDIDA](https://www.youtube.com/watch?v=_rgiGgKmmjo&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=53)
 
 ### SOLUCIONES  
-[Práctica 1: Sesiones 1,2 y 3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/SOLUCIONES-a-los-ejercicios)  
+#### Práctica 1
+[Sesión L1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/SOLUCIONES-a-los-ejercicios#soluciones-l1)   
+[Sesión L2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/SOLUCIONES-a-los-ejercicios#soluciones-l2)  
+[Sesión L3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/SOLUCIONES-a-los-ejercicios#soluciones-l3)  
+
+#### Práctica 2
 [Práctica 2: Sesiones 4, 5 y 6](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-2:-Soluciones-a-los-ejercicios)  
+
+#### Práctica 3
 [Práctica 3: Sesiones 7 y 8](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-3:-Soluciones-a-los-ejercicios)  
+
+#### Práctica 4
 [Práctica 4: Sesiones 9, 10 y 11](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-4:-Soluciones-a-los-ejercicios)  
+
+#### Práctica 5
 [Práctica 5: Sesión 12](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-5:-Soluciones-a-los-ejercicios)  
 
 
