@@ -42,12 +42,10 @@
 [Sesión L6](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-2:-Soluciones-a-los-ejercicios#soluciones-l6)  
 [Sesión L7](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-3:-Soluciones-a-los-ejercicios#soluciones-l7)  
 [Sesión L8](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-3:-Soluciones-a-los-ejercicios#soluciones-l8)  
-
-#### Práctica 4
-[Práctica 4: Sesiones 9, 10 y 11](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-4:-Soluciones-a-los-ejercicios)  
-
-#### Práctica 5
-[Práctica 5: Sesión 12](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-5:-Soluciones-a-los-ejercicios)  
+[Sesión L9](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-4:-Soluciones-a-los-ejercicios#soluciones-l9)  
+[Sesión L10](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-4:-Soluciones-a-los-ejercicios#soluciones-l10)  
+[Sesión L11](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-4:-Soluciones-a-los-ejercicios#soluciones-l11)  
+[Sesión L12](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-5:-Soluciones-a-los-ejercicios)  
 
 
 ### Ejercicios de examen
