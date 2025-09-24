@@ -32,6 +32,14 @@
 
 [VÍDEO DE DESPEDIDA](https://www.youtube.com/watch?v=_rgiGgKmmjo&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=53)
 
+### SOLUCIONES  
+[Práctica 1: Sesiones 1,2 y 3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/SOLUCIONES-a-los-ejercicios)  
+[Práctica 2: Sesiones 4, 5 y 6](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-2:-Soluciones-a-los-ejercicios)  
+[Práctica 3: Sesiones 7 y 8](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-3:-Soluciones-a-los-ejercicios)  
+[Práctica 4: Sesiones 9, 10 y 11](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-4:-Soluciones-a-los-ejercicios)  
+[Práctica 5: Sesión 12](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-5:-Soluciones-a-los-ejercicios)  
+
+
 ### Ejercicios de examen
 
 [Simulacro examen 1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Ejercicios-1)  
@@ -92,17 +100,5 @@
 [Datos. Parcial 3. 2025-Ene-17](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-3:2025_01_17:Datos)  
   
 
-  
-
-
-
-
  
-### SOLUCIONES  
-[Práctica 1: Sesiones 1,2 y 3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/SOLUCIONES-a-los-ejercicios)  
-[Práctica 2: Sesiones 4, 5 y 6](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-2:-Soluciones-a-los-ejercicios)  
-[Práctica 3: Sesiones 7 y 8](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-3:-Soluciones-a-los-ejercicios)  
-[Práctica 4: Sesiones 9, 10 y 11](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-4:-Soluciones-a-los-ejercicios)  
-[Práctica 5: Sesión 12](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-5:-Soluciones-a-los-ejercicios)  
-
 
