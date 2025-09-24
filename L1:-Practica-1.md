@@ -570,9 +570,12 @@ En esta **animación** vemos el funcionamiento
 
 # Conclusiones
 
-Ya sabemos manejar el **simulador del RISC-V**. Somos capaces de **ensamblar** un programa, **ejecutarlo** completamente, ejecutarlo **paso a paso** o a **baja velocidad**. El RISC-V que veremos en el laboratorio es de **32-Bits**. Esto significa que **sus registros internos** son de 32-bits. En total tiene **32 registros de 32-bits**, que se denominan x0, x1, x2...x31. Además dispone del **registro PC** que contiene la dirección de la instrucción a ejecutar
+Ya sabemos manejar el **simulador del RISC-V**. Somos capaces de **ensamblar** un programa, **ejecutarlo** completamente, ejecutarlo **paso a paso** o a **baja velocidad**. El RISC-V que veremos en el laboratorio es de **32-Bits**. Esto significa que **sus registros internos** son de 32-bits. En total tiene **32 registros de 32-bits**, que se denominan x0, x1, x2...x31, donde el registro x0 **SIEMPRE** vale `0`. Además dispone del **registro PC** que contiene la dirección de la instrucción a ejecutar
 
-También hemos aprendido nuestra primera instrucción: `addi`, que nos permite **sumar** un **registro** con un **valor constante**, y el resultado asignárselo a otro registro
+También hemos aprendido nuestra primera instrucción: `addi`, que nos permite **sumar** un **registro** con un **valor constante**, y el resultado asignárselo a otro registro. Esta instrucción la utilizamos con los siguientes propósitos:
+* **Inicializar un registro** (Ej. x5=2). Para ello hacemos que el registro fuente sea x0 (Ej. addi x5, x0, 2)
+* **Incrementar un registro una cantidad** (Ej. x5=x5+VALOR). Tanto el registro fuente como el registro destino son el mismo (Ej. addi x5, x5, VALOR)
+* **Sumar a un registro un valor constante** y dejar el resultado en otro registro. Este es el caso más general
 
 En la siguiente sesión aprenderemos más sobre la memoria, e introduciremos nuevas instrucciones que nos permitirán calcular expresiones sencillas
 
