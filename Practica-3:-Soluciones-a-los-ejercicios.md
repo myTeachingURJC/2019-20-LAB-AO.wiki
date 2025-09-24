@@ -6,8 +6,8 @@
   
 ## Contenido
 
-* [Práctica 3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-3:-Soluciones-a-los-ejercicios#pr%C3%A1ctica-3)  
-  * [Sesión 7](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-3:-Soluciones-a-los-ejercicios#sesi%C3%B3n-7)  
+* [Práctica 3](#pr%C3%A1ctica-3)  
+  * [Soluciones 7](#soluciones-l7)  
     * [Ejercicio 1](#ejercicio-1)  
     * [Ejercicio 2](#ejercicio-2)  
     * [Ejercicio 3](#ejercicio-3)  
@@ -18,7 +18,7 @@
     * [Ejercicio 8](#ejercicio-8)  
     * [Ejercicio 9](#ejercicio-9)  
     * [Ejercicio 10](#ejercicio-10)  
-  * [Sesión 8](#sesi%C3%B3n-8)  
+  * [Soluciones 8](#soluciones-l8) 
     * [Ejercicio 1](#ejercicio-1-1)  
     * [Ejercicio 2](#ejercicio-2-1)  
     * [Ejercicio 3](#ejercicio-3-1)  
