@@ -75,14 +75,14 @@ La instrucción para hacer una asignación a un registro es **addi**, usando com
 	ecall
 ```
 
-Para comprobar que el programa funciona lo ensamblamos y lo ejecutamos paso a paso. Vemos cómo los registros del x3 al x8 toman los valores del 3 al 8 respectivamente
+Para comprobar que el programa funciona lo ensamblamos y lo ejecutamos paso a paso. Vemos cómo los registros del x3 al x8 toman los valores del 3 al 8 respectivamente. Una vez ejecutado el programa completo, esto es lo que vemos en el simulador:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/Soluciones/Ej-01-01.png)  
 
 
 #### Solución avanzada
 
-En la **sesión 3** vimos que estas mismas asignaciones las podemos hacer con la **pseudo-instrucción** `li`. Es el programa ensamblador el que la convierte en la instrucciónn `addi` equivalente. El programa sería:
+En la **sesión 3** aprendemos que estas mismas asignaciones las podemos hacer con la **pseudo-instrucción** `li`. Es el programa ensamblador el que la convierte en la instrucciónn `addi` equivalente. El programa sería:
 
 ```asm
 # Sesion L1 
