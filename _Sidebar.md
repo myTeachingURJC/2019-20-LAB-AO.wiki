@@ -34,7 +34,7 @@
 
 ### SOLUCIONES  
 
-[Sesión L1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/SOLUCIONES-a-los-ejercicios#soluciones-l1)   
+[Sesión L1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-SOLUCIONES)   
 [Sesión L2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/SOLUCIONES-a-los-ejercicios#soluciones-l2)  
 [Sesión L3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/SOLUCIONES-a-los-ejercicios#soluciones-l3)  
 [Sesión L4](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-2:-Soluciones-a-los-ejercicios#soluciones-l4)  
