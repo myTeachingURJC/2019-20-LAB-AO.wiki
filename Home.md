@@ -157,9 +157,8 @@ Estas son las **herramientas** que se han usado para la **preparación del curso
 * PicoRISC-v para sintetizar en FPGAs libres: [RISCV-FPGA](https://github.com/Obijuan/RISC-V-FPGA)
 
 # Autores
-
-* [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://obijuan.github.io/) (Obijuan)
+* [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Portada/Logo-urjc-gsyc.svg)  
 
