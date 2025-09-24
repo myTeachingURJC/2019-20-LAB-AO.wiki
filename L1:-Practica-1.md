@@ -608,7 +608,8 @@ Estas actividades están pensadas para que las **hagas por tu cuenta**, sin guí
 
 ## Ejercicio 3
 
-**Escribe** un programa para el RISC-V para que el registro x3 tome los valores 0,1,2,3,4,5..., el x4 0,3,6,9,12,15... y el x5 0,5,10,15,20,25.... indefinidamente. Ejecútalo paso a paso para comprobarlo
+**Escribe** un programa para el RISC-V para que el registro x3 tome los valores 0,1,2,3,4,5..., el x4 0,3,6,9,12,15... y el x5 0,5,10,15,20,25.... indefinidamente. Ejecútalo paso a paso para comprobarlo  
+([Ver solución](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-SOLUCIONES#ejercicio-3))  
 
 ## Ejercicio 4
 
