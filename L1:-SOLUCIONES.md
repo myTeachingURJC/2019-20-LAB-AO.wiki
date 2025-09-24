@@ -127,6 +127,7 @@ La **dirección de la primera instrucción** la vemos directamente en la columna
 
 # Ejercicio 3
 
+([Ver enunciado](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1#ejercicio-3))  
 Partimos del ejemplo del contador. Es la misma estructura. Sólo hay que inicializar los tres regisros a cero y añadir los incrementos en el bucle
 
 * **Fichero**: [L1-sol-03.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/Soluciones/L1-sol-03.s)
