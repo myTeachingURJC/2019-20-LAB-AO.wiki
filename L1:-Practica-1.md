@@ -670,8 +670,13 @@ fin:
 	li a7, 10
 	ecall
 ```
+# SOLUCIONES
 
-🚧(DEBUG)🚧
+Las soluciones a los Ejercicios de las actividades NO guidas de esta sesión las tienes aquí: [Soluciones L1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/SOLUCIONES-a-los-ejercicios#soluciones-l1)
+
+Nuestra **recomendación** es que intentes hacer los ejercicios por tu cuenta, sin mirar las soluciones. El objetivo es que aprendas, y que pienses. Una vez que tengas un ejercicio resuelto, contrástalo con la solución, para comprobar si lo has hecho bien, y sobre todo, para comprobar si tienes claros todos los conceptos
+
+Ten también en cuenta que ¡¡Hay múltiples soluciones!!. Nosotros te proponemos una solución, pero no es la única. Puede haber muchas más formas de resolver el ejercicio
 
 # Notas para el profesor
 
