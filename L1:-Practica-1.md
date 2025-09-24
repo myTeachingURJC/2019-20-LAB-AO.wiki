@@ -682,7 +682,7 @@ Nuestra **recomendación** es que intentes hacer los ejercicios por tu cuenta, s
 
 Ten también en cuenta que ¡¡Hay múltiples soluciones!!. Nosotros te proponemos una solución, pero no es la única. Puede haber muchas más formas de resolver el ejercicio
 
-# Notas para el profesor
+# Notas para el profesorado
 
 * Título informal de la clase: "Comienza la aventura..."
 * Nos interesa que tengan una visión física, y de bajo nivel, del computador: La cpu es un chip (que se puede tocar). La memoria también. La E/S en los sistemas empotrados es rudimentaria (ejemplo del contador binario en los LEDs)
