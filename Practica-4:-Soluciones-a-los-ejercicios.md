@@ -5,7 +5,7 @@
 ## Contenido
 
 * [Práctica 4](#pr%C3%A1ctica-4)  
-  * [Sesión 9](#sesi%C3%B3n-9)
+  * [Soluciones L9](#soluciones-l9)  
     * [Ejercicio 1](#ejercicio-1)  
     * [Ejercicio 2](#ejercicio-2)  
     * [Ejercicio 3](#ejercicio-3)  
@@ -16,7 +16,7 @@
     * [Ejercicio 8](#ejercicio-8)  
     * [Ejercicio 9](#ejercicio-9)  
     * [Ejercicio 10](#ejercicio-10)  
-  * [Sesión 10](#sesi%C3%B3n-10)  
+  * [Soluciones L10](#soluciones-l10)  
     * [Ejercicio 1](#ejercicio-1-1)  
     * [Ejercicio 2](#ejercicio-2-1)  
     * [Ejercicio 3](#ejercicio-3-1)  
@@ -27,7 +27,7 @@
     * [Ejercicio 8](#ejercicio-8-1)  
     * [Ejercicio 9](#ejercicio-9-1)  
     * [Ejercicio 10](#ejercicio-10-1)  
-  * [Sesion 11](#sesi%C3%B3n-11)  
+  * [Soluciones L11](#soluciones-l11)  
     * [Ejercicio 1](#ejercicio-1-2)  
     * [Ejercicio 2](#ejercicio-2-2)  
     * [Ejercicio 3](#ejercicio-3-2)  
