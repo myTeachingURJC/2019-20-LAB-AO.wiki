@@ -15,7 +15,7 @@
     * [Ejercicio 5](#ejercicio-5)
     * [Ejercicio 6](#ejercicio-6)
     * [Ejercicio 7](#ejercicio-7)
-  * [Sesión 2](#sesi%C3%B3n-2)
+  * [Soluciones L2](#soluciones-l2)
     * [Ejercicio 1](#ejercicio-1-1)
     * [Ejercicio 2](#ejercicio-2-1)
     * [Ejercicio 3](#ejercicio-3-1)
@@ -26,7 +26,7 @@
     * [Ejercicio 8](#ejercicio-8)
     * [Ejercicio 9](#ejercicio-9)
     * [Ejercicio 10](#ejercicio-10)
-  * [Sesión 3](#sesi%C3%B3n-3)
+  * [Soluciones L3](#soluciones-l3)
     * [Ejercicio 1](#ejercicio-1-2)
     * [Ejercicio 2](#ejercicio-2-2)
     * [Ejercicio 3](#ejercicio-3-2)
@@ -237,9 +237,9 @@ Ahora lo podemos **simular** y comprobar qué es lo que hace: calcula los **múl
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-6.gif)
 
-### Sesión 2
+### Soluciones L2
 
-Solución a los ejercicios de la [Sesión de laboratorio 1-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-Practica-1#actividades-no-guiadas)
+Solución a los ejercicios de la [Sesión L2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-Practica-1#actividades-no-guiadas)
 
 #### Ejercicio 1
 
@@ -592,9 +592,9 @@ d=13
 
 El valor calculado es **-5**, que es correcto
 
-### Sesión 3
+### Soluciones L3
 
-Solución a los ejercicios de la [Sesión de laboratorio 1-3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L3:-Practica-1)
+Solución a los ejercicios de la [Sesión L3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L3:-Practica-1)
 
 #### Ejercicio 1
 
