@@ -52,6 +52,8 @@ Solución a los ejercicios de la [Sesión L1](https://github.com/myTeachingURJC/
  
 La instrucción para hacer una asignación a un registro es **addi**, usando como registro fuente el **x0**
 
+* **Fichero**: [L1-sol-01.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/Soluciones/L1-sol-01.s)  
+
 ```asm
 # Sesion L1 
 # Solucion al ejercicio 1
@@ -73,30 +75,42 @@ La instrucción para hacer una asignación a un registro es **addi**, usando com
 	ecall
 ```
 
-**Nota avanzada**: En la **sesión 3** vimos que estas mismas asignaciones las podemos hacer con la **pseudo-instrucción li**. Es el programa ensamblador el que la convierte en la instrucciónn addi equivalente. El programa sería:
+Para comprobar que el programa funciona lo ensamblamos y lo ejecutamos paso a paso. Vemos cómo los registros del x3 al x8 toman los valores del 3 al 8 respectivamente
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/Soluciones/Ej-01-01.png)  
+
+
+#### Solución avanzada
+
+En la **sesión 3** vimos que estas mismas asignaciones las podemos hacer con la **pseudo-instrucción** `li`. Es el programa ensamblador el que la convierte en la instrucciónn `addi` equivalente. El programa sería:
 
 ```asm
-# Solucion a la actividad no guiada 1
-#-- También se puede usar la pseudo-instruccion li
-#-- El programa queda más sencillo:
+# Sesion L1 
+# Solucion al ejercicio 1 (avanzada)
+#
+#-- Asignar los siguientes valores a los registro indicados:
+#-- x3=3, x4=4, x5=5, x6=6, x7=7 y x8=8
+#--
+#-- La operación de asignacion se realiza tipicamente con
+#-- la pseudo-instruccion li, que no vemos hasta la sesion L3
+#-- El programa es equivalente, pero usando li en vez de addi
+#-- (pero genera exactamente las mismas instrucciones basicas)
 
-  .text
-	
-  li x3, 3   # x3 = 3
-  li x4, 4   # x4 = 4
-  li x5, 5   # x5 = 5
-  li x6, 6   # x6 = 6
-  li x7, 7   # x7 = 7
-  li x8, 8   # x8 = 8
-	
-  #-- Terminar
-  li a7, 10
-  ecall
+	.text
+
+	li x3, 3   # x3 = 3
+ 	li x4, 4   # x4 = 4
+ 	li x5, 5   # x5 = 5
+ 	li x6, 6   # x6 = 6
+ 	li x7, 7   # x7 = 7
+ 	li x8, 8   # x8 = 8
+ 	
+	#-- Terminar
+	li a7, 10
+	ecall
 ```
 
-En ambos casos comprobamos que el programa funciona correctamente **simulándolo** y viendo el **valor de sus registros** en la parte derecha:
-
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-01-1.png)
+El resultado es exactamente el mismo que con la solución anterior
 
 #### Ejercicio 2
 
