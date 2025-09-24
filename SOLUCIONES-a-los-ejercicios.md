@@ -114,24 +114,31 @@ El resultado es exactamente el mismo que con la solución anterior
 
 #### Ejercicio 2
 
-Basta con **sustituir** la instrucción *addi x5, x5, 1* por **addi x5, x5, 2**. De esta forma en cada vuelta del bucle se realizará la operación x5 = x5 + 2, en vez de x5 = x5 + 1
+Para que el contador cuente de 2 en 2 basta con **sustituir** la instrucción *addi x5, x5, 1* por **addi x5, x5, 2**. De esta forma en cada vuelta del bucle se realizará la operación x5 = x5 + 2, en vez de x5 = x5 + 1. Para inicializar el registro x5 a `0` utilizamos `addi x5, x0, 0`
 
 ```asm
-# Solucion a la actividad no guiada 2
-#-- Programa contador que se incremete de dos en dos
+# Sesion L1 
+# Solucion al ejercicio 2
+# --- Programa contador
+# --- Se implementa un contador en el registro x5
+# --- que se ejecuta indefinidamente
+# --- El contador se inicializa con el valor 0
+# --- El contador se incrementa de 2 en 2
 
 	.text
 	
-	#-- Inicializar el regitro x5 a 0
-	addi x5, x0, 0
+	#-- Inicializar contador
+	addi x5, x0, 0  #-- x5 = 0
 	
+	# -- Repetir indefinidamente las siguientes
+	# -- instrucciones	
 bucle:
-	#-- Incrementar x5 en dos unidades
-        #-- x5 = x5 + 2
+
+	#-- Incrementar contador en 2 unidades
 	addi x5, x5, 2
 	
-	#-- Repetir indefinidamente
-	b bucle
+	#-- Repetir!
+	j bucle
 ```
 
 Lo simulamos para comprobar que funciona correctamente. Nos fijamos en el registro x5: Efectivamente sólo toma los valores pares
