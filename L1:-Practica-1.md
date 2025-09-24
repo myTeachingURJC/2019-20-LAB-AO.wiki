@@ -677,7 +677,7 @@ fin:
 ```
 # SOLUCIONES
 
-Las soluciones a los Ejercicios de las actividades NO guidas de esta sesión las tienes aquí: [Soluciones L1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/SOLUCIONES-a-los-ejercicios#soluciones-l1)
+Las soluciones a los Ejercicios de las actividades NO guidas de esta sesión las tienes aquí: [Soluciones L1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-SOLUCIONES)
 
 Nuestra **recomendación** es que intentes hacer los ejercicios por tu cuenta, sin mirar las soluciones. El objetivo es que aprendas, y que pienses. Una vez que tengas un ejercicio resuelto, contrástalo con la solución, para comprobar si lo has hecho bien, y sobre todo, para comprobar si tienes claros todos los conceptos
 
