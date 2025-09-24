@@ -44,9 +44,9 @@
 
 ## Práctica 1
 
-### Sesión 1
+### Soluciones L1
 
-Solución a los ejercicios de la [Sesión de laboratorio 1-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1)
+Solución a los ejercicios de la [Sesión L1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1)
 
 #### Ejercicio 1
  
