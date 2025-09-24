@@ -169,6 +169,8 @@ Al **simularlo** comprobamos que efectivamente está funcionando correctamente. 
 
 Las dos acciones que nos piden, inicializar y restar 1, las realizamos con la operacion de suma **addi**
 
+* **Fichero**: [L1-sol-04.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/Soluciones/L1-sol-04.s)  
+
 ```asm
 # Solucion a la actividad no guiada 4
 #  programa que ejecute las siguientes acciones:
@@ -190,7 +192,7 @@ Las dos acciones que nos piden, inicializar y restar 1, las realizamos con la op
 ```
 Para entender mejor el valor de x6 al restar 1, activamos la opción de ver los registros en **hexadecimal** y observamos que vale 0xFFFFFFFF (todos los bits a 1).  Este es el valor de -1 en complemento a dos
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-04.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/Soluciones/Ej-04-01.png)
 
 # Ejercicio 5
 
