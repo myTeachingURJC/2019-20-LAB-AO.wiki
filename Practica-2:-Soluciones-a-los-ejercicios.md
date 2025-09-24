@@ -46,9 +46,9 @@
 
 ## Práctica 2
 
-### Sesión 4
+### Soluciones L4
 
-Solución a los ejercicios de la [Sesión de laboratorio L4:2-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L4:-Practica-2)
+Solución a los ejercicios de la [Sesión L4](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L4:-Practica-2)
 
 #### Ejercicio 1
 
@@ -714,9 +714,9 @@ Este es el aspecto que tiene la **animación** al ejecutar el programa a **baja 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-4/Ej10-1.gif)
 
-### Sesión 5
+### Soluciones L5
 
-Solución a los ejercicios de la [Sesión de laboratorio L5:2-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L5:-Practica-2)
+Solución a los ejercicios de la [Sesión L5](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L5:-Practica-2)
 
 #### Ejercicio 1
 
@@ -1387,9 +1387,9 @@ Y en esta **animación** lo vemos en **funcionamiento**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-10-2.gif)
 
-### Sesión 6
+### Soluciones L6
 
-Solución a los ejercicios de la [Sesión de laboratorio L6:2-3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L6:-Practica-2)
+Solución a los ejercicios de la [Sesión L6](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L6:-Practica-2)
 
 #### Ejercicio 1
 
