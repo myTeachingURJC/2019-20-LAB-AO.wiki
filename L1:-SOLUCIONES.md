@@ -54,6 +54,8 @@ Para comprobar que el programa funciona lo ensamblamos y lo ejecutamos paso a pa
 
 En la **sesión 3** aprendemos que estas mismas asignaciones las podemos hacer con la **pseudo-instrucción** `li`. Es el programa ensamblador el que la convierte en la instrucciónn `addi` equivalente. El programa sería:
 
+* **Fichero**: [L1-sol-01-bis.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/Soluciones/L1-sol-01-bis.s)
+
 ```asm
 # Sesion L1 
 # Solucion al ejercicio 1 (avanzada)
