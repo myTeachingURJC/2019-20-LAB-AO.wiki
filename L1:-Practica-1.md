@@ -59,6 +59,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [Ejercicio 5](#ejercicio-5)
   * [Ejercicio 6](#ejercicio-6)
   * [Ejercicio 7](#ejercicio-7)
+* [SOLUCIONES](#soluciones)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
