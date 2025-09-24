@@ -86,6 +86,8 @@ El resultado es exactamente el mismo que con la solución anterior
 
 Para que el contador cuente de 2 en 2 basta con **sustituir** la instrucción *addi x5, x5, 1* por **addi x5, x5, 2**. De esta forma en cada vuelta del bucle se realizará la operación x5 = x5 + 2, en vez de x5 = x5 + 1. Para inicializar el registro x5 a `0` utilizamos `addi x5, x0, 0`
 
+* **Fichero**: [L1-sol-02.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/Soluciones/L1-sol-02.s)
+
 ```asm
 # Sesion L1 
 # Solucion al ejercicio 2
@@ -116,7 +118,7 @@ Lo simulamos para comprobar que funciona correctamente. Nos fijamos en el regist
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/Soluciones/Ej-02-01.gif)
 
 
-#### Ejercicio 3
+# Ejercicio 3
 
 Partimos del ejemplo del contador. Es la misma estructura. Sólo hay que inicializar los tres regisros a cero y añadir los incrementos en el bucle
 
@@ -152,7 +154,7 @@ Al **simularlo** comprobamos que efectivamente está funcionando correctamente. 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-03-1.gif)
 
-#### Ejercicio 4
+# Ejercicio 4
 
 Las dos acciones que nos piden, inicializar y restar 1, las realizamos con la operacion de suma **addi**
 
@@ -179,13 +181,13 @@ Para entender mejor el valor de x6 al restar 1, activamos la opción de ver los 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-04.png)
 
-#### Ejercicio 5
+# Ejercicio 5
 
 Se trata de una **cuenta atrás**. El registro x3 comienza en **10**, se va decrementando hasta llegar a **0**, y termina
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-05.gif)
 
-#### Ejercicio 6
+# Ejercicio 6
 
 Este programa implementa la **multiplicación de dos registros**, utilizando **sumas**. En los registros x5 y x6 se introducen los dos números a multiplicar. El resultado se devuelve en **x7**
 
@@ -197,7 +199,7 @@ Este programa implementa la **multiplicación de dos registros**, utilizando **s
 # Asi, el resultado de este programa es x7 = 5 * 6 = 30
 ```
 
-#### Ejercicio 7
+# Ejercicio 7
 
 El objetivo de este ejercicio es familiarizarnos con los **mensajes de error** del ensamblador. Muchas veces al producirse un error es difícil encontrar a qué es debido
 
@@ -231,6 +233,7 @@ Ahora lo podemos **simular** y comprobar qué es lo que hace: calcula los **múl
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-6.gif)
 
 # Autores
+
 * [Juan González-Gómez](https://obijuan.github.io/) (Obijuan)
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Miguel Ángel de Miguel Paraíso](https://github.com/midemig)  
