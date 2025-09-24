@@ -44,7 +44,7 @@
 
 ## Práctica 4
 
-### Soluciones 9
+### Soluciones L9
 
 Solución a los ejercicios de la [Sesión L9](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L9:-Practica-4)
 
