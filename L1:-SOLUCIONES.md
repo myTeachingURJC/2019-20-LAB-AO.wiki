@@ -19,7 +19,8 @@ Solución a los ejercicios de la [Sesión L1](https://github.com/myTeachingURJC/
 
 
 # Ejercicio 1
- 
+
+([Ver enunciado](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1#ejercicio-1))  
 La instrucción para hacer una asignación a un registro es **addi**, usando como registro fuente el **x0**
 
 * **Fichero**: [L1-sol-01.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/Soluciones/L1-sol-01.s)  
