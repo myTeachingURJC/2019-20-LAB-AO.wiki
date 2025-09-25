@@ -201,9 +201,10 @@ Para entender mejor el valor de x6 al restar 1, activamos la opción de ver los 
 
 # Ejercicio 5
 
+([Ver enunciado](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1#ejercicio-5))  
 Se trata de una **cuenta atrás**. El registro x3 comienza en **10**, se va decrementando hasta llegar a **0**, y termina
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-05.gif)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/Soluciones/Ej-05-01.gif)
 
 # Ejercicio 6
 
