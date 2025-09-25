@@ -682,6 +682,8 @@ fin:
 	li a7, 10
 	ecall
 ```
+([Ver solución](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-SOLUCIONES#ejercicio-7))  
+
 # SOLUCIONES
 
 Las soluciones a los Ejercicios de las actividades NO guidas de esta sesión las tienes aquí: [Soluciones L1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-SOLUCIONES)
