@@ -218,11 +218,12 @@ Al ejecutar el programa obtenemos que `x7 = 5 * 6 = 30`
 
 # Ejercicio 7
 
+([Ver enunciado](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1#ejercicio-7))  
 El objetivo de este ejercicio es familiarizarnos con los **mensajes de error** del ensamblador. Muchas veces al producirse un error es difícil encontrar a qué es debido
 
 Al introducir el programa en el simulador y **ensamblarlo**, obtenemos este **error**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-1.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/Soluciones/Ej-07-01.png)
 
 Es debido a una **errata** en los **comentarios**. En vez del símbolo **#**, se ha introducido **;**. La línea correcta sería esta:
 
