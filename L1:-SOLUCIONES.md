@@ -225,7 +225,7 @@ Al introducir el programa en el simulador y **ensamblarlo**, obtenemos este prim
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/Soluciones/Ej-07-01.png)
 
-Es debido a una **errata** en los **comentarios**. En vez del símbolo **#**, se ha introducido **;**. La línea correcta sería esta:
+Es debido a una **errata** en los **comentarios**. En vez del símbolo `#`, se ha introducido `;`. La línea correcta sería esta:
 
 ```asm
 beq x17,x0,fin  #-- Comprueba terminacion
