@@ -234,9 +234,9 @@ Lo solucionamos y volvemos a ensamblar. Ahora aprece un segundo **error**. Lo ex
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/Soluciones/Ej-07-02.png)
 
-El siguiente error es una **errata** al escribir la instrucción **addi**. La última i se ha duplicado
+El siguiente error es una **errata** al escribir la instrucción `addi`. La última `i` se ha duplicado
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-3.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/Soluciones/Ej-07-03.png)
 
 En la línea 8 hay otra errata. La **x** del registro **x7** se ha duplicado
 
