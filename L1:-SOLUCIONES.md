@@ -208,6 +208,7 @@ Se trata de una **cuenta atrás**. El registro x3 comienza en **10**, se va decr
 
 # Ejercicio 6
 
+([Ver enunciado](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1#ejercicio-6))  
 Este programa implementa la **multiplicación de dos registros**, utilizando **sumas**. En los registros x5 y x6 se introducen los dos números a multiplicar. El resultado se devuelve en **x7**
 
 La operación realizada es por tanto: `x7 = x5 * x6`
