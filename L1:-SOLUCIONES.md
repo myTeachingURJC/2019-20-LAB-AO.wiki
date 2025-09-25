@@ -240,7 +240,7 @@ El siguiente error es una **errata** al escribir la instrucción `addi`. La últ
 
 En la línea 8 hay otra errata. La **x** del registro **x7** se ha duplicado
 
-https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-4.png
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/Soluciones/Ej-07-04.png)  
 
 El último error es por la utilización de una **etiqueta NO definida**: hola. Debería ser a
 
