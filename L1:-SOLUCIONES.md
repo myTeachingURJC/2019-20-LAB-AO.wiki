@@ -221,7 +221,7 @@ Al ejecutar el programa obtenemos que `x7 = 5 * 6 = 30`
 ([Ver enunciado](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1#ejercicio-7))  
 El objetivo de este ejercicio es familiarizarnos con los **mensajes de error** del ensamblador. Muchas veces al producirse un error es difícil encontrar a qué es debido
 
-Al introducir el programa en el simulador y **ensamblarlo**, obtenemos este **error**:
+Al introducir el programa en el simulador y **ensamblarlo**, obtenemos este primer **error**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/Soluciones/Ej-07-01.png)
 
