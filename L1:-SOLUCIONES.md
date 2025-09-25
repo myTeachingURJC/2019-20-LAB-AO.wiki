@@ -210,13 +210,10 @@ Se trata de una **cuenta atrás**. El registro x3 comienza en **10**, se va decr
 
 Este programa implementa la **multiplicación de dos registros**, utilizando **sumas**. En los registros x5 y x6 se introducen los dos números a multiplicar. El resultado se devuelve en **x7**
 
-```asm
-# Es un programa que implementa la multiplicacion
-# de dos registros, usando sumas
-# En los registros x5 y x6 se introducen los dos numeros 
-# a multiplicar. El resultado se devuelve en x7
-# Asi, el resultado de este programa es x7 = 5 * 6 = 30
-```
+La operación realizada es por tanto: `x7 = x5 * x6`
+Al ejecutar el programa obtenemos que `x7 = 5 * 6 = 30`
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/Soluciones/Ej-06-01.png)  
 
 # Ejercicio 7
 
