@@ -639,7 +639,7 @@ a:
 
 ## Ejercicio 6
 
-**Ejecuta** ahora este otro código paso a paso. ¿Qué es lo que hace?
+**Ejecuta** este código paso a paso. ¿Qué es lo que hace?
 
 ```asm
 	.text
@@ -651,11 +651,12 @@ a:
 	beq x5,x0,fin
 	add x7, x7, x6
 	addi x5, x5, -1
-	b a
+	j a
 fin:
 	li a7, 10
 	ecall
 ```
+([Ver solución](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-SOLUCIONES#ejercicio-6))  
 
 ## Ejercicio 7
 
