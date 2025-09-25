@@ -635,6 +635,7 @@ a:
 	li a7, 10
 	ecall
 ```
+([Ver solución](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-SOLUCIONES#ejercicio-5))  
 
 ## Ejercicio 6
 
