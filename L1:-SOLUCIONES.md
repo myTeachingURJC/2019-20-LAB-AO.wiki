@@ -248,7 +248,37 @@ El último error es por la utilización de una **etiqueta NO definida**: hola. D
 
 Ahora lo podemos **simular** y comprobar qué es lo que hace: calcula los **múltiplos de 8**, en el registro **x7**. Saca 10 múltiplos, por lo que en realidad es **la tabla de multiplicar del 8**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-6.gif)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/Soluciones/Ej-07-06.gif)
+
+Este es el programa completo, sin errores de ensamblado:
+
+* **Fichero**: [L1-sol-07.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/Soluciones/L1-sol-07.s)  
+
+```asm
+# Sesion L1 
+# Solucion al ejercicio 7
+# Ensambla este programa y soluciona los errores que tenga
+# Consigue que se pueda ejecutar paso a paso
+# -- Este codigo tiene todos los errores solucionados
+
+        .text
+
+	addi x17, x0, 10
+	addi x12, x0, 8
+	addi x7, x0, 0
+a:
+	beq x17,x0,fin  #-- Comprueba terminacion
+	add x7, x7, x12
+	addi x17, x17, -1
+	
+	#-- repetir 
+	
+	j a
+	
+fin:
+	li a7, 10
+	ecall
+```
 
 # Autores
 
