@@ -660,7 +660,7 @@ fin:
 
 ## Ejercicio 7
 
-El siguiente código **NO** se ensambla correctamente porque tiene **errores**. Introdúcelo en el simulador y soluciona los programas para que ensamble correctamente y se pueda ejecutar paso a paso. ¿Qué es lo que hace este programa?
+El siguiente código **NO** se ensambla correctamente porque tiene **errores**. Introdúcelo en el simulador y soluciona los problemas para que ensamble correctamente y se pueda ejecutar paso a paso. ¿Qué es lo que hace este programa?
 
 ```asm
 
