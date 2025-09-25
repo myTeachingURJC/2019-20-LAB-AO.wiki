@@ -230,9 +230,9 @@ Es debido a una **errata** en los **comentarios**. En vez del símbolo `#`, se h
 ```asm
 beq x17,x0,fin  #-- Comprueba terminacion
 ```
-Lo mismo ha ocurrido en el otro **comentario**. En los ensambladores de otros microprocesadores, el símbolo ; se utiliza para introducir comentarios, pero en el RISC-V se usa #
+Lo solucionamos y volvemos a ensamblar. Ahora aprece un segundo **error**. Lo examinamos y vemos que ha ocurrido lo mismo que antes. Hay otro **comentario** incorrecto. En los ensambladores de otros microprocesadores el símbolo `;` se utiliza para introducir comentarios, pero en el RISC-V se usa `#`
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-2.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/Soluciones/Ej-07-02.png)
 
 El siguiente error es una **errata** al escribir la instrucción **addi**. La última i se ha duplicado
 
