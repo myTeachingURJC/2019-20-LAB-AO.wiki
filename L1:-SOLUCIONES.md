@@ -173,7 +173,7 @@ Las dos acciones que nos piden, inicializar y restar 1, las realizamos con la op
 * **Fichero**: [L1-sol-04.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/Soluciones/L1-sol-04.s)  
 
 ```asm
-# Solucion a la actividad no guiada 4
+# Solucion al ejercicio 4
 #  programa que ejecute las siguientes acciones:
 #   * Inicializar el registro 6 a 0
 #   * Restarle 1
@@ -190,6 +190,10 @@ Las dos acciones que nos piden, inicializar y restar 1, las realizamos con la op
 	#-- Terminar
 	li a7, 10
 	ecall
+
+#-- configuramos para ver los registros en hexadecimal
+#-- Al restar 1 a 0, x6 vale 0xFFFFFFFF (todos los bits a 1)
+#-- El valor en complemento a dos de -1 es justo ese
 ```
 Para entender mejor el valor de x6 al restar 1, activamos la opción de ver los registros en **hexadecimal** y observamos que vale 0xFFFFFFFF (todos los bits a 1).  Este es el valor de -1 en complemento a dos
 
