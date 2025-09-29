@@ -345,8 +345,6 @@ Esto es una cuestión de **convenio**. Cualquier orden sería válido. El **crit
 
 ## Exportando el código máquina como fichero binario
 
-🚧(DEBUG)🚧  
-
 Antes hemos obtenido el fichero **contador2.hex** con las instrucciones en código máquina. Vamos a volver a exportarlo, pero un **formato binario**: se almacenan todos los bytes, uno detrás de otro
 
 En el **desplegable** seleccionamos el formato **Binary**
@@ -357,7 +355,9 @@ Le indicamos que lo queremos **grabar** en el fichero [contador2.bin](https://gi
 
 Se trata de un **fichero binario**. Ya **NO** lo podemos editar con un **editor de textos** normal. Tendremos que usar una herramientas que nos permite ver el contenido de archivos binarios. En linux tenemos muchas, por ejemplo el [GHex](https://wiki.gnome.org/Apps/Ghex), o el **hd** en la consola
 
-Recordamos las **instrucciones** que hay en el fichero **contador.hex**:
+🚧(DEBUG)🚧  
+
+Recordamos las **instrucciones** que hay en el fichero **contador2.hex**:
 
 ```
 00000293
