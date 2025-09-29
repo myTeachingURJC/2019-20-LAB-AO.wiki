@@ -769,11 +769,11 @@ f = (a + b) - c + d + 50
 
 * **Instrucciones básicas**: Son las que se transforman a código máquina y que ejecuta el procesador
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/instrucciones.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/instrucciones.svg)
 
 * **Directivas**: Dar información al programa ensamblador. No generan código máquina
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/directivas.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/directivas.svg)
 
 # Actividades NO guiadas
 
