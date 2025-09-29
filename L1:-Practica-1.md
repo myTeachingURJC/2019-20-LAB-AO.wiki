@@ -587,7 +587,7 @@ En la siguiente sesión aprenderemos más sobre la memoria, e introduciremos nue
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/instrucciones.png)
 
-# Actividades NO guiadas
+# Ejercicios para practicar
 
 Estas actividades están pensadas para que las **hagas por tu cuenta**, sin guía del profesor. Queremos que **pienses**. Habrá muchas cosas que no sepas, o que no entiendas: investiga, lee, prueba, practica
 
