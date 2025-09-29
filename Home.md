@@ -121,15 +121,6 @@ Este es el primero. Haz click en la imagen para verlo
     * [Vídeo 52](https://www.youtube.com/watch?v=y1wQK9fEXYI&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=52). Recorriendo una lista de manera recursiva
 * [Vídeo 53: DESPEDIDA](https://www.youtube.com/watch?v=_rgiGgKmmjo&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=53)
 
-
-# Profesores
-
-* [Juan González-Gómez](https://obijuan.github.io/) (Obijuan)
-* [Miguel Ángel de Miguel Paraíso](https://github.com/midemig)  
-* [Javier Macias del Campo](https://github.com/javierMaciasGMAIL)  
-* [Juan Ignacio Pérez](https://github.com/jipandres)  
-* [Katia Leal Algara](https://gsyc.urjc.es/~katia/)  
-
 # Bibliografía
 
 * "Computer organization and design. The hardware/software Interface. RISC-V Edition". David A. Patteron, John L. Hennessy. Ed. Morgan Kaufmann. 2018
@@ -156,11 +147,12 @@ Estas son las **herramientas** que se han usado para la **preparación del curso
 * Placa FPGA para sintetizar el RISCv: [Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki)
 * PicoRISC-v para sintetizar en FPGAs libres: [RISCV-FPGA](https://github.com/Obijuan/RISC-V-FPGA)
 
-# Autores
+# Profesorado
 * [Juan González-Gómez](https://obijuan.github.io/) (Obijuan)
-* [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Miguel Ángel de Miguel Paraíso](https://github.com/midemig)  
 * [Javier Macias del Campo](https://github.com/javierMaciasGMAIL)  
+* [Juan Ignacio Pérez](https://github.com/jipandres)  
+* [Katia Leal Algara](https://gsyc.urjc.es/~katia/)  
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Portada/Logo-urjc-gsyc.svg)  
 
@@ -172,8 +164,5 @@ Estas son las **herramientas** que se han usado para la **preparación del curso
 
 * [RISC-V](https://es.wikipedia.org/wiki/RISC-V)  
 * [Simulador RARs](https://github.com/TheThirdOne/rars)  
-
-
-
 
 
