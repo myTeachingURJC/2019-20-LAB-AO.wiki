@@ -82,7 +82,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 # Introducción
 
-El objetivo de esta sesión es aprender a calcular expresiones sencillas, formadas a partir de sumas y restas, que incluyen registros y valores constantes. Por el camino aprenderemos todos los conceptos involucrados: ensamblador, lenguaje en ensamblador, etiquetas, instrucciones de suma y resta de registros, el segmento de código, el mapa de memoria...
+El objetivo de esta sesión es aprender a **calcular expresiones sencillas**, formadas a partir de **sumas** y **restas**, que incluyen **registros** y **valores constantes**. Por el camino aprenderemos todos los conceptos involucrados: ensamblador, lenguaje en ensamblador, etiquetas, instrucciones de suma y resta de registros, el segmento de código, el mapa de memoria...
 
 # Funcionamiento de un procesador
 
