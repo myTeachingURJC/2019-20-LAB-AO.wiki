@@ -299,13 +299,13 @@ La **directiva .text** sirve para indicar al ensamblador que todo lo que venga a
 
 Ahora lo ensamblamos...
 
-🚧(DEBUG)🚧  
-
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/seg-text-05.png)
 
 **¡¡El segmento de código está vacío!!!** Claro, no hay instrucciones. La directiva .text **NO es una instrucción** del procesador. **NO** genera código máquina
 
-### Obteniendo el código máquina en un fichero
+## Obteniendo el código máquina en un fichero
+
+🚧(DEBUG)🚧  
 
 El **código máquina** de nuestros programas lo podemos **exportar** a un **fichero**. Esto es muy útil al trabajar con **sistemas reales**, a los que hay que cargarles el código máquina (el programa ejecutable) para que lo ejecuten
 
