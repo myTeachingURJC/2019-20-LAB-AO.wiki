@@ -463,7 +463,7 @@ fin:  #-- Esta etiqueta contiene la direccion de la posicion de memoria
 
 El programa en el **simulador** queda así:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-03.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/etiquetas-03.svg)
 
 En total se han definido **5 etiquetas**: *inicio*, *etiqueta1*, *bucle*, *etiqueta2* y *fin*. La única que se está usando es *bucle*. Las otras se han definido, pero no se usan en ninguna parte del código. Esto NO es un problema
 
