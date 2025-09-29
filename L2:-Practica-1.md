@@ -305,8 +305,6 @@ Ahora lo ensamblamos...
 
 ## Volcando el código máquina en un fichero
 
-🚧(DEBUG)🚧  
-
 El **código máquina** de nuestros programas lo podemos **exportar** a un **fichero**. Esto es muy útil al trabajar con **sistemas reales**, a los que hay que cargarles el código máquina (el programa ejecutable) para que lo ejecuten
 
 Si tenemos **una placa con un procesador RISC-V** podremos ejecutar nuestros programas en ella. Primero **simulamos** con el RARs para comprobar que todo funciona bien, luego **exportamos** el código máquina y lo **cargamos** en la placa
@@ -319,11 +317,12 @@ Nos aparecerá una ventana donde elegimos el formato para el fichero ejecutable.
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-02.png)
 
-Pinchamos en el botón **Dump to file**. Nos pedirá el nombre (y directorio) del fichero. Escribimos **contador.hex** y pinchamos en **SAVE**
+Pinchamos en el botón **Dump to file**. Nos pedirá el nombre (y directorio) del fichero. Escribimos **contador2.hex** y pinchamos en **SAVE**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-03.png)
 
-Se nos genera el fichero [contador.hex](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/download/contador.hex), en el directorio indicado. Lo podemos abrir con cualquier **editor de textos**. En linux podemos usar, por ejemplo, Gedit:
+🚧(DEBUG)🚧  
+Se nos genera el fichero [contador2.hex](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/download/contador2.hex), en el directorio indicado. Lo podemos abrir con cualquier **editor de textos**. En linux podemos usar, por ejemplo, Gedit:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-04.png)
 
