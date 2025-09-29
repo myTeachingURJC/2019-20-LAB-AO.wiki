@@ -132,7 +132,7 @@ En el procesador hay un **registro interno**, llamado **contador de programa** (
 
 Hay instrucciones que **cambian** el valor del contador de programa, que veremos más adelante. Al cambiar este valor, el procesador ejecutará instrucciones situadas en otras posiciones de memoria
 
-### Instrucciones. Código máquina
+## Instrucciones. Código máquina
 
 ¿Y qué son las instrucciones? Son **números** almacenados en la memoria, que **representan acciones** a realizar por el procesador. Así, por ejemplo, el [programa contador](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1#programa-un-contador-infinito) que hicimos en la **sesión 1 del laboratorio** está formado por las **siguientes instrucciones** situadas a partir de la **dirección** de memoria **0x00400000**
 
@@ -144,7 +144,7 @@ Este programa de ejemplo lo forman las siguientes instrucciones: 0x00000293, 0x0
 
 Las instrucciones en su **formato numérico**, las que realmente entiende el procesador, se denominan **código máquina**
 
-### El lenguaje ensamblador
+## El lenguaje ensamblador
 
 Entender los programas directamente en **código máquina** es **muy complicado** para los humanos. Así, por ejemplo, al **editar el programa** del contador anterior, directamente en código máquina, tendría esta pinta:
 
