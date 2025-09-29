@@ -162,7 +162,7 @@ Para **escribir** en este **puerto de salida** necesitamos almacenar en un regis
 	li x6, VALOR
 	
 	#-- Sacar el valor por el puerto, para que se iluminen los LEDs
-	sw x6, 0(x5)
+	sb x6, 0(x5)
 	
 	#-- Ya no hacemos nada mas
 	#-- Terminamos con un bucle infinito (porque en el RISC-V de la FPGA
@@ -191,6 +191,8 @@ En esta **animación** se muestra en funcionamiento
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/es-05.gif)
 
 **¡Hemos enviado nuestro primer dato hacia el exterior!** En el simulador no es muy impactante... tan solo un valor escrito en la memoria. Vamos a **probarlo en un sistema real** :smiley:
+
+**Nota:** Por un fallo del simulador, si se modifica el estado de ambos leds simultáneamente, solo actualiza el estado del led de la derecha (0xFFFF0000).
 
 ### Encendiendo LEDs en un sistema real
 
