@@ -51,7 +51,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
     * [Ejecución a baja velocidad](#ejecuci%C3%B3n-a-baja-velocidad)  
 * [Conclusiones](#conclusiones)  
   * [Recopilación de instrucciones hasta el momento](#recopilaci%C3%B3n-de-instrucciones-hasta-el-momento)  
-* [Actividades NO guiadas](#actividades-no-guiadas)
+* [Ejercicios para practicar](#ejercicios-para-practicar)  
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
   * [Ejercicio 3](#ejercicio-3)
