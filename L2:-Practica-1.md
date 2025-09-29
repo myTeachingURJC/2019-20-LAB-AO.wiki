@@ -284,8 +284,6 @@ Se denominan **directivas**. **NO son instrucciones** para el procesador. Es dec
 
 La **directiva .text** sirve para indicar al ensamblador que todo lo que venga a continuación se deberá **situar en el segmento de código**. Vamos a probar este programa, que NO tiene instrucciones, sólo comentarios y la directiva .text
 
-🚧(DEBUG)🚧  
-
 ```asm
 #-- Probando la directiva .text
 
@@ -300,6 +298,8 @@ La **directiva .text** sirve para indicar al ensamblador que todo lo que venga a
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/seg-text-04.png)
 
 Ahora lo ensamblamos...
+
+🚧(DEBUG)🚧  
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/seg-text-05.png)
 
