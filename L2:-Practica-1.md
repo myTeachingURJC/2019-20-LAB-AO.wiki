@@ -56,8 +56,8 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [Volcando el código máquina en un fichero](#volcando-el-c%C3%B3digo-m%C3%A1quina-en-un-fichero)
   * [Almacenamiento de las instrucciones en memoria: Little endian](#almacenamiento-de-las-instrucciones-en-memoria-little-endian)
   * [Exportando el código máquina como fichero binario](#exportando-el-c%C3%B3digo-m%C3%A1quina-como-fichero-binario)
-  * [Etiquetas](#etiquetas)
-    * [Tabla de símbolos: Direcciones de las etiquetas](#tabla-de-s%C3%ADmbolos-direcciones-de-las-etiquetas)
+* [Etiquetas](#etiquetas)
+  * [Tabla de símbolos: Direcciones de las etiquetas](#tabla-de-s%C3%ADmbolos-direcciones-de-las-etiquetas)
   * [Sumando registros: Instrucción add](#sumando-registros-instrucci%C3%B3n-add)
     * [Ejemplo: Calcular la suma de los números enteros: 1+2+3+4+...](#ejemplo-calcular-la-suma-de-los-n%C3%BAmeros-enteros-1234) 
   * [Restando registros. Instrucción sub](#restando-registros-instrucci%C3%B3n-sub)
@@ -355,8 +355,6 @@ Le indicamos que lo queremos **grabar** en el fichero [contador2.bin](https://gi
 
 Se trata de un **fichero binario**. Ya **NO** lo podemos editar con un **editor de textos** normal. Tendremos que usar una herramientas que nos permite ver el contenido de archivos binarios. En linux tenemos muchas, por ejemplo el [GHex](https://wiki.gnome.org/Apps/Ghex), o el **hd** en la consola
 
-🚧(DEBUG)🚧  
-
 Recordamos las **instrucciones** que hay en el fichero **contador2.hex**:
 
 ```
@@ -397,7 +395,9 @@ Ahora **analizamos** los bytes. Buscamos las instrucciones, para ver cómo se ha
 
 **¡Encontramos las instrucciones!** Pero vemos que están al **revés**. Eso es por el **convenio** usado: **little endian**. **Primero** está el **byte de menor peso**, y a continuación los siguientes. El último es el de mayor peso. Al leer el fichero binario lo estamos viendo con los pesos cambiados. Cuando lo escribimos como números empezamos escribiendo el byte de mayor peso. Pero con el convenio little endian es al revés
 
-### Etiquetas
+# Etiquetas
+
+🚧(DEBUG)🚧  
 
 Al programar el procesador RISC-V, utilizamos instrucciones en **lenguaje ensamblador**, en vez de usar el **código máquina**. Somos humanos, qué le vamos a hacer :blush: 
 
