@@ -716,7 +716,7 @@ Ten también en cuenta que ¡¡Hay múltiples soluciones!!. Nosotros te proponem
 * [Procesadores RISC-V](https://es.wikipedia.org/wiki/RISC-V)  
 * [Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki): Tarjeta con FPGA Libre, donde se puede sintentizar un RISC-V  
 * [Raspberry Pi Pico 2](https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html): Tarjeta que incluye 2 cores de RISC-V. Ideal para practicar con un RISC-V Real  
-
+* [Simulador RARs](https://github.com/TheThirdOne/rars): Simulador de RISC-V utilizado en este curso  
 
 
 
