@@ -353,7 +353,7 @@ En el **desplegable** seleccionamos el formato **Binary**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-06.png)
 
-Le indicamos que lo queremos **grabar** en el fichero [contador.bin](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/download/contador.bin)
+Le indicamos que lo queremos **grabar** en el fichero [contador2.bin](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/L02/download/contador2.bin)
 
 Se trata de un **fichero binario**. Ya **NO** lo podemos editar con un **editor de textos** normal. Tendremos que usar una herramientas que nos permite ver el contenido de archivos binarios. En linux tenemos muchas, por ejemplo el [GHex](https://wiki.gnome.org/Apps/Ghex), o el **hd** en la consola
 
