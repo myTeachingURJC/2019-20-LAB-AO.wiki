@@ -252,7 +252,7 @@ bucle:
 	addi x6, x6, 2
 	
 	#-- Repetir indefinidamente		
-	b bucle
+	j bucle
 ```
 
 Lo **ensamblamos** y echamos un primer vistazo al resultado obtenido:
