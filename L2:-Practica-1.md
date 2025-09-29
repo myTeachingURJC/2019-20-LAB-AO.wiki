@@ -407,7 +407,7 @@ En el **programa de ejemplo** del **contador** hemos usado nuestra **primera eti
 
 🚧(DEBUG)🚧  
 
-Las **etiquetas** se **definen** poniendo un **nombre** en la parte izquierda terminado en **dos puntos** (:). Cuando el ensamblador encuentra la definición de una **etiqueta nueva**, calcula la **dirección de memoria** de la instrucción a continuación de la etiqueta y se la asigna
+Las **etiquetas** se **definen** poniendo un **nombre** en la parte izquierda terminado en **dos puntos** (`:`). Cuando el ensamblador encuentra la definición de una **etiqueta nueva**, calcula la **dirección de memoria** de la instrucción a continuación de la etiqueta y se la asigna
 
 La etiqueta **bucle** del **ejemplo** del contador  hace referencia a la **dirección de memoria** donde se encuentra la instrucción **addi x5, x5, 1**. Vamos a **ensamblar el programa** y **obtener** empíricamente cuál es esta dirección:
 
