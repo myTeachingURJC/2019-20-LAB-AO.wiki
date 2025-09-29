@@ -511,11 +511,11 @@ add x9, x9, x9  #-- x9 = x9 + x9 = 2 * x9
 ```
 ## Ejemplo: Calcular la suma de los números enteros: 1+2+3+4+...
 
-🚧(DEBUG)🚧  
-
 Vamos a hacer un programa para calcular la [suma de los números enteros](https://es.wikipedia.org/wiki/1_%2B_2_%2B_3_%2B_4_%2B_%E2%8B%AF): 1+2+3+4+....  Usaremos un **bucle infinito** como el del contador. En cada vuelta del bucle se calcula un nuevo término de la serie
 
 El **registro x5** se usa como un contador normal. En cada vuelta se incrementa en 1,2,3,4,5,...  En el **registro x6** se va acumulando el resultado de la suma. Inicialmente ambos registros deben valer 0
+
+* **Fichero**: [suma-enteros.s](suma-enteros.s)    
 
 ```asm
 #-- Programa para calcular la suma de los números enteros: 1+2+3+4+5+...
@@ -540,6 +540,7 @@ bucle:
 	#-- Repetir el bucle
 	j bucle
 ```
+🚧(DEBUG)🚧  
 
 Lo **ensamblamos**. Vamos a probarlo para comprobar que funciona. **Ejecutamos paso a paso** las 4 primeras instrucciones, pulsando cuatro veces seguidas el **botón de paso** y nos detenemos al alcanzar la instrucción **j bucle**
 
