@@ -397,8 +397,6 @@ Ahora **analizamos** los bytes. Buscamos las instrucciones, para ver cómo se ha
 
 # Etiquetas
 
-🚧(DEBUG)🚧  
-
 Al programar el procesador RISC-V, utilizamos instrucciones en **lenguaje ensamblador**, en vez de usar el **código máquina**. Somos humanos, qué le vamos a hacer :blush: 
 
 Con las **direcciones de memoria** ocurre lo mismo. El procesador usa **direcciones numéricas**, pero son muy complicadas para los humanos. Por ello, cuando nos referimos a **direcciones de memoria** en nuestros programas en ensamblador, utilizaremos **etiquetas** en vez de números
@@ -406,6 +404,8 @@ Con las **direcciones de memoria** ocurre lo mismo. El procesador usa **direccio
 En el **programa de ejemplo** del **contador** hemos usado nuestra **primera etiqueta**, aunque no lo sabíamos:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-01.png)
+
+🚧(DEBUG)🚧  
 
 Las **etiquetas** se **definen** poniendo un **nombre** en la parte izquierda terminado en **dos puntos** (:). Cuando el ensamblador encuentra la definición de una **etiqueta nueva**, calcula la **dirección de memoria** de la instrucción a continuación de la etiqueta y se la asigna
 
