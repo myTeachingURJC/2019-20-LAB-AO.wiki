@@ -61,7 +61,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [Ejercicio 7](#ejercicio-7)
 * [SOLUCIONES](#soluciones)  
 * [Notas para el profesorado](#notas-para-el-profesorado)  
-* [Autores](#autores)
+* [Profesorado](#profesorado)  
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
@@ -699,7 +699,7 @@ Ten también en cuenta que ¡¡Hay múltiples soluciones!!. Nosotros te proponem
 * Para aprender usaremos un simulador, que nos permite "parar el tiempo" y ejecutar instrucciones paso a paso
 * En los sistemas (empotrados) reales el procesador ejecuta millones de instrucciones por segundo. Depurar es un infierno...
 
-# Autores
+# Profesorado  
 * [Juan González-Gómez](https://obijuan.github.io/) (Obijuan)
 * [Miguel Ángel de Miguel Paraíso](https://github.com/midemig)  
 * [Javier Macias del Campo](https://github.com/javierMaciasGMAIL)  
