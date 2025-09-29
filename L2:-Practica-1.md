@@ -333,8 +333,6 @@ En esta **animación** se muestra el **proceso completo**:
 
 ## Almacenamiento de las instrucciones en memoria: little endian
 
-🚧(DEBUG)🚧  
-
 Las **instrucciones** ocupan **4 bytes**, y sabemos que **SIEMPRE** están en posiciones **múltiplo de 4** (alineadas). Así, un programa con dos instrucciones se almacenará en memoria como se indica en esta figura. La primera instrucción a partir de la dirección 0x00400000 y la segunda a partir de 0x00400004:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/little-endian.svg)
@@ -345,7 +343,9 @@ Esto es una cuestión de **convenio**. Cualquier orden sería válido. El **crit
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/little-endian-02.png)
 
-### Exportando el código máquina como fichero binario
+## Exportando el código máquina como fichero binario
+
+🚧(DEBUG)🚧  
 
 Antes hemos obtenido el fichero **contador.hex** con las instrucciones en código máquina. Vamos a volver a exportarlo, pero un **formato binario**: se almacenan todos los bytes, uno detrás de otro
 
