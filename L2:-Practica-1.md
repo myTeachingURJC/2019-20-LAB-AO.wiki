@@ -415,7 +415,7 @@ La etiqueta **bucle** del **ejemplo** del contador  hace referencia a la **direc
 
 Se encuentra en la dirección **0x00400008**. Por tanto, la **etiqueta bucle** representa esta dirección
 
-Si ahora necesitamos **referirnos** a esta dirección en alguna parte de nuestro programa en ensamblador, sólo hay que colocar la etiqueta sin los dos puntos al final. El ensamblador la sustituirá por la dirección correcta. Esto es lo que sucede con la última instrucción: **b bucle**. Ya veremos más adelante los detalles, pero esta instrucción le indica al procesador que **salte** (branch) a la **dirección** indicada por la etiqueta **bucle**. Es decir, que salte a ejecutar la instrucción situada en la dirección 0x00400008, que es addi x5,x5,1
+Si ahora necesitamos **referirnos** a esta dirección en alguna parte de nuestro programa en ensamblador, sólo hay que colocar la etiqueta sin los dos puntos al final. El ensamblador la sustituirá por la dirección correcta. Esto es lo que sucede con la última instrucción: **j bucle**. Ya veremos más adelante los detalles, pero esta instrucción le indica al procesador que **salte** (branch) a la **dirección** indicada por la etiqueta **bucle**. Es decir, que salte a ejecutar la instrucción situada en la dirección 0x00400008, que es addi x5,x5,1
 
 En nuestros **programas en ensamblador** podemos definir **tantas etiquetas como queramos**, incluso aunque luego no las usemos. No pasa nada. Son sólo eso: etiquetas. Sustitutos humanos para las direcciones numéricas
 
@@ -453,10 +453,10 @@ bucle:
 etiqueta2: #-- Otra prueba	
 	
 	#-- Repetir indefinidamente		
-	b bucle
+	j bucle
 
 fin:  #-- Esta etiqueta contiene la direccion de la posicion de memoria
-      #-- siguiente a la instrucción b bucle
+      #-- siguiente a la instrucción j bucle
 ```
 
 El programa en el **simulador** queda así:
@@ -536,16 +536,16 @@ bucle:
 	add x6, x6, x5  #-- x6 = x6 + x5
 	
 	#-- Repetir el bucle
-	b bucle
+	j bucle
 ```
 
-Lo **ensamblamos**. Vamos a probarlo para comprobar que funciona. **Ejecutamos paso a paso** las 4 primeras instrucciones, pulsando cuatro veces seguidas el **botón de paso** y nos detenemos al alcanzar la instrucción **b bucle**
+Lo **ensamblamos**. Vamos a probarlo para comprobar que funciona. **Ejecutamos paso a paso** las 4 primeras instrucciones, pulsando cuatro veces seguidas el **botón de paso** y nos detenemos al alcanzar la instrucción **j bucle**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-01.png)
 
 Hemos completado el cálculo del primer término de la serie. El contador (x5) vale 1, y la serie (x6) vale también 1. Hasta aquí todo correcto. Activamos la visualización de los números en **decimal**
 
-Para facilitar la **depuración del código**, vamos establecer un **punto de ruptura** (Breakpoint) en el lugar en el que estamos parados ahora (la instrucción b bucle). De esta forma podemos ejecutar el programa y, cada vez que llegue a ese punto, la ejecución se detiene, permitiéndonos analizar la situación. Para **activar el Breakpoint** hay que pulsar sobre la **casilla de verificación** de la izquierda de la **instrucción b bucle**
+Para facilitar la **depuración del código**, vamos establecer un **punto de ruptura** (Breakpoint) en el lugar en el que estamos parados ahora (la instrucción j bucle). De esta forma podemos ejecutar el programa y, cada vez que llegue a ese punto, la ejecución se detiene, permitiéndonos analizar la situación. Para **activar el Breakpoint** hay que pulsar sobre la **casilla de verificación** de la izquierda de la **instrucción j bucle**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-02.png)
 
@@ -647,9 +647,9 @@ bucle:
 	sub x6, x6, x5
 	
 	#-- Repetir el bucle
-	b bucle
+	j bucle
 ```
-Igual que con el ejemplo anterior, **ensamblamos** y ponemos un **punto de ruptura** en la última instrucción (b bucle). Le damos al **play**. Observamos que en la **primera pasada** del bucle, donde se realiza el cálculo x6 = 1 - 2, el resultado es efectivamente **-1**
+Igual que con el ejemplo anterior, **ensamblamos** y ponemos un **punto de ruptura** en la última instrucción (j bucle). Le damos al **play**. Observamos que en la **primera pasada** del bucle, donde se realiza el cálculo x6 = 1 - 2, el resultado es efectivamente **-1**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-resta-01.png)
 
