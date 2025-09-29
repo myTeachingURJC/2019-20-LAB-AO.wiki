@@ -201,7 +201,9 @@ Viendo esta **información** podemos responder a preguntas de este tipo:
 
 El RISC-V es de **32 bits**. Eso significa que podemos **acceder** hasta 2 elevado a 32 direcciones, lo que nos da un total de **4GiB** de almacenamiento. En cada **dirección** de memoria se **almacena 1 byte**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/mapa-memoria2.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/direccion-4GB.svg)
+
+🚧(DEBUG)🚧  
 
 Siempre que trabajemos con direcciones usaremos la **notación hexadecimal**. Así, la dirección inicial es  **0x00000000** y la final **0xFFFFFFFF**  (que se puede pronunciar con el sonido "fffffffff", indicando que es una dirección muy alta :joy::joy::joy::joy:)
 
