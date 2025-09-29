@@ -92,7 +92,7 @@ En esta asignatura estamos aprendiendo a **programar un procesador** en **lengua
 
 En la asignatura de **electrónica digital** aprendiste a **diseñar** y **construir** circuitos digitales a partir de **puertas lógicas** y **biestables**. Estos circuitos tienen **existencia física**. Para construirlos hay que colocar los **chips** y unirlos mediante cables
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/electronica-01.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/electronica-01.svg)
 
 Los construimos con una **función específica**: sumar números (calculadora), contador, controlador de un robot, apertura de una cerradura mediante un código, alarma despertador...
 
