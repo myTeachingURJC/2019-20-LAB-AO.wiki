@@ -701,9 +701,9 @@ Ten también en cuenta que ¡¡Hay múltiples soluciones!!. Nosotros te proponem
 
 # Autores
 * [Juan González-Gómez](https://obijuan.github.io/) (Obijuan)
-* [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Miguel Ángel de Miguel Paraíso](https://github.com/midemig)  
 * [Javier Macias del Campo](https://github.com/javierMaciasGMAIL)  
+* [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Portada/Logo-urjc-gsyc.svg)  
 
