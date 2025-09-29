@@ -337,7 +337,7 @@ En esta **animación** se muestra el **proceso completo**:
 
 Las **instrucciones** ocupan **4 bytes**, y sabemos que **SIEMPRE** están en posiciones **múltiplo de 4** (alineadas). Así, un programa con dos instrucciones se almacenará en memoria como se indica en esta figura. La primera instrucción a partir de la dirección 0x00400000 y la segunda a partir de 0x00400004:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/little-endian-01.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/little-endian.svg)
 
 Sin embargo, las **direcciones de memorias** se **refieren** a **1 Byte**, pero las instrucciones ocupan **4 bytes**. Si tomamos como ejemplo la **primera instrucción**, que es **0x00128293**. ¿Cuál de esos cuatro bytes está almacenado en la dirección 0x00400000 y cuáles en las siguientes? 
 
