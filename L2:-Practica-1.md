@@ -42,6 +42,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 # Contenido
 
+* [Introducción](#introducci%C3%B3n)  
 * [Funcionamiento de un procesador](#funcionamiento-de-un-procesador)
   * [Electrónica digital. Circuitos cableados](#electr%C3%B3nica-digital-circuitos-cableados)
   * [Máquina universal: el procesador](#m%C3%A1quina-universal-el-procesador)
