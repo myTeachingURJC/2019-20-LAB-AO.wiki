@@ -485,8 +485,6 @@ Vamos a **aprender** nuestra segunda instrucción: **add**. Con ella podemos rea
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/add.svg)
 
-🚧(DEBUG)🚧  
-
 Se asigna la suma de los **dos registros fuentes** al **registro destino**. Algunos **ejemplos** de uso son:
 
 * **Almacenar** en el registro **x5** la suma de los registros **x3** y **x4**:
@@ -511,7 +509,9 @@ add x8, x8, x3  #-- x8 = x8 + x3
 ```asm
 add x9, x9, x9  #-- x9 = x9 + x9 = 2 * x9
 ```
-#### Ejemplo: Calcular la suma de los números enteros: 1+2+3+4+...
+## Ejemplo: Calcular la suma de los números enteros: 1+2+3+4+...
+
+🚧(DEBUG)🚧  
 
 Vamos a hacer un programa para calcular la [suma de los números enteros](https://es.wikipedia.org/wiki/1_%2B_2_%2B_3_%2B_4_%2B_%E2%8B%AF): 1+2+3+4+....  Usaremos un **bucle infinito** como el del contador. En cada vuelta del bucle se calcula un nuevo término de la serie
 
