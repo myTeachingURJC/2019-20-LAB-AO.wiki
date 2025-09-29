@@ -419,8 +419,6 @@ En nuestros **programas en ensamblador** podemos definir **tantas etiquetas como
 
 ## Tabla de símbolos: Direcciones de las etiquetas
 
-🚧(DEBUG)🚧  
-
 Vamos a **editar** el programa del contador **añadiendo** varias **etiquetas** para saber cuáles son sus direcciones:
 
 * **Fichero**: [etiquetas.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/download/etiquetas.s)  
@@ -472,6 +470,8 @@ La etiqueta *inicio* contiene la dirección de la **primera instrucción**, que 
 Para **ver** los **valores** de cada etiqueta, **ensamblamos** el programa y le damos a la opción **Settings/Show Labels Windows**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-04.png)
+
+🚧(DEBUG)🚧  
 
 En la derecha de la ventana del segmento de código nos aparece una nueva, llamada **Labels**, que contiene las **etiquetas** que hemos definido, junto a sus **direcciones equivalentes**
 
