@@ -411,15 +411,15 @@ La etiqueta **bucle** del **ejemplo** del contador  hace referencia a la **direc
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-02.png)
 
-🚧(DEBUG)🚧  
-
 Se encuentra en la dirección **0x00400008**. Por tanto, la **etiqueta bucle** representa esta dirección
 
 Si ahora necesitamos **referirnos** a esta dirección en alguna parte de nuestro programa en ensamblador, sólo hay que colocar la etiqueta sin los dos puntos al final. El ensamblador la sustituirá por la dirección correcta. Esto es lo que sucede con la última instrucción: **j bucle**. Ya veremos más adelante los detalles, pero esta instrucción le indica al procesador que **salte** (jump) a la **dirección** indicada por la etiqueta **bucle**. Es decir, que salte a ejecutar la instrucción situada en la dirección 0x00400008, que es addi x5,x5,1
 
 En nuestros **programas en ensamblador** podemos definir **tantas etiquetas como queramos**, incluso aunque luego no las usemos. No pasa nada. Son sólo eso: etiquetas. Sustitutos humanos para las direcciones numéricas
 
-#### Tabla de símbolos: Direcciones de las etiquetas
+## Tabla de símbolos: Direcciones de las etiquetas
+
+🚧(DEBUG)🚧  
 
 Vamos a **editar** el programa del contador **añadiendo** varias **etiquetas** para saber cuáles son sus direcciones:
 
