@@ -276,8 +276,6 @@ Son **0**, **4**, **8**, **C**, y **0**... **¡Todos múltiplos de 4!** (Recorde
 
 ## La directiva .text
 
-🚧(DEBUG)🚧  
-
 En los programas que hemos probado hasta ahora, además de los **comentarios** y las **instrucciones**, aparecen unas palabras de color fucsia:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/seg-text-03.png)
@@ -286,7 +284,9 @@ Se denominan **directivas**. **NO son instrucciones** para el procesador. Es dec
 
 La **directiva .text** sirve para indicar al ensamblador que todo lo que venga a continuación se deberá **situar en el segmento de código**. Vamos a probar este programa, que NO tiene instrucciones, sólo comentarios y la directiva .text
 
-```
+🚧(DEBUG)🚧  
+
+```asm
 #-- Probando la directiva .text
 
 	#-- Ensamblador: A partir de aquí deberás situar todo
