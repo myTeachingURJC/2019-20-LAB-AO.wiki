@@ -62,7 +62,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
     * [Ejemplo: Calcular la suma de los números enteros: 1+2+3+4+...](#ejemplo-calcular-la-suma-de-los-n%C3%BAmeros-enteros-1234) 
 * [Restando registros. Instrucción sub](#restando-registros-instrucci%C3%B3n-sub)
     * [Ejemplo: Calcular la serie de los números enteros con signos alternados: 1-2+3-4+5-...](#ejemplo-calcular-la-serie-de-los-n%C3%BAmeros-enteros-con-signos-alternados-1-23-45-)
-  * [Calculando expresiones con sumas y restas](#calculando-expresiones-con-sumas-y-restas)
+* [Calculando expresiones con sumas y restas](#calculando-expresiones-con-sumas-y-restas)
 * [Recopilación de instrucciones hasta el momento](#recopilaci%C3%B3n-de-instrucciones-hasta-el-momento)
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
@@ -618,8 +618,6 @@ sub x9, x0, x9  #-- x9 = -x9
 
 ## Ejemplo: Calcular la suma de la serie de los números enteros con signos alternados: 1-2+3-4+5-...
 
-🚧(DEBUG)🚧  
-
 Calcularemos la [serie de los enteros con signos alternados](https://es.wikipedia.org/wiki/1_%E2%88%92_2_%2B_3_%E2%88%92_4_%2B_%C2%B7_%C2%B7_%C2%B7): 1-2+3-4+5-....  Usaremos el mismo enfoque que en el ejemplo anterior: un bucle infinito. En cada vuelta incrementamos el contador, hacemos la suma, volvemos a incrementar el contador y lo restamos. Usaremos el **registro x5** como contador y el **registro x6** es el resultado parcial de la serie
 
 * **Fichero**: [suma-resta.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/L02/download/suma-resta.s)  
@@ -673,7 +671,9 @@ Comprobamos con el **ipython3** que el resultado es correcto, evaluando esta exp
 El **resultado** es el esperado: -10
 
 
-### Calculando expresiones con sumas y restas
+# Calculando expresiones con sumas y restas
+
+🚧(DEBUG)🚧  
 
 Con las tres instrucciones que ya conocemos: **addi**, **add** y **sub**, podemos implementar **programas en ensamblador** que calculen el valor de **expresiones genéricas** con **sumas** y **restas**, como por ejemplo esta:
 
