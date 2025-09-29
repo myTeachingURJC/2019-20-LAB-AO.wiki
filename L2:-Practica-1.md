@@ -303,7 +303,7 @@ Ahora lo ensamblamos...
 
 **¡¡El segmento de código está vacío!!!** Claro, no hay instrucciones. La directiva .text **NO es una instrucción** del procesador. **NO** genera código máquina
 
-## Obteniendo el código máquina en un fichero
+## Volcando el código máquina en un fichero
 
 🚧(DEBUG)🚧  
 
