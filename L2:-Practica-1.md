@@ -12,35 +12,35 @@
   * Aprender nuevas instrucciones: **add** y **sub**
   * Saber cómo programar **expresiones** con sumas y restas en ensamblador
 
-## Vídeos
+# Vídeos
 
 * **Fecha**: 2019/Oct/03
 
-### Vídeo 1/4: Funcionamiento del procesador. Código máquina. Lenguaje ensamblador
+## Vídeo 1/4: Funcionamiento del procesador. Código máquina. Lenguaje ensamblador
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/UrEDtPgc9IQ/0.jpg)](https://www.youtube.com/watch?v=UrEDtPgc9IQ&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=3)
 
-### Vídeo 2/4: Mapa de memoria. Segmento de código
+## Vídeo 2/4: Mapa de memoria. Segmento de código
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/afZiZNOeblg/0.jpg)](https://www.youtube.com/watch?v=afZiZNOeblg&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=4)
 
-### Vídeo 3/4: Etiquetas. Instrucción add
+## Vídeo 3/4: Etiquetas. Instrucción add
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/Osy6J0tb4p8/0.jpg)](https://www.youtube.com/watch?v=Osy6J0tb4p8&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=5)
 
-### Vídeo 4/4: Evaluación de expresiones
+## Vídeo 4/4: Evaluación de expresiones
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/w4NZ_917M7g/0.jpg)](https://www.youtube.com/watch?v=w4NZ_917M7g&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=6)
 
-## Contenido
+# Contenido
 
 * [Funcionamiento de un procesador](#funcionamiento-de-un-procesador)
   * [Electrónica digital. Circuitos cableados](#electr%C3%B3nica-digital-circuitos-cableados)
@@ -79,7 +79,11 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
-## Funcionamiento de un procesador
+# Introducción
+
+El objetivo de esta sesión es aprender a calcular expresiones sencillas, formadas a partir de sumas y restas, que incluyen registros y valores constantes. Por el camino aprenderemos todos los conceptos involucrados: ensamblador, lenguaje en ensamblador, etiquetas, instrucciones de suma y resta de registros, el segmento de código, el mapa de memoria...
+
+# Funcionamiento de un procesador
 
 En esta asignatura estamos aprendiendo a **programar un procesador** en **lenguaje ensamblador**, para conocer bien sus tripas. ¿Cómo funciona un procesador?
 
