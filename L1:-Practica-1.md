@@ -61,7 +61,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [Ejercicio 7](#ejercicio-7)
 * [SOLUCIONES](#soluciones)  
 * [Notas para el profesorado](#notas-para-el-profesorado)  
-* [Profesorado](#profesorado)  
+* [Profesorado](#profesorado-1)  
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
