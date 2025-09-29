@@ -540,11 +540,12 @@ bucle:
 	#-- Repetir el bucle
 	j bucle
 ```
-🚧(DEBUG)🚧  
 
 Lo **ensamblamos**. Vamos a probarlo para comprobar que funciona. **Ejecutamos paso a paso** las 4 primeras instrucciones, pulsando cuatro veces seguidas el **botón de paso** y nos detenemos al alcanzar la instrucción **j bucle**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-01.png)
+
+🚧(DEBUG)🚧  
 
 Hemos completado el cálculo del primer término de la serie. El contador (x5) vale 1, y la serie (x6) vale también 1. Hasta aquí todo correcto. Activamos la visualización de los números en **decimal**
 
