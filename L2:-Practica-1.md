@@ -88,7 +88,7 @@ El objetivo de esta sesión es aprender a **calcular expresiones sencillas**, fo
 
 En esta asignatura estamos aprendiendo a **programar un procesador** en **lenguaje ensamblador**, para conocer bien sus tripas. ¿Cómo funciona un procesador?
 
-### Electrónica digital. Circuitos cableados
+## Electrónica digital. Circuitos cableados
 
 En la asignatura de **electrónica digital** aprendiste a **diseñar** y **construir** circuitos digitales a partir de **puertas lógicas** y **biestables**. Estos circuitos tienen **existencia física**. Para construirlos hay que colocar los **chips** y unirlos mediante cables
 
