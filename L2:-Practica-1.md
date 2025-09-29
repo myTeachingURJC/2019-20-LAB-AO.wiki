@@ -161,29 +161,31 @@ La **traducción** de **lenguaje ensamblador** a **código máquina** se denomin
 
 El **proceso inverso** también es posible: se denomina **desensamblado**. A partir del código máquina se obtiene el programa en lenguaje ensamblador
 
-## Actividades guiadas
 
-Vamos a **revisar** todos estos conceptos usando el simulador RARs
+# Estudiando el programa contador
 
-### Estudiando el programa contador
-
- Utilizaremos el ejemplo del **programa contador**, que se reproduce aquí:
+Vamos a **revisar** todos estos conceptos usando el simulador RARs. Utilizaremos el ejemplo del **programa contador**, que se reproduce aquí:
 
 ```asm
-#-- Programa contador
-#-- El registro x5 se incrementa indefinidamente
+# --- Programa contador
+# --- Se implementa un contador en el registro x5
+# --- que se ejecuta indefinidamente
+# --- El contador se inicializa con el valor 1
 
 	.text
 	
-	#-- Inicializar el registro x5 a 0
-	addi x5, x0, 0
+	#-- Inicializar contador
+	addi x5, x0, 1  #-- x5 = 1
 	
+	# -- Repetir indefinidamente las siguientes
+	# -- instrucciones	
 bucle:
-	#-- Incrementar el registro x5 en una unidad
-	addi x5, x5, 1  #-- x5 = x5 + 1
+
+	#-- Incrementar contador
+	addi x5, x5, 1
 	
-	#-- Repetir indefinidamente		
-	b bucle
+	#-- Repetir!
+	j bucle
 ``` 
 
 Lo **ensamblamos**. En la pestaña **Execute**, vemos en las dos columnas de la izquierda la **dirección** de cada una de las instrucciones y el **código máquina** correspondiente
