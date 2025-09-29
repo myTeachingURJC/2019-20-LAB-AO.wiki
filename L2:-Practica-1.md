@@ -321,7 +321,6 @@ Pinchamos en el botón **Dump to file**. Nos pedirá el nombre (y directorio) de
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-03.png)
 
-🚧(DEBUG)🚧  
 Se nos genera el fichero [contador2.hex](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/L02/download/contador2.hex), en el directorio indicado. Lo podemos abrir con cualquier **editor de textos**. En linux podemos usar, por ejemplo, Gedit:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-04.png)
@@ -332,7 +331,9 @@ En esta **animación** se muestra el **proceso completo**:
 
 ¡Ya sabemos generar ficheros ejecutables, con el código máquina! :smiley::smiley:
 
-### Almacenamiento de las instrucciones en memoria: little endian
+## Almacenamiento de las instrucciones en memoria: little endian
+
+🚧(DEBUG)🚧  
 
 Las **instrucciones** ocupan **4 bytes**, y sabemos que **SIEMPRE** están en posiciones **múltiplo de 4** (alineadas). Así, un programa con dos instrucciones se almacenará en memoria como se indica en esta figura. La primera instrucción a partir de la dirección 0x00400000 y la segunda a partir de 0x00400004:
 
