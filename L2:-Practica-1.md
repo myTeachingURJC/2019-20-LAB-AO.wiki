@@ -765,7 +765,7 @@ f = (a + b) - c + d + 50
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/expresion-03.png)
 
-## Recopilación de instrucciones hasta el momento
+# Recopilación de instrucciones hasta el momento
 
 * **Instrucciones básicas**: Son las que se transforman a código máquina y que ejecuta el procesador
 
