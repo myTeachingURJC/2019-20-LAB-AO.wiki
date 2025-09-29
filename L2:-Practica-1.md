@@ -229,6 +229,8 @@ Es importante recalcar que las **instrucciones del RISCV** son de **4 bytes** (3
 
 Vamos a **editar el programa contador** para añadir una **segunda cuenta**: que el **registro x6** cuente de dos en dos. Esto nos permitirá tener un programa más largo y ver mejor las direcciones de memoria donde está almacenado
 
+* **Fichero**: [contador2.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/download/contador2.s)  
+
 ```asm
 #-- Programa con dos contadores 
 #-- El registro x5 se incrementa de uno en uno
