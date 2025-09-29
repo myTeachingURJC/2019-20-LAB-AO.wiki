@@ -347,7 +347,7 @@ Esto es una cuestión de **convenio**. Cualquier orden sería válido. El **crit
 
 🚧(DEBUG)🚧  
 
-Antes hemos obtenido el fichero **contador.hex** con las instrucciones en código máquina. Vamos a volver a exportarlo, pero un **formato binario**: se almacenan todos los bytes, uno detrás de otro
+Antes hemos obtenido el fichero **contador2.hex** con las instrucciones en código máquina. Vamos a volver a exportarlo, pero un **formato binario**: se almacenan todos los bytes, uno detrás de otro
 
 En el **desplegable** seleccionamos el formato **Binary**
 
