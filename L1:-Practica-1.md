@@ -703,6 +703,7 @@ Ten también en cuenta que ¡¡Hay múltiples soluciones!!. Nosotros te proponem
 * [Juan González-Gómez](https://obijuan.github.io/) (Obijuan)
 * [Miguel Ángel de Miguel Paraíso](https://github.com/midemig)  
 * [Javier Macias del Campo](https://github.com/javierMaciasGMAIL)  
+* [Juan Ignacio Pérez](https://github.com/jipandres)  
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Portada/Logo-urjc-gsyc.svg)  
