@@ -685,8 +685,6 @@ Lo primero que hacemos es elegir qué **registros** van a representar a **cada v
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/expresion-01.svg)
 
-🚧(DEBUG)🚧  
-
 Suponemos que esos registros ya tiene los valores de las variables (los que sean) y ahora realizamos el **cálculo**. Un trozo de código que realiza este cálculo es el siguiente: (¡aunque hay muchas formas diferentes de hacerlo!):
 
 ```asm
@@ -713,6 +711,8 @@ Suponemos que esos registros ya tiene los valores de las variables (los que sean
 Para probarlo le damos valores conocidos a los registros *x5*, *x6*, *x7*, *x8*. Por ejemplo **1**,**2**,**3** y **4** respectivamente. Luego realizamos el cálculo y observamos el **resultado final** en el registro *x10*, que debe ser **54**
 
 El **programa completo** es el siguiente:
+
+* **Fichero**: [expresion-1.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/L02/download/expresion-1.s)  
 
 ```asm
 #-- Programa para calcular la expresion:
@@ -751,6 +751,8 @@ El **programa completo** es el siguiente:
 	li a7, 10
 	ecall
 ```
+
+🚧(DEBUG)🚧  
 
 Como este programa no tiene bucles infinitos, lo podemos **ejecutar directamente**. El resultado que nos calcula es 54
 
