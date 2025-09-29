@@ -53,7 +53,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 * [El mapa de memoria](#el-mapa-de-memoria)
 * [El segmento de código (Text)](#el-segmento-de-c%C3%B3digo-text)
   * [La directiva .text](#la-directiva-text)
-  * [Obteniendo el código máquina en un fichero](#obteniendo-el-c%C3%B3digo-m%C3%A1quina-en-un-fichero)
+  * [Volcando el código máquina en un fichero](#volcando-el-c%C3%B3digo-m%C3%A1quina-en-un-fichero)
   * [Almacenamiento de las instrucciones en memoria: Little endian](#almacenamiento-de-las-instrucciones-en-memoria-little-endian)
   * [Exportando el código máquina como fichero binario](#exportando-el-c%C3%B3digo-m%C3%A1quina-como-fichero-binario)
   * [Etiquetas](#etiquetas)
