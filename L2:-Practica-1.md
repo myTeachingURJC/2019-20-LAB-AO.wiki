@@ -471,8 +471,6 @@ Para **ver** los **valores** de cada etiqueta, **ensamblamos** el programa y le 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-04.png)
 
-🚧(DEBUG)🚧  
-
 En la derecha de la ventana del segmento de código nos aparece una nueva, llamada **Labels**, que contiene las **etiquetas** que hemos definido, junto a sus **direcciones equivalentes**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-05.png)
@@ -481,7 +479,9 @@ Comprobamos que efectivamente la etiqueta *inicio* contiene la dirección de la 
 
 A partir de ahora, si desde el código necesitamos acceder a alguna dirección de memoria, **SIEMPRE** usaremos las etiquetas. Somos humanos. Tenemos que usar las herramientas para humanos :blush:
 
-### Sumando registros. Instrucción add
+# Sumando registros. Instrucción add
+
+🚧(DEBUG)🚧  
 
 Vamos a **aprender** nuestra segunda instrucción: **add**. Con ella podemos realizar **sumas entre registros**. La **sintaxis** es:
 
