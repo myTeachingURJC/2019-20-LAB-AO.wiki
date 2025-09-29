@@ -622,6 +622,8 @@ sub x9, x0, x9  #-- x9 = -x9
 
 Calcularemos la [serie de los enteros con signos alternados](https://es.wikipedia.org/wiki/1_%E2%88%92_2_%2B_3_%E2%88%92_4_%2B_%C2%B7_%C2%B7_%C2%B7): 1-2+3-4+5-....  Usaremos el mismo enfoque que en el ejemplo anterior: un bucle infinito. En cada vuelta incrementamos el contador, hacemos la suma, volvemos a incrementar el contador y lo restamos. Usaremos el **registro x5** como contador y el **registro x6** es el resultado parcial de la serie
 
+* **Fichero**: [suma-resta.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/L02/download/suma-resta.s)  
+
 ```asm
 #-- Programa para calcular la serie infinita de los enteros con signos
 #-- alternados: 1 - 2 + 3 - 4 + 5 -...
