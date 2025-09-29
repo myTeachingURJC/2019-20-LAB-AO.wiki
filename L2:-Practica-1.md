@@ -423,6 +423,8 @@ En nuestros **programas en ensamblador** podemos definir **tantas etiquetas como
 
 Vamos a **editar** el programa del contador **añadiendo** varias **etiquetas** para saber cuáles son sus direcciones:
 
+* **Fichero**: [etiquetas.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/download/etiquetas.s)  
+
 ```asm
 #-- Programa con dos contadores 
 #-- El registro x5 se incrementa de uno en uno
