@@ -481,11 +481,11 @@ A partir de ahora, si desde el código necesitamos acceder a alguna dirección d
 
 # Sumando registros. Instrucción add
 
-🚧(DEBUG)🚧  
-
 Vamos a **aprender** nuestra segunda instrucción: **add**. Con ella podemos realizar **sumas entre registros**. La **sintaxis** es:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/add-01.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/add.svg)
+
+🚧(DEBUG)🚧  
 
 Se asigna la suma de los **dos registros fuentes** al **registro destino**. Algunos **ejemplos** de uso son:
 
