@@ -106,7 +106,7 @@ Este es un ejemplo de un **circuito digital**, hecho con **puertas lógicas** y 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/electronica-03.jpg)
 
-### Máquina universal: el procesador
+## Máquina universal: el procesador
 
 Sin embargo, con estos circuitos lógicos podemos construir una **máquina más general**. Una máquina cuya función no esté determinada a priori por sus componentes internos, sino por las **instrucciones** que **ejecute**. Así, la misma máquina física funcionará de una forma u otra según el **programa** que ejecute. Es el mismo hardware, pero cambiando el programa, hacemos que realice **funciones diferentes**. ¡Bienvenidos al mundo del **software**!
 
