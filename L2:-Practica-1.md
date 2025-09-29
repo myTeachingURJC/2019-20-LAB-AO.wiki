@@ -50,7 +50,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [Instrucciones. Código máquina](#instrucciones-c%C3%B3digo-m%C3%A1quina)
   * [El lenguaje ensamblador](#el-lenguaje-ensamblador)
 * [Estudiando el programa contador](#estudiando-el-programa-contador)  
-  * [El mapa de memoria](#el-mapa-de-memoria)
+* [El mapa de memoria](#el-mapa-de-memoria)
   * [El segmento de código (Text)](#el-segmento-de-c%C3%B3digo-text)
   * [La directiva .text](#la-directiva-text)
   * [Obteniendo el código máquina en un fichero](#obteniendo-el-c%C3%B3digo-m%C3%A1quina-en-un-fichero)
@@ -197,7 +197,7 @@ Viendo esta **información** podemos responder a preguntas de este tipo:
 * ¿Cuánto espacio ocupa este programa en memoria? Respuesta: tiene 3 instrucciones. Cada una ocupa 4 bytes, por tanto en total ocupa: 4*3 = 12 bytes
 * ¿Cuál es la dirección de la primera instrucción? Respuesta: 0x00400000
 
-### El mapa de memoria
+# El mapa de memoria
 
 El RISC-V es de **32 bits**. Eso significa que podemos **acceder** hasta 2 elevado a 32 direcciones, lo que nos da un total de **4GiB** de almacenamiento. En cada **dirección** de memoria se **almacena 1 byte**
 
