@@ -58,7 +58,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [Exportando el código máquina como fichero binario](#exportando-el-c%C3%B3digo-m%C3%A1quina-como-fichero-binario)
 * [Etiquetas](#etiquetas)
   * [Tabla de símbolos: Direcciones de las etiquetas](#tabla-de-s%C3%ADmbolos-direcciones-de-las-etiquetas)
-  * [Sumando registros: Instrucción add](#sumando-registros-instrucci%C3%B3n-add)
+* [Sumando registros: Instrucción add](#sumando-registros-instrucci%C3%B3n-add)
     * [Ejemplo: Calcular la suma de los números enteros: 1+2+3+4+...](#ejemplo-calcular-la-suma-de-los-n%C3%BAmeros-enteros-1234) 
   * [Restando registros. Instrucción sub](#restando-registros-instrucci%C3%B3n-sub)
     * [Ejemplo: Calcular la serie de los números enteros con signos alternados: 1-2+3-4+5-...](#ejemplo-calcular-la-serie-de-los-n%C3%BAmeros-enteros-con-signos-alternados-1-23-45-)
