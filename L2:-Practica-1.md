@@ -122,7 +122,7 @@ En esta **animación** se muestra el funcionamiento. En la **memoria** hay **4 i
 
 Sólo se muestran 4 instrucciones, pero el procesador continua ejecutando instrucciones **indefinidamente**. Una vez que está alimentado, nunca para. Es un circuito que está cableado para tener ese **comportamiento**: Ejecutar instrucciones una detrás de otra **sin parar**
 
-### Contador de programa
+## Contador de programa
 
 En el procesador hay un **registro interno**, llamado **contador de programa** (PC) que contiene la **dirección de memoria** de la **instrucción a ejecutar**. En el ejemplo anterior la primera instrucción estaba en la dirección 20. Por eso el contador de programa contiene inicialmente este valor: 20. El procesador accede a la **dirección de memoria** indicada por el **PC**, la ejecuta y luego **incrementa** el PC para que apunte a la **siguiente instrucción**. El proceso se repite indefinidamente mientras el procesador esté encendido
 
