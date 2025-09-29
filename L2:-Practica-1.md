@@ -1,6 +1,6 @@
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L01/Portada/Portada.svg)
 
-# Sesión Laboratorio 2: Práctica 1-2
+# L2: Sesión Laboratorio 2: Práctica 1-2
 
 * **Tiempo**: 2h 
 * **Objetivos de la sesión**:
