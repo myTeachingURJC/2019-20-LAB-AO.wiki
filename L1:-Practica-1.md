@@ -713,9 +713,10 @@ Ten también en cuenta que ¡¡Hay múltiples soluciones!!. Nosotros te proponem
 [![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Portada/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
 
 # Enlaces
+* [Procesadores RISC-V](https://es.wikipedia.org/wiki/RISC-V)  
+* [Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki): Tarjeta con FPGA Libre, donde se puede sintentizar un RISC-V  
 
-* [Escuela de Ingeniería de Fuenlabrada](https://www.urjc.es/eif)  
-* [URJC](https://www.urjc.es/)  
+
 
 
 
