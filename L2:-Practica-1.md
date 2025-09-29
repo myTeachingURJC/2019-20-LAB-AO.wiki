@@ -203,8 +203,6 @@ El RISC-V es de **32 bits**. Eso significa que podemos **acceder** hasta 2 eleva
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/direccion-4GB.svg)
 
-🚧(DEBUG)🚧  
-
 Siempre que trabajemos con direcciones usaremos la **notación hexadecimal**. Así, la dirección inicial es  **0x00000000** y la final **0xFFFFFFFF**  (que se puede pronunciar con el sonido "fffffffff", indicando que es una dirección muy alta :joy::joy::joy::joy:)
 
 Hay una zona especial, denominada **segmento de código** o **segmento de texto** (text). Es ahí donde se **almacena nuestro programa**. En el simulador RARs empieza en la dirección **0x00400000**. Esa será la dirección de comienzo SIEMPRE. Existen más zonas de la memoria que iremos aprendiendo. El conjunto de todas las direcciones disponibles, y el uso que se hace de ellas, se denomina **mapa de memoria**
@@ -214,6 +212,8 @@ Hay una zona especial, denominada **segmento de código** o **segmento de texto*
 El **mapa de memoria** que usaremos en el RARs lo podemos ver desde en menú **Settings/Memory Configuration**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/mapa-memoria3.png)
+
+🚧(DEBUG)🚧  
 
 Se nos abre una ventana nueva con toda la información. El mapa de memoria que tenemos es el que viene por defecto (Default). En la parte inferior comprobamos que la **dirección de comienzo** del **segmento de código** (.text base address) es la **0x00400000**. Además vemos las direcciones del resto de zonas, que estudiaremos más adelante
 
