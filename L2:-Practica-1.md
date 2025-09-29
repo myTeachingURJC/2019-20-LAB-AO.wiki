@@ -752,8 +752,6 @@ El **programa completo** es el siguiente:
 	ecall
 ```
 
-🚧(DEBUG)🚧  
-
 Como este programa no tiene bucles infinitos, lo podemos **ejecutar directamente**. El resultado que nos calcula es 54
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/expresion-02.png)
@@ -777,7 +775,9 @@ f = (a + b) - c + d + 50
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/directivas.png)
 
-## Actividades NO guiadas
+# Actividades NO guiadas
+
+🚧(DEBUG)🚧  
 
 Es el momento de que **practiques** los conceptos. Resuelve los siguientes ejercicios **utilizando sólo** las instrucciones en ensamblador que conocemos: **add**, **sub**, **addi** y **b**. Como ocurre siempre en programación, la solución de muchos ejercicios no es única. Se puede implementar de múltiples formas
 
