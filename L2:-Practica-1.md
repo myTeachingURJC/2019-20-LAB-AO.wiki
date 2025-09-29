@@ -591,7 +591,7 @@ En esta **animación** vemos el proceso completo de prueba de nuestro programa
 
 La instrucción para **restar registros** tiene la **misma sintaxis** que la instrucción add:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/sub-01.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/sub.svg)
 
 Se asigna la resta de los **dos registros fuentes** al **registro destino**. Algunos **ejemplos** de uso son:
 
