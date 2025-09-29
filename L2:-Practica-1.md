@@ -673,8 +673,6 @@ El **resultado** es el esperado: -10
 
 # Calculando expresiones con sumas y restas
 
-🚧(DEBUG)🚧  
-
 Con las tres instrucciones que ya conocemos: **addi**, **add** y **sub**, podemos implementar **programas en ensamblador** que calculen el valor de **expresiones genéricas** con **sumas** y **restas**, como por ejemplo esta:
 
 ```
@@ -685,7 +683,9 @@ donde las letras *a*, *b*, *c*, *d* y *f* representan **variables**, siendo *f* 
 
 Lo primero que hacemos es elegir qué **registros** van a representar a **cada variable**, incluida la del resultado final *f*:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/expresiones-01.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/expresion-01.svg)
+
+🚧(DEBUG)🚧  
 
 Suponemos que esos registros ya tiene los valores de las variables (los que sean) y ahora realizamos el **cálculo**. Un trozo de código que realiza este cálculo es el siguiente: (¡aunque hay muchas formas diferentes de hacerlo!):
 
