@@ -60,7 +60,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [Tabla de símbolos: Direcciones de las etiquetas](#tabla-de-s%C3%ADmbolos-direcciones-de-las-etiquetas)
 * [Sumando registros: Instrucción add](#sumando-registros-instrucci%C3%B3n-add)
     * [Ejemplo: Calcular la suma de los números enteros: 1+2+3+4+...](#ejemplo-calcular-la-suma-de-los-n%C3%BAmeros-enteros-1234) 
-  * [Restando registros. Instrucción sub](#restando-registros-instrucci%C3%B3n-sub)
+* [Restando registros. Instrucción sub](#restando-registros-instrucci%C3%B3n-sub)
     * [Ejemplo: Calcular la serie de los números enteros con signos alternados: 1-2+3-4+5-...](#ejemplo-calcular-la-serie-de-los-n%C3%BAmeros-enteros-con-signos-alternados-1-23-45-)
   * [Calculando expresiones con sumas y restas](#calculando-expresiones-con-sumas-y-restas)
 * [Recopilación de instrucciones hasta el momento](#recopilaci%C3%B3n-de-instrucciones-hasta-el-momento)
@@ -555,8 +555,6 @@ Ahora pulsamos el **botón de play** para ejecutar el programa. Se ejecuta la si
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-03.png)
 
-🚧(DEBUG)🚧  
-
 **Analizamos** los valores de los registros. El **contador** vale 2 (es el segundo término), y la **suma acumulada** es 3 (1 + 2 = 3). **Repetimos** el proceso varias veces, pulsando el **botón de play** hasta detenernos en un valor cualquiera, por ejemplo cuando el contador vale **10**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-04.png)
@@ -587,7 +585,9 @@ En esta **animación** vemos el proceso completo de prueba de nuestro programa
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-08.gif)
 
-### Restando registros. Instrucción sub
+# Restando registros. Instrucción sub
+
+🚧(DEBUG)🚧  
 
 La instrucción para **restar registros** tiene la **misma sintaxis** que la instrucción add:
 
