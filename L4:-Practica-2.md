@@ -82,7 +82,7 @@ Se trata de una **directiva**, por lo que **NO** genera código máquina. Le dic
 
 ### Ejemplo: Contador con valor inicial
 
-Modificaremos el programa del contador para que empiece su cuenta con un **valor inicial**, establecido mediate una **constate**. El programa es:
+Modificaremos el programa del contador para que empiece su cuenta con un **valor inicial**, establecido mediante una **constante**. El programa es:
 
 
 ```asm
@@ -409,7 +409,7 @@ La **práctica** hace al ingeniero. Para **dominar** algo, hay que practicarlo. 
 
 ### Ejercicio 1
 
-**Escribe** un programa que defina la variable *contador* cuyo **valor inicial** esté dado por el **identificador INICIO**. Dentro de un **bucle infinito** se incrementará esta varible en la cantidad indicada por el **identificador INC**. Para comprobar su funcionamiento usa los valores de **INICIO = 100** e **INC=10**. No olvides colocar un **Breakpoint** en el bucle infinito, o bien ejecutarlo paso a paso
+**Escribe** un programa que defina la variable *contador* cuyo **valor inicial** esté dado por el **identificador INICIO**. Dentro de un **bucle infinito** se incrementará esta variable en la cantidad indicada por el **identificador INC**. Para comprobar su funcionamiento usa los valores de **INICIO = 100** e **INC=10**. No olvides colocar un **Breakpoint** en el bucle infinito, o bien ejecutarlo paso a paso
  
 ### Ejercicio 2
 
