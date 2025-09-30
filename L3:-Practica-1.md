@@ -477,7 +477,7 @@ Este programa de la suma lo podemos **simplificar**. Una vez que tenemos en el *
 
 	#-- Variables	
 a:	.word 20
-b:      .word 30
+b:	.word 30
 	
 	.text
 
@@ -539,7 +539,7 @@ Para **guardar el resultado** accedemos a la posición de memoria **8(x5)**, ya 
 	#-- Variables	
 a:	.word 20
 b:      .word 30
-suma:   .word 0   
+suma:	.word 0   
 	
 	.text
 
