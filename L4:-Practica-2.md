@@ -116,7 +116,7 @@ En el editor habíamos especificado **li x5, INICIAL**, pero el ensamblador ha s
 
 ## Periféricos mapeados en memoria (MMIO)
 
-La **zona** del mapa de memoria situada en la parte superior se denomina **MMIO** (Memory mapped I/O): **Entrada/salida mapeada en memoria**. En esas direcciones se encuentran todos los **periféricos** de nuestro sistema. La **comunicación** con ellos se realiza igual que un **acceso a memoria**: Con la instrucción **store** se envía información a los periféricos y con la instrucción **load** se lee de ellos.  Pero para el RISC-V es **exactamente igual que cualquier otro acceso a memoria**
+La **zona** del mapa de memoria situada en la parte superior se denomina **MMIO** (Memory mapped I/O): **Entrada/salida mapeada en memoria**. En esas direcciones se encuentran todos los **periféricos** de nuestro sistema. La **comunicación** con ellos se realiza igual que un **acceso a memoria**: con la instrucción **store** se envía información a los periféricos y con la instrucción **load** se lee de ellos.  Pero para el RISC-V es **exactamente igual que cualquier otro acceso a memoria**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/es-01.png)
 
@@ -192,7 +192,6 @@ En esta **animación** se muestra en funcionamiento
 
 **¡Hemos enviado nuestro primer dato hacia el exterior!** En el simulador no es muy impactante... tan solo un valor escrito en la memoria. Vamos a **probarlo en un sistema real** :smiley:
 
-**Nota:** Por un fallo del simulador, si se modifica el estado de ambos leds simultáneamente, solo actualiza el estado del led de la derecha (0xFFFF0000).
 
 ### Encendiendo LEDs en un sistema real
 
@@ -308,7 +307,7 @@ El programa es exactamente igual que el que hemos usado para sacar un valor por 
 	
 	#-- Sacar el valor por el puerto, para que se iluminen
 	#-- los segmentos del display
-	sw x6, 0(x5)
+	sb x6, 0(x5)
 	
 	#-- Ya no hacemos nada mas
 	#-- Terminamos con un bucle infinito (porque en el RISC-V de la FPGA
@@ -324,6 +323,8 @@ Los **displays están apagados**, porque todavía NO hemos ejecutado el programa
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/display-08.png)
 
 Según el **valor** que escribamos en **puerto del display**, se encenderán unos segmentos u otros y aparecen los diferentes **dígitos** o **caracteres**
+
+**Nota:** Por un fallo del simulador, si se modifica el estado de ambos displays simultáneamente, solo actualiza el estado del display de la derecha (0xFFFF0010).
 
 ### Probando el display de 7 segmentos real
 
