@@ -610,7 +610,7 @@ bucle:
 	#-- Apuntar a la siguiente palabra de memoria
 	addi x5, x5, 4
 	
-	j bucle
+	b bucle
 ```
 
 Lo **ensamblamos**. Nos fijamos que inicialmente en el **segmento de datos** está todo a **0**, así como los registros **x5** y **x6**
