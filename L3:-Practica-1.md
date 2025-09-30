@@ -432,7 +432,7 @@ En el RISC-V todas las **operaciones aritméticas** se realizan **entre los regi
 En este ejemplo se suman las **variables** *a* y *b*, inicializadas a 20 y 30. El resultado se almacena en el **registro x12**
 
 ```asm
-        .data
+	.data
   	#-- Variables	
 a:	.word 20
 b:	.word 30
