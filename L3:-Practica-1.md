@@ -435,7 +435,7 @@ En este ejemplo se suman las **variables** *a* y *b*, inicializadas a 20 y 30. E
         .data
   	#-- Variables	
 a:	.word 20
-b:      .word 30
+b:	.word 30
 	
 	.text
 
