@@ -884,6 +884,8 @@ Abre en el simulador **el programa de la suma de los números enteros**: [suma-e
 | 0x         |  |
 | ....       |  |
 
+([Ver solución](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-SOLUCIONES#ejercicio-3))  
+
 ### Ejercicio 4
 
 **Escribe** un programa en **ensamblador** para calcular la **expresión**:
