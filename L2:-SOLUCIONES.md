@@ -144,7 +144,7 @@ bucle:
 	add x5, x6, x0  #-- x5 = x6
 	add x6, x7, zero  #-- x6 = x7
 	
-	b bucle
+	j bucle
 ```
 
 2. El valor del **término 10 de fibonacci es 55** (Se obtiene cuando el bucle ha dado 8 vueltas porque en la primera se tiene el término 3. Los términos 1 y 2 son 0 y 1 respectivamente, que son los valores iniciales)
@@ -378,7 +378,7 @@ bucle:
 	addi x8,x8,1  #-- d = d+1
 	
 	#-- Repetir. Siguiente iteraccion
-	b bucle
+	j bucle
 ```
 
 En la **decima iteracion**, los **valores iniciales** son:
