@@ -265,7 +265,7 @@ Si asignamos las variables a los registros de esta forma:  x10 = f, x5=a, x6=b, 
 
 4. El valor de la posición de memoria **0x00400015** es **03**. Lo comprobamos muy fácilmente buscando la palabra alineada inferior (Dirección 0x00400014) y aplicando el criterio Little endian sacamos el valor
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-2/ej-05-1.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/Soluciones/Ej-05-01.png)  
 
 5. El programa tiene **13 instrucciones**. Cada instrucción es de **4 bytes**. Por tanto ocupa 13 * 4 = **52 bytes**
 
