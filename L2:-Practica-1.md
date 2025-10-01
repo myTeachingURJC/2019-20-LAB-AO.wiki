@@ -824,7 +824,8 @@ Abre en el simulador **el programa de la suma de los números enteros**: [suma-e
 | 0x         |  |
 | 0x         |  |
 
-5. **Simula** el programa y obtén el valor de la **suma de los 25 primeros números enteros**. Coloca un **Breakpoint** en la instrucción de salto `j` para que pare en cada iteración. Dale al botón de play hasta llegar al valor pedido
+5. **Simula** el programa y obtén el valor de la **suma de los 25 primeros números enteros**. Coloca un **Breakpoint** en la instrucción de salto `j` para que pare en cada iteración. Dale al botón de play hasta llegar al valor pedido  
+([Ver solución](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-SOLUCIONES#ejercicio-1))  
 
 ### Ejercicio 2
 
