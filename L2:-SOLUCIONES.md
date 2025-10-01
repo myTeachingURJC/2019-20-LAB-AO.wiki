@@ -82,6 +82,8 @@ Así es como queda la tabla pedida:
 ([Ver enunciado](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-Practica-1#ejercicio-2))  
 1. Este es el **programa** que calcula la suma de los enteros pares
 
+* **Fichero**: [L2-sol-02.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/Soluciones/L2-sol-02.s)  
+
 ```asm
 #-- Solucion al ejercicio 2
 #-- Calcular la suma de los numeros pares
