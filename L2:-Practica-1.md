@@ -777,13 +777,13 @@ f = (a + b) - c + d + 50
 
 # Actividades NO guiadas
 
+Es el momento de que **practiques** los conceptos. Resuelve los siguientes ejercicios **utilizando sólo** las instrucciones en ensamblador que conocemos: `add`, `sub` y `addi`. En algunos ejercicios también tienes que usar `j`, aunque esta instrucción la estudiaremos más a fondo en las sesiones futuras. Como ocurre siempre en programación, la solución de muchos ejercicios **no es única**. Se puede implementar de múltiples formas
+
+## Ejercicio 1
+
 🚧(DEBUG)🚧  
 
-Es el momento de que **practiques** los conceptos. Resuelve los siguientes ejercicios **utilizando sólo** las instrucciones en ensamblador que conocemos: **add**, **sub**, **addi** y **b**. Como ocurre siempre en programación, la solución de muchos ejercicios no es única. Se puede implementar de múltiples formas
-
-### Ejercicio 1
-
-Abre en el simulador **el programa de la suma de los números enteros**: [suma-enteros.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/download/suma-enteros.s) Responde a las siguientes preguntas:
+Abre en el simulador **el programa de la suma de los números enteros**: [suma-enteros.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/download/suma-enteros.s) Responde a las siguientes preguntas:
 1. ¿Cuántas instrucciones en código máquina tiene?
 2. ¿Cuántos bytes de memoria ocupa el programa?
 3. **Completa esta tabla**, indicando la instrucción en código máquina y su dirección (alineada)
