@@ -781,8 +781,6 @@ Es el momento de que **practiques** los conceptos. Resuelve los siguientes ejerc
 
 ## Ejercicio 1
 
-🚧(DEBUG)🚧  
-
 Abre en el simulador **el programa de la suma de los números enteros**: [suma-enteros.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/download/suma-enteros.s). Responde a las siguientes preguntas:
 1. ¿Cuántas instrucciones en código máquina tiene?
 2. ¿Cuántos bytes de memoria ocupa el programa?
