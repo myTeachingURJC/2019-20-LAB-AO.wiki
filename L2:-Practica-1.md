@@ -895,7 +895,8 @@ f = (a + b + c) - [(d - a) + (e + 3) - 30]
 ```
 Implementa la expresión tal cual, sin aplicar simplificaciones ni cálculos previos
 
-Comprueba el resultado para los valores de las variables: a=2, b=4, c=6, d=8, e=10
+Comprueba el resultado para los valores de las variables: a=2, b=4, c=6, d=8, e=10  
+([Ver solución](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-SOLUCIONES#ejercicio-4))  
 
 ## Ejercicio 5
 
