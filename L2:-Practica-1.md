@@ -827,7 +827,7 @@ Abre en el simulador **el programa de la suma de los números enteros**: [suma-e
 5. **Simula** el programa y obtén el valor de la **suma de los 25 primeros números enteros**. Coloca un **Breakpoint** en la instrucción de salto `j` para que pare en cada iteración. Dale al botón de play hasta llegar al valor pedido  
 ([Ver solución](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-SOLUCIONES#ejercicio-1))  
 
-### Ejercicio 2
+## Ejercicio 2
 
 1. **Modifica** el programa de la suma de los números enteros ([suma-enteros.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/download/suma-enteros.s)) para realizar la suma de los números pares: 2 + 4 + 6 + 8 + 10 + ....
 
@@ -856,7 +856,7 @@ Abre en el simulador **el programa de la suma de los números enteros**: [suma-e
 6. **Simula** el programa y obtén el valor de la **suma de los 25 primeros números pares**. Coloca un **Breakpoint** en la instrucción de salto b para que pare en cada iteración. Dale al botón de play hasta llegar al valor pedido  
 ([Ver solución](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-SOLUCIONES#ejercicio-2))  
 
-### Ejercicio 3
+## Ejercicio 3
 
 1. **Escribe** un programa para calcular la [sucesión de fibonacci](https://es.wikipedia.org/wiki/Sucesi%C3%B3n_de_Fibonacci): 0,1,1,2,3,5,8,13,21,34,55... El programa es similar al de la suma de los números enteros: un **bucle infinito**. Dejar el resultado de cada iteración en el **registro x7**
 
@@ -886,7 +886,7 @@ Abre en el simulador **el programa de la suma de los números enteros**: [suma-e
 
 ([Ver solución](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-SOLUCIONES#ejercicio-3))  
 
-### Ejercicio 4
+## Ejercicio 4
 
 **Escribe** un programa en **ensamblador** para calcular la **expresión**:
 
@@ -897,7 +897,7 @@ Implementa la expresión tal cual, sin aplicar simplificaciones ni cálculos pre
 
 Comprueba el resultado para los valores de las variables: a=2, b=4, c=6, d=8, e=10
 
-### Ejercicio 5
+## Ejercicio 5
 
 1. **Obtén** la **expresión general** que calcula el siguiente **programa en ensamblador**
 
@@ -931,7 +931,7 @@ Comprueba el resultado para los valores de las variables: a=2, b=4, c=6, d=8, e=
 
 5. ¿Cuántos bytes de memoria ocupa este programa?
 
-### Ejercicio 6
+## Ejercicio 6
 
 1. ¿Cuál es el **código máquina** de estas dos instrucciones?
 
@@ -955,7 +955,7 @@ addi x0, x0, 0
 addi x31, x0, 0
 ```
 
-### Ejercicio 7
+## Ejercicio 7
 
 ¿Qué dirección le corresponde a cada etiqueta en este programa? Completa la tabla
 
@@ -996,7 +996,7 @@ last:
 |  last    |  0x       |
 
 
-### Ejercicio 8
+## Ejercicio 8
 
 Sabiendo que el **PC** tiene el valor **0x0040000C**, ¿qué instrucción de este programa es la siguiente que se va a ejecutar?
 
@@ -1026,7 +1026,7 @@ fin:	ecall
 last:
 ```
 
-### Ejercicio 9 
+## Ejercicio 9 
 
 Sabiendo que la **etiqueta b** tiene el valor **0x00502020**. ¿Cuál es el valor del resto de etiquetas de este fragmento de programa?. Completa la tabla
 
@@ -1057,7 +1057,7 @@ fin:	ecall
 |  d       |  0x       |
 |  fin     |  0x       |
 
-### Ejercicio 10
+## Ejercicio 10
 
 **Escribe** un **programa en ensamblador** que calcule esta expresión:
 
