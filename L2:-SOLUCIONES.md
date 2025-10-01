@@ -75,7 +75,7 @@ Así es como queda la tabla pedida:
 
 5. El objetivo de este ejercicio es que practiques ejecutando el programa paso a paso. Pero para facilitar la depuración de estos programas, resulta muy útil colocar un Breakpoint en la instrucción `j` y ver lo que ocurre en la pasada número 25. Basta con darle al botón de play hasta que veamos que el registro `x5` toma el valor `25`. El resultado acumulado hasta el momento lo tenemos en `x6`, cuyo valor es de **325**
 
-
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/Soluciones/Ej-01-03.gif)  
 
 # Ejercicio 2
 
