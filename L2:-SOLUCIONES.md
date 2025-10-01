@@ -44,7 +44,11 @@ Así es como queda la tabla que nos piden:
 |   0x0040000c          |  00530333                  |
 |   0x00400010          |  ff9ff06f                  |
 
-4. Tabla
+4. Lo que nos piden es que indiquemos qué byte es el que está almacenado en cada una de las posiciones de memoria. Dado que el **byte** es la unidad mínima de información en Informática, las memorias siempre tienen granularidad de bytes: es decir, que aunque almacenemos números mayores de 8-bits, siempre podemos acceder a los bytes individuales
+
+Para completar la tabla tanemos que saber que el procesador RISC-V utiliza una **ordenación** de tipo **Little-endian**, lo que significa que el **byte de menor peso** de la instruccion **siempre** se almacena en la dirección más baja
+
+Así es como queda la tabla pedida:
 
 |  Dirección |  Byte  |
 |------------|--------|
@@ -69,7 +73,8 @@ Así es como queda la tabla que nos piden:
 | 0x004012| 9f |
 | 0x004013| ff |
 
-5. El valor obtenido es de 325
+5. El objetivo de este ejercicio es que practiques ejecutando el programa paso a paso. Pero para facilitar la depuración de estos programas, resulta muy útil colocar un Breakpoint en la instrucción `j` y ver lo que ocurre en la pasada número 25. Basta con darle al botón de play hasta que veamos que el registro `x5` toma el valor `25`. El resultado acumulado hasta el momento lo tenemos en `x6`, cuyo valor es de **325**
+
 
 
 # Ejercicio 2
