@@ -242,6 +242,7 @@ Para el valor de las variables a=2, b=4, c=6, d=8, e=10, se obtiene que **f = 23
 
 # Ejercicio 5
 
+([Ver enunciado](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-Practica-1#ejercicio-5))  
 1. La expresión que se calcula es: **x10 = 2*x5 + 4*x6 - (x7 - x8) + 15**
 
 El término 2*x5 se obtiene porque se suma x5 con x5:
