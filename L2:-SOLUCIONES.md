@@ -205,6 +205,8 @@ bucle:
 
 ([Ver enunciado](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-Practica-1#ejercicio-4))  
 
+* **Fichero**: [L2-sol-04.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/Soluciones/L2-sol-04.s)  
+
 ```asm
 ## Programa para calcular la expresion: 
 ##  f = (a + b + c) - [(d - a) + (e + 3) - 30]
