@@ -841,8 +841,7 @@ Abre en el simulador **el programa de la suma de los números enteros**: [suma-e
 |-----------------------|----------------------------|
 | 0x0040000  |    |
 | 0x  |    |
-| ....|    |
-
+| ....|    |  
 
 5. **Completa la tabla** indicando qué **byte** del programa está almacenado en qué dirección
 
@@ -854,7 +853,8 @@ Abre en el simulador **el programa de la suma de los números enteros**: [suma-e
 | 0x         |  |
 | ....       |  |
 
-6. **Simula** el programa y obtén el valor de la **suma de los 25 primeros números pares**. Coloca un **Breakpoint** en la instrucción de salto b para que pare en cada iteración. Dale al botón de play hasta llegar al valor pedido
+6. **Simula** el programa y obtén el valor de la **suma de los 25 primeros números pares**. Coloca un **Breakpoint** en la instrucción de salto b para que pare en cada iteración. Dale al botón de play hasta llegar al valor pedido  
+([Ver solución](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-SOLUCIONES#ejercicio-2))  
 
 ### Ejercicio 3
 
