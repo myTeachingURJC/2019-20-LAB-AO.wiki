@@ -783,7 +783,7 @@ Es el momento de que **practiques** los conceptos. Resuelve los siguientes ejerc
 
 🚧(DEBUG)🚧  
 
-Abre en el simulador **el programa de la suma de los números enteros**: [suma-enteros.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/download/suma-enteros.s) Responde a las siguientes preguntas:
+Abre en el simulador **el programa de la suma de los números enteros**: [suma-enteros.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/download/suma-enteros.s). Responde a las siguientes preguntas:
 1. ¿Cuántas instrucciones en código máquina tiene?
 2. ¿Cuántos bytes de memoria ocupa el programa?
 3. **Completa esta tabla**, indicando la instrucción en código máquina y su dirección (alineada)
@@ -826,7 +826,7 @@ Abre en el simulador **el programa de la suma de los números enteros**: [suma-e
 | 0x         |  |
 | 0x         |  |
 
-5. **Simula** el programa y obtén el valor de la **suma de los 25 primeros números enteros**. Coloca un **Breakpoint** en la instrucción de salto b para que pare en cada iteración. Dale al botón de play hasta llegar al valor pedido
+5. **Simula** el programa y obtén el valor de la **suma de los 25 primeros números enteros**. Coloca un **Breakpoint** en la instrucción de salto `j` para que pare en cada iteración. Dale al botón de play hasta llegar al valor pedido
 
 ### Ejercicio 2
 
