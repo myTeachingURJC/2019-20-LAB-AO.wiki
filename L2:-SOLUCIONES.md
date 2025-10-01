@@ -129,7 +129,11 @@ bucle:
 ([Ver enunciado](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-Practica-1#ejercicio-3))  
 1. Programa que calcula la **sucesión de Fibonacci**:
 
+* **Fichero**: [L2-sol-03-fibonacci.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/Soluciones/L2-sol-03-fibonacci.s)  
+
 ```asm
+# Sesion L2
+#-- Solucion al ejercicio 3
 #-- Calculo de la serie de fibonacci: 0, 1, 1, 2, 3, 5, 8, 21...
 #-- La serie se puede ver en el registro x7
 #-- x5 y x6 se utilizan para los calculos intermedios
