@@ -79,6 +79,7 @@ Así es como queda la tabla pedida:
 
 # Ejercicio 2
 
+([Ver enunciado](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-Practica-1#ejercicio-2))  
 1. Este es el **programa** que calcula la suma de los enteros pares
 
 ```asm
@@ -101,7 +102,7 @@ bucle:
 	add x6, x6, x5  #-- x6 = x6 + x5
 	
 	#-- Repetir el bucle
-	b bucle
+	j bucle
 ```
 
 2. El número de instrucciones varía de una implementación a otra (Tu programa puede tener un número diferente). Este tiene **5 instrucciones**
