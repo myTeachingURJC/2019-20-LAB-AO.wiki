@@ -35,7 +35,7 @@
 ### SOLUCIONES  
 Soluciones a los ejercicios planteados en cada sesión para practicar:  
 [Sesión L1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-SOLUCIONES)   
-[Sesión L2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/SOLUCIONES-a-los-ejercicios#soluciones-l2)  
+[Sesión L2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-SOLUCIONES)  
 [Sesión L3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/SOLUCIONES-a-los-ejercicios#soluciones-l3)  
 [Sesión L4](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-2:-Soluciones-a-los-ejercicios#soluciones-l4)  
 [Sesión L5](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-2:-Soluciones-a-los-ejercicios#soluciones-l5)  
