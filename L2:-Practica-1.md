@@ -931,6 +931,7 @@ Comprueba el resultado para los valores de las variables: a=2, b=4, c=6, d=8, e=
 4. ¿Cuál es el valor del byte de la posición de memoria 0x00400015
 
 5. ¿Cuántos bytes de memoria ocupa este programa?
+([Ver solución](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-SOLUCIONES#ejercicio-5))  
 
 ## Ejercicio 6
 
