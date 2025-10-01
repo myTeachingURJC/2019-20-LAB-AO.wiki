@@ -30,7 +30,11 @@ Solución a los ejercicios de la [Sesión L2](https://github.com/myTeachingURJC/
 
 2. El programa tiene **5 instrucciones**. Cada instrucción ocupa **4 bytes**. Por tanto, su tamaño es de 5 * 4 = **20 bytes** 
 
-3. Tabla
+3. Para completar la tabla sólo hay que mirar en la columna que pone **Address**. Esa columna nos indica las direcciones donde se almacena cada una de las instrucciones. Como las instrucciones son **siempre** de 4 bytes (32-bits) estas direcciones siempre serán **múltiplos de 4**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/Soluciones/Ej-01-02.png)  
+
+Así es como queda la tabla que nos piden:
 
 |  Direccion (alineada) | Instrucción en código máq. |
 |-----------------------|----------------------------|
