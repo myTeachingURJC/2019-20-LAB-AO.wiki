@@ -126,6 +126,7 @@ bucle:
 
 # Ejercicio 3
 
+([Ver enunciado](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-Practica-1#ejercicio-3))  
 1. Programa que calcula la **sucesión de Fibonacci**:
 
 ```asm
