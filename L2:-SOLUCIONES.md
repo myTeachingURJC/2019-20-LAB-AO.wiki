@@ -158,7 +158,7 @@ bucle:
 
 3. Esta implementación del programa tiene **6 instrucciones**. La tuya puede tener un número diferente
 
-4. Como tiene ***6 instrucciones**, y cada instrucción ocupa **4 bytes**, el **tamaño del programa** es de 6 * 4 = **24 Bytes**
+4. Como tiene **6 instrucciones**, y cada instrucción ocupa **4 bytes**, el **tamaño del programa** es de 6 * 4 = **24 Bytes**
 
 5. **Tabla** con el código máquina:
 
