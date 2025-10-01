@@ -24,6 +24,49 @@ Solución a los ejercicios de la [Sesión L2](https://github.com/myTeachingURJC/
 # Ejercicio 1
 
 ([Ver enunciado](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-Practica-1#ejercicio-1))  
+1. El programa [suma-enteros.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L02/download/suma-enteros.s) tiene **5 instrucciones** en código máquina. Para comprobarlo hay que **ensamblar** el programa y contar el número de filas de la columna que pone **Code**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-2/ej-01-1.png)
+
+2. El programa tiene **5 instrucciones**. Cada instrucción ocupa **4 bytes**. Por tanto, su tamaño es de 5 * 4 = **20 bytes** 
+
+3. Tabla
+
+|  Direccion (alineada) | Instrucción en código máq. |
+|-----------------------|----------------------------|
+|   0x00400000          |  00000293                  |
+|   0x00400004          |  00000313                  |
+|   0x00400008          |  00128293                  |
+|   0x0040000c          |  00530333                  |
+|   0x00400010          |  ff9ff06f                  |
+
+4. Tabla
+
+|  Dirección |  Byte  |
+|------------|--------|
+| 0x004000| 93 |
+| 0x004001| 02 |
+| 0x004002| 00 |
+| 0x004003| 00 |
+| 0x004004| 13 |
+| 0x004005| 03 |
+| 0x004006| 00 |
+| 0x004007| 00 |
+| 0x004008| 93 |
+| 0x004009| 82 |
+| 0x00400a| 12 |
+| 0x00400b| 00 |
+| 0x00400c| 33 |
+| 0x00400d| 03 |
+| 0x00400e| 53 |
+| 0x00400f| 00 |
+| 0x004010| 6f |
+| 0x004011| f0 |
+| 0x004012| 9f |
+| 0x004013| ff |
+
+5. El valor obtenido es de 325
+
 
 # Ejercicio 2
 
