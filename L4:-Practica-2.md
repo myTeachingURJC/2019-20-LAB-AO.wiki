@@ -104,7 +104,7 @@ bucle:
 	addi x5, x5, 1
 	
 	#-- Repetir
-	b bucle
+	j bucle
 	
 ```
 
@@ -167,7 +167,7 @@ Para **escribir** en este **puerto de salida** necesitamos almacenar en un regis
 	#-- Ya no hacemos nada mas
 	#-- Terminamos con un bucle infinito (porque en el RISC-V de la FPGA
 	#-- no hay un Sistema operativo)	
-stop:   b stop
+stop:   j stop
 ```
 
 Para acceder al puerto de salida definimos el **identificador LEDS**, asociado a la **dirección**. Somos humanos, trabajamos mejor con letras que con números. También definimos otro identificador para el valor a enviar: **VALOR**
@@ -177,7 +177,7 @@ El programa funcionaría igual sin estos identificadores, sin embargo es una **b
 Fíjate en el **final del programa**. En vez de terminar como normalmente hacemos, invocando a las instrucciones "mágicas" de terminación, que veremos más adelante, usamos un **bucle infinito** que **no hace nada**
 
 ```asm
-stop:   b stop
+stop:   j stop
 ``` 
 
 Está hecho así para que el **mismo código** nos sirva tanto para probarlo en el **simulador**, como para probarlo en el **sistema real**. En este último **NO** tenemos un **sistema operativo**, y las instrucciones de terminación no tienen efecto. Por ello, para "detener" el procesador y que no siga ejecutando instrucciones lo metemos en este bucle infinito
@@ -312,7 +312,7 @@ El programa es exactamente igual que el que hemos usado para sacar un valor por 
 	#-- Ya no hacemos nada mas
 	#-- Terminamos con un bucle infinito (porque en el RISC-V de la FPGA
 	#-- no hay un Sistema operativo)	
-stop:   b stop
+stop:   j stop
 ```
 Para probarlo **ensamblamos** el programa y arrancamos la herramienta de los displays. Apretamos el **botón** que pone **connect to program**
 
@@ -351,7 +351,7 @@ Para enviar un **valor** a un **puerto de salida**, donde hay por ejemplo unos L
       li x5, 0xFFFF0000  #-- Meter la direccion de mapeo de los leds en x5
       li x6, 0xAA   #-- Valor a enviar a los LEDs
       sw x6, 0(x5)  #-- Sacar el valor por los LEDs
-stop: b stop #-- Bucle infinito
+stop: j stop #-- Bucle infinito
 ```
 
 ¿Cómo lo podríamos hacer desde un programa en C?
