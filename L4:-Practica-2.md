@@ -481,7 +481,7 @@ Todavía no sabemos hacer bucles así que hazlo igual que en el ejercicio anteri
 
 # Notas para el profesor
 
-* Título informal de la clase: "¡Hey! ¡Que estoy vivo!"
+* Título informal de la clase: "¡Ey! ¡Que estoy vivo!"
 * Situación: Año 3000. Científico extraordinario que encuentra la cura del cáncer... pero está a punto de morir... Guaran su cerebro en un envase, con soporte de vida: que le proporciona alimento, etc...  PERO NO TENEMOS SENTIDOS: No podemos captar la realidad... PERO LO PEOR... No podemos comunicarnos con nadie...
 * Un computador, por MUY INTELIGENTE QUE SEA, por muchas cosas que haga... si no se comunica con el exterior no vale para nada...
 * Necesitamos al menos, un mecanismo mínimo para enviar información al exterior, desde nuestra CPU... Ese es nuestro objetivo de hoy
