@@ -86,7 +86,7 @@ bucle:
 	addi x5, x5, INC
 	
 	#-- Bucle infinito
-	b bucle
+	j bucle
 ```
  
 #### Ejercicio 2
@@ -208,7 +208,7 @@ bucle:
 	addi x5, x5, INC
 	
 	#-- Repetir bucle
-	b bucle
+	j bucle
 ```
 
 Al **simularlo paso a paso** vemos cómo la ventana inferior cambia y nos muestra la **zona de E/S** (MMIO). Ahí está nuestro contador, incrementándose de 10 en 10
@@ -246,7 +246,7 @@ bucle:
 	addi x5, x5, INC
 	
 	#-- Repetir bucle
-	b bucle
+	j bucle
 ```
 
 Lo **ensamblamos** y lo **ejecutamos paso a paso**. Observamos cómo se van **encendido los segmentos** del display
@@ -630,7 +630,7 @@ repetir:
 	lw x10, E10(x5)
 	sw x10, 0(x6)
 	
-	b repetir
+	j repetir
 ```
 
 Lo **simulamos** a **baja velocidad** (3 instrucciones por segundo) y vemos la cuenta atrás...
@@ -707,7 +707,7 @@ repetir:
 	lw x10, E6(x5)
 	sw x10, 0(x6)
 	
-	b repetir
+	j repetir
 ```
 
 Este es el aspecto que tiene la **animación** al ejecutar el programa a **baja velocidad**:
