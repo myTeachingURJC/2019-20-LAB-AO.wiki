@@ -48,6 +48,7 @@ Conseguirás este bonus si has obtenido la máxima puntuación (programa perfect
 
 ## Solución al programa
 
+* **FICHERO**: calculo.s  (ESPECIFICACIONES)
 
 ```asm
 # -- Calcular la expresion: f=2a + b -4
