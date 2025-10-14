@@ -1,0 +1,144 @@
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-12-11-Examen-practicas-ASA2/Portada/Portada.png)
+
+# Examen Parcial 1: 2025-10-10. Teleco
+
+* **Tiempo**: 50 minutos 
+* **Descripción**: Examen Parcial 1. Laboratorio. Grados de Telecomunicaciones
+* **Fecha**: 2025/Oct/10
+* **Temario**: Sesiones L1-L4
+  
+## Contenido
+
+* [Enunciado](#enunciado)  
+  * [Test (5 Ptos)](#test-5-ptos)  
+  * [Programa (5 Ptos)](#programa-5-ptos)  
+* [Solución al programa](#soluci%C3%B3n-al-programa)  
+* [Evaluación](#evaluaci%C3%B3n)  
+  * [Test automático](#test-autom%C3%A1tico)  
+* [Autores](#autores)
+* [Licencia](#licencia)
+* [Enlaces](#enlaces)
+
+## Enunciado
+
+El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** y un **programa**
+
+### Test (5 ptos)
+
+* Realizado a través de Aula virtual
+* 10 preguntas tipo test
+* Las respuesats incorrectas restan un 25% del valor de la pregunta
+* Solución disponible en Aula virtual
+
+### Programa (5 ptos)
+
+Escribe un programa en ensamblador del RISC-V, en el fichero **calculo.s**, que calcule la siguiente expresión:
+
+```
+f = 2a + b - 4
+```
+
+Donde a, b y f son VARIABLES situadas en memoria, en ese orden: Primero a, luego b y la última f. Inicialmente a=10 y b=20. El programa debe leer estas variables, calcular la expresión y almacenar el resultado en la variable f en memoria
+
+
+## BONUS
+
+Conseguirás este bonus si has obtenido la máxima puntuación (programa perfecto) y si tu programa tiene 10 instrucciones o menos
+
+
+## Solución al programa
+
+
+```asm
+# -- Calcular la expresion: f=2a + b -4
+# -- Evaluarla para los valores a=10, b=20
+
+	.data
+a:	.word 10   #-- Variable a: primera posicion (ESPECIFICACION)
+	.word 20   #-- Variable b: segunda posicion (ESPECIFICACION)
+	.word 0    #-- Variable c: tercera posicion (ESPECIFICACION)
+	
+	.text
+	
+	#-- f   = 2a  +  b - 4
+	#-- x10 = 2x5 + x6 - 4
+	
+	#------- Lectura de la variable a
+	#-- x5 = a
+	#-- Obtener la direccion de a
+	la x1, a
+	
+	#-- Leer a
+	lw x5, 0(x1)
+	
+	#------- Lectura de la variable b
+	#-- x6 = b
+	lw x6, 4(x1)
+	
+	#-- Evaluacion de la funcion
+	#-- x10 = 2x5 (f=2a)
+	add x10, x5, x5
+	
+	#-- f = (2a) + b
+	add x10, x10, x6
+	
+	#-- f = (2a + b) - 4
+	addi x10, x10, -4
+	
+	#--- Almacenamiento de la variable f en memoria
+	sw x10, 8(x1)
+	
+	#-- Terminar
+	li a7, 10
+	ecall	
+```
+Este programa tiene **10 instrucciones**. ¡Cumple el Bonus! 🏅
+
+## Evaluación
+
+La **evaluación** del programa se hace en **dos fases**:
+
+* **Funcionalidad** (2.5 ptos): Se comprueba si el programa funciona, y si **cumple con las especificaciones** (Nombre del fichero correcto, ensablado sin errores, sin errores en tiempo de ejecución, resultado correcto, variables definidas en sus posiciones de memoria especificadas, etc). Esto se hace mediante un **script de test**, que automatiza el proceso. Se quitan puntos según los **errores** encontrados:
+  * Violación de especificaciones: -0.5
+  * Programa no ensambla: -0.5
+  * Error en tiempo de ejecución al pasar las pruebas: Runtime error: -0.5
+  * Retraso en la entrega: -0.5 
+  * No hay segmento de código: -0.5  
+  * Variable no contiene el valor correcto: -0.5
+  * El programa no termina (-0.5): No se llama al servicio exit del sistema operativo para terminar el programa de forma controlada
+
+
+* **Código** (2.5 ptos): Se inspecciona visualmente cómo está hecho el código: código limpio, claro, con comentarios, instrucciones correctas, fallos de programación, etc... Se restan puntos por **errores** encontrados en el código:
+  * No hay instrucción sw para escribir en variable (-0.5)
+  * Registros inicializados con CONSTANTES cuando el enunciado pide leerlos de memoria (variables) (-0.5)
+  * Código sin sentido (-0.5): Se ha introducido una instrucción, o directiva, que no tiene relación con el enunciado y no se da una explicación explícita de porqué se ha puesto
+  * Comentario contradictorio (-0.5): La instrucción hace una cosa, pero en los comentarios se indica otra distinta
+  * Comentarios no coherentes (-0.5): Se indica algo en los comentarios que no tiene nada que ver con el código que se está escribiendo
+  * Uso de un registro NO inicializado (-0.5)
+  * Violacion de especificaciones (-0.5)
+  * Dato inventado (-0.5). El código añade algo, o supone algo que no tiene sentido según lo que dice el enunciado
+  * Error en calculos (-0.5)
+  * No hay comentarios, o son muy escasos (-0.5)
+
+### TEST automático
+
+El script de test está disponible, por si quieres probarlo con tus programas para practicar
+
+ 🚧TODO 🚧
+
+
+# Autores
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Enlaces
+
+* [Documentación de la ABI del RISCV](https://github.com/riscv/riscv-elf-psabi-doc/blob/master/riscv-elf.md)
+* [Simulador RARS, en github](https://github.com/TheThirdOne/rars)
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
