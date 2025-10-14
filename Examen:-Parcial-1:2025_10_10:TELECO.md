@@ -38,7 +38,7 @@ Escribe un programa en ensamblador del RISC-V, en el fichero **calculo.s**, que 
 f = 2a + b - 4
 ```
 
-Donde a, b y f son VARIABLES situadas en memoria, en ese orden: Primero a, luego b y la última f. Inicialmente a=10 y b=20. El programa debe leer estas variables, calcular la expresión y almacenar el resultado en la variable f en memoria
+Donde `a`, `b` y `f` son **VARIABLES** situadas en memoria, en ese orden: Primero `a`, luego `b` y la última `f`. Inicialmente `a`=10 y `b`=20. El programa debe leer estas variables, calcular la expresión y almacenar el resultado en la variable `f` en memoria
 
 
 ## BONUS
