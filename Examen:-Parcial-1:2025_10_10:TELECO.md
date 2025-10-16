@@ -134,15 +134,51 @@ Para comprobar tu solución sigue estas instrucciones:
 
 La estructura queda así:
 ```
-Parcial1/
-├── calculo.s
-└── arquibot-0.1
-    └── test.py
+.
+└── Parcial1
+    ├── arquibot-0.1
+    │   ├── 2025-10-10-P1-run.py
+    │   └── arquibot
+    │       ├── ansi.py
+    │       ├── rars.py
+    │       └── util.py
+    └── calculo.s
 ```
 
+Ejecutamos el script **2025-10-10-P1-run.py**:
 
+```bash
+obijuan@JANEL:~/tmp/Parcial1/arquibot-0.1$ ./2025-10-10-P1-run.py 
+────────────────────────────────────────
+ARQUI-BOT
+────────────────────────────────────────
+> ❌️ RARS no existe
+  > Descargando RARS
+  > OK! 
 
- 🚧TODO 🚧
+> ✅️ RARS EXISTE
+> ✅️ ../calculo.s existe
+> Probando: ../calculo.s
+> Ejecutando: java -jar rars1_6.jar x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13 x14 x15 x16 x17 x18 x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30 x31 nc me ic 10000 dump 0x10010000-0x10010010 HexText data.hex dump .text HexText text.hex ../calculo.s
+> ✅️ data.hex generado
+> ✅️ text.hex generado
+> ✅️ El programa termina llamando a EXIT
+> ✅️ a: 0xa
+> ✅️ b: 0x14
+> ✅️ f: 0x24
+> Instrucciones totales: 10
+> Ciclos de ejecución: 9
+> Comprobando BONUS...
+  > ✅️ Máximo de 10 instrucciones
+  > 🎖️  BONUS CONSEGUIDO!!!
+────────────────────────────────────────
+
+Pulsa ENTER...
+```
+
+Primero comprueba si en el directorio está el fichero rars_1.6.jar. Si no es así, el script de test se lo baja del repositorio. A continuación analiza el fichero `calculo.s` y muestra en la salida los resultados
+
+El script es muy básico, y no detecta toda la casuistica, pero sí permite detectar las **violaciones de las ESPECIFICACIONES**
 
 
 # Autores
@@ -156,6 +192,7 @@ Parcial1/
 
 # Enlaces
 
+* [Arquitbot](https://github.com/Obijuan/arquibot)  
 * [Documentación de la ABI del RISCV](https://github.com/riscv/riscv-elf-psabi-doc/blob/master/riscv-elf.md)
 * [Simulador RARS, en github](https://github.com/TheThirdOne/rars)
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
