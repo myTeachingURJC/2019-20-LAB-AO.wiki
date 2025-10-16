@@ -129,8 +129,18 @@ Para comprobar tu solución sigue estas instrucciones:
 
 1. **Descarga** este fichero: [arquibot-0.1.zip](https://github.com/Obijuan/arquibot/releases/download/v0.1/arquibot-0.1.zip)  
 2. Crea un directorio donde se realizarán las pruebas. Por ejemplo Parcial1
-3. Pon en ese directorio el programa realizado: `calculo.s`, o puedes bajarte el fichero ya solucionado:  [calculo.s]() 
- 
+3. Pon en ese directorio el programa realizado: `calculo.s`, o puedes bajarte el fichero ya solucionado:  [calculo.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2025-10-10-P1-Teleco/calculo.s)  
+4. Descomprime en ese directorio el fichero arquibot-01.zip
+
+La estructura queda así:
+```
+Parcial1/
+├── calculo.s
+└── arquibot-0.1
+    └── test.py
+```
+
+
 
  🚧TODO 🚧
 
