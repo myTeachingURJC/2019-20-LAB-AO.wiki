@@ -123,7 +123,14 @@ La **evaluación** del programa se hace en **dos fases**:
 
 ### TEST automático
 
-El script de test está disponible, por si quieres probarlo con tus programas para practicar
+Para comprobar la funcionalidad se utiliza la herramienta [Arquibot](https://github.com/Obijuan/arquibot), que son un conjunto de programas **python** que ejecutan el simulador RARS en línea de comando y comprueban el funcionamiento correcto del programa en ensamblador entregado por el estudiantado
+
+Para comprobar tu solución sigue estas instrucciones:
+
+1. **Descarga** este fichero: [arquibot-0.1.zip](https://github.com/Obijuan/arquibot/releases/download/v0.1/arquibot-0.1.zip)  
+2. Crea un directorio donde se realizarán las pruebas. Por ejemplo Parcial1
+3. Pon en ese directorio el programa realizado: `calculo.s`, o puedes bajarte el fichero ya solucionado:  [calculo.s]() 
+ 
 
  🚧TODO 🚧
 
