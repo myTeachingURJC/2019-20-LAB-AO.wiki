@@ -103,7 +103,7 @@ inicio:
 	#inicializamos 
 	li x2, 1  #contador del segmento, inicializado a 1 (segmento A)
 	li x3, 0  #acumulador segmentos encendidos display derecho (empezamos por todo apagado)
-        li x5, SEG_A_F   #acumulador segmentos encendidos display izquierdo (empezamos por A a F encendidos)
+	li x5, SEG_A_F   #acumulador segmentos encendidos display izquierdo (empezamos por A a F encendidos)
         
 cont:
 	sb x3, DISP_R(x1)
