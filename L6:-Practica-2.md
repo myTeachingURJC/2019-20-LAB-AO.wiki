@@ -720,7 +720,7 @@ bucle:
 	#-- Leer la tecla
 	lb t2, KEY_RD(t0)
 	
-	b bucle
+	j bucle
 ```
 
 Para **probarlo** lo **ensamblamos**, y **bajamos la velocidad** (si está a su máxima velocidad el teclado NO funcionará). Le damos al **play** y nos fijamos en el **registro t2**. Cuando no hay ninguna tecla apretada, su valor es **0**. Cuando hay una tecla pulsada (la tecla está en verde) veremos su código
