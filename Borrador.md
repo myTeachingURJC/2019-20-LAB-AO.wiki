@@ -1,13 +1,15 @@
 # RV32I: Lista completa de instrucciones
 
-| Instruccion           | Tipo |Funcionamiento           |
-|-----------------------|------|-------------------------|
-| lui rd, imm20         | U    | rd = imm << 12)         |
-| auipc rd, imm20       | U    | rd = pc + (imm << 12)   |
-| addi rd, rs1, imm12   | I    | rd = rs1 + ext(imm12)   |
-| slti rd, rs1,imm12    | I    | rd = rs1 < ext(imm12)   |
-| sltiu rd, rs1, imm12  | I    | rd = rs1 < ext(imm12)   |
-| xori rd, rs1, imm12   | I    | rd = rs1 ^ ext(imm12)   |
+| n  | Instruccion           | Tipo |Funcionamiento           |
+|----|-----------------------|------|-------------------------|
+| 1  | lui rd, imm20         | U    | rd = imm << 12)         |
+| 2  | auipc rd, imm20       | U    | rd = pc + (imm << 12)   |
+| 3  | addi rd, rs1, imm12   | I    | rd = rs1 + ext(imm12)   |
+| 4  | slti rd, rs1,imm12    | I    | rd = rs1 < ext(imm12)   |
+| 5  | sltiu rd, rs1, imm12  | I    | rd = rs1 < ext(imm12)   |
+| 6  | xori rd, rs1, imm12   | I    | rd = rs1 ^ ext(imm12)   |
+| 7  | ori rd,rs1,imm        | I    | rd = rs1 | ext(imm12)   |
+
 
 
 
