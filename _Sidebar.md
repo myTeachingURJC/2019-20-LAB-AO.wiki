@@ -34,10 +34,11 @@
 
 ### P6: 🚧 TODO 🚧
 
+* [Borrador](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Borrador)  
 * RV32I: Lista completa de instrucciones
 * Los registros de estado y control (CSR)
 * Interrupciones y excepciones
-* [Borrador](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Borrador)  
+
 
 
 ### SOLUCIONES  
