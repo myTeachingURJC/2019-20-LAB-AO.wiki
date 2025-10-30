@@ -32,6 +32,14 @@
 
 [VÍDEO DE DESPEDIDA](https://www.youtube.com/watch?v=_rgiGgKmmjo&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=53)
 
+### P6: 🚧 TODO 🚧
+
+* RV32I: Lista completa de instrucciones
+* Los registros de estado y control (CSR)
+* Interrupciones y excepciones
+* [Borrador]()  
+
+
 ### SOLUCIONES  
 Soluciones a los ejercicios planteados en cada sesión para practicar:  
 [Sesión L1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-SOLUCIONES)   
