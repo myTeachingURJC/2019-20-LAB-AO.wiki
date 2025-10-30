@@ -14,6 +14,7 @@
 | 9  | slli rd,rs1,shamt     | I    | rd = rs1 << shamt       |
 | 10 | srli rd,rs1,shamt     | I    | rd = rs1 >>u shamt      |
 | 11 | srai rd,rs1,shamt     | I    | rd = rs1 >>s shamt      |
+|──  |──────────             |──    |──────────────           |
 | 12 | add rd,rs1,rs2        | R    | rd = rs1 + rs2          |
 
 
