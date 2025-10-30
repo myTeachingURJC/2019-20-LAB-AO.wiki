@@ -7,7 +7,7 @@
 | addi rd, rs1, imm12   | I    | rd = rs1 + ext(imm12)   |
 | slti rd, rs1,imm12    | I    | rd = rs1 < ext(imm12)   |
 | sltiu rd, rs1, imm12  | I    | rd = rs1 < ext(imm12)   |
-| xori rd, rs1, imm     | I    | rd = rs1 ^ ext(imm12)   |
+| xori rd, rs1, imm12   | I    | rd = rs1 ^ ext(imm12)   |
 
 
 
