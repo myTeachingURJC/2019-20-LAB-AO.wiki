@@ -16,6 +16,16 @@
 | 11 | srai rd,rs1,shamt     | I    | rd = rs1 >>s shamt      |
 |──  |──────────             |──    |──────────────           |
 | 12 | add rd,rs1,rs2        | R    | rd = rs1 + rs2          |
+| 13 | sub rd,rs1,rs2        | R    | rd = rs1 - rs2          |
+| 14 | sll rd,rs1,rs2        | R    | rd = rs1 << rs2         |
+| 15 | slt rd,rs1,rs2        | R    | rd = rs1 <s rs2         |
+| 16 | sltu rd,rs1,rs2       | R    | rd = rs1 <u rs2         |
+| 17 | xor rd,rs1,rs2        | R    | rd = rs1 ^ rs2          |
+| 18 | srl rd,rs1,rs2        | R    | rd = rs1 >>u rs2        |
+| 19 | sra rd,rs1,rs2        | R    | rd = rs1 >>s rs2        |
+| 20 | or rd,rs1,rs2         | R    | rd = rs1 | rs2          |
+| 21 | and rd,rs1,rs2        | R    | rd = rs1 & rs2          |
+|──  |──────────             |──    |──────────────           |
 
 
  
