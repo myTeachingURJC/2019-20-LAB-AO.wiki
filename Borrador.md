@@ -4,12 +4,23 @@
 |----|-----------------------|------|-------------------------|
 | 1  | lui rd, imm20         | U    | rd = imm << 12)         |
 | 2  | auipc rd, imm20       | U    | rd = pc + (imm << 12)   |
+|────|───────────────────────|──────|─────────────────────────|
 | 3  | addi rd, rs1, imm12   | I    | rd = rs1 + ext(imm12)   |
 | 4  | slti rd, rs1,imm12    | I    | rd = rs1 < ext(imm12)   |
 | 5  | sltiu rd, rs1, imm12  | I    | rd = rs1 < ext(imm12)   |
 | 6  | xori rd, rs1, imm12   | I    | rd = rs1 ^ ext(imm12)   |
 | 7  | ori rd,rs1,imm        | I    | rd = rs1 | ext(imm12)   |
+| 8  | andi rd,rs1,imm       | I    | rd = rs1 & ext(imm12)   |
+| 9  | slli rd,rs1,shamt     | I    | rd = rs1 << shamt       |
+| 10 | srli rd,rs1,shamt     | I    | rd = rs1 >>u shamt      |
+| 11 | srai rd,rs1,shamt     | I    | rd = rs1 >>s shamt      |
+| 12 | add rd,rs1,rs2        | R    | rd = rs1 + rs2          |
 
+
+ 
+
+
+    
 
 
 
