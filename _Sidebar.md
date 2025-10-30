@@ -37,7 +37,7 @@
 * RV32I: Lista completa de instrucciones
 * Los registros de estado y control (CSR)
 * Interrupciones y excepciones
-* [Borrador]()  
+* [Borrador](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Borrador)  
 
 
 ### SOLUCIONES  
