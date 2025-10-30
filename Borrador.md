@@ -26,9 +26,7 @@
 | 20 | or rd,rs1,rs2         | R    | rd = rs1 | rs2          |
 | 21 | and rd,rs1,rs2        | R    | rd = rs1 & rs2          |
 |──  |──────────             |──    |──────────────           |
-
-
- 
+| 22 | lb rd,offset(rs1)     | L    | rd = ext(M[rs1 + ext(offset)]) |
 
 
     
