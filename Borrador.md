@@ -1,5 +1,11 @@
 # RV32I: Lista completa de instrucciones
 
+| Instruccion    | Funcionamiento           |
+|----------------|--------------------------|
+| lui rd, imm    | rd = imm << 12)          |
+| auipc rd, imm  |--> rd = pc + (imm << 12) |
+
+
 
 
 # Recursos
