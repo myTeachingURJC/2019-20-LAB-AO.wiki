@@ -413,8 +413,6 @@ Por lo demás, este código es **prácticamente igual** al del ejemplo anterior.
 
 ## Haciendo bucles
 
-🚧(TODO)🚧
-
 Las instrucciones de **salto condicional** nos permite hacer **bucles** que terminen cuando se **cumpla una condición de salida**
 
 ### Ejemplo: Imprimiendo los números de 1 al 10
@@ -482,9 +480,11 @@ while (t0 < MAX):
 
 Al **ejecutar** el programa, vemos los números del 1 al 10 impresos en la consola
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/bucle-01.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L07/bucle-01.png)
 
 ### Contando los caracteres de una cadena
+
+🚧(TODO)🚧
 
 Los bucles nos sirven para **recorrer cadenas**, detectando cuándo se llega al final. Esto lo sabemos porque su último elemento es el '\0'
 
