@@ -27,7 +27,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/RjooJ7liAAo/0.jpg)](https://www.youtube.com/watch?v=RjooJ7liAAo&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=23)
 
-### Vídeo 3/6: Instrucción b / jal
+### Vídeo 3/6: Instrucción j / jal
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
