@@ -56,7 +56,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 * [Introducción](#introducci%C3%B3n)  
 * [Saltos incondicionales](#saltos-incondicionales)  
   * [Salto hacia adelante](#salto-hacia-adelante)
-  * [Instrucción b](#instrucci%C3%B3n-b)  
+  * [Instrucción j](#instrucci%C3%B3n-j)  
   * [Juego de instrucciones comprimido](#juego-de-instrucciones-comprimido)  
   * [Salto hacia atrás](#salto-hacia-atr%C3%A1s)  
   * [Salto con offset-0: Bucle infinito en una instrucción](#salto-con-offset-0-bucle-infinito-de-una-instrucci%C3%B3n)  
@@ -134,12 +134,12 @@ En esta **animación** de la **ejecución paso a paso** del programa se ve más 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L07/jump-02.gif)
 
-### Instrucción b
+### Instrucción j
 
-La **instrucción b** es en realidad una **pseudoinstrucción**, que en el ejemplo 1 se traduce a la siguiente **instrucción básica**:
+La **instrucción j** es en realidad una **pseudoinstrucción**, que en el ejemplo 1 se traduce a la siguiente **instrucción básica**:
 
 ```asm
-jal x0, 0x08
+jal x0, 0x00000010
 ```
 Si activamos la **tabla de símbolos** en el ejemplo anterior, comprobamos que la etiqueta **salta** contiene la dirección **0x00400020**
 
