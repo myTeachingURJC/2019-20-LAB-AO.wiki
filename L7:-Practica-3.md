@@ -165,8 +165,6 @@ La codificación del offset en bytes no se usa en el código máquina para ahorr
 
 ### Salto hacia atrás
 
-🚧(TODO)🚧
-
 También se pueden realizar **saltos hacia atrás**, retrocediendo hacia direcciones más bajas de memoria, como se muestra en este **ejemplo**. El programa principal inicializa los registro **t0** y **t1** con los valores **0** y **2** respectivamente. Incrementa t0 en uno, t1 en dos y **salta** dos instrucciones **hacia atrás** para repetir el proceso.  El ciclo se repite indefinidamente hasta que paramos el simulador o apagamos el microprocesador real. Se denomina **bucle infinito** (y es algo que se debe evitar. El control siempre hay que devolvérselo al sistema operativo)
 
 ```asm
@@ -189,11 +187,13 @@ bucle:
 	
 	#-- Repetir el bucle (infinitas veces)
 	#-- Salto hacia atras
-	b bucle
+	j bucle
 	
 	#-- Como es un bucle infinito
 	#-- El codigo que hay aqui nunca se ejecuta
 ```
+
+🚧(TODO)🚧
 
 En esta **animación** se muestra el programa en funcionamiento. El micro ejecuta las instrucciones, una detrás de otra. Al llegar a la última **retrocede 2 instrucciones**, y continúa ejecutando
 
