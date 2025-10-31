@@ -130,7 +130,6 @@ De esta forma, al **ejecutar el programa**, observamos que los valores de **t0**
 
 En esta **animación** de la **ejecución paso a paso** del programa se ve más claramente **el salto** que hace el microprocesador
 
-🚧(TODO)🚧
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L07/jump-02.gif)
 
@@ -143,7 +142,9 @@ jal x0, 0x00000010
 ```
 Si activamos la **tabla de símbolos** en el ejemplo anterior, comprobamos que la etiqueta **salta** contiene la dirección **0x00400020**
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-02.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L07/jump-03.png)
+
+🚧(TODO)🚧
 
 El **funcionamiento** de la **instrucción b** se muestra en este dibujo, donde se ha representado el **mapa de memoria** correspondiente al programa anterior (ejemplo 1)
 
