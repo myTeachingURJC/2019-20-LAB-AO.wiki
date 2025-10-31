@@ -521,7 +521,7 @@ bucle:
 	addi t0, t0, 1
 	
 	#-- Repetir
-	b bucle
+	j bucle
 	
 	
 	#-- Se ha alcanzado el final de la cadena
@@ -549,7 +549,6 @@ Al ejecutar el programa obtenemos **16**, que es efectivamente la longitud de la
 
 ## Actividades NO guiadas
 
-🚧(TODO)🚧
 
 **Escribe** muchos programas. Pruébalos. Modifícalos. Piensa en todos los casos posibles. Piensa qué ocurriría si.... Es la única manera de **dominar la programación**. Lo más importante, la clave de todo, es **aprender a pensar**. Es aprender a resolver problemas nuevos
 
