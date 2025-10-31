@@ -337,7 +337,6 @@ En esta **animación** se muestra el funcionamiento. Primero se asigna el mismo 
 
 ### Comprobando si dos registros son diferentes
 
-🚧(TODO)🚧
 
 La condición de que **dos registros sean diferentes** se comprueba con la **instrucción bne** que realiza un salto si NO son iguales. Es justo la **contraria** de beq
 
@@ -387,7 +386,7 @@ msg_diferentes:  .string "DIFERENTES\n"
 	ecall
 	
 	#-- Ir al PUNTO DE SALIDA
-	b fin
+	j fin
 	
 	#-- Son diferentes
 diferentes:
@@ -402,6 +401,8 @@ fin:
 	li a7, EXIT
 	ecall
 ```
+
+🚧(TODO)🚧
 
 La **instrucción clave** es:
 
