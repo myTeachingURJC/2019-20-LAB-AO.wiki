@@ -402,8 +402,6 @@ fin:
 	ecall
 ```
 
-🚧(TODO)🚧
-
 La **instrucción clave** es:
 
 ```asm
@@ -414,6 +412,8 @@ Si los registros **t0** y **t1** son diferentes, salta a ejecutar el código sit
 Por lo demás, este código es **prácticamente igual** al del ejemplo anterior. El mismo programa se puede implementar de múltiples maneras
 
 ## Haciendo bucles
+
+🚧(TODO)🚧
 
 Las instrucciones de **salto condicional** nos permite hacer **bucles** que terminen cuando se **cumpla una condición de salida**
 
