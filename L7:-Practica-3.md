@@ -197,11 +197,11 @@ En esta **animación** se muestra el programa en funcionamiento. El micro ejecut
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L07/jump-05.gif)
 
-🚧(TODO)🚧
-
 En la **tabla de símbolos** podemos ver la dirección asignada a la **etiqueta bucle**: 0x00400008
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-05.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L07/jump-06.png)
+
+🚧(TODO)🚧
 
 Si observamos la **instrucción de salto** que se ha generado, es:
 
