@@ -132,7 +132,7 @@ En esta **animación** de la **ejecución paso a paso** del programa se ve más 
 
 🚧(TODO)🚧
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-01.gif)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L07/jump-02.gif)
 
 ### Instrucción b
 
