@@ -659,7 +659,7 @@ Esta es una **animación** con el **funcionamiento** del programa:
 
 Alguien ha escrito un programa en el simulador RARs, que al ensamblarlo produce este **segmento de código**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/Ej10-1.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L07/Ej10-1.png)
 
 1. La primera instrucción es un **salto**. ¿A qué dirección se realiza este salto?  
 2. ¿Cuál es, por tanto, la **instrucción** que se ejecuta tras el jal?  
