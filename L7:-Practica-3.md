@@ -214,7 +214,6 @@ El offset se interpreta como un **número con signo**. Como el salto es **hacia 
 
 Los **offsets** de las instrucciones de salto los podemos convertir fácilmente de hexadecimal a decimal con signo con la opción **hexadecimal Values** 
 
-🚧(TODO)🚧
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L07/jump-08.png)
 
@@ -235,7 +234,9 @@ inf:	b inf
 
 El programa sólo tiene **una instrucción**, que se sitúa al comienzo del **segmento de código**. Por tanto, la **etiqueta inf** tiene ese mismo valor: **0x00400000**
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-07.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L07/jump-09.png)
+
+🚧(TODO)🚧
 
 La instrucción de salto generada tiene **offset 0**:
 
