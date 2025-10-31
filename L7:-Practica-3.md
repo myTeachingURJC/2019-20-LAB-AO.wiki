@@ -331,13 +331,13 @@ Al **ejecutarlo** vemos que en la consola aparece la cadena **IGUALES**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L07/beq-01.png) 
 
-🚧(TODO)🚧
-
 En esta **animación** se muestra el funcionamiento. Primero se asigna el mismo valor a ambos registros, y se comprueba que se obtiene la cadena "IGUALES". Luego se vuelve a ejecutar pero colocando valores diferentes: ahora aparece la cadena "DIFERENTES"
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/beq-02.gif)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L07/beq-02.gif)
 
 ### Comprobando si dos registros son diferentes
+
+🚧(TODO)🚧
 
 La condición de que **dos registros sean diferentes** se comprueba con la **instrucción bne** que realiza un salto si NO son iguales. Es justo la **contraria** de beq
 
