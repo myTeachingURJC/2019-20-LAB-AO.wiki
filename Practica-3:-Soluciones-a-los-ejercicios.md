@@ -89,7 +89,7 @@ msg_num:	.string "Introduce un numero: "
 	li a7, PRINT_STRING
 	ecall
 	
-	b fin
+	j fin
 
 	#-- Son iguales
 iguales:
@@ -154,7 +154,7 @@ msg_num:	.string "Introduce un numero: "
 	li a7, PRINT_STRING
 	ecall
 	
-	b fin
+	j fin
 
 	#-- Son diferentes
 diferentes:
@@ -225,7 +225,7 @@ menu:
 	ecall
 	
 	#-- volver el menu
-	b menu
+	j menu
 	
 	#-- Opcion 1:  Incrementar el contador e imprimir su valor
 opcion1:
@@ -243,7 +243,7 @@ opcion1:
 	ecall
 	
 	#-- Volver al comienzo para sacar el menu
-	b menu
+	j menu
 	
 	#-- Opcion 2: Terminar
 opcion2:
@@ -337,7 +337,7 @@ bucle:
 	ecall
 	
 	#-- Repetir
-	b bucle
+	j bucle
 	
 fin_bucle:	
 	
@@ -403,7 +403,7 @@ bucle:
 	#-- Apuntar al siguiente caracter
 	addi t1, t1, 1
 	
-	b bucle
+	j bucle
 
 	#-- Hemos llegado al final de la cadena
 	#-- Imprimir su lognitud
@@ -477,7 +477,7 @@ msg_mayor: .string "n1 > n2"
 	ecall 
 	
 	#-- Terminar
-	b fin
+	j fin
 
 	
 menor:  #-- n1 es menor que n2
@@ -486,7 +486,7 @@ menor:  #-- n1 es menor que n2
 	ecall
 	
 	#-- Terminar
-	b fin
+	j fin
 	
 mayor: #-- n1 es mayor que n2
 	la a0, msg_mayor
@@ -534,7 +534,7 @@ bucle:
 	add t0, t0, a0
 	
 	#-- Pedir siguiente numero
-	b bucle
+	j bucle
 	
 imprimir_total:	
 
@@ -622,7 +622,7 @@ bucle:
 	mv t1, t3
 	
 	#-- Repetir
-	b bucle
+	j bucle
 	
 fin:	
 	#-- Terminar
@@ -703,7 +703,7 @@ continua:
 	#-- Pasar al siguiente caracter: Incrementar puntero
 	addi t0, t0, 1
 	
-	b bucle
+	j bucle
 	
 	#--- Imprimir el resultado
 fin_bucle:
@@ -914,7 +914,7 @@ bucle_pedir:
 	ecall
 	
 	#-- Terminar: saltar al punto de salida
-	b fin
+	j fin
 	
 no_valido:
 
@@ -925,7 +925,7 @@ no_valido:
 	ecall	
 	
 	#-- volver a pedir
-	b bucle_pedir
+	j bucle_pedir
 
 fin:		
 	#-- Terminar
@@ -1067,7 +1067,7 @@ next_car:
 	addi a0, a0, 1
 	
 	#-- Repetir
-	b next_car
+	j next_car
 	
 	
 imprimir:
@@ -1170,7 +1170,7 @@ next_car:
 	addi a0, a0, 1
 	
 	#-- Repetir
-	b next_car
+	j next_car
 	
 	
 imprimir:
@@ -1250,7 +1250,7 @@ bucle:
 	addi t0, t0, 1
 	
 	#-- Repetir
-	b bucle
+	j bucle
 
 
 	#------ Imprimir la cadena destino	
@@ -1325,7 +1325,7 @@ bucle:
 	addi a0, a0, 1
 	
 	#-- Repetir
-	b bucle
+	j bucle
 
 	
 fin:    #-- Hemos terminado
@@ -1406,7 +1406,7 @@ next:
 	addi a0, a0, 1
 	
 	#-- Repetir
-	b bucle
+	j bucle
 
 	
 fin:    #-- Hemos terminado
@@ -1475,7 +1475,7 @@ recorrer:
 	addi t1, t1, 1
 	
 	#--- bucle
-	b recorrer
+	j recorrer
 
 fin_recorrer:	
 	#-- Decrementar a1 en una unidad para que apunte al último
@@ -1508,7 +1508,7 @@ bucle:
 	addi t1, t1, -1
 	
 	#-- Repetir
-	b bucle
+	j bucle
 
 	
 fin:    #-- Hemos terminado
