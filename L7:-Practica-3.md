@@ -236,8 +236,6 @@ El programa sólo tiene **una instrucción**, que se sitúa al comienzo del **se
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L07/jump-09.png)
 
-🚧(TODO)🚧
-
 La instrucción de salto generada tiene **offset 0**:
 
 ```asm
@@ -304,7 +302,7 @@ msg_diferentes:  .string "DIFERENTES\n"
 	#-- Para terminar saltamos al codigo que hemos definido
 	#-- para terminar. RECUERDA: es conveniente que SOLO haya un 
 	#-- PUNTO DE SALIDA
-	b fin
+	j fin
 	
 	#-- Son iguales. Se imprime el mensaje IGUALES
 iguales:
@@ -331,7 +329,9 @@ Cuando **t0** y **t1** son **iguales**, el micro **ejecuta** las instrucciones q
 
 Al **ejecutarlo** vemos que en la consola aparece la cadena **IGUALES**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/beq-01.png) 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L07/beq-01.png) 
+
+🚧(TODO)🚧
 
 En esta **animación** se muestra el funcionamiento. Primero se asigna el mismo valor a ambos registros, y se comprueba que se obtiene la cadena "IGUALES". Luego se vuelve a ejecutar pero colocando valores diferentes: ahora aparece la cadena "DIFERENTES"
 
