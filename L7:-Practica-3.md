@@ -106,7 +106,7 @@ En este ejemplo le damos **los dos valores** testigo *0xCAFE* y *0xBACA* a los r
 	
 	#-- El procesador comienza a ejecutar
 	#-- las instrucciones etiquetadas como salta
-	b salta
+	j salta
 	
 	#-- "Salta" por encima de estas instrucciones,
 	#-- que NO se ejecutan
