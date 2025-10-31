@@ -157,8 +157,6 @@ Las instrucciones de salto realizan un **salto relativo**, en el que tienen un c
 
 ### Juego de instrucciones comprimido
 
-🚧(TODO)🚧
-
 La razón por la que el **offset** de los saltos se mide en **medias palabras** en el código máquina es porque el RISC-V tiene una **extensión**, conocida como **RV32C**, que implementa un **juego de instrucciones comprimido**. Algunas instrucciones comunes se codifican de forma que ocupen **16 bits**, en vez de 32. De esta forma, se pueden **comprimir** dos instrucciones en lo que antes ocupaba una, con lo que se consiguen ahorros de hasta un 25% en el tamaño de los programas. Puedes encontrar **más información** en este documento: [riscv-compressed-spec-v1.7.pdf](https://riscv.org/wp-content/uploads/2015/05/riscv-compressed-spec-v1.7.pdf)
 
 En esta asignatura **NO veremos** las instrucciones comprimidas
@@ -166,6 +164,8 @@ En esta asignatura **NO veremos** las instrucciones comprimidas
 La codificación del offset en bytes no se usa en el código máquina para ahorrarse un bit. Nunca se va a hacer un salto de un número impar de bytes, por lo que el bit de menor peso no se incluye, resultando en unidades de medias palabras (que son multiplos de 2)
 
 ### Salto hacia atrás
+
+🚧(TODO)🚧
 
 También se pueden realizar **saltos hacia atrás**, retrocediendo hacia direcciones más bajas de memoria, como se muestra en este **ejemplo**. El programa principal inicializa los registro **t0** y **t1** con los valores **0** y **2** respectivamente. Incrementa t0 en uno, t1 en dos y **salta** dos instrucciones **hacia atrás** para repetir el proceso.  El ciclo se repite indefinidamente hasta que paramos el simulador o apagamos el microprocesador real. Se denomina **bucle infinito** (y es algo que se debe evitar. El control siempre hay que devolvérselo al sistema operativo)
 
