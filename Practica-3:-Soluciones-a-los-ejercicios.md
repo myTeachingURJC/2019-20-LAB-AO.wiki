@@ -725,7 +725,7 @@ fin:
 
 #### Ejercicio 10
 
-1. En las **instrucciones de salto** del RISCV, el último argumento indica la **dirección relativa** de la **instrucción destino**, pero expresado en **"medias palabras"**. Nos está indicando que el salto se realizará 10 medias-palabras hacia adelante. Es decir, **5 instrucciones** hacia adelante. Como el *jal* está en la direcciónn 0x00400000, salta a la dirección 0x00400000 + 5 * 4 (5 palabras más adelante), que en hexadecimal es: 0x00400000 + 0x14 = **0x00400014**
+1. En las **instrucciones de salto** del RISCV, el último argumento indica la **dirección relativa** de la **instrucción destino**, que está expresado en **bytes**. Nos está indicando que el salto se realizará (0x14 = 20) 20 bytes hacia adelante. Es decir, **5 instrucciones** hacia adelante. Como el *jal* está en la direcciónn 0x00400000, salta a la dirección 0x00400000 + 0x14 (5 palabras más adelante), que en hexadecimal es: 0x00400000 + 0x14 = **0x00400014**
 
   Salta a la dirección **0x0040014**
 
@@ -745,7 +745,7 @@ next:
       ecall
 ```
 
-Si usamos directamente la instrucciónn *jal x0, 10*, aunque se trata de una instrucción correcta del RISC-V, el ensamblador producirá un **mensaje de error**. Este ensamblador nos obliga a **usar etiquetas**, que es lo que los humanos entendemos
+Si usamos directamente la instrucciónn *jal x0, 20*, aunque se trata de una instrucción correcta del RISC-V, el ensamblador producirá un **mensaje de error**. Este ensamblador nos obliga a **usar etiquetas**, que es lo que los humanos entendemos
 
 4. Si ensamblamos ese código, efectivamente obtenemos el segmento de código original
 
