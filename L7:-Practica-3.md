@@ -148,8 +148,6 @@ El **funcionamiento** de la **instrucción j** se muestra en este dibujo, donde 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L07/jump-04.svg)
 
-🚧(TODO)🚧
-
 El microprocesador ejecuta las instrucciones desde arriba hasta abajo, comenzando en la dirección **0x00400000**. Al llegar a la dirección **0x00400010** ejecuta el **salto**, por lo que continúa con la ejecución de la instrucción que está en la dirección **0x00400020** (que se corresponde con la etiqueta salta)
 
 Las instrucciones de salto realizan un **salto relativo**, en el que tienen un campo **offset** que indica **cuánto** moverse **hacia adelante**, o **hacia atrás** (offset negativo). En el ejemplo 1, el procesador **ha saltado 4 instrucciones** hacia adelante. Como cada instrucción es una **palabra**, se ha hecho un salto hacia adelante de **4 palabras**. Como cada palabra son 4 bytes, el salto total es de **16 bytes** hacia adelante (0x10 en decimal es 16)
@@ -159,9 +157,13 @@ Las instrucciones de salto realizan un **salto relativo**, en el que tienen un c
 
 ### Juego de instrucciones comprimido
 
-La razón por la que el **offset** de los saltos se mide en **medias palabras** es porque el RISC-V tiene una **extensión**, conocida como **RV32C**, que implementa un **juego de instrucciones comprimido**. Algunas instrucciones comunes se codifican de forma que ocupen **16 bits**, en vez de 32. De esta forma, se pueden **comprimir** dos instrucciones en lo que antes ocupaba una, con lo que se consiguen ahorros de hasta un 25% en el tamaño de los programas. Puedes encontrar **más información** en este documento: [riscv-compressed-spec-v1.7.pdf](https://riscv.org/wp-content/uploads/2015/05/riscv-compressed-spec-v1.7.pdf)
+🚧(TODO)🚧
+
+La razón por la que el **offset** de los saltos se mide en **medias palabras** en el código máquina es porque el RISC-V tiene una **extensión**, conocida como **RV32C**, que implementa un **juego de instrucciones comprimido**. Algunas instrucciones comunes se codifican de forma que ocupen **16 bits**, en vez de 32. De esta forma, se pueden **comprimir** dos instrucciones en lo que antes ocupaba una, con lo que se consiguen ahorros de hasta un 25% en el tamaño de los programas. Puedes encontrar **más información** en este documento: [riscv-compressed-spec-v1.7.pdf](https://riscv.org/wp-content/uploads/2015/05/riscv-compressed-spec-v1.7.pdf)
 
 En esta asignatura **NO veremos** las instrucciones comprimidas
+
+La codificación del offset en bytes no se usa en el código máquina para ahorrarse un bit. Nunca se va a hacer un salto de un número impar de bytes, por lo que el bit de menor peso no se incluye, resultando en unidades de medias palabras (que son multiplos de 2)
 
 ### Salto hacia atrás
 
