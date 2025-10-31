@@ -547,7 +547,7 @@ fin_bucle:
 
 Al ejecutar el programa obtenemos **16**, que es efectivamente la longitud de la cadena usada de ejemplo
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/bucle-02.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L07/bucle-02.png)
 
 ## Actividades NO guiadas
 
