@@ -146,7 +146,7 @@ Si activamos la **tabla de símbolos** en el ejemplo anterior, comprobamos que l
 
 El **funcionamiento** de la **instrucción j** se muestra en este dibujo, donde se ha representado el **mapa de memoria** correspondiente al programa anterior (ejemplo 1)
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-03.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L07/jump-04.svg)
 
 🚧(TODO)🚧
 
