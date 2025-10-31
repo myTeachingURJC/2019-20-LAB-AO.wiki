@@ -484,8 +484,6 @@ Al **ejecutar** el programa, vemos los números del 1 al 10 impresos en la conso
 
 ### Contando los caracteres de una cadena
 
-🚧(TODO)🚧
-
 Los bucles nos sirven para **recorrer cadenas**, detectando cuándo se llega al final. Esto lo sabemos porque su último elemento es el '\0'
 
 Este programa calcula el **número de caracteres** que hay en una **cadena**. El programa usa un puntero, **t0**, para acceder a todos los elementos de la cadena hasta que alguno de ellos es **0**. En ese momento se imprime su **longitud**
@@ -550,6 +548,8 @@ Al ejecutar el programa obtenemos **16**, que es efectivamente la longitud de la
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L07/bucle-02.png)
 
 ## Actividades NO guiadas
+
+🚧(TODO)🚧
 
 **Escribe** muchos programas. Pruébalos. Modifícalos. Piensa en todos los casos posibles. Piensa qué ocurriría si.... Es la única manera de **dominar la programación**. Lo más importante, la clave de todo, es **aprender a pensar**. Es aprender a resolver problemas nuevos
 
