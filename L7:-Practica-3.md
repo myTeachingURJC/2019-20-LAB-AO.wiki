@@ -206,10 +206,10 @@ En la **tabla de símbolos** podemos ver la dirección asignada a la **etiqueta 
 Si observamos la **instrucción de salto** que se ha generado, es:
 
 ```asm
-jal x0, 0xfffffffc
+jal x0, 0xfffffff8
 ```
 
-El offset se interpreta como un **número con signo**. Como el salto es **hacia atrás**, esto se interpreta como **negativo** (la dirección de memoria se decrementa). El salto es ahora **2 instrucciones** hacia atrás
+El offset se interpreta como un **número con signo**. Como el salto es **hacia atrás**, esto se interpreta como **negativo** (la dirección de memoria se decrementa). El salto es ahora **2 instrucciones** hacia atrás. El offset es por tanto de 2 * 4 = 8, con signo negativo porque hay que restar: -8 bytes. Significa que hay que restar 8 bytes al contador de programa 
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-06.png)
 
