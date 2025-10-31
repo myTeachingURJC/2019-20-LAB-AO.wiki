@@ -152,7 +152,10 @@ El **funcionamiento** de la **instrucción j** se muestra en este dibujo, donde 
 
 El microprocesador ejecuta las instrucciones desde arriba hasta abajo, comenzando en la dirección **0x00400000**. Al llegar a la dirección **0x00400010** ejecuta el **salto**, por lo que continúa con la ejecución de la instrucción que está en la dirección **0x00400020** (que se corresponde con la etiqueta salta)
 
-Las instrucciones de salto realizan un **salto relativo**, en el que tienen un campo **offset** que indica **cuánto** moverse **hacia adelante**, o **hacia atrás** (offset negativo). En el ejemplo 1, el procesador **ha saltado 4 instrucciones** hacia adelante. Como cada instrucción es una **palabra**, se ha hecho un salto hacia adelante de **4 palabras**. Sin embargo, en la **instrucción jal** (que es la que hace realmente el salto), se ha utilizado el offset con valor 0x08. En realidad, la cuenta del offset en el RISC-V se hace en medias-palabras (16 bits). De esta forma, el salto de **4 palabras hacia adelante**, es el mismo que un **salto de 8 medias-palabras**
+Las instrucciones de salto realizan un **salto relativo**, en el que tienen un campo **offset** que indica **cuánto** moverse **hacia adelante**, o **hacia atrás** (offset negativo). En el ejemplo 1, el procesador **ha saltado 4 instrucciones** hacia adelante. Como cada instrucción es una **palabra**, se ha hecho un salto hacia adelante de **4 palabras**. Como cada palabra son 4 bytes, el salto total es de **16 bytes** hacia adelante (0x10 en decimal es 16)
+
+> [!IMPORTANT]  
+> El Rars y resto de herramientas para trabajar con RISC-V nos muestran este salto en **bytes**. Las unidades son Bytes porque es lo más común y natural. Sin embargo, INTERNAMENTE, las unidades que se guardan en el código máquina son **medias palabras**. De esta forma, el número que se guarda en el código máquina no es 16, sino 8. El significado es: hay que saltar 8 medias instrucciones hacia adelante. Esta notación de medias palabras es la que se utilizaba en la **versiones del RARs 1.5 y anteriores**. A partir de la versión 1.6, que es la que estamos usando, el offset se indica en bytes
 
 ### Juego de instrucciones comprimido
 
