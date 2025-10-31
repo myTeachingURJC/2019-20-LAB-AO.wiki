@@ -201,7 +201,6 @@ En la **tabla de símbolos** podemos ver la dirección asignada a la **etiqueta 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L07/jump-06.png)
 
-🚧(TODO)🚧
 
 Si observamos la **instrucción de salto** que se ha generado, es:
 
@@ -211,7 +210,9 @@ jal x0, 0xfffffff8
 
 El offset se interpreta como un **número con signo**. Como el salto es **hacia atrás**, esto se interpreta como **negativo** (la dirección de memoria se decrementa). El salto es ahora **2 instrucciones** hacia atrás. El offset es por tanto de 2 * 4 = 8, con signo negativo porque hay que restar: -8 bytes. Significa que hay que restar 8 bytes al contador de programa 
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-06.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L07/jump-07.svg)
+
+🚧(TODO)🚧
 
 Como el offset se especifica en **medias palabras**, se está realizando un **salto de 4 medias palabras hacia atrás**. Es decir, el **offset es de -4**. Que puesto en complemento a dos de 32 bits es el número **0xFFFFFFFC**
 
