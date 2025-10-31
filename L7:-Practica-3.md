@@ -126,7 +126,7 @@ Observamos que hay **dos instrucciones** que dan los valores **0x0000** y **0xFF
 
 De esta forma, al **ejecutar el programa**, observamos que los valores de **t0** y **t1** son los que se han establecido al comienzo: **0xCAFE** y **0xBACA**
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-01.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L07/jump-01.png)
 
 En esta **animación** de la **ejecución paso a paso** del programa se ve más claramente **el salto** que hace el microprocesador
 
