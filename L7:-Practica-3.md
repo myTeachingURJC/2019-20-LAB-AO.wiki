@@ -216,7 +216,7 @@ Los **offsets** de las instrucciones de salto los podemos convertir fácilmente 
 
 🚧(TODO)🚧
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/b-atras-1.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L07/jump-08.png)
 
 ### Salto con offset 0: Bucle infinito de una instrucción
 
