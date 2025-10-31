@@ -212,11 +212,9 @@ El offset se interpreta como un **número con signo**. Como el salto es **hacia 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L07/jump-07.svg)
 
-🚧(TODO)🚧
-
-Como el offset se especifica en **medias palabras**, se está realizando un **salto de 4 medias palabras hacia atrás**. Es decir, el **offset es de -4**. Que puesto en complemento a dos de 32 bits es el número **0xFFFFFFFC**
-
 Los **offsets** de las instrucciones de salto los podemos convertir fácilmente de hexadecimal a decimal con signo con la opción **hexadecimal Values** 
+
+🚧(TODO)🚧
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/b-atras-1.png)
 
