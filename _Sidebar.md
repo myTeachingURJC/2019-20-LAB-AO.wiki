@@ -36,6 +36,7 @@
 
 * [Borrador](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Borrador)  
 * RV32I: Lista completa de instrucciones
+* Macros
 * Los registros de estado y control (CSR)
 * Interrupciones y excepciones
 
