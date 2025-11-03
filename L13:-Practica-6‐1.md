@@ -77,7 +77,7 @@ En estas sesión nos centraremos en las instrucciones que no hemos visto todaví
 
 Supongamos que queremos asignar el valor **0xFFFF07A0** de 32 bits al regitro **t0**. Esto ya lo sabemos hacer. Basta con ejecutar esta instrucción:
 
-```riscv
+```asm
 li t0, 0xFFFF07A0
 ```
 
@@ -97,6 +97,12 @@ La pregunta es... ¿Cómo asignamos valor a los 20 bits de mayor peso? Usando la
 
 La instrución `lui` toma un **valor de 20-bits**, lo **desplaza 12-bits** hacia la izquierda para situarlos como los 20-bits de mayor peso, y este valor se asigna al registro destino. El desplazamiento hace que los 12-bits de menor peso tengan el valor 0
 
+Al ejecutarse esta instrucción:
 
+```asm
+lui t0, 0xFFFF0
+```
+
+Se asigna el valor `0xFFFF0000` al registro t0
 
 🚧 TODO 🚧
