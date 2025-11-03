@@ -15,6 +15,6 @@ Comenzamos un nuevo bloque de sesiones de laboratorio donde vamos a seguir apren
 
 Las instrucciones que hemos ido aprendiendo se engloban dentro de la arquitectura base **RV32I**, con la excepción de la instrucción de multiplicación (mul) que usamos en la sesión L8, que pertenece a la **extensión M**
 
-En esta sesión vamos a presentar el **resto de instrucciones*** que nos faltan, y los usos que tienen
+En esta sesión vamos a presentar el **resto de instrucciones** que nos faltan, y los usos que tienen
 
 🚧 TODO 🚧
