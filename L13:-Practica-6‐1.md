@@ -120,6 +120,30 @@ En esta figura vemos la evolución del registro `t0`:
 En este programa asignamos el mismo valor `0xFFFF07A0` a los regitros `t0` y `t1` utilizando `lui`-`addi` y `li` respectivamente. Comprobamos que efectivamente `li` genera esas mismas dos intrucciones
 
 ```asm
+#-- Ejemplo de asignacion de un valor de 32-bits
+#-- a los registros t0 y t1
+
+	#-- Servicios del sistema operativo
+	.eqv EXIT 10
+	
+	.text
+	
+	#-- Asignar 0xFFFF07A0 directamente
+	lui t0, 0xFFFF0     #-- 20-bits de mayor peso
+	addi t0, t0, 0x7A0  #-- 12-bits de menor peso
+	
+	#-- Asignar el valor con LI
+	li t1, 0xFFFF07A0
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
 ```
+
+Ensamblamos, ejecutamos y comprobamos el resultado:
+
+(Pantallazo)  
+
+
 
 🚧 TODO 🚧
