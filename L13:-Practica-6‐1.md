@@ -117,7 +117,7 @@ En esta figura vemos la evolución del registro `t0`:
 
 ### Asignación con LI
 
-En este programa asignamos el mismo valor `0xFFFF07A0` a los regitros `t0` y `t1` utilizando `lui`-`addi` y `li` respectivamente. Comprobamos que efectivamente `li` genera esas mismas dos intrucciones
+En este programa asignamos el mismo valor `0xFFFF07A0` a los registros `t0` y `t1` utilizando `lui`-`addi` y `li` respectivamente. Comprobamos que efectivamente `li` genera esas mismas dos intrucciones
 
 ```asm
 #-- Ejemplo de asignacion de un valor de 32-bits
