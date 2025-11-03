@@ -35,7 +35,9 @@
 | 27 | sb rs2,offset(rs1)    | S    | M[rs1 + ext(offset)] = x[rs2] |
 | 28 | sh rs2,offset(rs1)    | S    | M[rs1 + ext(offset)] = x[rs2] |
 | 29 | sw rs2,offset(rs1)    | S    | M[rs1 + ext(offset)] = x[rs2] |
-
+|──  |──────────             |──    |──────────────           |
+| 30 | jal rd,offset         | J    | rd = pc+4; pc = pc + ext(offset)  |
+| 31 | jalr rd,rs1,offset    | J    | rd = pc+4; pc = rs1 + ext(offset) |
 
 
 
