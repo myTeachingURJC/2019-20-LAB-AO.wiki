@@ -95,6 +95,8 @@ La pregunta es... ¿Cómo asignamos valor a los 20 bits de mayor peso? Usando la
 
 ### La instrucción LUI
 
+La instrución `lui` toma un **valor de 20-bits**, lo **desplaza 12-bits** hacia la izquierda para situarlos como los 20-bits de mayor peso, y este valor se asigna al registro destino. El desplazamiento hace que los 12-bits de menor peso tengan el valor 0
+
 
 
 🚧 TODO 🚧
