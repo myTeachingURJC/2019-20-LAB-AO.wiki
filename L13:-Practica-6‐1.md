@@ -7,6 +7,8 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)  
+* [RV32I: Lista completa de instrucciones](#rv32i-lista-completa-de-instrucciones)  
+
 🚧 TODO 🚧
 
 ## Introducción
