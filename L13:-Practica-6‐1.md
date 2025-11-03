@@ -74,4 +74,16 @@ En estas sesión nos centraremos en las instrucciones que no hemos visto todaví
 
 ## Asignando números constantes de 32 bits a registros
 
+Supongamos que queremos asignar el valor **0xFFFF07A0** de 32 bits al regitro **t0**. Esto ya lo sabemos hacer. Basta con ejecutar esta instrucción:
+
+```riscv
+li t0, 0xFFFF07A0
+```
+
+Sin embargo, **li** es una **pseudo-instrucción**, y sabemos además, que en este caso se transforma en 2 instrucciones básicas.  ¿Cómo podemos hacer esta asignación directamente con instrucciones básicas?
+
+Los **números de 32 bits**, en el RISCV, se dividen en **2 trozos** de diferente tamaño. Por un lado están los **20-bits de mayor peso** (5 caracteres hexadecimales) y por otro lado los **12 bits de menor peso** (3 caracteres hexadecimales)
+
+(Dibujo)  
+
 🚧 TODO 🚧
