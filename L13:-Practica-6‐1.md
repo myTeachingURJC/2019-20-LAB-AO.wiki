@@ -8,6 +8,7 @@
 
 * [Introducción](#introducci%C3%B3n)  
 * [RV32I: Lista completa de instrucciones](#rv32i-lista-completa-de-instrucciones)  
+* [Asignando números constantes de 32 bits a registros](#asignando-n%C3%BAmeros-constantes-de-32-bits-a-registros)  
 
 🚧 TODO 🚧
 
