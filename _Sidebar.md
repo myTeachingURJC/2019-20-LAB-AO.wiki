@@ -35,11 +35,11 @@
 ### SESIONES ADICIONALES  
 Para saber más...  
 [L13: RV32I: Resto de instrucciones](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L13:-Practica-6%E2%80%901)🚧  
-🚧 TODO 🚧
-* Macros
-* Los registros de estado y control (CSR)
-* Interrupciones y excepciones
-* [Borrador](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Borrador) 
+🚧 TODO 🚧  
+Macros  
+Los registros de estado y control (CSR)  
+Interrupciones y excepciones  
+[Borrador](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Borrador)  
 
 
 
