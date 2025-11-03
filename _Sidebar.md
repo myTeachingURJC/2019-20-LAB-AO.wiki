@@ -32,7 +32,8 @@
 
 [VÍDEO DE DESPEDIDA](https://www.youtube.com/watch?v=_rgiGgKmmjo&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=53)
 
-### SESIONES ADICIONALES
+### SESIONES ADICIONALES  
+Para saber más...
 🚧 TODO 🚧
 * [Borrador](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Borrador)  
 * RV32I: Lista completa de instrucciones
