@@ -39,15 +39,12 @@
 | 30 | jal rd,offset         | J    | rd = pc+4; pc = pc + ext(offset)  |
 | 31 | jalr rd,rs1,offset    | J    | rd = pc+4; pc = rs1 + ext(offset) |
 |──  |──────────             |──    |──────────────           |
-| 32 |  |  |  |
-
-
-
-
-
-
-
-
+| 32 | beq rs1,rs2,offset    | B    | if (rs1 == rs2) pc = pc + ext(offset) |
+| 33 | bne rs1,rs2,offset    | B    | if (rs1 != rs2) pc = pc + ext(offset) |
+| 34 | blt rs1,rs2,offset    | B    | if (rs1 < rs2) pc = pc + ext(offset) |
+| 35 | bge rs1,rs2,offset    | B    | if (rs1 >= rs2) pc = pc + ext(offset) |
+| 36 | bltu rs1,rs2,offset   | B    | if (rs1 < rs2) pc = pc + ext(offset) |
+| 37 | bgeu rs1,rs2,offset   | B    | if (rs1 >= rs2) pc = pc + ext(offset) |
 
 
 # Recursos
