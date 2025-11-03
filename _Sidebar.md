@@ -33,8 +33,8 @@
 [VÍDEO DE DESPEDIDA](https://www.youtube.com/watch?v=_rgiGgKmmjo&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=53)
 
 ### SESIONES ADICIONALES  
-Para saber más...  
-[L13: RV32I: Resto de instrucciones](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L13:-Practica-6%E2%80%901)🚧  
+
+[L13: RV32I: Resto de instrucciones](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L13:-Practica-6%E2%80%901) 🚧  
 Macros  
 Los registros de estado y control (CSR)  
 Interrupciones y excepciones  
