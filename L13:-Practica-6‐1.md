@@ -88,7 +88,12 @@ Los **números de 32 bits**, en el RISCV, se dividen en **2 trozos** de diferent
 
 Los **12-bits de menor peso** se asignan con la instrucción `addi`, cuyo formato ya conocemos y que se reproduce aquí:
 
-(Dibujo)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/addi-format.svg)  
+
+La pregunta es... ¿Cómo asignamos valor a los 20 bits de mayor peso? Usando la **instrucción lui**
+
+### La instrucción LUI
+
 
 
 🚧 TODO 🚧
