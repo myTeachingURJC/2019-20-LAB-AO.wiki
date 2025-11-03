@@ -19,6 +19,8 @@ En esta sesión vamos a presentar el **resto de instrucciones** que nos faltan, 
 
 ## RV32I: Lista completa de instrucciones
 
+En la siguiente tabla se resumen **TODAS** las instrucciones **RV32I**. En total hay 37. En este enlace hay información detallada sobre ellas: https://msyksphinz-self.github.io/riscv-isadoc/html/rvi.html
+
 |    | Instruccion           | Tipo |Funcionamiento           |
 |----|-----------------------|------|-------------------------|
 | 1  | lui rd, imm20         | U    | rd = imm << 12)         |
