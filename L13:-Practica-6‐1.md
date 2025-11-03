@@ -111,4 +111,8 @@ lui t0, 0xFFFF0
 addi t0, t0, 0x7A0
 ```
 
+En esta figura vemos la evolución del registro `t0`:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/lui-addi.svg)  
+
 🚧 TODO 🚧
