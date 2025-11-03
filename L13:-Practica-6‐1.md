@@ -115,4 +115,11 @@ En esta figura vemos la evolución del registro `t0`:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/lui-addi.svg)  
 
+### Asignación con LI
+
+En este programa asignamos el mismo valor `0xFFFF07A0` a los regitros `t0` y `t1` utilizando `lui`-`addi` y `li` respectivamente. Comprobamos que efectivamente `li` genera esas mismas dos intrucciones
+
+```asm
+```
+
 🚧 TODO 🚧
