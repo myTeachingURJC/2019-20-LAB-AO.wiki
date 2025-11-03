@@ -84,6 +84,11 @@ Sin embargo, **li** es una **pseudo-instrucción**, y sabemos además, que en es
 
 Los **números de 32 bits**, en el RISCV, se dividen en **2 trozos** de diferente tamaño. Por un lado están los **20-bits de mayor peso** (5 caracteres hexadecimales) y por otro lado los **12 bits de menor peso** (3 caracteres hexadecimales)
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/numeros-32-bits.svg)  
+
+Los **12-bits de menor peso** se asignan con la instrucción `addi`, cuyo formato ya conocemos y que se reproduce aquí:
+
 (Dibujo)  
+
 
 🚧 TODO 🚧
