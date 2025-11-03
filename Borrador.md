@@ -31,6 +31,12 @@
 | 24 | lw rd,offset(rs1)     | L    | rd = ext(M[rs1 + ext(offset)]) |
 | 25 | lbu rd,offset(rs1)    | L    | rd = M[rs1 + ext(offset)])     |
 | 26 | lhu rd,offset(rs1)    | L    | rd = M[rs1 + ext(offset)])     |
+|──  |──────────             |──    |──────────────           |
+| 27 | sb rs2,offset(rs1)    | S    | M[rs1 + ext(offset)] = x[rs2] |
+| 28 | sh rs2,offset(rs1)    | S    | M[rs1 + ext(offset)] = x[rs2] |
+| 29 | sw rs2,offset(rs1)    | S    | M[rs1 + ext(offset)] = x[rs2] |
+
+
 
 
 
