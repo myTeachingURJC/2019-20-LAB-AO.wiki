@@ -69,6 +69,8 @@ En la siguiente tabla se resumen **TODAS** las instrucciones **RV32I**. En total
 | 36 | bltu rs1,rs2,offset   | B    | if (rs1 < rs2) pc = pc + ext(offset) |
 | 37 | bgeu rs1,rs2,offset   | B    | if (rs1 >= rs2) pc = pc + ext(offset) |
 
+En estas sesión nos centraremos en las instrucciones que no hemos visto todavía, y entraremos en más detalles con algunas de las que ya conocemos
 
+## Asignando números constantes de 32 bits a registros
 
 🚧 TODO 🚧
