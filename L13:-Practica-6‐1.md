@@ -206,4 +206,21 @@ Cuando la etiqueta está muy lejos del contador de programa, hay que sumar un va
 
 ### Obteniendo el contador del programa
 
+El contador de programa (pc) es un registro especial, al que NO tenemos acceso directamente. Sin embargo sí que lo podemos leer a través de la instrucción `auipc`. Basta con utilizar un **valor inmediato de 0**:  `rd = pc + imm`. Si `imm` es 0, tenemos que `rd = pc`
+
+En este programa de ejemplo se obtiene en el registro t0 el valor del contador de programa:
+
+```asm
+
+	.text
+
+	#-- t0 = Valor del pc
+	auipc t0, 0
+```
+
+Lo ejecutamos para comprobarlo:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/auipc-pc.png)  
+
+
 🚧 TODO 🚧
