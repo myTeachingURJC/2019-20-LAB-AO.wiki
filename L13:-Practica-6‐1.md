@@ -199,7 +199,7 @@ a:	.word 0xCAFEBACA
 
 Lo ejecutamos para comprobarlo:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/lui-li.png)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/auipc-prog.png)  
   
 
 🚧 TODO 🚧
