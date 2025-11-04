@@ -197,5 +197,8 @@ a:	.word 0xCAFEBACA
 	auipc t0, 0x0FC10
 ```
 
+Lo ejecutamos para comprobarlo:
+
+(Pantallazo)  
 
 🚧 TODO 🚧
