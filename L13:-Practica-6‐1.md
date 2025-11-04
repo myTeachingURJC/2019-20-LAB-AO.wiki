@@ -14,6 +14,7 @@
 * [Obteniendo direcciones a partir de etiquetas](#obteniendo-direcciones-a-partir-de-etiquetas)  
   * [La instrucción AUIPC](#la-instrucci%C3%B3n-auipc)  
   * [Obteniendo el contador del programa](#obteniendo-el-contador-del-programa)  
+  * [Obteniendo direcciones relativas al PC pequeñas](#obteniendo-direcciones-relativas-al-pc-peque%C3%B1as)  
 
 🚧 TODO 🚧
 
