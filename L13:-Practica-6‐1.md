@@ -105,7 +105,11 @@ lui t0, 0xFFFF0
 ```
 se asigna el valor `0xFFFF0000` al registro t0
 
-🚧TODO🚧: Formato de instruccion LUI
+Este es el formato de la instrución `lui`:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/lui-format.svg)  
+
+Es similar al de `addi`, pero el campo inmediato ahora es de 20-bits, y se pierden los campos `rs1` y `func3`, que no se usan en `lui`
 
 Ahora para obtener el valor `0xFFFF07A0` basta con añadir a `t0` el valor 0x7A0 con la instrucción addi. Estas son, por tanto, las dos instrucciones necesarias para meter el valor 0xFFFF07A0 en t0:
 
