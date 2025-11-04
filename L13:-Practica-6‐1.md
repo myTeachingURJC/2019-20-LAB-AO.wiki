@@ -244,6 +244,10 @@ test:
 
 La dirección que se obtiene en `t0` es `0x00400008`, que se corresponde con `test`. Lo comprobamos:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/auipc-addi.png)  
+
+### Entendiendo la pseudo-instrucción la
+
 (Dibujo)  
 
 🚧 TODO 🚧
