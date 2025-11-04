@@ -249,6 +249,30 @@ La dirección que se obtiene en `t0` es `0x00400008`, que se corresponde con `te
 
 ### Entendiendo la pseudo-instrucción la
 
-(Dibujo)  
+El ensamblador implementa `la` mediante las instrucciones `auipc` y `addi`. Si la etiqueta está muy lejos, puede ocurrir que no haga falta utilizar `addi`. Pero el ensamblador en ese caso sí la usa, pero sumando 0. En los casos en que la etiqueta está muy cerca, `auipc` tiene el valor 0, para obtener el pc, al que luego se le suma el offset
+
+En este ejemplo se utilizan 3 etiquetas, y se comprueban las instrucciones generadas por `la` para obtener sus direcciones
+
+```asm
+	.data
+a:	.word 0xCAFEBACA
+
+	.text
+test1:
+	#-- Obtener la direccion de a
+	la t0, a
+	
+	#-- Obtener la direccion de test1
+	la t1, test1
+	
+	#-- Obtener la direccion de test2
+	la t2, test2
+	
+	nop
+test2:
+``` 
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/auipc-prog-3-labels.png)  
+
 
 🚧 TODO 🚧
