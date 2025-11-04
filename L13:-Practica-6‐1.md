@@ -200,6 +200,9 @@ a:	.word 0xCAFEBACA
 Lo ejecutamos para comprobarlo:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/auipc-prog.png)  
-  
+ 
+Cuando la etiqueta está muy lejos del contador de programa, hay que sumar un valor grande al PC, y la instrucción `auipc` funciona perfectamente. Sin embargo, si la etiqueta está cerca del PC, la instrucción `auipc` no nos permite sumar valores pequeños. ¿Cómo lo solucionamos?
+
+### Obteniendo el contador del programa
 
 🚧 TODO 🚧
