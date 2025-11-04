@@ -12,7 +12,7 @@
   * [La instrucción LUI](#la-instrucci%C3%B3n-lui)  
   * [Asignacion con LI](#asignaci%C3%B3n-con-li)  
 * [Obteniendo direcciones a partir de etiquetas](#obteniendo-direcciones-a-partir-de-etiquetas)  
-  * [La instrucción AUIPC](#instrucci%C3%B3n-auipc)  
+  * [La instrucción AUIPC](#la-instrucci%C3%B3n-auipc)  
 
 🚧 TODO 🚧
 
