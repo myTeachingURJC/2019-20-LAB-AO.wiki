@@ -15,6 +15,7 @@
   * [La instrucción AUIPC](#la-instrucci%C3%B3n-auipc)  
   * [Obteniendo el contador del programa](#obteniendo-el-contador-del-programa)  
   * [Obteniendo direcciones relativas al PC pequeñas](#obteniendo-direcciones-relativas-al-pc-peque%C3%B1as)  
+  * [Entendiendo la pseudo-instrucción la](#entendiendo-la-pseudo-instrucci%C3%B3n-la)  
 
 🚧 TODO 🚧
 
