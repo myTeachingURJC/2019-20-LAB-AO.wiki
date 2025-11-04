@@ -13,6 +13,7 @@
   * [Asignacion con LI](#asignaci%C3%B3n-con-li)  
 * [Obteniendo direcciones a partir de etiquetas](#obteniendo-direcciones-a-partir-de-etiquetas)  
   * [La instrucción AUIPC](#la-instrucci%C3%B3n-auipc)  
+  * [Obteniendo el contador del programa](#obteniendo-el-contador-del-programa)  
 
 🚧 TODO 🚧
 
