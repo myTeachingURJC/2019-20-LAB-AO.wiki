@@ -154,5 +154,20 @@ Ensamblamos, ejecutamos y comprobamos el resultado:
 
 ## Obteniendo direcciones a partir de etiquetas
 
+Para acceder a una **variable** de memoria necesitamos su **dirección**. Desde nuestros programas en ensamblador usamos la pseudo-instrución `la`, que se transforma en 2 instrucciones de RISCV. Vamos a comprender este mecanismo. Para ello utilizamos el siguiente **ejemplo**, en el que queremos obtener la dirección de la primera variable del segmento de datos. Ya sabemos cuál es esta dirección: 0x10010000
+
+```asm
+	.data
+	
+	#-- Primera variable del segmento de datos
+a:	.word 0xCAFEBACA
+
+	.text
+
+	#-- Obtener la dirección de a
+	la t0, a
+```
+
+
 
 🚧 TODO 🚧
