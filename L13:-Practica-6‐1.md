@@ -199,6 +199,7 @@ a:	.word 0xCAFEBACA
 
 Lo ejecutamos para comprobarlo:
 
-(Pantallazo)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/lui-li.png)  
+  
 
 🚧 TODO 🚧
