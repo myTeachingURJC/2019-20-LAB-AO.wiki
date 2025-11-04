@@ -170,7 +170,13 @@ a:	.word 0xCAFEBACA
 
 Cuando se ejecuta la primera instrucción, el contador de programa vale `0x00400000`. Si a este valor le sumanos el número constante `0x0fc10000`, obtenemos la dirección de **a**:  `0x00400000` + `0x0fc10000` = `0x10010000`
 
-En tiempo de ensamblado, el ensamblador conocer la dirección de **a** y el valor del contador de programa, por lo que puede determinar el valor de este número constante:  `0x1001000 - 0x00400000`. Una vez obtenido este número, bastará con tener una instrucción que sume este valor al pc para obtener la dirección de la variable
+En tiempo de ensamblado, el ensamblador conocer la dirección de **a** y el valor del contador de programa, por lo que puede determinar el valor de este número constante:  `0x1001000 - 0x00400000`. Una vez obtenido este número, bastará con tener una instrucción que sume este valor al **pc** para obtener la dirección de la variable. En ninguna instrucción del RISCV se puede especificar un valor inmediato de 32 bits, porque NO hay espacio. Pero sí se pueden especificar los 20-bits de mayor peso (como en la instrucción lui)
+
+Este es el objetivo de la instrucción `auipc`: Sumar al pc un offset determinado a partir de sus 20-bits de mayor peso
+
+### Instrucción AUIPC
+
+
 
 
 
