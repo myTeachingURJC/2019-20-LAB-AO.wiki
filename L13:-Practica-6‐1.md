@@ -175,7 +175,7 @@ En tiempo de ensamblado, el ensamblador conocer la dirección de **a** y el valo
 
 Este es el objetivo de la instrucción `auipc`: Sumar al pc un offset determinado a partir de sus 20-bits de mayor peso
 
-### Instrucción AUIPC
+### La instrucción AUIPC
 
 
 
