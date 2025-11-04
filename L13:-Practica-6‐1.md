@@ -149,7 +149,8 @@ En este programa asignamos el mismo valor `0xFFFF07A0` a los registros `t0` y `t
 
 Ensamblamos, ejecutamos y comprobamos el resultado:
 
-(Pantallazo)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/lui-li.png)  
+
 
 
 
