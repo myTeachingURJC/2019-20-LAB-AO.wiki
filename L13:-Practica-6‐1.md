@@ -225,4 +225,25 @@ Lo ejecutamos para comprobarlo:
 
 ### Obteniendo direcciones relativas al PC pequeñas
 
+Si queremos obtener posiciones de memoria relativas al PC que estén **cerca**, simplemente hay que obtener el valor del pc, con `auipc` y sumarle un offset con `addi`
+
+```asm
+	.text
+
+	#-- t0 = Valor del pc
+	auipc t0, 0
+	
+	#-- Sumar 8 al PC para obtener la direccion
+	#-- de test
+	addi t0, t0, 8
+	
+#-- Etiqueta de test. EStá 8 bytes por delante de la primera
+#-- instruccion: PC + 8
+test:
+```
+
+La dirección que se obtiene en `t0` es `0x00400008`, que se corresponde con `test`. Lo comprobamos:
+
+(Dibujo)  
+
 🚧 TODO 🚧
