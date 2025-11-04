@@ -222,5 +222,6 @@ Lo ejecutamos para comprobarlo:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/auipc-pc.png)  
 
+### Obteniendo direcciones relativas al PC pequeñas
 
 🚧 TODO 🚧
