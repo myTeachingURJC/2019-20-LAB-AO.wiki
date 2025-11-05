@@ -294,7 +294,7 @@ Si resulta que esa secuencia la interpretamos como un **byte con signo**, entonc
 La regla a tener en cuenta es: 
 
 >[!IMPORTANT]
->El el programador el que INTERPRETA el significado de los números, decidiendo qué tamaño tienen y qué tipo de números contiene (con signo, sin signo...)  
+>Es la persona que programa la que INTERPRETA el significado de los números, decidiendo qué tamaño tienen y qué tipo de números contiene (con signo, sin signo...)  
 
 🚧 TODO 🚧
 
