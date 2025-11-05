@@ -398,6 +398,8 @@ Si leemos las medias palabras `0xC012` y `0x4321`, lo que se obtiene es `0x00C01
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/lhu-02.svg)  
 
+### Comparando números
+
 🚧 TODO 🚧
 
 * Instrucciones bltu, bgeu
