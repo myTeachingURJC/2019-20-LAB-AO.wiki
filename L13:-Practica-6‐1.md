@@ -319,9 +319,15 @@ Esta operación de **cambio de tamaño** depende de cómo interpretemos este byt
 
 #### Conversion de un byte sin signo a una palabra
 
-Si estamos trabajando con bytes sin signo, ampliamos el dato añadiendo 24-bits a `0` como bits de mayor peso. De esta forma tenemos el nuevo dato con un tamaño mayor (32-bits) pero su valor no ha cambiado. Sigue siendo 0x80 (128 en decimal)
+Si estamos trabajando con **bytes sin signo**, ampliamos el dato añadiendo 24-bits a `0` como bits de mayor peso. De esta forma tenemos el nuevo dato con un tamaño mayor (32-bits) pero su valor no ha cambiado. Sigue siendo 0x80 (128 en decimal)
 
-(Dibujo)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/conversion-02.svg)  
+
+#### Extensión del signo
+
+Si estamos trabajando con **bytes con signo**, esta operación de **ampliación** del tamaño se denomina **extensión del signo**. Hay que mirar el bit de signo del byte (el bit de mayor peso) y copiarlo en los bits de mayor peso hasta alcanzar el tamaño garnde.
+
+En el ejemplo que hemos puesto, hay que **añadir 24-bits** a `1`, porque 0x80 es un número negativo (su bit de signo es `1`). El valor que representa es -128. Al extender el signo, el nuevo número que aparece sigue siendo el -128, aunque ahora tiene más bits
 
 🚧 TODO 🚧
 
