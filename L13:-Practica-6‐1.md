@@ -25,6 +25,7 @@
   * [Leyendo bytes y medias palabras de memoria](#leyendo-bytes-y-medias-palabras-de-memoria)  
     * [Leyendo con lb y lh](#leyendo-con-lb-y-lh)  
     * [Instrucciones lbu y lhu](#instrucciones-lbu-y-lhu)   
+  * [Comparando números](#comparando-n%C3%BAmeros)  
 
 🚧 TODO 🚧
 
