@@ -281,4 +281,7 @@ Probamos el programa. Observamos que en los registros `t0`, `t1` y `t2` tenemos 
 
 🚧 TODO 🚧
 
-* Instrucciones slt, slti, 
+* Trabajando con numeros con signo y sin signo
+  * Instrucciones lbu, lhu
+  * Instrucciones 
+* Instrucciones slt, slti
