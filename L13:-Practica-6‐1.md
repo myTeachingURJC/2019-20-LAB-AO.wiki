@@ -285,7 +285,7 @@ En este apartado vamos a introducir ideas relacionadas con el **tipo de números
 
 ### El problema de la interpretación de los números
 
-Dentro del computador sabemos que **TODO ES NUMERO**. Y estos números están en **binario**. Si en una parte de la memoria nos encontramos con esta secuencia de 8 unos: `11111111`. ¿Qué número representa?
+Dentro del computador sabemos que **TODO ES NÚMERO**. Y estos números están en **binario**. Si en una parte de la memoria nos encontramos con esta secuencia de 8 unos: `11111111`. ¿Qué número representa?
 
 La respuesta es... "DEPENDE". Esta secuencia la tenemos que interpretar nosotros como programadores, según lo que queramos. Lo primero es el **tamaño**. Supongamos que estamos trabajando con **bytes** (la secuencia de 8 unos podría ser parte de un número de 32-bits). ¿Qué número representa?. También DEPENDE... Puede representar bien el número 255, o bien el número -1. Somos nosotros lo que decidimos cómo interpretar los datos: con signo o sin signo
 
