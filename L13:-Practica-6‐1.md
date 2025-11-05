@@ -280,6 +280,18 @@ Probamos el programa. Observamos que en los registros `t0`, `t1` y `t2` tenemos 
 
 ## Trabajando con números con signo y sin signo
 
+En este apartado vamos a introducir ideas relacionadas con el **tipo de números** que podemos usar: números **sin signo** y números **con signo**
+
+### El problema de la interpretación de los números
+
+Dentro del computador sabemos que **TODO ES NUMERO**. Y estos números están en **binario**. Si en una parte de la memoria nos encontramos con esta secuencia de 8 unos: `11111111`. ¿Qué número representa?
+
+La respuesta es... "DEPENDE". Esta secuencia la tenemos que interpretar nosotros como programadores, según lo que queramos. Lo primero es el **tamaño**. Supongamos que estamos trabajando con **bytes** (la secuencia de 8 unos podría ser parte de un número de 32-bits). ¿Qué número representa?. También DEPENDE... Puede representar bien el número 255, o bien el número -1. Somos nosotros lo que decidimos cómo interpretar los datos: con signo o sin signo
+
+Si resulta que esa secuencia la interpretamos como un **byte con signo**, entonces su valor es -1. PERO si estamos usando esa variable como un contador de un bucle, la interpretamos como un **byte sin signo** (unsigned). En ese caso su valor es 255
+
+
+
 * Bit de signo
 * Instrucciones lbu, lhu
   * Por defecto lb, lhu, machacan los 32-bits del registro destino. ¿Cómo se machaca? Normalmente con 0s... salvo si especificamos que estamos trabajando con bytes con signo. En ese caso si el bit de signo del byte es 1, se extiende... Así, si leemos -1, lo que se obtiene en el registro es 0xFFFFFFFF
