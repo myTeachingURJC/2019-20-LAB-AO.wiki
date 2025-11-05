@@ -332,6 +332,8 @@ En el ejemplo que hemos puesto, hay que **añadir 24-bits** a `1`, porque 0x80 e
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/conversion-03.svg)  
 
+## Leyendo bytes y medias-palabras de memoria
+
 🚧 TODO 🚧
 
 * Instrucciones lbu, lhu
