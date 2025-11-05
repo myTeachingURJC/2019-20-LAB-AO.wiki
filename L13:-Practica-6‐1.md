@@ -280,6 +280,4 @@ Probamos el programa. Observamos que en los registros `t0`, `t1` y `t2` tenemos 
  
 
 🚧 TODO 🚧
-* Comentar sobre %hi() y %lo()
-* Comentar sobre %pcrel_hi() y %pcrel_lo()  
 
