@@ -383,20 +383,15 @@ var:	.byte 0x80
 
 Al ejecutar el programa se pueden ver en los registros `t1` y `t2` los bytes leidos (con los signos extendidos), y en `t3` y `t4` las medias palabras (también con los signos extendidos)
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/prog-lb-lh.png)  
 
-
-🚧 TODO 🚧
-
-* Ejemplos reales en el RARs
+### Instrucciones lbu y lhu
 
 🚧 TODO 🚧
 
-* Leyendo con lbu y lhu
 * Instrucciones lbu, lhu
 * Instrucciones bltu, bgeu
 
 🚧 TODO 🚧
-
-
 
 * Instrucciones slt, slti
