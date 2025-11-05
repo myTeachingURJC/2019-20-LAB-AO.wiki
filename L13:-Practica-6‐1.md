@@ -277,11 +277,11 @@ Probamos el programa. Observamos que en los registros `t0`, `t1` y `t2` tenemos 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/auipc-prog-3-labels.png)  
 
 
-
+## Trabajando con números con signo y sin signo
 
 🚧 TODO 🚧
 
 * Trabajando con numeros con signo y sin signo
   * Instrucciones lbu, lhu
-  * Instrucciones 
+  * Instrucciones bltu, bgeu
 * Instrucciones slt, slti
