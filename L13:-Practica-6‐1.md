@@ -310,9 +310,11 @@ Muchas veces ocurre que estamos trabajando con datos de un tamaño pequeño, por
 
 Dicho de otra manera. Todas las operaciones que se realizan en la cpu, se aplican a datos del mismo tamaño (que en el RISC que estamos utilizando son de 32-bits). Pero ¿cómo podemos sumar un byte a una palabra?
 
-Como ejemplo, supongamos que queremos sumar la **palabra** `0x12345678` con el **byte** `0x80`. Lo que tenemos que hacer es convertir ese número 0x80 en uno de igual valor pero de tamaño 32-bits. Esta operación de **cambio de tamaño** depende de cómo interpretemos este byte: con signo o sin signo
+Como ejemplo, supongamos que queremos sumar la **palabra** `0x12345678` con el **byte** `0x80`. Lo que tenemos que hacer es convertir ese número 0x80 en uno de igual valor pero de tamaño 32-bits
 
-(Dibujo)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/conversion-01.svg)  
+
+Esta operación de **cambio de tamaño** depende de cómo interpretemos este byte: con signo o sin signo
 
 #### Conversion de un byte sin signo a una palabra
 
