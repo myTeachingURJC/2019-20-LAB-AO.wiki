@@ -20,6 +20,7 @@
   * [El problema de la interpretación de los números](#el-problema-de-la-interpretaci%C3%B3n-de-los-n%C3%BAmeros)  
   * [El bit de signo](#el-bit-de-signo)  
   * [Aumentando el tamaño de un dato](#aumentando-el-tama%C3%B1o-de-un-dato)  
+    * [Conversión de un byte sin signo a una palabra](#conversion-de-un-byte-sin-signo-a-una-palabra)  
 
 🚧 TODO 🚧
 
