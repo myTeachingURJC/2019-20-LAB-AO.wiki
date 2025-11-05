@@ -392,7 +392,7 @@ La instrucción `lbu` (load byte unsigned) supone que el byte a leer no tiene si
 
 Si ahora leemos los bytes `0x80` y `0x7F` lo que se obtiene son los valores `0x00000080` y `0x0000007F` respectivamente
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/lbu-01.svg)  
 
 Si leemos las medias palabras `0xC012` y `0x4321`, lo que se obtiene es `0x00C012` y `0x00004321` respectivamente
 
