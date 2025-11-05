@@ -24,6 +24,7 @@
     * [Extensión del signo](#extensi%C3%B3n-del-signo)  
 * [Leyendo bytes y medias palabras de memoria](#leyendo-bytes-y-medias-palabras-de-memoria)  
   * [Leyendo con lb y lh](#leyendo-con-lb-y-lh)  
+  * [Instrucciones lbu y lhu](#instrucciones-lbu-y-lhu)   
 
 🚧 TODO 🚧
 
