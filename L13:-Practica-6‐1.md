@@ -346,6 +346,12 @@ PERO si estamos leyendo un valor menor a 32-bits, antes de asignárselo al regis
 
 Las instrucciones `lb` y `lh` suponen que el dato leido de memoria TIENE SIGNO, por lo tanto realizan una **EXTENSIÓN DEL SIGNO** y el resultado lo asignan al registro destino
 
+Vamos a ver algunos ejemplos. Empezamos leyendo los siguientes bytes: 0x80 y 0x7F. El primero es negativo, y por tanto su bit de signo (de mayor peso) es `1`, mientras que el segundo es positivo y su bit de signo es `0`
+
+Si usamos la instrucción `lb` para leer ambos bytes, lo que obtenemos en el registro destino son los valores de 32-bits siguientes: `0xFFFFFF80` y `0x0000007F`:
+
+(Dibujo)  
+
 🚧 TODO 🚧
 
 * Instrucciones lbu, lhu
