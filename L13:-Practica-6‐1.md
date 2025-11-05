@@ -402,7 +402,7 @@ Si leemos las medias palabras `0xC012` y `0x4321`, lo que se obtiene es `0x00C01
 ### Comparando números
 
 🚧 TODO 🚧
-
+* Instrucciones blt y bge
 * Instrucciones bltu, bgeu
 
 🚧 TODO 🚧
