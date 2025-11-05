@@ -350,12 +350,15 @@ Vamos a ver algunos ejemplos. Empezamos leyendo los siguientes bytes: 0x80 y 0x7
 
 Si usamos la instrucción `lb` para leer ambos bytes, lo que obtenemos en el registro destino son los valores de 32-bits siguientes: `0xFFFFFF80` y `0x0000007F`:
 
-(Dibujo)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/lb-01.svg)  
+
+🚧 TODO 🚧
+Hacer ejemplo pero con medias-palabras
 
 🚧 TODO 🚧
 
+* Leyendo con lbu y lhu
 * Instrucciones lbu, lhu
-  * Por defecto lb, lhu, machacan los 32-bits del registro destino. ¿Cómo se machaca? Normalmente con 0s... salvo si especificamos que estamos trabajando con bytes con signo. En ese caso si el bit de signo del byte es 1, se extiende... Así, si leemos -1, lo que se obtiene en el registro es 0xFFFFFFFF
 * Instrucciones bltu, bgeu
 
 🚧 TODO 🚧
