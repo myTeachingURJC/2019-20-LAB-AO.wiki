@@ -22,6 +22,7 @@
   * [Aumentando el tamaño de un dato](#aumentando-el-tama%C3%B1o-de-un-dato)  
     * [Conversión de un byte sin signo a una palabra](#conversion-de-un-byte-sin-signo-a-una-palabra)  
     * [Extensión del signo](#extensi%C3%B3n-del-signo)  
+* [Leyendo bytes y medias palabras de memoria](#leyendo-bytes-y-medias-palabras-de-memoria)  
 
 🚧 TODO 🚧
 
