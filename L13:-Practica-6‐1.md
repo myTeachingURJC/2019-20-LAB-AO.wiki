@@ -303,6 +303,8 @@ En el caso de que queramos utilizar **números con signo** (y por tanto pueden s
 
 PERO el bit de signo sólo tiene sentido si estamos trabajando con números con signo. Si consideramos que se trata de números sin signo, este bit entonces ya pierde su sifnificado. Esta interpretación es la que decidimos nosotros al programar
 
+### Aumentando el tamaño de un dato
+
 🚧 TODO 🚧
 
 * Instrucciones lbu, lhu
