@@ -19,6 +19,7 @@
 * [Trabajando con números con signo y sin signo](#trabajando-con-n%C3%BAmeros-con-signo-y-sin-signo)  
   * [El problema de la interpretación de los números](#el-problema-de-la-interpretaci%C3%B3n-de-los-n%C3%BAmeros)  
   * [El bit de signo](#el-bit-de-signo)  
+  * [Aumentando el tamaño de un dato](#aumentando-el-tama%C3%B1o-de-un-dato)  
 
 🚧 TODO 🚧
 
