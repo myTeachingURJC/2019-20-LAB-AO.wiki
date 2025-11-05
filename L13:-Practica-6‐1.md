@@ -289,9 +289,14 @@ Dentro del computador sabemos que **TODO ES NÚMERO**. Y estos números están e
 
 La respuesta es... "DEPENDE". Esta secuencia la tenemos que interpretar nosotros como programadores, según lo que queramos. Lo primero es el **tamaño**. Supongamos que estamos trabajando con **bytes** (la secuencia de 8 unos podría ser parte de un número de 32-bits). ¿Qué número representa?. También DEPENDE... Puede representar bien el número `255`, o bien el número `-1`. Somos nosotros lo que decidimos cómo interpretar los datos: con signo o sin signo
 
-Si resulta que esa secuencia la interpretamos como un **byte con signo**, entonces su valor es -1. PERO si estamos usando esa variable como un contador de un bucle, la interpretamos como un **byte sin signo** (unsigned). En ese caso su valor es 255
+Si resulta que esa secuencia la interpretamos como un **byte con signo**, entonces su valor es `-1`. PERO si estamos usando esa variable como un contador de un bucle, por ejemplo,  la interpretamos como un **byte sin signo** (unsigned). En ese caso su valor es `255`
 
+La regla a tener en cuenta es: 
 
+>[!IMPORTANT]
+>El el programador el que INTERPRETA el significado de los números, decidiendo qué tamaño tienen y qué tipo de números contiene (con signo, sin signo...)  
+
+🚧 TODO 🚧
 
 * Bit de signo
 * Instrucciones lbu, lhu
