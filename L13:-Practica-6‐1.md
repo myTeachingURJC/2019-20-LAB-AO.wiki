@@ -396,7 +396,7 @@ Si ahora leemos los bytes `0x80` y `0x7F` lo que se obtiene son los valores `0x0
 
 Si leemos las medias palabras `0xC012` y `0x4321`, lo que se obtiene es `0x00C012` y `0x00004321` respectivamente
 
-(Dibujo)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/lhu-02.svg)  
 
 🚧 TODO 🚧
 
