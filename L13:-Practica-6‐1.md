@@ -319,7 +319,9 @@ Esta operación de **cambio de tamaño** depende de cómo interpretemos este byt
 
 #### Conversion de un byte sin signo a una palabra
 
+Si estamos trabajando con bytes sin signo, ampliamos el dato añadiendo 24-bits a `0` como bits de mayor peso. De esta forma tenemos el nuevo dato con un tamaño mayor (32-bits) pero su valor no ha cambiado. Sigue siendo 0x80 (128 en decimal)
 
+(Dibujo)  
 
 🚧 TODO 🚧
 
