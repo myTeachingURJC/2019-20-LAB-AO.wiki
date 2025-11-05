@@ -305,7 +305,6 @@ PERO el bit de signo sólo tiene sentido si estamos trabajando con números con 
 
 🚧 TODO 🚧
 
-* Bit de signo
 * Instrucciones lbu, lhu
   * Por defecto lb, lhu, machacan los 32-bits del registro destino. ¿Cómo se machaca? Normalmente con 0s... salvo si especificamos que estamos trabajando con bytes con signo. En ese caso si el bit de signo del byte es 1, se extiende... Así, si leemos -1, lo que se obtiene en el registro es 0xFFFFFFFF
 * Instrucciones bltu, bgeu
