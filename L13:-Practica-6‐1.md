@@ -16,6 +16,7 @@
   * [Obteniendo el contador del programa](#obteniendo-el-contador-del-programa)  
   * [Obteniendo direcciones relativas al PC pequeñas](#obteniendo-direcciones-relativas-al-pc-peque%C3%B1as)  
   * [Entendiendo la pseudo-instrucción la](#entendiendo-la-pseudo-instrucci%C3%B3n-la)  
+* [Trabajando con números con signo y sin signo](#trabajando-con-n%C3%BAmeros-con-signo-y-sin-signo)  
 
 🚧 TODO 🚧
 
