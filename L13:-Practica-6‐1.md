@@ -390,7 +390,6 @@ Al ejecutar el programa se pueden ver en los registros `t1` y `t2` los bytes lei
 
 🚧 TODO 🚧
 
-* Instrucciones lbu, lhu
 * Instrucciones bltu, bgeu
 
 🚧 TODO 🚧
