@@ -335,6 +335,16 @@ En el ejemplo que hemos puesto, hay que **añadir 24-bits** a `1`, porque 0x80 e
 
 ## Leyendo bytes y medias-palabras de memoria
 
+En todas las instrucciones del RISCV, incluidas las instrucciones de `load`, se presupone que los datos **tienen signo**. Y como los registros son de 32-bits, se supone que el tamaño natural son 32-bits. Cualquier valor que sea menor a 32-bits (bytes y medias-palabras), tiene que ser **ampliado** a 32 bits antes de ser procesado por la instrucción
+
+Cuando estamos **leyendo de memoria una palabra**, en realidad nos da igual si consideramos o no su signo. Su valor de 32-bits se transfiere tal cual al **registro destino**
+
+PERO si estamos leyendo un valor menor a 32-bits, antes de asignárselo al registro destino hay que **ampliarlo** y por tanto hay que añadir bits de mayor peso. Estos bits dependen de la instrucción de `load` usada
+
+### Leyendo con lb y lh
+
+Las instrucciones `lb` y `lh` suponen que el dato leido de memoria TIENE SIGNO, por lo tanto realizan una **EXTENSIÓN DEL SIGNO** y el resultado lo asignan al registro destino
+
 🚧 TODO 🚧
 
 * Instrucciones lbu, lhu
