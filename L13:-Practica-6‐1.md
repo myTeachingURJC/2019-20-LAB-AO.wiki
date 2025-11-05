@@ -353,7 +353,8 @@ Si usamos la instrucción `lb` para leer ambos bytes, lo que obtenemos en el reg
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/lb-01.svg)  
 
 🚧 TODO 🚧
-Hacer ejemplo pero con medias-palabras
+* Hacer ejemplo pero con medias-palabras
+* Ejemplos reales en el RARs
 
 🚧 TODO 🚧
 
