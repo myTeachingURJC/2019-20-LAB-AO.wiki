@@ -330,6 +330,8 @@ Si estamos trabajando con **bytes con signo**, esta operación de **ampliación*
 
 En el ejemplo que hemos puesto, hay que **añadir 24-bits** a `1`, porque 0x80 es un número negativo (su bit de signo es `1`). El valor que representa es -128. Al extender el signo, el nuevo número que aparece sigue siendo el -128, aunque ahora tiene más bits
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/conversion-03.svg)  
+
 🚧 TODO 🚧
 
 * Instrucciones lbu, lhu
