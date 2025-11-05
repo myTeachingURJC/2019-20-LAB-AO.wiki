@@ -352,8 +352,41 @@ Si usamos la instrucción `lb` para leer ambos bytes, lo que obtenemos en el reg
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/lb-01.svg)  
 
+Otro ejemplo con medias-palabras. Se leen los valores `0xC012` y `0x4321`. El primero es negativo y el segundo positivo. Al utilizar la instrucción `lh` para leerlos, se extiende el signo y se obtienen los valores `0xFFFFC012` y `0x00004321` respectivamente
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/lh-01.svg)  
+
+En este programa se realizan las lecturas mostradas en los ejemplos, para poder comprobarlo con el RARs:
+
+```asm
+	.data
+	
+	#-- Variables a leer
+var:	.byte 0x80
+	.byte 0x7F
+	.half 0xC012
+	.half 0x4321
+
+	.text
+	
+	#-- t0: Puntero a las variables
+	la t0, var
+	
+	#-- Lectura de bytes
+	lb t1, 0(t0)
+	lb t2, 1(t0)
+	
+	#-- Lectura de medias-palabras
+	lh t3, 2(t0)
+	lh t4, 4(t0)
+```
+
+Al ejecutar el programa se pueden ver en los registros `t1` y `t2` los bytes leidos (con los signos extendidos), y en `t3` y `t4` las medias palabras (también con los signos extendidos)
+
+
+
 🚧 TODO 🚧
-* Hacer ejemplo pero con medias-palabras
+
 * Ejemplos reales en el RARs
 
 🚧 TODO 🚧
