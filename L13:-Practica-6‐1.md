@@ -17,7 +17,8 @@
   * [Obteniendo direcciones relativas al PC pequeñas](#obteniendo-direcciones-relativas-al-pc-peque%C3%B1as)  
   * [Entendiendo la pseudo-instrucción la](#entendiendo-la-pseudo-instrucci%C3%B3n-la)  
 * [Trabajando con números con signo y sin signo](#trabajando-con-n%C3%BAmeros-con-signo-y-sin-signo)  
-  * [El probelma de la interpretación de los números](#el-problema-de-la-interpretaci%C3%B3n-de-los-n%C3%BAmeros)  
+  * [El problema de la interpretación de los números](#el-problema-de-la-interpretaci%C3%B3n-de-los-n%C3%BAmeros)  
+  * [El bit de signo](#el-bit-de-signo)  
 
 🚧 TODO 🚧
 
@@ -296,7 +297,7 @@ La regla a tener en cuenta es:
 >[!IMPORTANT]
 >Es la persona que programa la que INTERPRETA el significado de los números, decidiendo qué tamaño tienen y qué tipo de números contiene (con signo, sin signo...)  
 
-### Bit de signo
+### El Bit de signo
 
 En el caso de que queramos utilizar **números con signo** (y por tanto pueden ser positivos o negativos), la codificación que se utiliza es **complemento a 2**. En esta codificación el **bit de mayor peso** es el **bit de signo**. Si este bit es `1` significa que el número es **negativo**, pero si es `0` significa que es **positivo**
 
