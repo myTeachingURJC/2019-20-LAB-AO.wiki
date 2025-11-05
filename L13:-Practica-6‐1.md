@@ -296,6 +296,12 @@ La regla a tener en cuenta es:
 >[!IMPORTANT]
 >Es la persona que programa la que INTERPRETA el significado de los números, decidiendo qué tamaño tienen y qué tipo de números contiene (con signo, sin signo...)  
 
+### Bit de signo
+
+En el caso de que queramos utilizar **números con signo** (y por tanto pueden ser positivos o negativos), la codificación que se utiliza es **complemento a 2**. En esta codificación el **bit de mayor peso** es el **bit de signo**. Si este bit es `1` significa que el número es **negativo**, pero si es `0` significa que es **positivo**
+
+PERO el bit de signo sólo tiene sentido si estamos trabajando con números con signo. Si consideramos que se trata de números sin signo, este bit entonces ya pierde su sifnificado. Esta interpretación es la que decidimos nosotros al programar
+
 🚧 TODO 🚧
 
 * Bit de signo
