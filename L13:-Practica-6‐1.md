@@ -272,6 +272,8 @@ test1:
 test2:
 ``` 
 
+Probamos el programa. Observamos que en los registros `t0`, `t1` y `t2` tenemos las direcciones correctas. Las 3 pseudoinstrucciones `la` se han convertido a las instrucciones `auipc` y `addi`. La difererencia está en las constantes utilizadas. La dirección de la etiqueta `test1` se calcula restando 8 al valor actual del PC (que para esa instrucción vale 0x00400008). La dirección para `test2` se calcula sumando 12 (0xC) al valor del PC: 0x00400010 + 0x0c = 0x0040001c
+
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/auipc-prog-3-labels.png)  
 
 
