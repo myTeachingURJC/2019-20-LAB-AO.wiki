@@ -22,9 +22,9 @@
   * [Aumentando el tamaño de un dato](#aumentando-el-tama%C3%B1o-de-un-dato)  
     * [Conversión de un byte sin signo a una palabra](#conversion-de-un-byte-sin-signo-a-una-palabra)  
     * [Extensión del signo](#extensi%C3%B3n-del-signo)  
-* [Leyendo bytes y medias palabras de memoria](#leyendo-bytes-y-medias-palabras-de-memoria)  
-  * [Leyendo con lb y lh](#leyendo-con-lb-y-lh)  
-  * [Instrucciones lbu y lhu](#instrucciones-lbu-y-lhu)   
+  * [Leyendo bytes y medias palabras de memoria](#leyendo-bytes-y-medias-palabras-de-memoria)  
+    * [Leyendo con lb y lh](#leyendo-con-lb-y-lh)  
+    * [Instrucciones lbu y lhu](#instrucciones-lbu-y-lhu)   
 
 🚧 TODO 🚧
 
@@ -335,7 +335,7 @@ En el ejemplo que hemos puesto, hay que **añadir 24-bits** a `1`, porque 0x80 e
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/conversion-03.svg)  
 
-## Leyendo bytes y medias-palabras de memoria
+### Leyendo bytes y medias-palabras de memoria
 
 En todas las instrucciones del RISCV, incluidas las instrucciones de `load`, se presupone que los datos **tienen signo**. Y como los registros son de 32-bits, se supone que el tamaño natural son 32-bits. Cualquier valor que sea menor a 32-bits (bytes y medias-palabras), tiene que ser **ampliado** a 32 bits antes de ser procesado por la instrucción
 
@@ -343,7 +343,7 @@ Cuando estamos **leyendo de memoria una palabra**, en realidad nos da igual si c
 
 PERO si estamos leyendo un valor menor a 32-bits, antes de asignárselo al registro destino hay que **ampliarlo** y por tanto hay que añadir bits de mayor peso. Estos bits dependen de la instrucción de `load` usada
 
-### Leyendo con lb y lh
+#### Leyendo con lb y lh
 
 Las instrucciones `lb` y `lh` suponen que el dato leido de memoria TIENE SIGNO, por lo tanto realizan una **EXTENSIÓN DEL SIGNO** y el resultado lo asignan al registro destino
 
@@ -386,7 +386,7 @@ Al ejecutar el programa se pueden ver en los registros `t1` y `t2` los bytes lei
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/prog-lb-lh.png)  
 
-### Instrucciones lbu y lhu
+#### Instrucciones lbu y lhu
 
 La instrucción `lbu` (load byte unsigned) supone que el byte a leer no tiene signo, y por tanto los bits de mayor peso de relleno son siempre `0`. De igual modo, la instrucción `lhu` (load half word unsinged) lee los 16 bits y rellena los 16-bits de mayor peso con `0`
 
