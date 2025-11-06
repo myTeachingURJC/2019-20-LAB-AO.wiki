@@ -27,6 +27,7 @@
     * [Instrucciones lbu y lhu](#instrucciones-lbu-y-lhu)   
   * [Comparando números](#comparando-n%C3%BAmeros)  
     * [Números con signo: blt y bge](#numeros-con-signo-blt-y-bge)  
+    * [Números sin signo: bltu y bgeu](#numeros-sin-signo-bltu-y-bgeu)  
 
 🚧 TODO 🚧
 
