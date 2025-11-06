@@ -632,7 +632,94 @@ La instrucción `slti` es la versión con **valor inmediato** en vez del registr
 ### Números con signo
 
 Las instrucciones `slt` y `slti` funcionan con **números con signo**, igual que la instrucción `blt`
+En este programa se imprimen los resultados de comparar `0x70000000` con `0x80000000`, `0x60000000` y `0x7F000000`
 
+```asm
+#----------------------------------
+#-- Ejemplo de la instruccion SLT 
+#----------------------------------
+
+	.include "servicios.s"
+
+	#-- Valores para comparar
+	.eqv M 0x70000000
+	.eqv N1 0x80000000
+	.eqv N2 0x60000000
+	.eqv N3 0x7F000000
+	
+	.data
+msg1:	.string " < "
+msg2:   .string " ("
+msg3:   .string ")\n"
+	
+	.text
+	
+	li a0, M
+	li a1, N1
+	jal print_slt
+	
+	li a0, M
+	li a1, N2
+	jal print_slt
+	
+	li a0, M
+	li a1, N3
+	jal print_slt
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall	
+	
+	
+#------------------------------------------------
+#-- Mostrar el resultado de la operacion SLT
+#-- entre dos valores
+#-- PRINT_SLT(a,b)
+#------------------------------------------------
+print_slt:
+	#-- Guardar los parametros
+	mv t0, a0
+	mv t1, a1
+
+	#-- Imprimir el primer numero
+	mv a0, t0
+	li a7, PRINT_INT_HEX
+	ecall
+
+	#-- Imprimir <
+	la a0, msg1	
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir segundo numero
+	mv a0, t1
+	li a7, PRINT_INT_HEX
+	ecall
+	
+	#-- Imprimir (
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Calcular resultado de slt
+	slt t2, t0, t1
+	
+	#-- Imprimir resultado
+	mv a0, t2
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Imprimir )
+	la a0, msg3
+	li a7, PRINT_STRING
+	ecall
+	
+	ret
+```
+
+Al ejecutarlo este es el resultado obtenido. Entre paréntesis se dibuja el valor booleano resultado de aplicar la comparación **menor que**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/slt-prog.png)  
 
 ### Números sin signo
 
