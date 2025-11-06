@@ -25,7 +25,7 @@
   * [Leyendo bytes y medias palabras de memoria](#leyendo-bytes-y-medias-palabras-de-memoria)  
     * [Leyendo con lb y lh](#leyendo-con-lb-y-lh)  
     * [Instrucciones lbu y lhu](#instrucciones-lbu-y-lhu)   
-  * [Comparando números con signo](#comparando-n%C3%BAmeros-con-signo)  
+  * [Comparando números](#comparando-n%C3%BAmeros)  
 
 🚧 TODO 🚧
 
@@ -399,7 +399,11 @@ Si leemos las medias palabras `0xC012` y `0x4321`, lo que se obtiene es `0x00C01
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/lhu-02.svg)  
 
-### Comparando números con signo
+### Comparando números
+
+Las operaciones de comparación que se implementan en el RISC-V son `<` y `>=`. A partir de ellas se pueden implementar el resto: `<=` y `>`. Estas comparaciones se utilizan para comparar **números con signo** y **números sin signo**
+
+#### Numeros con signo: blt y bge
 
 Las instrucciones de comparación de números `blt` (menor que) y `bge` (mayor o igual que) funcionan con **números de 32 bits con signo**. En este programa se compara el número `0x70000000` con `0x80000000`, `0x60000000` y `0x7F000000` utilizando `blt`
 
