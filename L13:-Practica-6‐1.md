@@ -616,6 +616,18 @@ Este es el resultado:
 
 ## Comparación con asignación: Instrucciones slt
 
+Las comparaciones también se pueden realizar con las instrucciones de la familia slt: `slt`, `slti`, `sltu` y `sltiu`. Tomaremos como representante la instrucción `slt`
+
+En esta instruccion se **comparan** dos **registros fuente** (usando la relación menor que `<`) y se **asigna** el valor `1` al **registro destino **si la relación se cumple, y `0` en caso contrario. Es similares a `blt`, pero se asigna el valor `0` ó `1` en vez de realizarse el salto condicional
+
+El formato de esta instrucción es: `slt rd, rs1, rs2`. La acción a realizar la describimos como: `rd = (rs1 < rs2)`
+
+(formato instrucción)  
+
+### Numero con signo
+
+
+
 🚧 TODO 🚧
 
 * Instrucciones slt, slti, sltu, sltiu
