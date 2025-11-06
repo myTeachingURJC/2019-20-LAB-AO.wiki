@@ -833,6 +833,72 @@ Uno de los usos de `slt` es obtener el bit de signo, y determinar si un número 
 
 En caso de que `t1` tenga un número negativo, el registro `t0` contendrá el valor `1`. En caso contrario tendrá el valor `0`
 
+Lo comprobamos en este programa de pruebas, con los valores -1, 10 y 0x80000000
+
+```asm
+	.include "servicios.s"
+	
+	.data
+msg:	.string " --> Bit de signo: "
+	
+	.text
+	
+	#-- Imprimir el signo de los numeros de prueba
+	li a0, -1
+	jal print_sign_bit
+	
+	li a0, 10
+	jal print_sign_bit
+	
+	li a0, 0x80000000
+	jal print_sign_bit
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+	
+	
+#----------------------------------
+#-- Imprimir el bit de signo
+#-- print_sign_bit(a)
+#-- a: valor a comprobar el signo
+#----------------------------------
+print_sign_bit:
+	
+	#-- t1: Numero a comprobar
+	mv t1, a0
+	
+	#-- t0: Bit de signo
+	slt t0, t1, zero
+	
+	#-- Imprimir el numero
+	mv a0, t1
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Imprimir mensaje
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir el bit de signo
+	mv a0, t0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	ret
+```
+
+Este es el resultado:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/slt-sign-bit.png)  
+
+
 🚧 TODO 🚧
 
 ### Números sin signo
