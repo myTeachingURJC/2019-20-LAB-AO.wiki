@@ -30,6 +30,7 @@
     * [Números sin signo: bltu y bgeu](#numeros-sin-signo-bltu-y-bgeu)  
 * [Comparación con asignación: Instrucciones slt](#comparaci%C3%B3n-con-asignaci%C3%B3n-instrucciones-slt)   
   * [Números con signo](#n%C3%BAmeros-con-signo)  
+    * [Caso de uso 1: Obtener el bit de signo](#caso-de-uso-1-obtener-el-bit-de-signo)  
 
 🚧 TODO 🚧
 
