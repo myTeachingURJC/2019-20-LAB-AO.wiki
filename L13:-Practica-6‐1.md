@@ -825,6 +825,14 @@ Este es el resultado:
 
 #### Caso de uso 1: Obtener el bit de signo
 
+Uno de los usos de `slt` es obtener el bit de signo, y determinar si un número es positivo o negativo. Para ello basta con realizar la comparación con `zero`. Si es menor que `zero` el registro destino se pone a `1`. La instrucción a utilizar es:
+
+```asm
+  slt t0, t1, zero
+```
+
+En caso de que `t1` tenga un número negativo, el registro `t0` contendrá el valor `1`. En caso contrario tendrá el valor `0`
+
 🚧 TODO 🚧
 
 ### Números sin signo
