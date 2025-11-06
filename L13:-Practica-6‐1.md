@@ -615,4 +615,5 @@ Este es el resultado:
 
 🚧 TODO 🚧
 
-* Instrucciones slt, slti
+* Instrucciones slt, slti, sltu, sltiu
+
