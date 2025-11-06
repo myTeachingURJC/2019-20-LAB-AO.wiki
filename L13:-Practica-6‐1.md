@@ -512,6 +512,9 @@ Este es el resultado al ejecutarlo:
 
 #### Numeros sin signo: bltu y bgeu
 
+Las instrucciones `bltu` y `bgeu` realizan las mismas comparaciones que `blt` y `bge`, PERO utilizan **números sin signo** (la `u` final significa `unsigned`). Es decir, no tienen en cuenta los bits de signos. Con estas instrucciones estos son los resultados de las comparaciones, utilizando los mismos números del ejemplo anterior:
+
+
 
 🚧 TODO 🚧
 
