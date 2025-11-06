@@ -721,13 +721,112 @@ Al ejecutarlo este es el resultado obtenido. Entre paréntesis se dibuja el valo
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/slt-prog.png)  
 
+En este programa se muestra el funcionamiento de `slti`. Se utilizan los valores inmediatos `-1`, `5` y `20` para compararse con el registro `t0` que vale `10`
 
+```asm
+#----------------------------------
+#-- Ejemplo de la instruccion SLTI 
+#----------------------------------
+
+	.include "servicios.s"
+
+	#-- Valores para comparar
+	.eqv M 10
+	.eqv N1 -1
+	.eqv N2 5
+	.eqv N3 20
+	
+	.data
+msg1:	.string "t0 = "
+msg2:   .string "slt t1, t0, "
+msg3:   .string " ---> "
+	
+	.text
+	
+	li t0, M
+	
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	mv a0, t0
+	li a7, PRINT_INT
+	ecall
+	
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	slti t6, t0, N1
+	li a0, N1
+	mv a1, t6
+	jal print_slti
+	
+	slti t6, t0, N2
+	li a0, N2
+	mv a1, t6
+	jal print_slti
+	
+	slti t6, t0, N3
+	li a0, N3
+	mv a1, t6
+	jal print_slti
+	
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall	
+	
+	
+#------------------------------------------------
+#-- Mostrar el resultado de la operacion SLTI
+#-- entre dos valores
+#-- PRINT_SLTI(a,b)
+#-- a--> Valor inmediato
+#-- b--> Resultado de la operacion
+#------------------------------------------------
+print_slti:
+	#-- Guardar los parametros
+	mv t0, a0
+	mv t1, a1
+
+	#-- Imprimir slt t1, t0, 
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+
+	#-- Imprimir valor inmediato
+	mv a0, t0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Imprimir -->
+	la a0, msg3
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir resultado
+	mv a0, t1
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	ret
+```
+
+Este es el resultado:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/slti-prog.png)  
 
 ### Números sin signo
 
 🚧 TODO 🚧
 
-* Instrucciones slt, slti, sltu, sltiu
+* Instrucciones sltu, sltiu
 * Formato de las instrucciones
 * Ejemplo del contador que se incrementa hasta alcanzar un umbral. A partir de ahí el incremento es 0 y ya no crece más...
 * Implementar la condición if (a < b) c++
