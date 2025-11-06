@@ -822,6 +822,10 @@ Este es el resultado:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/slti-prog.png)  
 
+#### Caso de uso 1: Obtener el bit de signo
+
+🚧 TODO 🚧
+
 ### Números sin signo
 
 🚧 TODO 🚧
