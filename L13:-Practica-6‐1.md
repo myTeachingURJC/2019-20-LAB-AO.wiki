@@ -405,14 +405,108 @@ Las instrucciones de comparación de números `blt` (menor que) y `bge` (mayor o
 
 En esta figura se muestra el resultado de la comparación. El número `0x80000000` es negativo, porque su bit de signo está a `1`, y por eso es menor que `0x70000000`
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/cmp-01.svg)  
 
-(Programa)
+Este es el programa para realizar la comparación. Se ha creado la rutina `cmp_signed` para comparar dos números con signos, usando `blt`, e imprimir el resultado de la comparación
+
+```asm
+#-------------------------------------
+#-- Comparacion de numeros con signo
+#-- Ejemplo de uso de blt
+#-------------------------------------
+
+	.include "servicios.s"
+
+	.eqv M 0x70000000
+	.eqv N1 0x80000000
+	.eqv N2 0x60000000
+	.eqv N3 0x7F000000
+
+	.data
+menor:	.string " < "
+mayor:  .string " >= "
+msg:    .string "NUMEROS CON SIGNO:\n"
+
+	.text
+	
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Numero principal a comparar con los otros
+	li a0, M
+	li a1, N1
+	
+	#-- Comparar M con N1
+	jal cmp_signed
+	
+	#-- Comparar M con N2
+	li a0, M
+	li a1, N2
+	jal cmp_signed
+	
+	
+	#-- Comparar M con N3
+	li a0, M
+	li a1, N3
+	jal cmp_signed
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+	
+	
+#----------------------------
+#-- Funcion de comparacion 
+#-- CMP(a, b)
+#----------------------------
+cmp_signed:
+	#-- Guardar argumentos en t0 y t1
+	mv t0, a0
+	mv t1, a1
+
+	#-- Imprimir primer numero
+	mv a0, t0
+	li a7, PRINT_INT_HEX
+	ecall
+	
+	#-- Comparar numeros
+	blt t0, t1, a_menor_b
+
+	#-- Es mayor o igual
+	la a0, mayor
+	li a7, PRINT_STRING
+	ecall
+	
+	j cont
+			
+a_menor_b:
+	la a0, menor
+	li a7, PRINT_STRING
+	ecall
+
+cont:	
+	#-- Imprimir N1
+	mv a0, t1
+	li a7, PRINT_INT_HEX
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Terminar
+	ret
+```
+
+Este es el resultado al ejecutarlo:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/cmp-02.png)  
 
 
 
 🚧 TODO 🚧
-* Instrucciones blt y bge
 * Instrucciones bltu, bgeu
 
 🚧 TODO 🚧
