@@ -717,9 +717,11 @@ print_slt:
 	ret
 ```
 
-Al ejecutarlo este es el resultado obtenido. Entre paréntesis se dibuja el valor booleano resultado de aplicar la comparación **menor que**
+Al ejecutarlo este es el resultado obtenido. Entre paréntesis se dibuja el valor booleano resultado de aplicar la comparación **menor que**. Como la comparación es con número con signo, el valor `0x70000000` NO es menor a `0x80000000`
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/slt-prog.png)  
+
+
 
 ### Números sin signo
 
