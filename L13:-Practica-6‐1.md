@@ -514,7 +514,104 @@ Este es el resultado al ejecutarlo:
 
 Las instrucciones `bltu` y `bgeu` realizan las mismas comparaciones que `blt` y `bge`, PERO utilizan **números sin signo** (la `u` final significa `unsigned`). Es decir, no tienen en cuenta los bits de signos. Con estas instrucciones estos son los resultados de las comparaciones, utilizando los mismos números del ejemplo anterior:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/cmp-03.svg)  
 
+Ahora el valor `0x70000000` es menor que `0x80000000`, ya que el signo no cuenta (ambos valores son positivos)
+
+```asm
+#-------------------------------------
+#-- Comparacion de numeros SIN signo
+#-- Ejemplo de uso de bltu
+#-------------------------------------
+
+	.include "servicios.s"
+
+	.eqv M 0x70000000
+	.eqv N1 0x80000000
+	.eqv N2 0x60000000
+	.eqv N3 0x7F000000
+
+	.data
+menor:	.string " < "
+mayor:  .string " >= "
+msg:    .string "NUMEROS SIN SIGNO:\n"
+
+	.text
+	
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Numero principal a comparar con los otros
+	li a0, M
+	li a1, N1
+	
+	#-- Comparar M con N1
+	jal cmp_unsigned
+	
+	#-- Comparar M con N2
+	li a0, M
+	li a1, N2
+	jal cmp_unsigned
+	
+	
+	#-- Comparar M con N3
+	li a0, M
+	li a1, N3
+	jal cmp_unsigned
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+	
+	
+#----------------------------
+#-- Funcion de comparacion 
+#-- CMP(a, b)
+#----------------------------
+cmp_unsigned:
+	#-- Guardar argumentos en t0 y t1
+	mv t0, a0
+	mv t1, a1
+
+	#-- Imprimir primer numero
+	mv a0, t0
+	li a7, PRINT_INT_HEX
+	ecall
+	
+	#-- Comparar numeros
+	bltu t0, t1, a_menor_b
+
+	#-- Es mayor o igual
+	la a0, mayor
+	li a7, PRINT_STRING
+	ecall
+	
+	j cont
+			
+a_menor_b:
+	la a0, menor
+	li a7, PRINT_STRING
+	ecall
+
+cont:	
+	#-- Imprimir N1
+	mv a0, t1
+	li a7, PRINT_INT_HEX
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Terminar
+	ret
+```
+
+Este es el resultado:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/cmp-04.png)  
 
 🚧 TODO 🚧
 
