@@ -626,11 +626,14 @@ El formato de esta instrucción es: `slt rd, rs1, rs2`. La acción a realizar la
 
 La instrucción `slti` es la versión con valor inmediato en vez del registro fuente `rs2`. Su formato es: `slti rd, rs1, imm`. La acción a realizar es `rd = (rs1 < imm)`
 
-(Formato)  
-
-### Numero con signo
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/slti-format.svg)  
 
 
+### Números con signo
+
+
+
+### Números sin signo
 
 🚧 TODO 🚧
 
