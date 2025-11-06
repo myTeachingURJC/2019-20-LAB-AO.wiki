@@ -26,6 +26,7 @@
     * [Leyendo con lb y lh](#leyendo-con-lb-y-lh)  
     * [Instrucciones lbu y lhu](#instrucciones-lbu-y-lhu)   
   * [Comparando números](#comparando-n%C3%BAmeros)  
+    * [Números con signo: blt y bge](#numeros-con-signo-blt-y-bge)  
 
 🚧 TODO 🚧
 
@@ -508,10 +509,8 @@ Este es el resultado al ejecutarlo:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/cmp-02.png)  
 
+#### Numeros sin signo: bltu y bgeu
 
-
-🚧 TODO 🚧
-* Instrucciones bltu, bgeu
 
 🚧 TODO 🚧
 
