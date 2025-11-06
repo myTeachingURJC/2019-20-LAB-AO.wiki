@@ -622,7 +622,7 @@ En esta instruccion se **comparan** dos **registros fuente** (usando la relació
 
 El formato de esta instrucción es: `slt rd, rs1, rs2`. La acción a realizar la describimos como: `rd = (rs1 < rs2)`
 
-(formato instrucción)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/slt-format.svg)  
 
 ### Numero con signo
 
