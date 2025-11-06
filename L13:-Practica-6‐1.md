@@ -613,6 +613,8 @@ Este es el resultado:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/cmp-04.png)  
 
+## Comparación con asignación: slt
+
 🚧 TODO 🚧
 
 * Instrucciones slt, slti, sltu, sltiu
