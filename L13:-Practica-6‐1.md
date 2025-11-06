@@ -619,4 +619,8 @@ Este es el resultado:
 🚧 TODO 🚧
 
 * Instrucciones slt, slti, sltu, sltiu
+* Formato de las instrucciones
+* Ejemplo del contador que se incrementa hasta alcanzar un umbral. A partir de ahí el incremento es 0 y ya no crece más...
+* Implementar la condición if (a < b) c++
+* Verificar si un número es negativo (Obtener su bit de signo!)
 
