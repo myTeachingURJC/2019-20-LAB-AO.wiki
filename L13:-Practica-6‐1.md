@@ -973,7 +973,13 @@ En esta **animación** lo vemos en funcionamiento. Se utiliza el **servicio SLEE
 ### Números sin signo: Instrucciones sltu, sltiu
 
 Las instrucciones `sltu` y `sltui` funcionan con **números SIN signo**, igual que la instrucción `bltu`
-En este programa se imprimen los resultados de comparar `0x70000000` con `0x80000000`, `0x60000000` y `0x7F000000`, pero ahora sin tener en cuenta el bit de signo
+
+Estos son sus formatos de instrucción:
+
+🚧 TODO 🚧
+(Dibujo)  
+
+En este programa se imprimen los resultados de comparar `0x70000000` con `0x80000000`, `0x60000000` y `0x7F000000` (mismo ejemplo que con la instrucción slt), pero ahora sin tener en cuenta el bit de signo
 
 ```asm
 #----------------------------------
@@ -1067,6 +1073,5 @@ Este es el resultado al ejecutar el programa:
 
 🚧 TODO 🚧
 
-* Formato de las instrucciones
 
 
