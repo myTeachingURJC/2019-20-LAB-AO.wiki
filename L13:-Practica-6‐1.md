@@ -974,7 +974,91 @@ Las instrucciones `sltu` y `sltui` funcionan con **números SIN signo**, igual q
 En este programa se imprimen los resultados de comparar `0x70000000` con `0x80000000`, `0x60000000` y `0x7F000000`, pero ahora sin tener en cuenta el bit de signo
 
 ```asm
+#----------------------------------
+#-- Ejemplo de la instruccion SLTU 
+#----------------------------------
+
+	.include "servicios.s"
+
+	#-- Valores para comparar
+	.eqv M 0x70000000
+	.eqv N1 0x80000000
+	.eqv N2 0x60000000
+	.eqv N3 0x7F000000
+	
+	.data
+msg1:	.string " < "
+msg2:   .string " ("
+msg3:   .string ")\n"
+	
+	.text
+	
+	li a0, M
+	li a1, N1
+	jal print_sltu
+	
+	li a0, M
+	li a1, N2
+	jal print_sltu
+	
+	li a0, M
+	li a1, N3
+	jal print_sltu
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall	
+	
+	
+#------------------------------------------------
+#-- Mostrar el resultado de la operacion SLTU
+#-- entre dos valores
+#-- PRINT_SLTU(a,b)
+#------------------------------------------------
+print_sltu:
+	#-- Guardar los parametros
+	mv t0, a0
+	mv t1, a1
+
+	#-- Imprimir el primer numero
+	mv a0, t0
+	li a7, PRINT_INT_HEX
+	ecall
+
+	#-- Imprimir <
+	la a0, msg1	
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir segundo numero
+	mv a0, t1
+	li a7, PRINT_INT_HEX
+	ecall
+	
+	#-- Imprimir (
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Calcular resultado de sltu
+	sltu t2, t0, t1
+	
+	#-- Imprimir resultado
+	mv a0, t2
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Imprimir )
+	la a0, msg3
+	li a7, PRINT_STRING
+	ecall
+	
+	ret
 ```
+
+Ahora sí que se cumple que `0x70000000` < `0x80000000`
+
+
 
 🚧 TODO 🚧
 
