@@ -32,6 +32,7 @@
   * [Números con signo: Instrucciones slt y slti](#n%C3%BAmeros-con-signo-instrucciones-slt-y-slti)  
     * [Caso de uso 1: Obtener el bit de signo](#caso-de-uso-1-obtener-el-bit-de-signo)  
     * [Case de uso 2: Contador con valor máximo](#caso-de-uso-2-contador-con-valor-m%C3%A1ximo)  
+  * [Números sin signo: Instrucciones sltu, sltiu](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L13:-Practica-6%E2%80%901#n%C3%BAmeros-sin-signo-instrucciones-sltu-sltiu)  
 
 🚧 TODO 🚧
 
