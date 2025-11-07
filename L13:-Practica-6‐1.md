@@ -898,6 +898,9 @@ Este es el resultado:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/slt-sign-bit.png)  
 
+#### Caso de uso 2: Contador con valor máximo
+
+
 
 🚧 TODO 🚧
 
