@@ -631,7 +631,7 @@ La instrucción `slti` es la versión con **valor inmediato** en vez del registr
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/slti-format.svg)  
 
-### Números con signo
+### Números con signo: Instrucciones slt y slti
 
 Las instrucciones `slt` y `slti` funcionan con **números con signo**, igual que la instrucción `blt`
 En este programa se imprimen los resultados de comparar `0x70000000` con `0x80000000`, `0x60000000` y `0x7F000000`
