@@ -493,7 +493,7 @@ bucle:
 	addi t0, t0, 1
 	
 	#-- Repetir el bucle
-	b bucle
+	j bucle
 	
 encontrado:  #-- El caracter actual es una 'a'
 	#-- Escribir en esa posicion una 'i'
@@ -501,7 +501,7 @@ encontrado:  #-- El caracter actual es una 'a'
 	sb t2, 0(t0)
 	
 	#-- Repetir bucle
-	b bucle
+	j bucle
 		
 fin:
 
@@ -608,7 +608,7 @@ bucle1:
 	
 	#-- Apuntar al siguiente caracter
 	addi t1, t1, 1
-	b bucle1
+	j bucle1
 	
 final_cadena:	
 	#-- t1 apunta al final de la cadena
@@ -636,7 +636,7 @@ bucle:
 	addi t1, t1, -1 #-- Puntero derecho
 	
 	#-- repetir
-	b bucle
+	j bucle
 	
 
 	#------- La palabra NO es un palindromo
@@ -646,7 +646,7 @@ no_palindromo:
 	li a7, PRINT_STRING
 	ecall
 	
-	b fin
+	j fin
 
 						
 	#--------- La palabra SÍ es un palíndromo
