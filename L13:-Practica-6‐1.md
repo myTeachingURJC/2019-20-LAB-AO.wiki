@@ -964,11 +964,17 @@ Esto es lo que vemos en la consola del RARs:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/slt-prog2.png)  
 
-En esta **animación** lo vemos en funcionamiento. Se utiliza el **servicio SLEEP** del sistema operativo para mostrar periódicamente el valor del contador. Observamos que efectivamente, al llegar a su valor máximo de 10, ya no se incrementa más, y permance con ese valor indefinidamente
+En esta **animación** lo vemos en funcionamiento. Se utiliza el **servicio SLEEP** del sistema operativo para mostrar periódicamente el valor del contador. Observamos que efectivamente, al llegar a su valor máximo de 10, ya no se incrementa más, y permanece con ese valor indefinidamente
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/slt-prog3.gif)  
 
 ### Números sin signo: Instrucciones sltu, sltiu
+
+Las instrucciones `sltu` y `sltui` funcionan con **números SIN signo**, igual que la instrucción `bltu`
+En este programa se imprimen los resultados de comparar `0x70000000` con `0x80000000`, `0x60000000` y `0x7F000000`, pero ahora sin tener en cuenta el bit de signo
+
+```asm
+```
 
 🚧 TODO 🚧
 
