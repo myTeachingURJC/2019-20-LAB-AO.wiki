@@ -31,6 +31,7 @@
 * [Comparación con asignación: Instrucciones slt](#comparaci%C3%B3n-con-asignaci%C3%B3n-instrucciones-slt)   
   * [Números con signo](#n%C3%BAmeros-con-signo)  
     * [Caso de uso 1: Obtener el bit de signo](#caso-de-uso-1-obtener-el-bit-de-signo)  
+    * [Case de uso 2: Contador con valor máximo](#caso-de-uso-2-contador-con-valor-m%C3%A1ximo)  
 
 🚧 TODO 🚧
 
