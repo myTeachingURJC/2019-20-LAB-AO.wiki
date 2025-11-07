@@ -965,16 +965,12 @@ Esto es lo que vemos en la consola del RARs:
 
 En esta **animación** lo vemos en funcionamiento. Se utiliza el **servicio SLEEP** del sistema operativo para mostrar periódicamente el valor del contador. Observamos que efectivamente, al llegar a su valor máximo de 10, ya no se incrementa más, y permance con ese valor indefinidamente
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/slt-prog3.gif)  
 
-
-
-🚧 TODO 🚧
-
-### Números sin signo
+### Números sin signo: Instrucciones sltu, sltiu
 
 🚧 TODO 🚧
 
-* Instrucciones sltu, sltiu
 * Formato de las instrucciones
 * Ejemplo del contador que se incrementa hasta alcanzar un umbral. A partir de ahí el incremento es 0 y ya no crece más...
 * Implementar la condición if (a < b) c++
