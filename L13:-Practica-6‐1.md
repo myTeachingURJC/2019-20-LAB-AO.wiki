@@ -1058,12 +1058,14 @@ print_sltu:
 
 Ahora sí que se cumple que `0x70000000` < `0x80000000`
 
+Este es el resultado al ejecutar el programa:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sltu-prog.png)  
 
 
 🚧 TODO 🚧
 
 * Formato de las instrucciones
-* Ejemplo del contador que se incrementa hasta alcanzar un umbral. A partir de ahí el incremento es 0 y ya no crece más...
 * Implementar la condición if (a < b) c++
 * Verificar si un número es negativo (Obtener su bit de signo!)
 
