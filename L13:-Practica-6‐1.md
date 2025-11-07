@@ -906,6 +906,8 @@ Supongamos que tenemos un **contador** que se incrementa de 1 `en 1 mientras su 
 
 Con la instrucción `slt` (o `slti`) podemos calcular fácilmente el incremento a aplicar al contador: `1` (contando) ó `0` (parado)
 
+El equivalente en un lenguaje de alto nivel, como C, sería: `if (a < b) c++`. Es un incremento condicional
+
 En este programa de ejemplo se incrementa un contador desde -10 hasta 10 (que es su valor máximo). El incremento se calcula con la instrucción `slt t1, t0, t6`, donde `t0` es el valor actual del contador, `t6` su valor máximo y ponemos en `t1` el incremento. En cada pasada del bucle, el nuevo valor del contador se calcula con `add t0, t0, t1`. Cuando se ha alcanzado el máximo, t1 vale `0` por lo que ya no se incrementará más
 
 Este es el código:
@@ -1066,6 +1068,5 @@ Este es el resultado al ejecutar el programa:
 🚧 TODO 🚧
 
 * Formato de las instrucciones
-* Implementar la condición if (a < b) c++
-* Verificar si un número es negativo (Obtener su bit de signo!)
+
 
