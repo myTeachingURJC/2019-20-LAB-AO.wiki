@@ -901,6 +901,71 @@ Este es el resultado:
 
 #### Caso de uso 2: Contador con valor máximo
 
+Supongamos que tenemos un **contador** que se incrementa de 1 `en 1 mientras su valor no haya alcanzado el **máximo**. Cuando se alcanza este valor máximo, el contador ya no se puede incrementar más
+
+Con la instrucción `slt` (o `slti`) podemos calcular fácilmente el incremento a aplicar al contador: `1` (contando) ó `0` (parado)
+
+En este programa de ejemplo se incrementa un contador desde -10 hasta 10 (que es su valor máximo). El incremento se calcula con la instrucción `slt t1, t0, t6`, donde `t0` es el valor actual del contador, `t6` su valor máximo y ponemos en `t1` el incremento. En cada pasada del bucle, el nuevo valor del contador se calcula con `add t0, t0, t1`. Cuando se ha alcanzado el máximo, t1 vale `0` por lo que ya no se incrementará más
+
+Este es el código:
+
+```asm
+# ------------------------------------------------------
+# -- Ejemplo de la instruccion SLT 
+# -- Contador que se incrementa hasta un valor máximo
+# -- El programa no termina nunca, se queda en bucle
+# -- infinito
+#-------------------------------------------------------
+
+	.include "servicios.s"
+	
+	#-- Valor minimo del contador (donde empieza)
+	.eqv MIN -10
+	
+	#-- Valor máximo del contador
+	.eqv MAX 10
+	
+	.text
+	
+	#-- Inicializar contador con el valor minimo
+	li t0, MIN
+	
+	#-- t6: Valor maximo
+	li t6, MAX
+	
+inf:
+	#-- Imprimir valor actual del contador
+	mv a0, t0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Esperar (en ms)
+	li a0, 300
+	li a7, SLEEP
+	ecall
+	
+	#-- Calcular incremento del contador
+	slt t1, t0, t6
+	
+	#-- Incrementar contador
+	add t0, t0, t1
+	
+	#-- Bucle infinito
+	j inf 
+```
+
+Esto es lo que vemos en la consola del RARs:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/slt-prog2.png)  
+
+En esta **animación** lo vemos en funcionamiento. Se utiliza el **servicio SLEEP** del sistema operativo para mostrar periódicamente el valor del contador. Observamos que efectivamente, al llegar a su valor máximo de 10, ya no se incrementa más, y permance con ese valor indefinidamente
+
+
 
 
 🚧 TODO 🚧
