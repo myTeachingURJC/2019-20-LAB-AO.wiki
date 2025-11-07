@@ -1073,5 +1073,7 @@ Este es el resultado al ejecutar el programa:
 
 🚧 TODO 🚧
 
-
+* Caso estudio 3: Obtencion del acarreo
+* Caso estudio 4: Suma de numeros de 32-bits
+* Suma de numeros de 64 bits?
 
