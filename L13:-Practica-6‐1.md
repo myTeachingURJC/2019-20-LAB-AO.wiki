@@ -37,6 +37,7 @@
     * [Caso de uso 4: Suma de números de 32-bits](#caso-de-uso-4-suma-de-n%C3%BAmeros-de-32-bits)  
     * [Caso de uso 5: Suma de números de 64-bits](#caso-de-uso-5-suma-de-n%C3%BAmeros-de-64-bits)  
 * [Desplazamiento de Bits](#desplazamiento-de-bits)  
+  * [Desplazamiento lógico a la izquierda: sll, slli](#desplazamiento-l%C3%B3gico-a-la-izquierda-sll-slli)   
 
 🚧 TODO 🚧
 
