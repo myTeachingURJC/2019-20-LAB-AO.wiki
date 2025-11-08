@@ -1074,6 +1074,20 @@ Este es el resultado al ejecutar el programa:
 
 #### Caso de uso 3: Obtención del acarreo
 
+La instrucción `sltu` es muy útil para calcular el acarreo al sumar números de 32-bits. Supongamos que tenemos en `t0` y `t1` los dos operandos a sumar. El resultado lo dejamos en `t2`
+
+Al sumar ambos números, sin signo, puede ocurrir que el resultado exceda los 32-bits. En este caso se genera un **bit de acarreo**. Con la instrucción `sltu` se calcula fácilmente. Sabemos que hay acarreo si la suma, que está en `t2`, es menor que cualquiera de los operandos. Podemos utilizar el operando que queramos, por ejemplo `t0`
+
+```asm
+    #-- t2 = t0 + t1: Calcular la suma
+    add t2, t0, t1
+
+   #-- Obtener el acarreo en t3: 0 ó 1
+   sltu t3, t2, t0
+```
+
+También se podría calcular el acarreo con esta otra instrucción: `sltu t3, t2, t1`. Es equivalente
+
 🚧 TODO 🚧
 
 * Caso estudio 4: Suma de numeros de 32-bits
