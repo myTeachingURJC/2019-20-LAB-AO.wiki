@@ -1362,8 +1362,7 @@ Este es el **resultado**:
 
 El cálculo del acarreo nos sirve para realizar la suma de números de 64bits, a partir de registros de 32-bits. En esta figura se muestran los registros usados, sus valores, el resultado intermedio y resultado final de la suma de dos valores de 64-bits
 
-🚧 TODO 🚧
-(Dibujo) 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sltu-prog4.svg)  
 
 Esta es la operación en python, para comprobar el resultado:
 
@@ -1379,13 +1378,10 @@ Este es el resultado:
 >>> 
 ```
 
-
-🚧 TODO 🚧
-
+## Intrucciones de desplazamiento de bits
 
 
 🚧 TODO 🚧
-* Instrucciones de desplazamiento
 * Caso estudio: Rotaciones!
 * Desplazamiento aritmético!
 
