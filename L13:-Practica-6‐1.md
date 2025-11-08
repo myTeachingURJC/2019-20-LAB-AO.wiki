@@ -1071,10 +1071,10 @@ Este es el resultado al ejecutar el programa:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sltu-prog.png)  
 
+#### Caso de estudio 3: Obtención del acarreo
 
 🚧 TODO 🚧
 
-* Caso estudio 3: Obtencion del acarreo
 * Caso estudio 4: Suma de numeros de 32-bits
 * Suma de numeros de 64 bits?
 
