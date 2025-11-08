@@ -972,14 +972,13 @@ En esta **animación** lo vemos en funcionamiento. Se utiliza el **servicio SLEE
 
 ### Números sin signo: Instrucciones sltu, sltiu
 
-Las instrucciones `sltu` y `sltui` funcionan con **números SIN signo**, igual que la instrucción `bltu`
+Las instrucciones `sltu` y `sltiu` funcionan con **números SIN signo**, igual que la instrucción `bltu`
 
 Estos son sus formatos de instrucción:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sltu-format.svg)  
 
-🚧 TODO 🚧
-(Dibujo)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sltiu-format.svg)  
 
 En este programa se imprimen los resultados de comparar `0x70000000` con `0x80000000`, `0x60000000` y `0x7F000000` (mismo ejemplo que con la instrucción slt), pero ahora sin tener en cuenta el bit de signo
 
