@@ -1386,6 +1386,12 @@ Con las operaciones de **desplazamiento** movemos todos los bits de un registro 
 
 ### Desplazamiento lógico a la izquierda: sll, slli
 
+El desplazamiento lógico a la izquierda se realiza con las instrucciones `sll` (Shift left logical) y `slli` (Shift left logical inmediate). En este desplazamiento, los bits de mayor peso se **pierden** y por la derecha entran **ceros**. El resto de bits se mueven hacia la izquierda, aumentando sus pesos
+
+En este ejemplo se muestra el desplazamiento de **2 bits** a la izquierda de un **valor inicial**. El **valor final** pierde sus dos bits de mayor peso, que son machacados por los bits de pesos 29 y 28. Como bits de menor peso (bits 0 y 1) se añaden **ceros**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/shift-left-01.svg)  
+
 
 
 
