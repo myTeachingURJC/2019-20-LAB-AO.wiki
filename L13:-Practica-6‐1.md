@@ -1220,9 +1220,10 @@ Este es el resultado:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sltu-prog2.png)  
 
+#### Caso de uso 4: Suma de números de 32-bits
+
 🚧 TODO 🚧
 
-* Caso estudio 4: Suma de numeros de 32-bits
 * Suma de numeros de 64 bits?
 
 🚧 TODO 🚧
