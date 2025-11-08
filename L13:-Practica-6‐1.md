@@ -1381,6 +1381,12 @@ Este es el resultado:
 
 ## Desplazamiento de bits
 
+Con las operaciones de **desplazamiento** movemos todos los bits de un registro hacia la izquierda o la derecha, una cantidad determinada de posiciones (de 0 a 31). Estas operaciones reciben el nombre de **desplazamientos lógicos**
+
+### Desplazamiento lógico a la izquierda: sll, slli
+
+
+
 
 🚧 TODO 🚧
 * Caso estudio: Rotaciones!
