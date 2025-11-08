@@ -1360,6 +1360,26 @@ Este es el **resultado**:
 
 #### Caso de uso 5: Suma de números de 64-bits
 
+El cálculo del acarreo nos sirve para realizar la suma de números de 64bits, a partir de registros de 32-bits. En esta figura se muestran los registros usados, sus valores, el resultado intermedio y resultado final de la suma de dos valores de 64-bits
+
+🚧 TODO 🚧
+(Dibujo) 
+
+Esta es la operación en python, para comprobar el resultado:
+
+```python
+hex(0xCAFEBACA_1F0055AA + 0x00BECAF5_F0000000)
+```
+
+Este es el resultado:
+
+```python
+>>> hex(0xCAFEBACA_1F0055AA + 0x00BECAF5_F0000000)
+'0xcbbd85c00f0055aa'
+>>> 
+```
+
+
 🚧 TODO 🚧
 
 
