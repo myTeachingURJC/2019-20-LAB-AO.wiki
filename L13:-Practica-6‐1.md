@@ -1088,6 +1088,138 @@ Al sumar ambos números, sin signo, puede ocurrir que el resultado exceda los 32
 
 También se podría calcular el acarreo con esta otra instrucción: `sltu t3, t2, t1`. Es equivalente
 
+Este programa calcula el **acarreo** de diferentes operaciones
+
+```asm
+#-------------------------------------------
+#-- Ejemplo de la instruccion SLTIU
+#-- Calculo del acarreo
+#-------------------------------------------
+
+	.include "servicios.s"
+	
+	.data
+	
+	#-- Mensajes
+msg1:	.string " + "
+msg2:   .string " = "
+msg3:   .string " ---> Acarreo: "
+
+	#-- Operandos a utilizar
+op1:	.word 0xFFFFFFFF, 0xF0000000, 0xFFFFFFFF, 0x70000000, 0xF0000000, 0xAAAAAAAA
+op2:	.word 0xFFFFFFFF, 0x10000000, 0x00000001, 0x80000000, 0X0FFFFFFF, 0x55555555
+	
+	.text
+	
+	#-- Direccion de acceso a las listas de operandos
+	la s1, op1
+	la s2, op2
+	
+	#-- Cantidad de operaciones a realizar
+	li s0, 6
+	
+bucle:
+	
+	#-- Leer los dos operando
+	lw t0, 0(s1)
+	lw t1, 0(s2)
+	
+	#-- t3 = op1 + op2
+	add t2, t1, t0
+	
+	#-- Calcular acarreo
+	#-- Opcion 1
+	sltu t3, t2, t0
+	#-- Opcion 2 (También seria valido)
+	#sltu t3, t2, t1
+	
+	#-- Imprimir la operacion
+	mv a0, t0
+	mv a1, t1
+	mv a2, t2
+	mv a3, t3
+	jal print_operation
+	
+
+	
+	#-- Apuntar a los siguientes operandos
+	addi s1, s1, 4
+	addi s2, s2, 4
+	
+	#-- Una operacion menos
+	addi s0, s0, -1
+	
+	#-- Comproboar si quedan mas operaciones o no
+	bgt s0, zero, bucle
+	
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+	
+
+#-----------------------------------
+#-- Imprimir la operacion
+#-- ENTRADAS:
+#--   * a0: Operando 1
+#--   * a1: Operando 2
+#--   * a2: suma
+#--   * a4: Acarreo
+#----------------------------------	
+print_operation:
+
+	#-- Leer argumentos
+	mv t0, a0
+	mv t1, a1
+	mv t2, a2
+	mv t3, a3
+
+	#-- Imprimir operando 1
+	mv a0, t0
+	li a7, PRINT_INT_HEX
+	ecall
+	
+	#-- Imprimir " + "
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir operando 2
+	mv a0, t1
+	li a7, PRINT_INT_HEX
+	ecall
+	
+	#-- Imprimir " = "
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir resultado
+	mv a0, t2
+	li a7, PRINT_INT_HEX
+	ecall
+	
+	#-- Imprimir acarreo
+	la a0, msg3
+	li a7, PRINT_STRING
+	ecall
+	
+	mv a0, t3
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	ret
+```
+
+Este es el resultado:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sltu-prog2.png)  
+
 🚧 TODO 🚧
 
 * Caso estudio 4: Suma de numeros de 32-bits
