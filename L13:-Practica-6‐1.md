@@ -34,6 +34,7 @@
     * [Case de uso 2: Contador con valor máximo](#caso-de-uso-2-contador-con-valor-m%C3%A1ximo)  
   * [Números sin signo: Instrucciones sltu, sltiu](#n%C3%BAmeros-sin-signo-instrucciones-sltu-sltiu)  
     * [Caso de uso 3: Obtención del acarreo](#caso-de-uso-3-obtenci%C3%B3n-del-acarreo)  
+    * [Caso de uso 4: Suma de números de 32-bits](#caso-de-uso-4-suma-de-n%C3%BAmeros-de-32-bits)  
 
 🚧 TODO 🚧
 
