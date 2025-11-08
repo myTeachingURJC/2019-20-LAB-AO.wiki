@@ -1378,7 +1378,7 @@ Este es el resultado:
 >>> 
 ```
 
-## Intrucciones de desplazamiento de bits
+## Desplazamiento de bits
 
 
 🚧 TODO 🚧
