@@ -976,6 +976,8 @@ Las instrucciones `sltu` y `sltui` funcionan con **números SIN signo**, igual q
 
 Estos son sus formatos de instrucción:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sltu-format.svg)  
+
 🚧 TODO 🚧
 (Dibujo)  
 
