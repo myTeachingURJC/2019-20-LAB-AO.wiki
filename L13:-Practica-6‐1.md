@@ -1071,7 +1071,7 @@ Este es el resultado al ejecutar el programa:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sltu-prog.png)  
 
-#### Caso de estudio 3: Obtención del acarreo
+#### Caso de uso 3: Obtención del acarreo
 
 🚧 TODO 🚧
 
