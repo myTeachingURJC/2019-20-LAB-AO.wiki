@@ -1223,6 +1223,14 @@ Este es el resultado:
 
 #### Caso de uso 4: Suma de números de 32-bits
 
+Cuando se suman números de 32-bits, el resultado es de **33-bits**. Este bit adicional, el de mayor peso, es precisamente el **bit de acarreo**. Si en el registro `t2` tenemos la suma y en `t3` el acarreo, el número resultante es la concatenación `t3 t2`
+
+Este ejemplo es similar al anterior, pero escribiendo el resultado como dos números de 32-bits
+
+```asm
+
+```
+
 🚧 TODO 🚧
 
 * Suma de numeros de 64 bits?
