@@ -1725,10 +1725,9 @@ Este es el resultado al ejecutarlo:
 
 🚧 TODO 🚧
 * Caso de uso: contador unario
-* Caso estudio: Rotaciones!
 * Desplazamiento aritmético!
 
 🚧 TODO 🚧
 * Instrucciones de manipulacion de bits
-
+* Caso estudio: Rotaciones!
 
