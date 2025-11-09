@@ -1666,6 +1666,53 @@ Esto es lo que obtenemos al ejecutarlo:
 #### Caso de uso 3: Contador one-hot
 
 🚧 TODO 🚧
+
+```asm
+#-----------------------------------
+#-- Contador one-hot
+#-----------------------------------
+
+	.include "servicios.s"
+
+	#-- Valor maximo del contador
+	.eqv MAX 10
+
+	.text
+	
+	#-- Inicializar contador one-hot
+	li t0, 1
+	
+	#-- Contador decimal
+	li t1, 0
+	
+bucle:
+	#-- Incrementar contador decimal
+	addi t1, t1, 1
+	
+	#-- Imprimir contador en binario
+	mv a0, t0
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Desplazar un bit a la izquierda
+	#-- Incrementar contador one-hot
+	slli t0, t0, 1
+	
+	#-- Repetir
+	li t2, MAX
+	blt t1, t2, bucle
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+🚧 TODO 🚧
 * Caso estudio: Rotaciones!
 * Desplazamiento aritmético!
 
