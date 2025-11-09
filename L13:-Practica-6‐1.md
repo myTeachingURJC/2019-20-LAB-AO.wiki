@@ -38,6 +38,7 @@
     * [Caso de uso 5: Suma de números de 64-bits](#caso-de-uso-5-suma-de-n%C3%BAmeros-de-64-bits)  
 * [Desplazamiento de Bits](#desplazamiento-de-bits)  
   * [Desplazamiento lógico a la izquierda: sll, slli](#desplazamiento-l%C3%B3gico-a-la-izquierda-sll-slli)   
+    * [Caso de uso 1: Multiplicación por potencias de 2](#caso-de-uso-1-multiplicaci%C3%B3n-por-potencias-de-2)  
 
 🚧 TODO 🚧
 
