@@ -1723,9 +1723,63 @@ Este es el resultado al ejecutarlo:
 
 #### Caso de uso 4: Contador unario
 
-El [Sistema unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario) es la forma más básica y sencilla de contar. 
+El [Sistema unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario) es la forma más básica y sencilla de contar. Sólo utiliza un **único símbolo**, que llamamos **marca**. Cuando se usa el sistema binario para representar unario, el `1` se usa como marca, y `0` es la ausencia de marca
 
-🚧 TODO 🚧
+Para contar en **unario** hay que inyectar marcas por la derecha (unos), mediante la instrucción `addi`, tras el desplazamiento hacia la izquierda
+
+En este ejemplo se cuenta en unario de 1 al 10
+
+```asm
+#-----------------------------------
+#-- Contador unario
+#-----------------------------------
+
+	.include "servicios.s"
+
+	#-- Valor maximo del contador
+	.eqv MAX 10
+
+	.text
+	
+	#-- Inicializar contador unario
+	li t0, 0
+	
+	#-- Contador decimal
+	li t1, 0
+	
+bucle:
+	#-- Incrementar contador decimal
+	addi t1, t1, 1
+	
+	#-- Imprimir contador en binario
+	mv a0, t0
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Desplazar un bit a la izquierda
+	slli t0, t0, 1
+	
+	#-- Añadir un '1' como bit de menor peso
+	addi t0, t0, 1
+	
+	#-- Repetir
+	li t2, MAX
+	ble t1, t2, bucle
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+``` 
+
+Este es el resultado al ejecutarlo:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sll-prog4.png)  
+
 #### Caso de uso 5: Posicionamiento de máscaras
 
 🚧 TODO 🚧
