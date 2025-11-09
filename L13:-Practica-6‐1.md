@@ -40,6 +40,7 @@
   * [Desplazamiento lógico a la izquierda: sll, slli](#desplazamiento-l%C3%B3gico-a-la-izquierda-sll-slli)   
     * [Caso de uso 1: Multiplicación por potencias de 2](#caso-de-uso-1-multiplicaci%C3%B3n-por-potencias-de-2)  
     * [Caso de uso 2: Multiplicación por 10](#caso-de-uso-2-multiplicaci%C3%B3n-por-10)  
+    * [Caso de uso 3: Contador one-hot](#caso-de-uso-3-contador-one-hot)  
 
 🚧 TODO 🚧
 
