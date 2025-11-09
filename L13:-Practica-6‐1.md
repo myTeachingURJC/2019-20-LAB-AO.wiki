@@ -1484,6 +1484,9 @@ Este es el resultado:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sll-prog.png)  
 
+#### Caso de uso 1: Multiplicación por potencias de 2
+
+
 🚧 TODO 🚧
 * Caso estudio: Rotaciones!
 * Desplazamiento aritmético!
