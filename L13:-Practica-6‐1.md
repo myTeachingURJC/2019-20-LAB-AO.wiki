@@ -1790,6 +1790,7 @@ Con la operación de desplazamiento a la izquierda partimos de un **valor unario
 (Dibujo: palabra con un campo de 3 bits en la posicion 8. Debajo se pone el valor 3 unario y se desplaza hasta la posicion 8)  
 
 🚧 TODO 🚧
+* Desplazamiento lógico a la derecha: srl, srli, 
 * Desplazamiento aritmético!
 
 🚧 TODO 🚧
