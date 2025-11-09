@@ -1489,8 +1489,71 @@ Este es el resultado:
 
 Cada vez que se hace un **desplazamiento** de **1 bit** hacia la **izquierda**, se está **multiplicando el número por 2**. Si se hacen 2 desplazamientos, se multiplica por 2*2 = 4. De manera genérica, si se hace un desplazamiento de `n` bits hacia la izquierda, se está multiplicando por $2^n$
 
-🚧 TODO 🚧
-* Ejemplo: mostrar las potencias de 2: 1,2,4,8,16,32,64.............
+En este ejemplo se muestran las 10 primeras potencias de 2
+
+```asm
+#----------------------------------------
+#-- Mostrar las potencias de 2, mediante
+#-- desplazamientos a la izquierda
+#----------------------------------------
+
+	.include "servicios.s"
+	
+	#-- Potencia hasta la que llegar
+	.eqv MAX 10	
+	
+	.data
+msg:	.string ":  "
+	
+	.text
+	
+	#-- Valor inicial
+	li t0, 1
+	
+	#-- Inicializar contador
+	li t1, 0
+
+bucle:	
+	#-- Imprimir potencia actual
+	mv a0, t1
+	li a7, PRINT_INT
+	ecall
+	
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+
+	#-- Imprimir el valor actual
+	mv a0, t0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Desplazar a la izquierda t0 un bit
+	#-- (multiplicar por 2)
+	slli t0, t0, 1
+	
+	#-- Incrementar contador
+	addi t1, t1, 1
+	
+	#-- Repetir hasta que se llegue
+	#-- al valor maximo
+	li t2, MAX
+	ble t1, t2, bucle
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+Este es el resultado:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sll-prog1.png)  
+
 
 🚧 TODO 🚧
 * Caso estudio: Rotaciones!
