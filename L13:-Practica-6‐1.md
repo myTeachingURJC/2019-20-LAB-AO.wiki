@@ -1567,6 +1567,102 @@ Por tanto lo que tenemos que lograr es **multiplicar un número por 5**. El núm
 
 Si ahora `5a` lo desplazamos a la izquierda un bit, obtenemos `10a`
 
+También lo podemos hacer directamente, descomponiendo en potencias de 2 el número 10. `10a = (8 + 2)a = 8a + 2a`
+
+El código para realizar esta operación es: 
+
+```asm
+.text
+	
+#-- Valor inicial
+li t0, VALOR
+	
+#-- Calculo a realizar
+#-- 10*t0 = (8*t0 + 2*t0)
+	
+#-- 8*t0 = 2^3*t0
+slli t1, t0, 3
+	
+#-- 2*t0
+slli t2, t0, 1
+	
+#--Resultado final
+add t3, t1, t2
+```
+
+En este ejemplo se cuenta de `1` hasta `10`, y se multiplica el contador por `10`, para comprobar que la operacion es correcta
+
+```asm
+#---------------------------------------
+#-- Multiplicar los numeros de 1 al 10
+#-- por 10
+#---------------------------------------
+
+	.include "servicios.s"
+
+	#-- Valor maximo del contador
+	.eqv MAX 10
+	
+	.data
+msg:	.string " * 10 = "
+	
+	.text
+	
+	#-- Inicializar contador
+	li t0, 0
+	
+bucle:
+	#-- Incrementar contador
+	addi t0, t0, 1
+	
+	#------ Multiplicar el contador por 10
+	
+	#-- Calculo a realizar
+	#-- 10t0 = (8t0 + 2t0)
+	
+	#-- 8t0 = 2^3t0
+	slli t1, t0, 3
+	
+	#-- 2t0
+	slli t2, t0, 1
+	
+	#--Resultado final
+	add t3, t1, t2
+	
+	#-- Imprimir contador
+	mv a0, t0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Imprimir cadena
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir el contador * 10
+	mv a0, t3
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Condicion de salida
+	li t4, MAX
+	blt t0, t4, bucle 
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+Esto es lo que obtenemos al ejecutarlo:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sll-prog2.png)  
+
+
 🚧 TODO 🚧
 * Caso estudio: Rotaciones!
 * Desplazamiento aritmético!
