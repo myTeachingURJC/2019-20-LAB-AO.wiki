@@ -1398,11 +1398,9 @@ La instrucción `sll` desplaza hacia la izquierda el valor contenido en `rs1` el
 
 La instrucción `slli` es similar, pero en vez del registro `rs2` se usa un valor **inmediato** de 5 bits, que permite realizar desplazamientos desde 0 hasta 31 bits
 
-🚧 TODO 🚧
-(dibujo) (Formato)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/slli-format.svg)  
 
-
-En este ejemplo
+En este ejemplo se utilizan las instrucciones `sll` y `slli` para desplazar dos números de 32-bits hacia la izquierda. Primero se desplaza el número `0xD0003003` 2 bits hacia la izquierda y luego el `0x00000001` un bit hacia la izquierda. En la consola se imprimen los valores iniciales y los finales tras el desplazamiento
 
 ```asm
 #----------------------------------------------------
@@ -1482,6 +1480,9 @@ print_shift:
 	ret
 ```
 
+Este es el resultado:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sll-prog.png)  
 
 🚧 TODO 🚧
 * Caso estudio: Rotaciones!
