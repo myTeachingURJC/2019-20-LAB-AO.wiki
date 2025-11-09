@@ -1720,6 +1720,8 @@ Este es el resultado al ejecutarlo:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sll-prog3.png)  
 
+#### Caso de uso 4: Posicionamiento de máscaras
+
 🚧 TODO 🚧
 * Caso estudio: Rotaciones!
 * Desplazamiento aritmético!
