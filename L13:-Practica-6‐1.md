@@ -1662,6 +1662,7 @@ Esto es lo que obtenemos al ejecutarlo:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sll-prog2.png)  
 
+#### Caso de uso 3: Contador one-hot
 
 🚧 TODO 🚧
 * Caso estudio: Rotaciones!
