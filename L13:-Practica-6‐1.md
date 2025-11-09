@@ -42,6 +42,7 @@
     * [Caso de uso 2: Multiplicación por 10](#caso-de-uso-2-multiplicaci%C3%B3n-por-10)  
     * [Caso de uso 3: Contador one-hot](#caso-de-uso-3-contador-one-hot)  
     * [Caso de uso 4: Contador unario](#caso-de-uso-4-contador-unario)  
+    * [Caso de uso 5: Posicionamiento de máscaras](#caso-de-uso-5-posicionamiento-de-m%C3%A1scaras)  
 
 🚧 TODO 🚧
 
