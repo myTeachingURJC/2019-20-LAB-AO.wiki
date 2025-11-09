@@ -1487,8 +1487,10 @@ Este es el resultado:
 
 #### Caso de uso 1: Multiplicación por potencias de 2
 
-Cada vez que se hace un desplazamiento de **1 bit** hacia la izquierda, se está multiplicando el número por 2. Si se hacen 2 desplazamientos, se multiplica por 2*2 = 4. De manera genérica, si se hace un desplazamiento de `n` bits hacia la izquierda, se está multiplicando por $2^n$
+Cada vez que se hace un **desplazamiento** de **1 bit** hacia la **izquierda**, se está **multiplicando el número por 2**. Si se hacen 2 desplazamientos, se multiplica por 2*2 = 4. De manera genérica, si se hace un desplazamiento de `n` bits hacia la izquierda, se está multiplicando por $2^n$
 
+🚧 TODO 🚧
+* Ejemplo: mostrar las potencias de 2: 1,2,4,8,16,32,64.............
 
 🚧 TODO 🚧
 * Caso estudio: Rotaciones!
