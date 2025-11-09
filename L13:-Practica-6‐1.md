@@ -1783,6 +1783,12 @@ Este es el resultado al ejecutarlo:
 
 #### Caso de uso 5: Posicionamiento de máscaras
 
+Para **extraer campos** de una palabra utilizamos un valor que llamamos **máscara** y realizamos **operaciones de manipulación de bits**, que veremos en el apartado final de esta sesión
+
+Con la operación de desplazamiento a la izquierda partimos de un **valor unario** y lo **colocamos** en la misma posición del campo a extraer
+
+(Dibujo: palabra con un campo de 3 bits en la posicion 8. Debajo se pone el valor 3 unario y se desplaza hasta la posicion 8)  
+
 🚧 TODO 🚧
 * Desplazamiento aritmético!
 
