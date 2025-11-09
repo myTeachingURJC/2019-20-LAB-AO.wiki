@@ -1563,7 +1563,7 @@ Aunque no dispongamos de la multiplicación por hardware (instrucción mul), gra
 
 Vamos a ver un ejemplo: cómo multiplicar por `10`. Primero lo descomponemos en sus factores primos: `10 = 5*2`. Si logramos obtener el resultado de multiplicar por 5, basta con añadir un desplazamiento de 1 bit a la izquierda para multiplicar por 2
 
-Por tanto lo que tenemos que lograr es multiplicar un número por 5. El número 5 lo descomponemos en potencias de 2: `5 = 4 + 1`. Si lo que queremos calcular es `5a`, lo podemos descomponer así: `5a = (4 + 1)a = 4a + a`. El primer término es una multiplicación por potencia de 2, por tanto lo hacemos con un desplazamiento. A este término le sumamos `a`, con lo que obtenemos `5a`
+Por tanto lo que tenemos que lograr es **multiplicar un número por 5**. El número 5 lo descomponemos en potencias de 2: `5 = 4 + 1`. Si lo que queremos calcular es `5a`, lo podemos descomponer así: `5a = (4 + 1)a = 4a + a`. El primer término es una multiplicación por potencia de 2, por tanto lo hacemos con un desplazamiento. A este término le sumamos `a`, con lo que obtenemos `5a`
 
 Si ahora `5a` lo desplazamos a la izquierda un bit, obtenemos `10a`
 
