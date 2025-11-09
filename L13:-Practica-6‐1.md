@@ -1665,7 +1665,11 @@ Esto es lo que obtenemos al ejecutarlo:
 
 #### Caso de uso 3: Contador one-hot
 
-🚧 TODO 🚧
+La [codificación one-hot](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario#codificaci%C3%B3n-one-hot) se usa mucho en electrónica digital. Es un tipo de **sistema unario** en el que hay un bit que se va desplazando. Lo importante es que en estos números **sólo hay un bit activo**, estando el resto a 0
+
+Con las instrucciones de desplazamiento a la izquierda es muy sencillo iterar sobre los diferentes valores de la codificación **one-hot**
+
+En este ejemplo se implementa un **contador one-hot**, mostrándose los **primeros 10 valores**
 
 ```asm
 #-----------------------------------
@@ -1711,6 +1715,10 @@ bucle:
 	li a7, EXIT
 	ecall
 ```
+
+Este es el resultado al ejecutarlo:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sll-prog3.png)  
 
 🚧 TODO 🚧
 * Caso estudio: Rotaciones!
