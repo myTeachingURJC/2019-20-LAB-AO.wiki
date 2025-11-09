@@ -1489,6 +1489,8 @@ Este es el resultado:
 
 Cada vez que se hace un **desplazamiento** de **1 bit** hacia la **izquierda**, se está **multiplicando el número por 2**. Si se hacen 2 desplazamientos, se multiplica por 2*2 = 4. De manera genérica, si se hace un desplazamiento de `n` bits hacia la izquierda, se está multiplicando por $2^n$
 
+Esto es muy interesante si estamos trabajando con el RISCV32I, que NO tiene multiplicaciones por hardware. Con las instrucciones `sll` y `slli` podemos multiplicar cualquier número por una potencia de 2
+
 En este ejemplo se muestran las 10 primeras potencias de 2
 
 ```asm
@@ -1554,6 +1556,15 @@ Este es el resultado:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sll-prog1.png)  
 
+#### Caso de uso 2: Multiplicación por 10
+
+Aunque no dispongamos de la multiplicación por hardware (instrucción mul), gracias a las instrucciones de desplazamiento podemos multiplicar por otros números aunque no sean potencias de dos, combinándolas con sumas
+
+Vamos a ver cómo ejemplo, cómo multiplicar por `10`. Primero lo descomponemos en sus factores primos: `10 = 5*2`. Si logramos obtener el resultado de multiplicar por 5, basta con añadir un desplazamiento de 1 bit a la izquierda para multiplicar por 2
+
+Por tanto lo que tenemos que lograr es multiplicar un número por 5. El número 5 lo descomponemos en potencias de 2: `5 = 4 + 1`. Si lo que queremos calcular es `5a`, lo podemos descomponer así: `5a = (4 + 1)a = 4a + a`. El primer término es una multiplicación por potencia de 2, por tanto lo hacemos con un desplazamiento. A este término le sumamos `a`, con lo que obtenemos `5a`
+
+Si ahora `5a` lo desplazamos a la izquierda un bit, obtenemos `10a`
 
 🚧 TODO 🚧
 * Caso estudio: Rotaciones!
