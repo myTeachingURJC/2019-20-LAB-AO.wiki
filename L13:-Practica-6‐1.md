@@ -1791,7 +1791,7 @@ Con la operación de desplazamiento a la izquierda partimos de un **valor unario
 
 🚧 TODO 🚧
 * Desplazamiento lógico a la derecha: srl, srli, 
-* Desplazamiento aritmético!
+* Desplazamiento aritmético a la derecha: sra, srai
 
 🚧 TODO 🚧
 * Instrucciones de manipulacion de bits
