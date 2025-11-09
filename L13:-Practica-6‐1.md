@@ -1723,8 +1723,7 @@ Este es el resultado al ejecutarlo:
 
 #### Caso de uso 4: Contador unario
 
-🚧 TODO 🚧
-https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario
+El [Sistema unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario) es la forma más básica y sencilla de contar. 
 
 🚧 TODO 🚧
 #### Caso de uso 5: Posicionamiento de máscaras
