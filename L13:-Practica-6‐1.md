@@ -1784,7 +1784,6 @@ Este es el resultado al ejecutarlo:
 #### Caso de uso 5: Posicionamiento de máscaras
 
 🚧 TODO 🚧
-* Caso de uso: contador unario
 * Desplazamiento aritmético!
 
 🚧 TODO 🚧
