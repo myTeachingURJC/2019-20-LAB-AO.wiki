@@ -1825,8 +1825,9 @@ Este es el resultado:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sll-prog5.png)  
 
+### Desplazamiento lógico a la derecha: srl, srli
+
 🚧 TODO 🚧
-* Desplazamiento lógico a la derecha: srl, srli, 
 * Desplazamiento aritmético a la derecha: sra, srai
 
 🚧 TODO 🚧
