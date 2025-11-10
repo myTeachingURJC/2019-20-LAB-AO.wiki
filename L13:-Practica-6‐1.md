@@ -1787,7 +1787,43 @@ Para **extraer campos** de una palabra utilizamos un valor que llamamos **másca
 
 Con la operación de desplazamiento a la izquierda partimos de un **valor unario** y lo **colocamos** en la misma posición del campo a extraer
 
-(Dibujo: palabra con un campo de 3 bits en la posicion 8. Debajo se pone el valor 3 unario y se desplaza hasta la posicion 8)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sll-mask.svg)
+
+Este valor desplazado es lo que llamamos una **máscara**  
+
+Este es un ejemplo de código donde generamos la máscara:
+
+```asm
+#-----------------------------
+#-- Generacion de una mascara
+#-----------------------------	
+	.include "servicios.s"
+
+	#-- Posicion del campo
+	.eqv POS 8
+	
+	.text
+	
+	#-- Valor unario: Tamaño de 5 bits
+	li t1, 0x1F
+	
+	#-- Obtener la mascara mediante desplazamiento
+	#-- a la izquierda
+	slli t1, t1, POS
+	
+	#-- Imprimir mascara en binario
+	mv a0, t1
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+Este es el resultado:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sll-prog5.png)  
 
 🚧 TODO 🚧
 * Desplazamiento lógico a la derecha: srl, srli, 
