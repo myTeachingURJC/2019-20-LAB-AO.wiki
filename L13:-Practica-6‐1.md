@@ -1834,11 +1834,11 @@ En este ejemplo se muestra el desplazamiento de **2 bits** a la derecha de un **
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/shift-right-01.svg)  
 
+La instrucción `srl` desplaza hacia la derecha el valor contenido en `rs1` el número de bits indicado en `rs2` y el resultado se deja en `rd`. Este es su formato: `srl rd, rs1, rs2` y esta la operación realizada: `rd = rs1 >> rs2`  
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/srl-format.svg)  
+
 🚧 TODO 🚧
-
-La instrucción `sll` desplaza hacia la izquierda el valor contenido en `rs1` el número de bits indicado en `rs2` y el resultado se deja en `rd`. Este es su formato: `sll rd, rs1, rs2` y esta la operación realizada: `rd = rs1 << rs2`  
-
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sll-format.svg)  
 
 La instrucción `slli` es similar, pero en vez del registro `rs2` se usa un valor **inmediato** de 5 bits, que permite realizar desplazamientos desde 0 hasta 31 bits
 
