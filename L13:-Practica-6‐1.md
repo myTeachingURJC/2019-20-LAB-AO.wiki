@@ -1830,11 +1830,11 @@ Este es el resultado:
 
 El desplazamiento lógico a la derecha se realiza con las instrucciones `srl` (Shift right logical) y `srli` (Shift right logical inmediate). En este desplazamiento, los bits de menor peso se **pierden** y por la izquierda entran **ceros**. El resto de bits se mueven hacia la derecha, disminuyendo sus pesos
 
+En este ejemplo se muestra el desplazamiento de **2 bits** a la derecha de un **valor inicial**. El **valor final** pierde sus dos bits de menor peso, que son machacados por los bits de pesos 3 y 2. Como bits de mayor peso (bits 31 y 30) se añaden **ceros**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/shift-right-01.svg)  
+
 🚧 TODO 🚧
-
-En este ejemplo se muestra el desplazamiento de **2 bits** a la izquierda de un **valor inicial**. El **valor final** pierde sus dos bits de mayor peso, que son machacados por los bits de pesos 29 y 28. Como bits de menor peso (bits 0 y 1) se añaden **ceros**
-
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/shift-left-01.svg)  
 
 La instrucción `sll` desplaza hacia la izquierda el valor contenido en `rs1` el número de bits indicado en `rs2` y el resultado se deja en `rd`. Este es su formato: `sll rd, rs1, rs2` y esta la operación realizada: `rd = rs1 << rs2`  
 
