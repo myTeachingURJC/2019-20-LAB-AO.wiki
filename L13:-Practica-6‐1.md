@@ -2330,8 +2330,9 @@ bucle:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/xor-prog2.png)   
 
+#### Caso de uso 2: Negar un valor: Operacion NOT
+
 🚧 TODO 🚧
-* Caso de estudio: Negar un valor: operacion NOT
 
 🚧 TODO 🚧
 * Instruccion AND
