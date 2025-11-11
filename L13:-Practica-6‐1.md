@@ -345,10 +345,6 @@ PERO el bit de signo sólo tiene sentido si estamos trabajando con números con 
 
 Muchas veces ocurre que estamos trabajando con datos de un tamaño pequeño, por ejemplo bytes, y queremos realizar una operación con otro dato de un tamaño mayor (por ejemplo una media-palabra, o una palabra). Lo que se hace es convertir el dato de tamaño pequeño al tamaño del grande, y una vez que tienen el mismo tamaño, se hace la operación
 
-🚧 TODO 🚧  
-(DEBUG) 
-
-
 Dicho de otra manera. Todas las operaciones que se realizan en la cpu, se aplican a datos del mismo tamaño (que en el RISC que estamos utilizando son de 32-bits). Pero ¿cómo podemos sumar un byte a una palabra?
 
 Como ejemplo, supongamos que queremos sumar la **palabra** `0x12345678` con el **byte** `0x80`. Lo que tenemos que hacer es convertir ese número 0x80 en uno de igual valor pero de tamaño 32-bits
@@ -372,6 +368,9 @@ En el ejemplo que hemos puesto, hay que **añadir 24-bits** a `1`, porque 0x80 e
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/conversion-03.svg)  
 
 ### Leyendo bytes y medias-palabras de memoria
+
+🚧 TODO 🚧  
+(DEBUG) 
 
 En todas las instrucciones del RISCV, incluidas las instrucciones de `load`, se presupone que los datos **tienen signo**. Y como los registros son de 32-bits, se supone que el tamaño natural son 32-bits. Cualquier valor que sea menor a 32-bits (bytes y medias-palabras), tiene que ser **ampliado** a 32 bits antes de ser procesado por la instrucción
 
