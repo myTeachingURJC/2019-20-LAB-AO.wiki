@@ -2059,9 +2059,13 @@ En este ejemplo se muestra el desplazamiento de **1 bit** a la derecha de un **v
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/shift-right-arith-01.svg)  
 
-🚧 TODO 🚧
+En este ejemplo se realiza el desplazamiento aritmético a la derecha de un bit de un número **positivo**. Por ello se añade un `0` por la izquierda
 
-La instrucción `srl` desplaza hacia la derecha el valor contenido en `rs1` el número de bits indicado en `rs2` y el resultado se deja en `rd`. Este es su formato: `srl rd, rs1, rs2` y esta la operación realizada: `rd = rs1 >> rs2`  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/shift-right-arith-02.svg)  
+
+La instrucción `sra` desplaza aritméticamente hacia la derecha el valor contenido en `rs1` el número de bits indicado en `rs2` y el resultado se deja en `rd`. Este es su formato: `srl rd, rs1, rs2` y esta la operación realizada: `rd = rs1 >> rs2`  (pero manteniendo el signo)
+
+🚧 TODO 🚧
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/srl-format.svg)  
 
