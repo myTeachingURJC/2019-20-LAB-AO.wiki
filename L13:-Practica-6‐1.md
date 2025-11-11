@@ -2002,6 +2002,14 @@ Este es el resultado:
 
 #### Caso de uso 2: Acceso a campos
 
+Para acceder a un campo de bits situado en una posición determinada dentro de un regitro, utilizamos el desplazamiento a la derecha para llevarlo a las posiciones de menor peso
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/srl-mask.svg)  
+
+Para obtener el valor hay que realizar operaciones con los bits, que veremos en el último apartado. Pero el primer paso es aplicar un desplazamiento a la derecha
+
+
+
 🚧 TODO 🚧
 * Desplazamiento aritmético a la derecha: sra, srai
 
