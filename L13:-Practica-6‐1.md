@@ -2050,11 +2050,10 @@ Este es el resultado:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/srl-prog2.png)  
 
-
+### Desplazamiento aritmético a la derecha: sra, srai
 
 
 🚧 TODO 🚧
-* Desplazamiento aritmético a la derecha: sra, srai
 
 🚧 TODO 🚧
 * Instrucciones de manipulacion de bits
