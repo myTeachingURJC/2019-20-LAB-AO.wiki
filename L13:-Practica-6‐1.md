@@ -420,9 +420,6 @@ Al ejecutar el programa se pueden ver en los registros `t1` y `t2` los bytes lei
 
 #### Instrucciones lbu y lhu
 
-🚧 TODO 🚧  
-(DEBUG) 
-
 La instrucción `lbu` (load byte unsigned) supone que el byte a leer no tiene signo, y por tanto los bits de mayor peso de relleno son siempre `0`. De igual modo, la instrucción `lhu` (load half word unsigned) lee los 16 bits y rellena los 16-bits de mayor peso con `0`
 
 Si ahora leemos los bytes `0x80` y `0x7F` lo que se obtiene son los valores `0x00000080` y `0x0000007F` respectivamente
@@ -434,6 +431,9 @@ Si leemos las medias palabras `0xC012` y `0x4321`, lo que se obtiene es `0x00C01
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/lhu-02.svg)  
 
 ### Comparando números
+
+🚧 TODO 🚧  
+(DEBUG) 
 
 Las operaciones de comparación que se implementan en el RISC-V son `<` y `>=`. A partir de ellas se pueden implementar el resto: `<=` y `>`. Estas comparaciones se utilizan para comparar **números con signo** y **números sin signo**
 
