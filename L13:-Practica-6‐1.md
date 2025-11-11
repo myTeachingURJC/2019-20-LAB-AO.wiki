@@ -1844,8 +1844,6 @@ La instrucción `srli` es similar, pero en vez del registro `rs2` se usa un valo
 
 En este ejemplo se utilizan las instrucciones `srl` y `srli` para desplazar dos números de 32-bits hacia la derecha. Primero se desplaza el número `0xD0003003` 2 bits hacia la derecha y luego el `0x10000000` un bit hacia la derecha. En la consola se imprimen los valores iniciales y los finales tras el desplazamiento
 
-🚧 TODO 🚧
-
 ```asm
 #----------------------------------------------------
 #-- Ejemplo de uso de las instrucciones SRL, SRLI
