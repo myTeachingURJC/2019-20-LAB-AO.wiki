@@ -2076,9 +2076,6 @@ En este ejemplo se realiza el desplazamiento aritmético a la derecha de un bit 
 
 La instrucción `sra` desplaza aritméticamente hacia la derecha el valor contenido en `rs1` el número de bits indicado en `rs2` y el resultado se deja en `rd`. Este es su formato: `srl rd, rs1, rs2` y esta la operación realizada: `rd = rs1 >> rs2`  (pero manteniendo el signo)
 
-🚧 TODO 🚧  
-(DEBUG) 
-
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sra-format.svg)  
 
 La instrucción `srai` es similar, pero en vez del registro `rs2` se usa un valor **inmediato** de 5 bits, que permite realizar desplazamientos desde 0 hasta 31 bits
@@ -2178,6 +2175,9 @@ En este ejemplo se relizan **10 divisiones entre 2**, partiendo del número `-10
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sra-prog2.png)  
 
 ## Instrucciones de manipulación de bits
+
+🚧 TODO 🚧  
+(DEBUG) 
 
 Las instrucciones de manipulación de bits nos permiten **modificar bits individualmente**. En el RISCV tenemos 3: **XOR**, **AND** y **OR**. Todas ellas realizan las operaciones bit a bit entre sus operandos: el bit 0 operado con el bit 0, el bit 1 con el 1, etc...
 
