@@ -926,9 +926,6 @@ Este es el resultado:
 
 #### Caso de uso 2: Contador con valor máximo
 
-🚧 TODO 🚧  
-(DEBUG) 
-
 Supongamos que tenemos un **contador** que se incrementa de 1 en 1 mientras su valor no haya alcanzado el **máximo**. Cuando se alcanza este valor máximo, el contador ya no se puede incrementar más
 
 Con la instrucción `slt` (o `slti`) podemos calcular fácilmente el incremento a aplicar al contador: `1` (contando) ó `0` (parado)
@@ -998,6 +995,9 @@ En esta **animación** lo vemos en funcionamiento. Se utiliza el **servicio SLEE
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/slt-prog3.gif)  
 
 ### Números sin signo: Instrucciones sltu, sltiu
+
+🚧 TODO 🚧  
+(DEBUG) 
 
 Las instrucciones `sltu` y `sltiu` funcionan con **números SIN signo**, igual que la instrucción `bltu`
 
