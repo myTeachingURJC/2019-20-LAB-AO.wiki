@@ -2055,11 +2055,11 @@ Este es el resultado:
 
 El **desplazamiento aritmético** a la derecha se realiza con las instrucciones `sra` (Shift right arithmetic) y `srai` (Shift right arithmetic inmediate). En es un desplazamiento a la derecha que **preserva el bit de mayor peso**, es decir, **mantiene el signo**. Así, en vez de rellenarse con `0` por la izquierda, se rellena con el **bit de signo**. Si es un número positivo se rellena con `0`s y si es un número negativo se rellena con `1`s
 
-En este ejemplo se muestra el desplazamiento de **1 bit** a la derecha de dos **valores inicialiales**. Uno es un número positivo y otro es negativo. En ambos casos el bit de menor peso se pierde, igual que en el desplazamiento lógico
-
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/shift-right-01.svg)  
+En este ejemplo se muestra el desplazamiento de **1 bit** a la derecha de dos **valores iniciales**. Uno es un número positivo y otro es negativo. En ambos casos el bit de menor peso se pierde, igual que en el desplazamiento lógico
 
 🚧 TODO 🚧
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/shift-right-01.svg)  
 
 La instrucción `srl` desplaza hacia la derecha el valor contenido en `rs1` el número de bits indicado en `rs2` y el resultado se deja en `rd`. Este es su formato: `srl rd, rs1, rs2` y esta la operación realizada: `rd = rs1 >> rs2`  
 
