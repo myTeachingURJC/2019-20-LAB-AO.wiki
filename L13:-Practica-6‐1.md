@@ -222,9 +222,6 @@ Este es el formato de la instrucción: `auipc rd, imm`
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/auipc-format.svg)  
 
-🚧 TODO 🚧  
-(DEBUG)  
-
 Así por ejemplo, la instrucción `auipc t0, 0x12345` obtiene el número 0x12345000, lo suma al pc y devuelve el resultado: `rd = pc + 0x12345000`
 
 De forma genérica, el comportamiento de esta instrucción queda determinado por esta fórmula: `rd = pc + (imm << 12)`
@@ -321,6 +318,9 @@ Probamos el programa. Observamos que en los registros `t0`, `t1` y `t2` tenemos 
 
 
 ## Trabajando con números con signo y sin signo
+
+🚧 TODO 🚧  
+(DEBUG)  
 
 En este apartado vamos a introducir ideas relacionadas con el **tipo de números** que podemos usar: números **sin signo** y números **con signo**
 
