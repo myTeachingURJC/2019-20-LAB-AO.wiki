@@ -47,6 +47,7 @@
     * [Caso de uso 1: División por potencias de 2](#caso-de-uso-1-divisi%C3%B3n-por-potencias-de-2)  
     * [Case de uso 2: Acceso a campos](#caso-de-uso-2-acceso-a-campos)  
   * [Desplazamiento aritmético a la derecha: sra, srai](#desplazamiento-aritm%C3%A9tico-a-la-derecha-sra-srai)  
+    * [Caso de uso 1: División de números negativos entre potencias de 2](#caso-de-uso-1-divisi%C3%B3n-de-n%C3%BAmeros-negativos-entre-potencias-de-2)  
 
 🚧 TODO 🚧
 
