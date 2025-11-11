@@ -2069,12 +2069,11 @@ La instrucción `sra` desplaza aritméticamente hacia la derecha el valor conten
 
 La instrucción `srai` es similar, pero en vez del registro `rs2` se usa un valor **inmediato** de 5 bits, que permite realizar desplazamientos desde 0 hasta 31 bits
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/srai-format.svg)  
+
+En este ejemplo se utilizan las instrucciones `sra` y `srai` para desplazar dos números de 32-bits hacia la derecha. Primero se desplaza el número `0xC0003003` 2 bits hacia la derecha y luego el `0x00000002` un bit hacia la derecha. En la consola se imprimen los valores iniciales y los finales tras el desplazamiento
+
 🚧 TODO 🚧
-
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/srli-format.svg)  
-
-En este ejemplo se utilizan las instrucciones `srl` y `srli` para desplazar dos números de 32-bits hacia la derecha. Primero se desplaza el número `0xD0003003` 2 bits hacia la derecha y luego el `0x10000000` un bit hacia la derecha. En la consola se imprimen los valores iniciales y los finales tras el desplazamiento
-
 
 🚧 TODO 🚧
 * Instrucciones de manipulacion de bits
