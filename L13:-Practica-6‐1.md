@@ -996,9 +996,6 @@ En esta **animación** lo vemos en funcionamiento. Se utiliza el **servicio SLEE
 
 ### Números sin signo: Instrucciones sltu, sltiu
 
-🚧 TODO 🚧  
-(DEBUG) 
-
 Las instrucciones `sltu` y `sltiu` funcionan con **números SIN signo**, igual que la instrucción `bltu`
 
 Estos son sus formatos de instrucción:
@@ -1403,6 +1400,10 @@ Este es el resultado:
 ```
 
 ## Desplazamiento de bits
+
+🚧 TODO 🚧  
+(DEBUG) 
+
 
 Con las operaciones de **desplazamiento** movemos todos los bits de un registro hacia la izquierda o la derecha, una cantidad determinada de posiciones (de 0 a 31). Estas operaciones reciben el nombre de **desplazamientos lógicos**
 
