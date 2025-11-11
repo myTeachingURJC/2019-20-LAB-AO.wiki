@@ -2186,6 +2186,98 @@ La instrucción `xori` aplica la operación xor entre un **registro fuente** (`r
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/xori-format.svg)  
 
+En este ejemplo se ponen a `1` los bits `31` y `0`, aplicando una máscara con **XOR**, y luego se vuelve a aplicar la misma máscara para ponerlos a `0`
+
+```asm
+#----------------------------------------------------------------
+#-- Ejemplo de la instruccion XOR
+#----------------------------------------------------------------
+	
+	.include "servicios.s"
+	
+	.data
+msg:	.string "XOR:\n"
+	
+	.text
+	
+	#-- Valor inicial
+	li t0, 0x000FF000
+	
+	#-- Mascara para el XOR
+	li t1, 0x80000001
+	
+	#-- Aplicar XOR
+	xor t2, t0, t1
+	
+	#-- Volver a aplicar XOR
+	xor t3, t2, t1
+	
+	#------- Mostrar los resultados
+	#-- Valor inicial
+	mv a0, t0
+	li a7, 	PRINT_INT_BINARY
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Mascara
+	mv a0, t1
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Mensaje: XOR
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- resultado
+	mv a0, t2
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Mascara
+	mv a0, t1
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Mensaje: XOR
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Segundo resultado
+	#-- resultado
+	mv a0, t3
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+Esta es la salida del programa:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/xor-prog1.png)  
+
 🚧 TODO 🚧
 * Ejemplo
 * Caso de estudio: Cambiar el bit0 de estado
