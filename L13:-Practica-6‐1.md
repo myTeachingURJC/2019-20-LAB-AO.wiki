@@ -743,8 +743,6 @@ print_slt:
 	
 	ret
 ```
-🚧 TODO 🚧  
-(DEBUG) 
 
 Al ejecutarlo este es el resultado obtenido. Entre paréntesis se dibuja el valor booleano resultado de aplicar la comparación **menor que**. Como la comparación es con números con signo, el valor `0x70000000` NO es menor a `0x80000000`
 
@@ -927,6 +925,9 @@ Este es el resultado:
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/slt-sign-bit.png)  
 
 #### Caso de uso 2: Contador con valor máximo
+
+🚧 TODO 🚧  
+(DEBUG) 
 
 Supongamos que tenemos un **contador** que se incrementa de 1 `en 1 mientras su valor no haya alcanzado el **máximo**. Cuando se alcanza este valor máximo, el contador ya no se puede incrementar más
 
