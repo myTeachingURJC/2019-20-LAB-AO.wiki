@@ -2065,11 +2065,11 @@ En este ejemplo se realiza el desplazamiento aritmético a la derecha de un bit 
 
 La instrucción `sra` desplaza aritméticamente hacia la derecha el valor contenido en `rs1` el número de bits indicado en `rs2` y el resultado se deja en `rd`. Este es su formato: `srl rd, rs1, rs2` y esta la operación realizada: `rd = rs1 >> rs2`  (pero manteniendo el signo)
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sra-format.svg)  
+
+La instrucción `srai` es similar, pero en vez del registro `rs2` se usa un valor **inmediato** de 5 bits, que permite realizar desplazamientos desde 0 hasta 31 bits
+
 🚧 TODO 🚧
-
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/srl-format.svg)  
-
-La instrucción `srli` es similar, pero en vez del registro `rs2` se usa un valor **inmediato** de 5 bits, que permite realizar desplazamientos desde 0 hasta 31 bits
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/srli-format.svg)  
 
