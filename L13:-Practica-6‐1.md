@@ -1682,9 +1682,6 @@ Esto es lo que obtenemos al ejecutarlo:
 
 #### Caso de uso 3: Contador one-hot
 
-🚧 TODO 🚧  
-(DEBUG) 
-
 La [codificación one-hot](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario#codificaci%C3%B3n-one-hot) se usa mucho en electrónica digital. Es un tipo de **sistema unario** en el que hay un bit que se va desplazando. Lo importante es que en estos números **sólo hay un bit activo**, estando el resto a 0
 
 Con las instrucciones de desplazamiento a la izquierda es muy sencillo iterar sobre los diferentes valores de la codificación **one-hot**
@@ -1844,6 +1841,9 @@ Este es el resultado:
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sll-prog5.png)  
 
 ### Desplazamiento lógico a la derecha: srl, srli
+
+🚧 TODO 🚧  
+(DEBUG) 
 
 El desplazamiento lógico a la derecha se realiza con las instrucciones `srl` (Shift right logical) y `srli` (Shift right logical inmediate). En este desplazamiento, los bits de menor peso se **pierden** y por la izquierda entran **ceros**. El resto de bits se mueven hacia la derecha, disminuyendo sus pesos
 
