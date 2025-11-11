@@ -646,9 +646,6 @@ Este es el resultado:
 
 Las comparaciones también se pueden realizar con las instrucciones de la familia slt: `slt`, `slti`, `sltu` y `sltiu`. Tomaremos como representante la instrucción `slt`
 
-🚧 TODO 🚧  
-(DEBUG) 
-
 En esta instrucción se **comparan** dos **registros fuente** (usando la relación menor que `<`) y se **asigna** el valor `1` al **registro destino** si la relación se cumple, y `0` en caso contrario. Es similar a `blt`, pero se asigna el valor `0` ó `1` en vez de realizarse el salto condicional
 
 El formato de esta instrucción es: `slt rd, rs1, rs2`. La acción a realizar la describimos como: `rd = (rs1 < rs2)`
@@ -746,8 +743,10 @@ print_slt:
 	
 	ret
 ```
+🚧 TODO 🚧  
+(DEBUG) 
 
-Al ejecutarlo este es el resultado obtenido. Entre paréntesis se dibuja el valor booleano resultado de aplicar la comparación **menor que**. Como la comparación es con número con signo, el valor `0x70000000` NO es menor a `0x80000000`
+Al ejecutarlo este es el resultado obtenido. Entre paréntesis se dibuja el valor booleano resultado de aplicar la comparación **menor que**. Como la comparación es con números con signo, el valor `0x70000000` NO es menor a `0x80000000`
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/slt-prog.png)  
 
