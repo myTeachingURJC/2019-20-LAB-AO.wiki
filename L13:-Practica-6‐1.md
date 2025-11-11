@@ -2068,7 +2068,7 @@ Este es el resultado:
 (DEBUG) 
 
 
-El **desplazamiento aritmético** a la derecha se realiza con las instrucciones `sra` (Shift right arithmetic) y `srai` (Shift right arithmetic inmediate). En es un desplazamiento a la derecha que **preserva el bit de mayor peso**, es decir, **mantiene el signo**. Así, en vez de rellenarse con `0` por la izquierda, se rellena con el **bit de signo**. Si es un número positivo se rellena con `0`s y si es un número negativo se rellena con `1`s
+El **desplazamiento aritmético** a la derecha se realiza con las instrucciones `sra` (Shift right arithmetic) y `srai` (Shift right arithmetic inmediate). Es un desplazamiento a la derecha que **preserva el bit de mayor peso**, es decir, **mantiene el signo**. Así, en vez de rellenarse con `0` por la izquierda, se rellena con el **bit de signo**. Si es un número positivo se rellena con `0`s y si es un número negativo se rellena con `1`s
 
 En este ejemplo se muestra el desplazamiento de **1 bit** a la derecha de un **valor inicial** negativo. Al desplazarse a la derecha un bit, el bit de signo se mantiene. El bit de menor peso se pierde, igual que el desplazamiento lógico. 
 
