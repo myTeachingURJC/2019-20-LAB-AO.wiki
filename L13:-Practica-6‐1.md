@@ -1999,6 +1999,8 @@ Este es el resultado:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/srl-prog1.png)  
 
+#### Caso de uso 2: División entre 10
+
 🚧 TODO 🚧
 * Desplazamiento aritmético a la derecha: sra, srai
 
