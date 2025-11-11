@@ -2162,6 +2162,8 @@ Debido a que el **desplazamiento aritmético** mantiene el **bit de signo**, nos
 
 En este ejemplo se relizan **10 divisiones entre 2**, partiendo del número `-1024`:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sra-prog2.png)  
+
 🚧 TODO 🚧
 * Instrucciones de manipulacion de bits
 * Caso estudio: Rotaciones!
