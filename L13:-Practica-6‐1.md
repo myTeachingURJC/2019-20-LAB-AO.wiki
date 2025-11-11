@@ -2008,6 +2008,49 @@ Para acceder a un campo de bits situado en una posición determinada dentro de u
 
 Para obtener el valor hay que realizar operaciones con los bits, que veremos en el último apartado. Pero el primer paso es aplicar un desplazamiento a la derecha
 
+```asm
+#-----------------------------
+#-- Lectura de un campo
+#-----------------------------	
+	.include "servicios.s"
+
+	#-- Posicion del campo
+	.eqv POS 8
+	
+	.text
+	
+	#-- Valor, con el campo a leer
+	li t1, 0x000001500
+	
+	#-- Imprimir valor
+	mv a0, t1
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Obtener el campo mediante desplazamiento
+	#-- a la derecha
+	srli t1, t1, POS
+	
+	#-- Imprimir el nuevo numero
+	mv a0, t1
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+Este es el resultado:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/srl-prog2.png)  
+
+
 
 
 🚧 TODO 🚧
