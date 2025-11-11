@@ -1413,8 +1413,6 @@ En este ejemplo se muestra el desplazamiento de **2 bits** a la izquierda de un 
 
 La instrucción `sll` desplaza hacia la izquierda el valor contenido en `rs1` el número de bits indicado en `rs2` y el resultado se deja en `rd`. Este es su formato: `sll rd, rs1, rs2` y esta la operación realizada: `rd = rs1 << rs2`  
 
-🚧 TODO 🚧  
-(DEBUG) 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sll-format.svg)  
 
@@ -1507,6 +1505,9 @@ Este es el resultado:
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sll-prog.png)  
 
 #### Caso de uso 1: Multiplicación por potencias de 2
+
+🚧 TODO 🚧  
+(DEBUG) 
 
 Cada vez que se hace un **desplazamiento** de **1 bit** hacia la **izquierda**, se está **multiplicando el número por 2**. Si se hacen 2 desplazamientos, se multiplica por 2*2 = 4. De manera genérica, si se hace un desplazamiento de `n` bits hacia la izquierda, se está multiplicando por $2^n$
 
