@@ -222,8 +222,8 @@ Este es el formato de la instrucción: `auipc rd, imm`
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/auipc-format.svg)  
 
-🚧 TODO 🚧
-(DEBUG)
+🚧 TODO 🚧  
+(DEBUG)  
 
 Así por ejemplo, la instrucción `auipc t0, 0x12345` obtiene el número 0x12345000, lo suma al pc y devuelve el resultado: `rd = pc + 0x12345000`
 
