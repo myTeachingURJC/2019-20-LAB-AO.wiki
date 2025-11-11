@@ -2073,7 +2073,88 @@ La instrucción `srai` es similar, pero en vez del registro `rs2` se usa un valo
 
 En este ejemplo se utilizan las instrucciones `sra` y `srai` para desplazar dos números de 32-bits hacia la derecha. Primero se desplaza el número `0xC0003003` 2 bits hacia la derecha y luego el `0x00000002` un bit hacia la derecha. En la consola se imprimen los valores iniciales y los finales tras el desplazamiento
 
-🚧 TODO 🚧
+```asm
+#----------------------------------------------------
+#-- Ejemplo de uso de las instrucciones SRA, SRAI
+#----------------------------------------------------
+		
+	.include "servicios.s"
+	
+	.text
+	
+	#-- Numero inicial
+	li t0, 0xC0003003
+	
+	#-- Numero de bits a desplazar
+	li t1, 2
+	
+	#-- Desplazar t0 la cantidad de bits
+	#-- indicados en t1. El resultado se guarda en t2
+	sra t2, t0, t1
+	
+	#-- Imprimir resulado
+	mv a0, t0
+	mv a1, t2
+	jal print_shift
+	
+	#-- Numero inicial
+	lui t0, 0x00000002
+	
+	#-- Desplazar t0 un bit a la izqueida
+	#-- El resultado se guarda en t2
+	srai t2, t0, 1
+	
+	#-- Imprimir resultado
+	mv a0, t0
+	mv a1, t2
+	jal print_shift
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+	
+	
+	
+#---------------------------------------
+#--  PRINT_SHIFT
+#--  ENTRADAS:
+#--    * a0: Valor inicial
+#--    * a1: Valor desplazado
+#---------------------------------------
+print_shift:
+
+	mv t0, a0
+	mv t1, a1
+
+	#-- Imprimir valor inicial en binario
+	mv a0, t0
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Imprimir valor final en binario
+	mv a0, t1
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	ret
+```
+
+Este es el resultado:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sra-prog.png)  
+
 
 🚧 TODO 🚧
 * Instrucciones de manipulacion de bits
