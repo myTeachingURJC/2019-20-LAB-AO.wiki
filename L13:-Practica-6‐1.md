@@ -317,10 +317,7 @@ Probamos el programa. Observamos que en los registros `t0`, `t1` y `t2` tenemos 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/auipc-prog-3-labels.png)  
 
 
-## Trabajando con números con signo y sin signo
-
-🚧 TODO 🚧  
-(DEBUG)  
+## Trabajando con números con signo y sin signo 
 
 En este apartado vamos a introducir ideas relacionadas con el **tipo de números** que podemos usar: números **sin signo** y números **con signo**
 
@@ -344,6 +341,9 @@ En el caso de que queramos utilizar **números con signo** (y por tanto pueden s
 PERO el bit de signo sólo tiene sentido si estamos trabajando con números con signo. Si consideramos que se trata de números sin signo, este bit entonces ya pierde su sifnificado. Esta interpretación es la que decidimos nosotros al programar
 
 ### Aumentando el tamaño de un dato
+
+🚧 TODO 🚧  
+(DEBUG) 
 
 Muchas veces ocurre que estamos trabajando con datos de un tamaño pequeño, por ejemplo bytes, y queremos realizar una operación con otro dato de un tamaño mayor (por ejemplo una media-palabra, o una palabra). Lo que se hace es convertir el dato de tamaño pequeño al tamaño del grande, y una vez que tienen el mismo tamaño, se hace la operción
 
