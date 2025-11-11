@@ -2178,6 +2178,11 @@ En este ejemplo se cambia de estado los bits `31` y `0`, dejándose el resto igu
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/xor-01.svg)  
 
+La instrucción `xor` realiza la operación xor entre dos registros fuente (`rs1` y `rs2`), y deja el resultado en el registro destino `rd`. Este es su formato: `xor rd, rs1, rs2` y esta es la operación realizada: `rd = rs1 ^ rs2`
+
+🚧 TODO 🚧
+(Formato)  
+
 🚧 TODO 🚧
 * Caso estudio: Rotaciones!
 
