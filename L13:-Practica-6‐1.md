@@ -2288,9 +2288,6 @@ Esta es la salida del programa:
 
 #### Caso de uso 1: Bit alternante
 
-🚧 TODO 🚧  
-(DEBUG) 
-
 Cuando queremos hacer **parpadear un LED** en un dispositivo físico utilizamos la instrucción XOR para cambiar el estado del BIT que controla el LED. En este ejemplo el bit a cambiar es el **bit 0**. Por ello utilizamos la instrucción `xori t0, t0, 1`
 
 ```asm
