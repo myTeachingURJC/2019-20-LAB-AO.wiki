@@ -1577,9 +1577,6 @@ Este es el resultado:
 
 #### Caso de uso 2: Multiplicación por 10
 
-🚧 TODO 🚧  
-(DEBUG) 
-
 Aunque no dispongamos de la multiplicación por hardware (instrucción mul), gracias a las **instrucciones de desplazamiento** podemos **multiplicar** por otros números aunque no sean potencias de dos, combinándolas con sumas
 
 Vamos a ver un ejemplo: cómo multiplicar por `10`. Primero lo descomponemos en sus factores primos: `10 = 5*2`. Si logramos obtener el resultado de multiplicar por 5, basta con añadir un desplazamiento de 1 bit a la izquierda para multiplicar por 2
@@ -1684,6 +1681,9 @@ Esto es lo que obtenemos al ejecutarlo:
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sll-prog2.png)  
 
 #### Caso de uso 3: Contador one-hot
+
+🚧 TODO 🚧  
+(DEBUG) 
 
 La [codificación one-hot](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario#codificaci%C3%B3n-one-hot) se usa mucho en electrónica digital. Es un tipo de **sistema unario** en el que hay un bit que se va desplazando. Lo importante es que en estos números **sólo hay un bit activo**, estando el resto a 0
 
