@@ -2278,9 +2278,11 @@ Esta es la salida del programa:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/xor-prog1.png)  
 
+#### Caso de uso 1: Bit alternante
+
+Cuando queremos hacer **parpadear un LED** en un dispositivo físico utilizamos la instrucción XOR para cambiar el estado del BIT que controla el LED. En este ejemplo el bit a cambiar es el **bit 0**. Por ello utilizamos la instrucción `xori t0, t0, 1`
+
 🚧 TODO 🚧
-* Ejemplo
-* Caso de estudio: Cambiar el bit0 de estado
 * Caso de estudio: Negar un valor: operacion NOT
 
 🚧 TODO 🚧
