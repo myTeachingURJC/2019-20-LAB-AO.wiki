@@ -1848,7 +1848,7 @@ En este ejemplo se utilizan las instrucciones `srl` y `srli` para desplazar dos 
 
 ```asm
 #----------------------------------------------------
-#-- Ejemplo de uso de las instrucciones SLL, SLLI
+#-- Ejemplo de uso de las instrucciones SRL, SRLI
 #----------------------------------------------------
 		
 	.include "servicios.s"
@@ -1863,7 +1863,7 @@ En este ejemplo se utilizan las instrucciones `srl` y `srli` para desplazar dos 
 	
 	#-- Desplazar t0 la cantidad de bits
 	#-- indicados en t1. El resultado se guarda en t2
-	sll t2, t0, t1
+	srl t2, t0, t1
 	
 	#-- Imprimir resulado
 	mv a0, t0
@@ -1871,11 +1871,11 @@ En este ejemplo se utilizan las instrucciones `srl` y `srli` para desplazar dos 
 	jal print_shift
 	
 	#-- Numero inicial
-	li t0, 0x01
+	lui t0, 0x80000
 	
 	#-- Desplazar t0 un bit a la izqueida
 	#-- El resultado se guarda en t2
-	slli t2, t0, 1
+	srli t2, t0, 1
 	
 	#-- Imprimir resultado
 	mv a0, t0
@@ -1926,7 +1926,7 @@ print_shift:
 
 Este es el resultado:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sll-prog.png)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/srl-prog.png)  
 
 
 
