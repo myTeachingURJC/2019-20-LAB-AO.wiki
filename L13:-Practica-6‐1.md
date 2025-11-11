@@ -45,6 +45,7 @@
     * [Caso de uso 5: Posicionamiento de máscaras](#caso-de-uso-5-posicionamiento-de-m%C3%A1scaras)  
   * [Desplazamiento lógico a la derecha: srl, srli](#desplazamiento-l%C3%B3gico-a-la-derecha-srl-srli)  
     * [Caso de uso 1: División por potencias de 2](#caso-de-uso-1-divisi%C3%B3n-por-potencias-de-2)  
+    * [Case de uso 2: Acceso a campos](#caso-de-uso-2-acceso-a-campos)  
 
 🚧 TODO 🚧
 
