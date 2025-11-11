@@ -218,6 +218,9 @@ Este es el objetivo de la instrucción `auipc`: Sumar al pc un offset determinad
 
 La instrucción `auipc` define un número de 32-bits a partir de sus 20-bits de mayor peso y se **lo suma** al contador de programa. El resultado se almacena en un **registro destino**
 
+🚧 TODO 🚧
+(DEBUG)
+
 Así por ejemplo, la instrucción `auipc t0, 0x12345` obtiene el número 0x12345000, lo suma al pc y devuelve el resultado: `rd = pc + 0x12345000`
 
 De forma genérica, el comportamiento de esta instrucción queda determinado por esta fórmula: `rd = pc + (imm << 12)`
