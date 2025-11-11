@@ -2283,6 +2283,53 @@ Esta es la salida del programa:
 
 Cuando queremos hacer **parpadear un LED** en un dispositivo físico utilizamos la instrucción XOR para cambiar el estado del BIT que controla el LED. En este ejemplo el bit a cambiar es el **bit 0**. Por ello utilizamos la instrucción `xori t0, t0, 1`
 
+```asm
+#----------------------------------------------------------------
+#-- Instruccion XOR: Bit parpadeante
+#----------------------------------------------------------------
+	
+	.include "servicios.s"
+	
+	.eqv REPETICIONES 5
+	
+	.text
+	
+	#-- Contador de repeticiones
+	li t1, REPETICIONES
+	
+	#-- Inicializacion de t0
+	mv t0, zero
+	
+	
+bucle:	
+	#-- Imprimir registro en decimal
+	mv a0, t0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Cambiar de estado el bit 0
+	xori t0, t0, 1
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Una repeticion menos
+	addi t1, t1, -1
+	
+	#-- Terminar al llegar a 0
+	bgt t1, zero, bucle
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+* **Resultado**:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/xor-prog2.png)   
+
 🚧 TODO 🚧
 * Caso de estudio: Negar un valor: operacion NOT
 
