@@ -1401,10 +1401,6 @@ Este es el resultado:
 
 ## Desplazamiento de bits
 
-🚧 TODO 🚧  
-(DEBUG) 
-
-
 Con las operaciones de **desplazamiento** movemos todos los bits de un registro hacia la izquierda o la derecha, una cantidad determinada de posiciones (de 0 a 31). Estas operaciones reciben el nombre de **desplazamientos lógicos**
 
 ### Desplazamiento lógico a la izquierda: sll, slli
@@ -1416,6 +1412,9 @@ En este ejemplo se muestra el desplazamiento de **2 bits** a la izquierda de un 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/shift-left-01.svg)  
 
 La instrucción `sll` desplaza hacia la izquierda el valor contenido en `rs1` el número de bits indicado en `rs2` y el resultado se deja en `rd`. Este es su formato: `sll rd, rs1, rs2` y esta la operación realizada: `rd = rs1 << rs2`  
+
+🚧 TODO 🚧  
+(DEBUG) 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sll-format.svg)  
 
