@@ -369,9 +369,6 @@ En el ejemplo que hemos puesto, hay que **añadir 24-bits** a `1`, porque 0x80 e
 
 ### Leyendo bytes y medias-palabras de memoria
 
-🚧 TODO 🚧  
-(DEBUG) 
-
 En todas las instrucciones del RISCV, incluidas las instrucciones de `load`, se presupone que los datos **tienen signo**. Y como los registros son de 32-bits, se supone que el tamaño natural son 32-bits. Cualquier valor que sea menor a 32-bits (bytes y medias-palabras), tiene que ser **ampliado** a 32 bits antes de ser procesado por la instrucción
 
 Cuando estamos **leyendo de memoria una palabra**, en realidad nos da igual si consideramos o no su signo. Su valor de 32-bits se transfiere tal cual al **registro destino**
@@ -422,6 +419,9 @@ Al ejecutar el programa se pueden ver en los registros `t1` y `t2` los bytes lei
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/prog-lb-lh.png)  
 
 #### Instrucciones lbu y lhu
+
+🚧 TODO 🚧  
+(DEBUG) 
 
 La instrucción `lbu` (load byte unsigned) supone que el byte a leer no tiene signo, y por tanto los bits de mayor peso de relleno son siempre `0`. De igual modo, la instrucción `lhu` (load half word unsinged) lee los 16 bits y rellena los 16-bits de mayor peso con `0`
 
