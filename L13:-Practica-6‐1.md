@@ -1933,8 +1933,71 @@ Cada vez que se hace un **desplazamiento** de **1 bit** hacia la **derecha**, se
 
 Esto es muy interesante si estamos trabajando con el RISCV32I, que NO tiene divisiones por hardware. Con las instrucciones `srl` y `srli` podemos dividir cualquier número por una potencia de 2
 
-🚧 TODO 🚧
-En este ejemplo se muestran las 10 primeras potencias de 2
+En este ejemplo se relizan **10 divisiones entre 2**, partiendo del número `1024`:
+
+```asm
+#----------------------------------------
+#-- Mostrar la division entre potencias
+#-- de 2, mediante desplazamientos a la derecha
+#----------------------------------------
+
+	.include "servicios.s"
+	
+	#-- Numero maximo de divisiones
+	#-- entre 2
+	.eqv MAX 10	
+	
+	.data
+msg:	.string ":  "
+	
+	.text
+	
+	#-- Valor inicial
+	li t0, 1024
+	
+	#-- Inicializar contador
+	li t1, 0
+
+bucle:	
+	#-- Imprimir numero de iteracion
+	mv a0, t1
+	li a7, PRINT_INT
+	ecall
+	
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+
+	#-- Imprimir el valor actual
+	mv a0, t0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Desplazar a la derecha t0 un bit
+	#-- (dividir por 2)
+	srli t0, t0, 1
+	
+	#-- Incrementar contador
+	addi t1, t1, 1
+	
+	#-- Repetir hasta que se llegue
+	#-- al valor maximo
+	li t2, MAX
+	ble t1, t2, bucle
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+Este es el resultado:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/srl-prog1.png)  
 
 🚧 TODO 🚧
 * Desplazamiento aritmético a la derecha: sra, srai
