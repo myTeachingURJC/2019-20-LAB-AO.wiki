@@ -2339,7 +2339,52 @@ bucle:
 
 #### Caso de uso 2: Negar un valor: Operacion NOT
 
-Una operación muy común es **negar todos los bits** de un registro, es decir, cambiar de estados TODOS los bits. Esto se conoce también como **operación not**
+Una operación muy común es **negar todos los bits** de un registro, es decir, cambiar de estados TODOS los bits. Esto se conoce también como **operación not**. Esta operación se realiza muy fácilmente con `xori rd, rs1, -1`. El número `-1` en hexadecimal es `0xFFFFFFFF`, es decir, todos los bits a `1`. Por ello se cambia de estados todos los bits del registro fuente
+
+En realidad, el valor inmediato que se usa con `xori` es de 12-bit. El valor inmediato asociado a `-1` es 0xFFF (es lo que se almacena en el código máquina de la instrucción). La instrucción `xori` extiende este valor convirtiéndolo en `0xFFFFFFFF`
+
+En este programa de ejemplo se niega el valor `0xFFFF0000`, lo que produce el valor `0x0000FFFF`
+
+```asm
+#-------------------------------------
+#-- Ejemplo de la instruccion XORI
+#-- Negacion de un valor
+#-------------------------------------
+
+	.include "servicios.s"
+
+	.text
+	
+	#-- Valor inicial
+	lui t0, 0xFFFF0 
+	
+	#-- Negar el valor
+	xori t1, t0, -1
+	
+	#---- Imprimir los resultados
+	mv a0, t0
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#--  Valor negado
+	mv a0, t1
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+Este es el resultado:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/xor-prog3.png)  
+
 
 🚧 TODO 🚧
 (DEBUG)
