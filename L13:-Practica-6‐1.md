@@ -541,9 +541,6 @@ Este es el resultado al ejecutarlo:
 
 #### Numeros sin signo: bltu y bgeu
 
-🚧 TODO 🚧  
-(DEBUG) 
-
 Las instrucciones `bltu` y `bgeu` realizan las mismas comparaciones que `blt` y `bge`, PERO utilizan **números sin signo** (la `u` final significa `unsigned`). Es decir, no tienen en cuenta los bits de signo. Con estas instrucciones estos son los resultados de las comparaciones, utilizando los mismos números del ejemplo anterior:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/cmp-03.svg)  
@@ -646,6 +643,10 @@ Este es el resultado:
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/cmp-04.png)  
 
 ## Comparación con asignación: Instrucciones slt
+
+🚧 TODO 🚧  
+(DEBUG) 
+
 
 Las comparaciones también se pueden realizar con las instrucciones de la familia slt: `slt`, `slti`, `sltu` y `sltiu`. Tomaremos como representante la instrucción `slt`
 
