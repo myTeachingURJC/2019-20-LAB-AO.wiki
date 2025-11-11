@@ -2168,7 +2168,7 @@ En este ejemplo se relizan **10 divisiones entre 2**, partiendo del número `-10
 
 ## Instrucciones de manipulación de bits
 
-Las instrucciones de manipulación de bits nos permiten **modificar bits individualmente**. En rl RISCV tenemos 3: **XOR**, **AND** y **OR**
+Las instrucciones de manipulación de bits nos permiten **modificar bits individualmente**. En el RISCV tenemos 3: **XOR**, **AND** y **OR**. Todas ellas realizan las operaciones bit a bit entre sus operandos: el bit 0 operado con el bit 0, el bit 1 con el 1, etc...
 
 ### Instrucción XOR
 
