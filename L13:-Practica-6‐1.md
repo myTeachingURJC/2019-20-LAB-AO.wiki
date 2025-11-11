@@ -1838,13 +1838,13 @@ La instrucción `srl` desplaza hacia la derecha el valor contenido en `rs1` el n
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/srl-format.svg)  
 
+La instrucción `srli` es similar, pero en vez del registro `rs2` se usa un valor **inmediato** de 5 bits, que permite realizar desplazamientos desde 0 hasta 31 bits
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/srli-format.svg)  
+
+En este ejemplo se utilizan las instrucciones `srl` y `srli` para desplazar dos números de 32-bits hacia la derecha. Primero se desplaza el número `0xD0003003` 2 bits hacia la derecha y luego el `0x10000000` un bit hacia la derecha. En la consola se imprimen los valores iniciales y los finales tras el desplazamiento
+
 🚧 TODO 🚧
-
-La instrucción `slli` es similar, pero en vez del registro `rs2` se usa un valor **inmediato** de 5 bits, que permite realizar desplazamientos desde 0 hasta 31 bits
-
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/slli-format.svg)  
-
-En este ejemplo se utilizan las instrucciones `sll` y `slli` para desplazar dos números de 32-bits hacia la izquierda. Primero se desplaza el número `0xD0003003` 2 bits hacia la izquierda y luego el `0x00000001` un bit hacia la izquierda. En la consola se imprimen los valores iniciales y los finales tras el desplazamiento
 
 ```asm
 #----------------------------------------------------
