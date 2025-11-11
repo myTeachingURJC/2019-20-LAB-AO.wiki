@@ -423,7 +423,7 @@ Al ejecutar el programa se pueden ver en los registros `t1` y `t2` los bytes lei
 🚧 TODO 🚧  
 (DEBUG) 
 
-La instrucción `lbu` (load byte unsigned) supone que el byte a leer no tiene signo, y por tanto los bits de mayor peso de relleno son siempre `0`. De igual modo, la instrucción `lhu` (load half word unsinged) lee los 16 bits y rellena los 16-bits de mayor peso con `0`
+La instrucción `lbu` (load byte unsigned) supone que el byte a leer no tiene signo, y por tanto los bits de mayor peso de relleno son siempre `0`. De igual modo, la instrucción `lhu` (load half word unsigned) lee los 16 bits y rellena los 16-bits de mayor peso con `0`
 
 Si ahora leemos los bytes `0x80` y `0x7F` lo que se obtiene son los valores `0x00000080` y `0x0000007F` respectivamente
 
