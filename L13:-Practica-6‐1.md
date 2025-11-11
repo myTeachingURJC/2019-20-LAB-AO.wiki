@@ -49,7 +49,7 @@
   * [Desplazamiento aritmético a la derecha: sra, srai](#desplazamiento-aritm%C3%A9tico-a-la-derecha-sra-srai)  
     * [Caso de uso 1: División de números negativos entre potencias de 2](#caso-de-uso-1-divisi%C3%B3n-de-n%C3%BAmeros-negativos-entre-potencias-de-2)  
 * [Instrucciones de manipulación de bits](#instrucciones-de-manipulaci%C3%B3n-de-bits)  
-  * [Instrucciones XOR](#instrucci%C3%B3n-xor)  
+  * [Instrucción XOR](#instrucci%C3%B3n-xor)  
 
 🚧 TODO 🚧
 
