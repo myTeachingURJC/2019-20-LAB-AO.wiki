@@ -2180,8 +2180,20 @@ En este ejemplo se cambia de estado los bits `31` y `0`, dejándose el resto igu
 
 La instrucción `xor` realiza la operación xor entre dos registros fuente (`rs1` y `rs2`), y deja el resultado en el registro destino `rd`. Este es su formato: `xor rd, rs1, rs2` y esta es la operación realizada: `rd = rs1 ^ rs2`
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/xor-format.svg)  
+
+La instrucción `xori` aplica la operación xor entre un **registro fuente** (`rs1`) y un **valor inmediato** de 12 bits y deja el resultado en el registro destino `rd`. Este es su formato: `xori rd, rs1, imm12`. Si el bit de mayor peso de `imm12` (El bit 11) está a `1`, como se realiza una extensión del signo, los bits 31-12 de la máscara **también estarán a 1**, por lo que todos esos bits se cambiarán de estado. La operación que se realiza es: `rd = rs1 ^ ext(rs2)`
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/xori-format.svg)  
+
 🚧 TODO 🚧
-(Formato)  
+* Ejemplo
+* Caso de estudio: Cambiar el bit0 de estado
+* Caso de estudio: Negar un valor: operacion NOT
+
+🚧 TODO 🚧
+* Instruccion AND
+* Instruccion OR
 
 🚧 TODO 🚧
 * Caso estudio: Rotaciones!
