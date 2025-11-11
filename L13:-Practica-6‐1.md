@@ -2192,9 +2192,6 @@ La instrucción `xor` realiza la operación xor entre dos registros fuente (`rs1
 
 La instrucción `xori` aplica la operación xor entre un **registro fuente** (`rs1`) y un **valor inmediato** de 12 bits y deja el resultado en el registro destino `rd`. Este es su formato: `xori rd, rs1, imm12`. Si el bit de mayor peso de `imm12` (El bit 11) está a `1`, como se realiza una extensión del signo, los bits 31-12 de la máscara **también estarán a 1**, por lo que todos esos bits se cambiarán de estado. La operación que se realiza es: `rd = rs1 ^ ext(rs2)`
 
-🚧 TODO 🚧  
-(DEBUG) 
-
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/xori-format.svg)  
 
 En este ejemplo se ponen a `1` los bits `31` y `0`, aplicando una máscara con **XOR**, y luego se vuelve a aplicar la misma máscara para ponerlos a `0`
@@ -2290,6 +2287,9 @@ Esta es la salida del programa:
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/xor-prog1.png)  
 
 #### Caso de uso 1: Bit alternante
+
+🚧 TODO 🚧  
+(DEBUG) 
 
 Cuando queremos hacer **parpadear un LED** en un dispositivo físico utilizamos la instrucción XOR para cambiar el estado del BIT que controla el LED. En este ejemplo el bit a cambiar es el **bit 0**. Por ello utilizamos la instrucción `xori t0, t0, 1`
 
