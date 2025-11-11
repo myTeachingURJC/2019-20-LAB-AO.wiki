@@ -1926,7 +1926,14 @@ Este es el resultado:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/srl-prog.png)  
 
+#### Caso de uso 1: División por potencias de 2
 
+Cada vez que se hace un **desplazamiento** de **1 bit** hacia la **derecha**, se está **dividiendo el número por 2**. Si se hacen 2 desplazamientos, se divide por 2*2 = 4. De manera genérica, si se hace un desplazamiento de `n` bits hacia la derecha, se está dividiendo por $2^n$
+
+Esto es muy interesante si estamos trabajando con el RISCV32I, que NO tiene divisiones por hardware. Con las instrucciones `srl` y `srli` podemos dividir cualquier número por una potencia de 2
+
+🚧 TODO 🚧
+En este ejemplo se muestran las 10 primeras potencias de 2
 
 🚧 TODO 🚧
 * Desplazamiento aritmético a la derecha: sra, srai
