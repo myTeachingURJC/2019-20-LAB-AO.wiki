@@ -2164,7 +2164,8 @@ En este ejemplo se relizan **10 divisiones entre 2**, partiendo del número `-10
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sra-prog2.png)  
 
+## Instrucciones de manipulación de bits
+
 🚧 TODO 🚧
-* Instrucciones de manipulacion de bits
 * Caso estudio: Rotaciones!
 
