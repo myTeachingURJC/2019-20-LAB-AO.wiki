@@ -2339,7 +2339,10 @@ bucle:
 
 #### Caso de uso 2: Negar un valor: Operacion NOT
 
+Una operación muy común es **negar todos los bits** de un registro, es decir, cambiar de estados TODOS los bits. Esto se conoce también como **operación not**
+
 🚧 TODO 🚧
+(DEBUG)
 
 🚧 TODO 🚧
 * Instruccion AND
