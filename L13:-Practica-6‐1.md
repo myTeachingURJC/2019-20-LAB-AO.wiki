@@ -2172,6 +2172,12 @@ Las instrucciones de manipulación de bits nos permiten **modificar bits individ
 
 ### Instrucción XOR
 
+La operación **XOR** nos permite **cambiar de estado** los bits indicados. Si aplicamos XOR a un valor `a` con la máscara `m`, los bits a `1` de `m` cambian de estado los correspondientes bits de `a`. Los bits a `0` de `m`, no modifican los bits de `a`
+
+En este ejemplo se cambia de estado los bits 31 y 0, dejándose el resto igual. Si se aplica la operación dos veces, se obtiene el valor original
+
+
+
 🚧 TODO 🚧
 * Caso estudio: Rotaciones!
 
