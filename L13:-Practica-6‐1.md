@@ -1506,9 +1506,6 @@ Este es el resultado:
 
 #### Caso de uso 1: Multiplicación por potencias de 2
 
-🚧 TODO 🚧  
-(DEBUG) 
-
 Cada vez que se hace un **desplazamiento** de **1 bit** hacia la **izquierda**, se está **multiplicando el número por 2**. Si se hacen 2 desplazamientos, se multiplica por 2*2 = 4. De manera genérica, si se hace un desplazamiento de `n` bits hacia la izquierda, se está multiplicando por $2^n$
 
 Esto es muy interesante si estamos trabajando con el RISCV32I, que NO tiene multiplicaciones por hardware. Con las instrucciones `sll` y `slli` podemos multiplicar cualquier número por una potencia de 2
@@ -1579,6 +1576,9 @@ Este es el resultado:
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/sll-prog1.png)  
 
 #### Caso de uso 2: Multiplicación por 10
+
+🚧 TODO 🚧  
+(DEBUG) 
 
 Aunque no dispongamos de la multiplicación por hardware (instrucción mul), gracias a las **instrucciones de desplazamiento** podemos **multiplicar** por otros números aunque no sean potencias de dos, combinándolas con sumas
 
