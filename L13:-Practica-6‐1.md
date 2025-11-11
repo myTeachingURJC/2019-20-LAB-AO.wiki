@@ -436,9 +436,6 @@ Las operaciones de comparación que se implementan en el RISC-V son `<` y `>=`. 
 
 #### Numeros con signo: blt y bge
 
-🚧 TODO 🚧  
-(DEBUG) 
-
 Las instrucciones de comparación de números `blt` (menor que) y `bge` (mayor o igual que) funcionan con **números de 32 bits con signo**. En el siguiente programa de ejemplo se compara el número `0x70000000` con `0x80000000`, `0x60000000` y `0x7F000000` utilizando `blt`
 
 Nos fijamos primero en esta figura donde se muestra el resultado de la comparación. El número `0x80000000` es negativo, porque su bit de signo está a `1`, y por eso es menor que `0x70000000`
@@ -544,7 +541,10 @@ Este es el resultado al ejecutarlo:
 
 #### Numeros sin signo: bltu y bgeu
 
-Las instrucciones `bltu` y `bgeu` realizan las mismas comparaciones que `blt` y `bge`, PERO utilizan **números sin signo** (la `u` final significa `unsigned`). Es decir, no tienen en cuenta los bits de signos. Con estas instrucciones estos son los resultados de las comparaciones, utilizando los mismos números del ejemplo anterior:
+🚧 TODO 🚧  
+(DEBUG) 
+
+Las instrucciones `bltu` y `bgeu` realizan las mismas comparaciones que `blt` y `bge`, PERO utilizan **números sin signo** (la `u` final significa `unsigned`). Es decir, no tienen en cuenta los bits de signo. Con estas instrucciones estos son los resultados de las comparaciones, utilizando los mismos números del ejemplo anterior:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/cmp-03.svg)  
 
