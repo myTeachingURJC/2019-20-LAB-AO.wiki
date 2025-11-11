@@ -50,6 +50,7 @@
     * [Caso de uso 1: División de números negativos entre potencias de 2](#caso-de-uso-1-divisi%C3%B3n-de-n%C3%BAmeros-negativos-entre-potencias-de-2)  
 * [Instrucciones de manipulación de bits](#instrucciones-de-manipulaci%C3%B3n-de-bits)  
   * [Instrucción XOR](#instrucci%C3%B3n-xor)  
+    * [Caso de uso 1: Bit alternante](#caso-de-uso-1-bit-alternante)  
 
 🚧 TODO 🚧
 
