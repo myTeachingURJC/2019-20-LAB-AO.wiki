@@ -2390,13 +2390,12 @@ Este es el resultado:
 
 La operación **AND** nos permite **preservar** los bits indicados en la máscara, y dejar a `0` el resto. Si aplicamos AND a un valor `a` con la máscara `m`, los bits a `1` de `m` dejan en su mismo estado los correspondientes bits de `a`. Los bits a `0` de `m`, dejan a `0` los correspondientes bits de `a`
 
-En este ejemplo se aplica la máscara `0x000000FF` al valor `0xCAFEBACA` mediante la operación AND. En el valor obtenido todos los bits están a 0 salvo el byte de menor peso (bits de 0 al 7)
+En este ejemplo se aplica la máscara `0x000000FF` al valor `0xCAFEBACA` mediante la operación **AND**. En el valor obtenido todos los bits están a `0` salvo el byte de menor peso (bits de 0 al 7)
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-01.svg)  
 
 🚧 TODO 🚧
 (DEBUG)
-
-
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/xor-01.svg)  
 
 La instrucción `xor` realiza la operación xor entre dos registros fuente (`rs1` y `rs2`), y deja el resultado en el registro destino `rd`. Este es su formato: `xor rd, rs1, rs2` y esta es la operación realizada: `rd = rs1 ^ rs2`
 
