@@ -2402,11 +2402,10 @@ La instrucción `andi` aplica la operación and entre un **registro fuente** (`r
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/andi-format.svg)  
 
+Este ejemplo es el mismo mostrado anteriormente: se aplica la máscara `0x000000FF` al valor `0xCAFEBACA` mediante la operación AND
+
 🚧 TODO 🚧
 (DEBUG)
-
-
-En este ejemplo se ponen a `1` los bits `31` y `0`, aplicando una máscara con **XOR**, y luego se vuelve a aplicar la misma máscara para ponerlos a `0`
 
 ```asm
 ```
