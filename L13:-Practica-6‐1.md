@@ -2385,12 +2385,12 @@ Este es el resultado:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/xor-prog3.png)  
 
+### Instrucción AND
 
 🚧 TODO 🚧
 (DEBUG)
 
 🚧 TODO 🚧
-* Instruccion AND
 * Instruccion OR
 
 🚧 TODO 🚧
