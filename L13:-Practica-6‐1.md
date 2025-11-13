@@ -2407,7 +2407,7 @@ Sin embargo, es posible realizar este mismo intercambio **sin utilizar un regist
 El operador xor ($\oplus$) tiene las siguientes propiedades:
 
 1. **Elemento inverso**: $a \oplus a = 0$ (Todo numero es su propio inverso)
-2. **Propiedad asociativa**: $( a \oplus b) \oblus c = a \ oplus (b \oplus c)$
+2. **Propiedad asociativa**: $( a \oplus b) \oplus c = a \ oplus (b \oplus c)$
 3. **Propiedads conmutativa**: $a \oplus b = b \oplus a$
 
 El fragmento de código para realizar el intercambio es el siguiente:
