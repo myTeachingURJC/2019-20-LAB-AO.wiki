@@ -2391,6 +2391,15 @@ Este es el resultado:
 
 🚧 TODO 🚧
 
+* Intercambiar registros t0 y t1 sin usar un registro adicional
+* xor t1, t1, t2  #-- t1 = t1 ^ t2
+* xor t2, t1, t2  #-- t2 = (t1 ^ t2) ^ t2 = t1 ^ (t2 ^ t2) = t1
+* xor t1, t1, t2  #-- t1 = (t1 ^ t2) ^ t1 = (t1 ^ t1) ^ t2 = t2
+
+* Demostracion formal...
+* Programa ejemplo...
+
+
 
 ### Instrucción AND
 
