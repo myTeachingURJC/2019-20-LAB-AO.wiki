@@ -2389,6 +2389,42 @@ Este es el resultado:
 
 #### Caso de uso 3: Operacion de intercambio (swap)
 
+Una operación utilizada por mucho algoritmos es la de intercambiar el valor entre dos registros. La manera común de hacerlo es utilizar un tercer registro temporal. Así por ejemplo, para intercambiar los registros `t0` y `t1` podriamos usar este código:
+
+```asm
+# -- Valores iniciales
+li t0, 1
+li t1, 2
+
+# -- Intercambiar su valores
+mv t2, t0  #-- t2: Registro temporal
+mv t0, t1
+mv t1, t2
+```
+
+Sin embargo, es posible realizar este mismo intercambio **sin utilizar un registro adicional**. Es es posible gracias a la **magia de la instrucción xor**
+
+El operador xor ($\oplus$) tiene las siguientes propiedades:
+
+1. **Elemento inverso**: $a \oplus a = 0$ (Todo numero es su propio inverso)
+2. **Propiedad asociativa**: $( a \oplus b) \oblus c = a \ oplus (b \oplus c)$
+3. **Propiedads conmutativa**: $a \oplus b = b \oplus a$
+
+El fragmento de código para realizar el intercambio es el siguiente:
+
+```asm
+#-- Intercambio entre t0 y t1
+xor t1, t0, t1   #-- t1 = t0 ^ t1
+xor t0, t0, t1   #-- t0 = t0 ^ (t0 ^ t1) = {asoc} = (t0 ^ t0) ^ t1 = {inv} = t1
+xor t1, t0, t1   #-- t1 = t1 ^ (t0 ^ t1) = {conmut} = t1 ^ (t1 ^ t0) = {asoc} = (t1 ^ t1) ^ t0 = {inv} = t0
+``` 
+
+Este es un programa completo que realiza el intercambio con `xor`, para comprobar que funciona correctamente:
+
+```asm
+
+```
+
 🚧 TODO 🚧
 
 * Intercambiar registros t0 y t1 sin usar un registro adicional
