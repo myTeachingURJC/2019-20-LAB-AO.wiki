@@ -2589,7 +2589,7 @@ Este es el resultado:
 
 #### Caso de uso 1: Aislar un campo
 
-🚧 TODO 🚧
+🚧 TODO 🚧  
 (DEBUG)
 
 #### Caso de uso 2: Poner un bit a 0
