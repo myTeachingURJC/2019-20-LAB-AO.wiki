@@ -2589,8 +2589,25 @@ Este es el resultado:
 
 #### Caso de uso 1: Aislar un campo
 
+Una de las aplicaciones de la instrucción **AND** es la de obtener un **campo de bits** dentro de una palabra. Por ejemplo, en las instrucciones RV de 32bits, el campo registro destino, `rd`, está codificado en un **campo de 5 bits** a partir del bit 8. ¿Cómo podemos leer el valor de este campo?
+
+Utilizando instrucciones de desplazamiento hacia la izquierda, vimos en [este caso de uso](#caso-de-uso-5-posicionamiento-de-m%C3%A1scaras) cómo posicionar una **máscara** para leer este campo. El paso que nos queda es aplicar la instrucción **AND** para **aislar** este campo, dejando el resto de bits a `0`. Es lo que denominamos el **valor filtrado**
+
+(Dibujo)
+
+Si esta valor filtrado lo **desplazamos** 8 posiciones **a la derecha**, obtenemos el número del registro destino
+
+En este programa de ejemplo partimos de un valor que representa el código máquina de la instrucción xxxxx, que usa el registro destino `x6`. Obtenemos el valor de este registro y lo imprimimos:
+
+(Ejemplo!)
+
+
+
 🚧 TODO 🚧  
 (DEBUG)
+
+* Completalr este ejemplo: 
+* Código para obtener el campo rd de una instrucción rv!!
 
 #### Caso de uso 2: Poner un bit a 0
 
