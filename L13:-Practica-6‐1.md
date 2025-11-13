@@ -2386,6 +2386,11 @@ Este es el resultado:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/xor-prog3.png)  
 
+#### Caso de uso 3: Operacion de intercambio (swap)
+
+🚧 TODO 🚧
+
+
 ### Instrucción AND
 
 La operación **AND** nos permite **preservar** los bits indicados en la máscara, y dejar a `0` el resto. Si aplicamos AND a un valor `a` con la máscara `m`, los bits a `1` de `m` dejan en su mismo estado los correspondientes bits de `a`. Los bits a `0` de `m`, dejan a `0` los correspondientes bits de `a`
