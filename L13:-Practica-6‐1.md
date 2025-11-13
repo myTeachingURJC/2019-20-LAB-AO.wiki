@@ -2592,7 +2592,7 @@ Este es el resultado:
 
 Una de las aplicaciones de la instrucción **AND** es la de obtener un **campo de bits** dentro de una palabra. Por ejemplo, en las instrucciones RV de 32bits, el campo registro destino, `rd`, está codificado en un **campo de 5 bits** a partir del bit 8. ¿Cómo podemos leer el valor de este campo?
 
-Utilizando instrucciones de desplazamiento hacia la izquierda, vimos en [este caso de uso](#caso-de-uso-5-posicionamiento-de-m%C3%A1scaras) cómo posicionar una **máscara** para leer este campo. El paso que nos queda es aplicar la instrucción **AND** para **aislar** este campo, dejando el resto de bits a `0`. Es lo que denominamos el **valor filtrado**
+Utilizando **instrucciones de desplazamiento** hacia la izquierda, vimos en [este caso de uso](#caso-de-uso-5-posicionamiento-de-m%C3%A1scaras) cómo posicionar una **máscara** para leer este campo. El paso que nos queda es aplicar la instrucción **AND** para **aislar** este campo, dejando el resto de bits a `0`. Es lo que denominamos el **valor filtrado**
 
 (Dibujo)
 
