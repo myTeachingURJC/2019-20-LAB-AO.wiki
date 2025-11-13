@@ -2521,10 +2521,74 @@ La instrucción `andi` aplica la operación and entre un **registro fuente** (`r
 
 Este ejemplo es el mismo mostrado anteriormente: se aplica la máscara `0x000000FF` al valor `0xCAFEBACA` mediante la operación AND
 
+```asm
+#----------------------------------------------------------------
+#-- Ejemplo de la instruccion AND
+#----------------------------------------------------------------
+	
+	.include "servicios.s"
+	
+	.data
+msg:	.string "AND:\n"
+	
+	.text
+	
+	#-- Valor inicial
+	li t0, 0xCAFEBACA
+	
+	#-- Mascara
+	li t1, 0x000000FF
+	
+	#-- Aplicar AND
+	and t2, t0, t1
+	
+	#------- Mostrar los resultados
+	#-- Valor inicial
+	mv a0, t0
+	li a7, 	PRINT_INT_BINARY
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Mascara
+	mv a0, t1
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Mensaje: XOR
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- resultado
+	mv a0, t2
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+Este es el resultado:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-prog1.png)  
+
 🚧 TODO 🚧
 (DEBUG)
-
-
 
 🚧 TODO 🚧
 * Instruccion OR
