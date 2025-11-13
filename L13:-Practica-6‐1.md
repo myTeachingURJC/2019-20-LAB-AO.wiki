@@ -2587,12 +2587,32 @@ Este es el resultado:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-prog1.png)  
 
+#### Caso de uso 1: Aislar un campo
+
 🚧 TODO 🚧
 (DEBUG)
 
-🚧 TODO 🚧
-* Instruccion OR
+#### Caso de uso 2: Poner un bit a 0
+
+#### Caso de uso 3: Operacion modulo n, donde n es potencia de 2
+
+* Ej. Contador modulo 2, modulo 4, modulo 8....
+
+#### Caso de uso 4: Rotacion hacia la izquierda
+
+* t0 = valor a rotar
+* Obtener bit de mayor peso en t1
+* Desplazar a la izquierda: t0 = t0 << t0
+* Sumar t1:  t0 = t0 + t1
+* Rotación lista! Imprimir!
+* Repetir!
 
 🚧 TODO 🚧
-* Caso estudio: Rotaciones!
+
+### Instrucción OR
+
+#### Caso de uso 1: Poner un bit a 1
+
+#### Caso de uso 2: Combinar campos
+ 
 
