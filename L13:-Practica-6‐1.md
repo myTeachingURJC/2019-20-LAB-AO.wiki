@@ -2422,20 +2422,86 @@ xor t1, t0, t1   #-- t1 = t1 ^ (t0 ^ t1) = {conmut} = t1 ^ (t1 ^ t0) = {asoc} = 
 Este es un programa completo que realiza el intercambio con `xor`, para comprobar que funciona correctamente:
 
 ```asm
+#-----------------------------------------------
+#-- Operacion SWAP entre los registros t0 y t1
+#-- utilizando solo operaciones xor
+#-----------------------------------------------
 
+	.include "servicios.s"
+	
+	
+	.data
+msg_t0: .string "t0: "
+msg_t1: .string ", t1: "
+	
+	
+	.text
+	
+	#-- Imprimir los valores iniciales
+	li t0, 100
+	li t1, 200
+	
+	mv a0, t0
+	mv a1, t1
+	jal print_t0_t1
+	
+	#-- Volvemos a dar los valores iniciales
+	li t0, 100
+	li t1, 200
+	
+	#-- Intercambiar t0 con t1
+	xor t1, t0, t1
+	xor t0, t0, t1
+	xor t1, t0, t1
+	
+	#-- Imprimir valores finales
+	mv a0, t0
+	mv a1, t1
+	jal print_t0_t1
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall	
+
+#----------------------------------------
+#-- Imprimir valore de los registros
+#-- t0 y t1
+#-- ENTRADAS:
+#--  a0: t0
+#--  a1: t1
+#----------------------------------------	
+print_t0_t1:
+	mv t0, a0
+	mv t1, a1
+	
+	#------- Imprimir t0
+	la a0, msg_t0
+	li a7, PRINT_STRING
+	ecall
+	
+	mv a0, t0
+	li a7, PRINT_INT
+	ecall
+	
+	#------ Imprimir t1
+	la a0, msg_t1
+	li a7, PRINT_STRING
+	ecall
+	
+	mv a0, t1
+	li a7, PRINT_INT
+	ecall
+	
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	ret
 ```
 
-🚧 TODO 🚧
+Este es el resultado:
 
-* Intercambiar registros t0 y t1 sin usar un registro adicional
-* xor t1, t1, t2  #-- t1 = t1 ^ t2
-* xor t2, t1, t2  #-- t2 = (t1 ^ t2) ^ t2 = t1 ^ (t2 ^ t2) = t1
-* xor t1, t1, t2  #-- t1 = (t1 ^ t2) ^ t1 = (t1 ^ t1) ^ t2 = t2
-
-* Demostracion formal...
-* Programa ejemplo...
-
-
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/xor-prog4.png)  
 
 ### Instrucción AND
 
@@ -2457,9 +2523,6 @@ Este ejemplo es el mismo mostrado anteriormente: se aplica la máscara `0x000000
 
 🚧 TODO 🚧
 (DEBUG)
-
-```asm
-```
 
 
 
