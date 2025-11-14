@@ -2702,7 +2702,103 @@ Al realizar la operación AND con esta máscara, pasan todos los bits salvo el 5
 Este es el programa que implementa ese ejemplo:
 
 ```asm
+#------------------------------------------------
+#-- Caso de uso de AND:
+#-- Poner el bit 5 a 0
+#------------------------------------------------
+
+	#-- Servicios del sistema operativo
+	.include "servicios.s"
+
+	#-- Valor original
+	.eqv VALOR_ORIG 0xCAFEBA76
+	
+	#-- Máscara para poner el bit 5 a 0
+	.eqv MASK 0xFFFFFFDF
+
+	.data
+msg:	.string "\nAND:\n"
+msg2:   .string "\nCAMPO rd:\n"
+
+	.text
+
+	#-- t0: Meter el valor a modificar
+	li t0, VALOR_ORIG
+	
+	#-- t1: Máscara a aplicar
+	li t1, MASK
+	
+	#-- t2: Valor final
+	and t2, t0, t1
+	
+	#-- Imprimir valor inicial
+	mv a0, t0
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Imprimir espacio
+	li a0, ' '
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Valor original en hexadecimal
+	mv a0, t0
+	li a7, PRINT_INT_HEX
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Imprimir la mascara
+	mv a0, t1
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Imprimir espacio
+	li a0, ' '
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- mascara en hexadecimal
+	mv a0, t1
+	li a7, PRINT_INT_HEX
+	ecall
+	
+	#-- And
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir valor final
+	mv a0, t2
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Imprimir espacio
+	li a0, ' '
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Valor final en hexadecimal
+	mv a0, t2
+	li a7, PRINT_INT_HEX
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
 ```
+
+Este es el **resultado**:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-prog3.png)  
 
 🚧 TODO 🚧  
 (DEBUG)
