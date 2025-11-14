@@ -112,7 +112,7 @@ Definimos **programa principal** como el **código** que está comprendido entre
 
 Esto lo **esquematizamos** con el siguiente **diagrama**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-01.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L09/subrutina-01.svg)
 
 El **programa** de ejemplo, que realiza la **tarea 1**, es el siguiente:
 
