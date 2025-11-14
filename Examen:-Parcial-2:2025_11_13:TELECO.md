@@ -75,7 +75,7 @@ derecha del RARs
 
 ## Solución al programa
 
-Lo más importante es **CUMPLIR LAS ESPECIFICACIONES** dada. No se trata de que te inventes el algoritmo, ni que hagas un programa que pase de minúsculas a mayúsculas. NO. Deber implementar el algoritmo dado, punto por punto, sin inventarte nada
+Lo más importante es **CUMPLIR LAS ESPECIFICACIONES** dadas. No se trata de que te inventes el algoritmo, ni que hagas un programa que pase de minúsculas a mayúsculas. NO. Debes implementar el algoritmo dado, punto por punto, sin inventarte nada
 
 El gif animado proporcionado ES UNA ESPECIFICACIONES. Te indica los mensajes que debes utilizar para comunicarte con el usuario. No te los puedes inventar. ¡Debes usar los que se especifican!
 
