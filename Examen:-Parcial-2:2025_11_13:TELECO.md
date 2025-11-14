@@ -75,7 +75,7 @@ derecha del RARs
 
 ## Solución al programa
 
-Lo más importante es **CUMPLIR LAS ESPECIFICACIONES** dadas. No se trata de que te inventes el algoritmo, ni que hagas un programa que pase de minúsculas a mayúsculas. NO. Debes implementar el algoritmo dado, punto por punto, sin inventarte nada
+Lo más importante es **CUMPLIR LAS ESPECIFICACIONES** dadas. No se trata de que te inventes el algoritmo, ni que hagas un programa que pase de minúsculas a mayúsculas. NO. Debes implementar el algoritmo dado, punto por punto, sin inventarte nada. Por eso, en la solución se incluyen los comentarios originales que describen el algoritmo, y debajo se incluyen las instrucciones RISC-V que implementan ese paso
 
 El gif animado proporcionado ES UNA ESPECIFICACIONES. Te indica los mensajes que debes utilizar para comunicarte con el usuario. No te los puedes inventar. ¡Debes usar los que se especifican!
 
