@@ -2693,7 +2693,7 @@ Este es el resultado:
 
 #### Caso de uso 2: Poner un bit a 0
 
-La instrucción **AND** se utiliza para poner bits a `0`. Muchas de las veces se quiere poner un bit determinado a `0`. Como ejemplo, vamos a suponer que queremos poenr a `0` el **bit 5** del valor `0xCAFEBA76` que se encuentra en el registro `t0`. Para ello necesitamos aplicar una máscara que tenga **TODOS** los bits a `1` salvo el bit 5, que tiene que estar a `0`. Esta máscara es: `0xFFFFFFDF`
+La instrucción **AND** se utiliza para poner bits a `0`. Muchas de las veces se quiere poner un bit determinado a `0`. Como ejemplo, vamos a suponer que queremos poner a `0` el **bit 5** del valor `0xCAFEBA76` que se encuentra en el registro `t0`. Para ello necesitamos aplicar una máscara que tenga **TODOS** los bits a `1` salvo el bit 5, que tiene que estar a `0`. Esta máscara es: `0xFFFFFFDF`
 
 Al realizar la operación AND con esta máscara, pasan todos los bits salvo el 5, que se transforma a `0`. Lo vemos en esta figura:
 
