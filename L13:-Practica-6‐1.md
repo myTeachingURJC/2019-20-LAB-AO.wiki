@@ -2690,13 +2690,10 @@ Este es el resultado:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-prog2.png)  
 
+#### Caso de uso 2: Poner un bit a 0
+
 🚧 TODO 🚧  
 (DEBUG)
-
-* Completalr este ejemplo: 
-* Código para obtener el campo rd de una instrucción rv!!
-
-#### Caso de uso 2: Poner un bit a 0
 
 #### Caso de uso 3: Operacion modulo n, donde n es potencia de 2
 
