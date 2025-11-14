@@ -2686,6 +2686,9 @@ msg2:   .string "\nCAMPO rd:\n"
 	ecall
 ```
 
+Este es el resultado:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-prog2.png)  
 
 🚧 TODO 🚧  
 (DEBUG)
