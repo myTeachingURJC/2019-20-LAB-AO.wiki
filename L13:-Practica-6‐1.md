@@ -2697,7 +2697,12 @@ La instrucción **AND** se utiliza para poner bits a `0`. Muchas de las veces se
 
 Al realizar la operación AND con esta máscara, pasan todos los bits salvo el 5, que se transforma a `0`. Lo vemos en esta figura:
 
-(Dibujo)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-caso-uso-2.svg)  
+
+Este es el programa que implementa ese ejemplo:
+
+```asm
+```
 
 🚧 TODO 🚧  
 (DEBUG)
