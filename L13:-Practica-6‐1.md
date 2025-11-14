@@ -2600,8 +2600,91 @@ Si esta valor filtrado lo **desplazamos** 8 posiciones **a la derecha**, obtenem
 
 En este programa de ejemplo partimos de un valor que representa el **código máquina** de la instrucción `addi x21, x1, 0x7FF`, que usa el registro destino `x21`. Obtenemos el valor de este registro y lo imprimimos:
 
-(Ejemplo!)
+```asm
+#------------------------------------------------
+#-- Caso de uso de AND:
+#-- Obtener el campo rd de una instruccion RV
+#------------------------------------------------
 
+	#-- Servicios del sistema operativo
+	.include "servicios.s"
+
+	#-- Codigo maquina instruccion: addi x21, x1, 0x7FF
+	.eqv MCODE 0x7FF08A93
+	
+	#-- Máscara para leer el campo rd
+	.eqv RD_MASK 0x00000F80
+	
+	#-- Posicion del campo rd
+	.eqv RD_POS 7
+
+	.data
+msg:	.string "\nAND:\n"
+msg2:   .string "\nCAMPO rd:\n"
+
+	.text
+
+	#-- t0: Meter el codigo maquina
+	li t0, MCODE
+	
+	#-- t1: Máscara a aplicar
+	li t1, RD_MASK
+	
+	#-- t2: Valor filtrado
+	and t2, t0, t1
+	
+	#-- t3: campo rd
+	srli t3, t2, RD_POS
+	
+	#-- Imprimir valor inicial
+	mv a0, t0
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Imprimir la mascara
+	mv a0, t1
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- And
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir valor filtrado
+	mv a0, t2
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Imprimir mensaje
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Campos rd en binario
+	mv a0, t3
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Imprimir rd en decimal
+	mv a0, t3
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Termina
+	li a7, EXIT
+	ecall
+```
 
 
 🚧 TODO 🚧  
