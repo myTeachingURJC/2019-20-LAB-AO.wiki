@@ -165,7 +165,7 @@ Supongamos que ahora nuestro proyecto ha sufrido **modificaciones** y es necesar
 
 Con lo que sabemos hasta ahora, nuestra única opción es hacer "copy" y "paste" del **código de la tarea 1**. El **esquema** quedaría ahora así:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-02.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L09/subrutina-02.svg)
 
 Y este es el **código**:
 
