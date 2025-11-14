@@ -399,9 +399,9 @@ En realidad **jal / ret** son pseudoinstrucciones. En el ejemplo anterior, el en
 El **salto a la subrutina** se hace mediante la instrucción:
 
 ```asm
-jal x1,6
+jal x1, 0x0000000c
 ```
-Esta instrucción significa: saltar hacia adelante **6 medias palabras** (3 instrucciones) y almacenar en el **registro x1** (que es ra) la dirección siguiente a la propia instrucción jal
+Esta instrucción significa: saltar hacia adelante **12 bytes** (3 instrucciones) y almacenar en el **registro x1** (que es ra) la dirección siguiente a la propia instrucción jal
 
 La **instrucción ret** se ha sustituido por:
 
