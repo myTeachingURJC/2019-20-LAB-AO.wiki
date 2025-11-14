@@ -86,7 +86,7 @@ El gif animado proporcionado ES UNA ESPECIFICACIONES. Te indica los mensajes que
 #---- a mayusculas, siguiendo el algoritmo especificado
 
         #-- ESPECIFICACIONES!
-	.include "so.s"
+        .include "so.s"
 	
 	#-- Constantes
 	#-- Cadena maxima
