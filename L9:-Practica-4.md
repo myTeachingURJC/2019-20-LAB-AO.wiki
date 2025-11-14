@@ -257,7 +257,7 @@ El **punto de salida** de la subrutina se define con la **instrucción ret**. Cu
 
 Estas ideas se esquematizan en esta **figura**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-06.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L09/subrutina-06.svg)
 
 El ejemplo anterior lo vamos a separar en el **programa principal** y la **subrutina tarea1**. Este es el **código**:
 
