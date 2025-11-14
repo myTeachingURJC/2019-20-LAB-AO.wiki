@@ -231,7 +231,7 @@ El **diseño correcto** es convertir la **tarea 1** en una **función** o **subr
 
 El **esquema** es el siguiente:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-05.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L09/subrutina-05.svg)
 
 Ahora el **programa principal** realiza una **llamada a la subrutina**. Se ejecuta la **tarea 1**. Y esta **devuelve el control** al punto del programa principal desde donde se **invocó**
 
