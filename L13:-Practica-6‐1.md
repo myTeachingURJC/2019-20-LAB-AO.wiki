@@ -2799,6 +2799,22 @@ msg2:   .string "\nCAMPO rd:\n"
 Este es el **resultado**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-prog3.png)  
+ 
+La máscara se puede **generar automáticamente** a partir del número de bit. Esto permite hacer un código genérico, para poner a `0` cualquiera de los bits indicados (0-31)
+
+Estas son las operaciones necesarias para obtener la máscara. La constante BIT representa el número de bit a poner a 0 (de 0 a 31)
+
+```asm
+  li t0, 1
+  slli t0, t0, BIT  #-- Paso 1: (1 << BIT) Desplazar. Colorcar un 1 en el bit a modificar
+  xori t0, t0, -1   #-- Paso 2: not. Negar t0 para obtener la máscara (todos los bits a 1 menos el bit a modificar que queda a 0)
+```
+
+En esta figura se muestra la generación de la máscara para el ejemplo de poner el bit 5 a `0`
+
+(Dibujo)
+
+Programa para generarla...
 
 🚧 TODO 🚧  
 (DEBUG)
