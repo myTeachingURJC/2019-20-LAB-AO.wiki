@@ -55,6 +55,7 @@
     * [Caso de uso 3: Operación de intercambio (swap)](#caso-de-uso-3-operacion-de-intercambio-swap)  
   * [Instrucción AND](#instrucci%C3%B3n-and)  
     * [Caso de uso 1: Aislar y obtener un campo de bits](#caso-de-uso-1-aislar-y-obtener-un-campo-de-bits)  
+    * [Caso de uso 2: Poner un bit a 0](#caso-de-uso-2-poner-un-bit-a-0)  
 
 🚧 TODO 🚧
 
