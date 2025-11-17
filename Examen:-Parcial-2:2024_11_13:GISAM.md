@@ -36,7 +36,7 @@ Escribe un programa para el procesador RV32I, en el fichero **spaceini.s**. TODA
 se deben situar en el fichero **sys.s**. El resto de constantes, si se necesitan, se pondrán directamente en el archivo del programa
 
 El programa debe pedir una cadena al usuario, eliminar los espacios iniciales, imprimir el resto de la cadena (sin los espacios iniciales) y 
-terminar. En este pantallazo se muestra un ejemplo de funcionamiento. El usuario introduce la cadena "     HOLA", y lo que se imprime es "HOLA"
+terminar. En este pantallazo se muestra un ejemplo de funcionamiento. El usuario introduce la cadena `"     HOLA"`, y lo que se imprime es "HOLA"
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2024-11-13-P2-GISAM/Pantallazo.png)  
 
