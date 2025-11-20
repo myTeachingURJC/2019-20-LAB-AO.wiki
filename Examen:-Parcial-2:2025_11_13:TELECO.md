@@ -213,7 +213,70 @@ La **evaluación** del programa se hace en **dos fases**:
 
 ### TEST automático
 
-🚧 TODO 🚧   
+
+🚧 TODO 🚧
+
+Para comprobar la funcionalidad se utiliza la herramienta [Arquibot](https://github.com/Obijuan/arquibot), que son un conjunto de programas **python** que ejecutan el simulador RARS en línea de comando y comprueban el funcionamiento correcto del programa en ensamblador entregado por el estudiantado
+
+Para comprobar tu solución sigue estas instrucciones:
+
+1. **Descarga** este fichero: [arquibot-0.3.zip](https://github.com/Obijuan/arquibot/releases/download/v0.3/arquibot-0.3.zip)  
+2. Crea un directorio donde se realizarán las pruebas. Por ejemplo Parcial2
+3. Pon en ese directorio el programa realizado: `copyupper.s`, o puedes bajarte el fichero ya solucionado:  [copyupper.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2025-11-13-P2-Teleco/copyupper.s)  
+4. Descomprime en ese directorio el fichero arquibot-0.3.zip
+
+La estructura queda así:
+```
+Parcial2
+├── arquibot-0.3
+│   ├── 2025-11-13-P2-run.py
+│   └── arquibot
+│       ├── ansi.py
+│       ├── rars.py
+│       └── util.py
+├── copyupper.s
+└── so.s
+```
+
+Ejecutamos el script **2025-11-13-P2-run.py**:
+
+```bash
+obijuan@JANEL:~/tmp/Parcial2/arquibot-0.3$ ./2025-11-13-P2-run.py 
+────────────────────────────────────────
+ARQUI-BOT 0.3
+────────────────────────────────────────
+> 🤚 RARS no existe
+  > Descargando RARS
+  > OK! 
+
+> ☑️  RARS EXISTE
+> ✅️ ../copyupper.s existe
+> ✅️ ../so.s existe
+> Probando: ../copyupper.s
+> Ejecutando: java -jar rars1_6.jar x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13 x14 x15 x16 x17 x18 x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30 x31 nc me ic 10000 dump 0x10010000-0x10010100 HexText data.hex dump .text HexText text.hex ../copyupper.s
+> ✅️ Hay segmento de datos
+> ✅️ Hay segmento de código
+> ✅️ Se termina con EXIT
+  ──────── Comprobando cadenas
+> ✅️ Destino: "HOLA" 
+> ✅️ Origen: "hola
+" 
+  ──────── Comprobando salida en consola
+Introduce cadena de prueba: Cadena copiada y convertida: HOLA
+> ✅️ ¡Salida exacta!
+  ──────── Comprobaciones finales
+> Instrucciones totales: 33
+> Ciclos de ejecución: 59
+> Comprobando BONUS...
+  > ✅️ Máximo de 59 ciclos
+  > 🎖️  BONUS CONSEGUIDO!!!
+────────────────────────────────────────
+```
+
+Primero comprueba si en el directorio está el fichero rars_1.6.jar. Si no es así, el script de test se lo baja del repositorio. A continuación se analiza si están los ficheros en ensamblador del examen
+
+El script es muy básico, y no detecta toda la casuistica, pero sí permite detectar las **violaciones de las ESPECIFICACIONES**
+
 
 # Autores
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
@@ -226,6 +289,7 @@ La **evaluación** del programa se hace en **dos fases**:
 
 # Enlaces
 
+* [Arquitbot](https://github.com/Obijuan/arquibot)  
 * [Documentación de la ABI del RISCV](https://github.com/riscv/riscv-elf-psabi-doc/blob/master/riscv-elf.md)
 * [Simulador RARS, en github](https://github.com/TheThirdOne/rars)
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
