@@ -65,13 +65,9 @@ El programa pide una palabra al usuario, finalizada con el carácter '*'. El alg
 Obtendrás este bonus si tienes el programa perfecto (Ningún error en la correccion) y tarda como MAXIMO **64 ciclos** en ejecutarse cuando se reproduce el ejemplo de la animación. Puedes comprobar los ciclos en el registro **cycle** de la pestaña **Control and Status** en la parte derecha del RARs
 
 
----
-
-
-
-
-
 ## Solución al programa
+
+* **Fichero**: `sep.s`
 
 ```asm
 
