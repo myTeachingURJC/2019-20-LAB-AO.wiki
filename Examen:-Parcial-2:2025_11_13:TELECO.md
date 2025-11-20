@@ -222,7 +222,7 @@ Para comprobar tu solución sigue estas instrucciones:
 
 1. **Descarga** este fichero: [arquibot-0.3.zip](https://github.com/Obijuan/arquibot/releases/download/v0.3/arquibot-0.3.zip)  
 2. Crea un directorio donde se realizarán las pruebas. Por ejemplo Parcial2
-3. Pon en ese directorio el programa realizado: `copyupper.s`, o puedes bajarte el fichero ya solucionado:  [copyupper.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2025-11-13-P2-Teleco/copyupper.s)  
+3. Pon en ese directorio los ficheros con tu solución: `copyupper.s` y `so.o`, o puedes bajarte los ficheros ya solucionados:  [copyupper.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2025-11-13-P2-Teleco/copyupper.s), [so.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2025-11-13-P2-Teleco/so.s)  
 4. Descomprime en ese directorio el fichero arquibot-0.3.zip
 
 La estructura queda así:
