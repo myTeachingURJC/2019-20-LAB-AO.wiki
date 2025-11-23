@@ -78,7 +78,7 @@ Obtendrás este bonus si tienes el programa perfecto (Ningún error en la correc
 	.eqv MAX 12   # ESPECIFICACION
 
 	.data
-cad:    .scape MAX    # Cadena en la primera posicion (ESPECIFICACION)
+cad:    .space MAX    # Cadena en la primera posicion (ESPECIFICACION)
 msg:	.string "Escribe una palabra: "   # ESPECIFICACION
 msg2:   .string "Caracteres: "            # ESPECIFICACION
 
