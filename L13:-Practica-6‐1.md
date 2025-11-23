@@ -2812,9 +2812,13 @@ Estas son las operaciones necesarias para obtener la máscara. La constante BIT 
 
 En esta figura se muestra la generación de la máscara para el ejemplo de poner el bit 5 a `0`
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-caso-uso-2-2.svg)  
 
-Programa para generarla...
+Este es el programa para generarla:
+
+```asm
+```
+
 
 🚧 TODO 🚧  
 (DEBUG)
