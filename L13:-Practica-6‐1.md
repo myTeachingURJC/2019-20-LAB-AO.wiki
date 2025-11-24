@@ -60,6 +60,7 @@
       * [Ejemplo: Contador módulo 2](#ejemplo-contador-m%C3%B3dulo-2)  
       * [Ejemplo: Contador módulo 4](#ejemplo-contador-m%C3%B3dulo-4)  
       * [Ejemplo: Contador módulo 8](#ejemplo-contador-m%C3%B3dulo-8)  
+    * [Caso de uso 4: Rotación hacia la izquierda](#caso-de-uso-4-rotaci%C3%B3n-hacia-la-izquierda)  
 
 🚧 TODO 🚧
 
