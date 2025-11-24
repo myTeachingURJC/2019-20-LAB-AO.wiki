@@ -3107,17 +3107,78 @@ La **rotación hacia la izquierda** es un **desplazamiento lógico hacia la izqu
 
 En esta figura se muestra un ejemplo de rotación de un **número de 4 bits**, donde el valor inicial es 1 (pero podría ser cualquiera)
 
-(Dibujo)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-prog8.svg)  
+
+En este programa de ejemplo se rota el mismo número de 4 bits hacia la izquierda. Se imprime el número completo en binario y cómo el bit vuelve a comenzar desde la parte derecha:
+
+```asm
+#------------------------------------------------
+#-- Caso de uso de AND:
+#-- Rotacion hacia la izquierda de un numero
+#-- de 4 bits
+#------------------------------------------------
+
+	#-- Servicios del sistema operativo
+	.include "servicios.s"
+
+	#-- Mascara para obtener bit 3
+	#-- (bit de mayor peso)
+	.eqv MSB 0x8
+	
+	#-- Posicion del bit de mayor peso
+	.eqv POS 3
+	
+	#-- Mascara en unario
+	.eqv MASK 0xF
+	
+	#-- Espera en ms
+	.eqv WAIT_ms 500
+
+	.text
+	
+	#-- Valor inicial
+	li t0, 1
+	
+bucle:
+	#-- Imprimir
+	mv a0, t0
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+
+	#-- Obtener bit de mayor peso
+	andi t1, t0, MSB
+	srli t1, t1, POS
+	
+	#-- Desplazar a la izquierda: t0 = t0 << t0
+	slli t0, t0, 1
+	
+	#-- Sumar t1: t0 = t0 + t1
+	add t0, t0, t1
+	
+	#-- Quedarse solo con los bits de interes
+	andi t0, t0, MASK
+	
+	#-- Esperar
+	li a0, WAIT_ms
+	li a7, SLEEP
+	ecall
+	
+	#-- Repetir
+	j bucle
+```
+
+En esta animación se muestra el funcionamiento
+
+
 
 🚧 TODO 🚧  
 (DEBUG)
 
-* t0 = valor a rotar
-* Obtener bit de mayor peso en t1
-* Desplazar a la izquierda: t0 = t0 << t0
-* Sumar t1:  t0 = t0 + t1
-* Rotación lista! Imprimir!
-* Repetir!
 
 🚧 TODO 🚧
 
