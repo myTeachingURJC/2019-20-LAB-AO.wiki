@@ -3103,6 +3103,10 @@ En esta **animación** se muestra el funcionaminto:
 
 #### Caso de uso 4: Rotación hacia la izquierda
 
+La **rotación hacia la izquierda** es un **desplazamiento lógico hacia la izquierda** en el que el bit de mayor peso se introduce de nuevo como el bit de menor peso. Es una **conexión en anillo**, en la que los bits rotan hacia la izquierda
+
+(Dibujo)  
+
 🚧 TODO 🚧  
 (DEBUG)
 
