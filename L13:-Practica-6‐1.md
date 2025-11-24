@@ -2917,7 +2917,7 @@ Para implementar un **contador módulo N**, donde `N` es potencia de dos, basta 
 
 ##### Ejemplo: Contador módulo 2
 
-N=2^1 ⇒ n=1
+N=2¹ ⇒ n=1
 
 🚧 TODO 🚧  
 (DEBUG)
