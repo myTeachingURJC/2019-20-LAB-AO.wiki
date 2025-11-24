@@ -3100,10 +3100,10 @@ En esta **animación** se muestra el funcionaminto:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-prog7.gif)  
 
+#### Caso de uso 4: Rotación hacia la izquierda
+
 🚧 TODO 🚧  
 (DEBUG)
-
-#### Caso de uso 4: Rotacion hacia la izquierda
 
 * t0 = valor a rotar
 * Obtener bit de mayor peso en t1
