@@ -2934,12 +2934,60 @@ andi t0, t0, 1
 En este **ejemplo** se implementa el **contador módulo 2**, en bucle infinito. La cuenta se realiza cada medio segundo
 
 ```asm
+#------------------------------------------------
+#-- Caso de uso de AND:
+#-- Contador módulo 2
+#------------------------------------------------
+
+	#-- Servicios del sistema operativo
+	.include "servicios.s"
+
+	#-- Valor n en unario
+	#-- para modulo 2
+	.eqv n 1
+	
+	#-- Espera en ms
+	.eqv WAIT_ms 500
+
+	.text
+	
+	#-- Inicializar contador
+	li t0, 0
+	
+bucle:
+	#-- Obtener el modulo
+	andi t0, t0, n
+
+	#-- Imprimir contador actual
+	mv a0, t0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Incrementar contador
+	addi t0, t0, 1
+	
+	#-- Esperar
+	li a0, WAIT_ms
+	li a7, SLEEP
+	ecall
+	
+	#-- Repetir
+	j bucle
 ```
+
+En esta **animación** se muestra el funcionaminto:
+
+
 
 🚧 TODO 🚧  
 (DEBUG)
 
-* Ej. Contador modulo 2, modulo 4, modulo 8....
+* Ej. contador modulo 4, modulo 8....
 
 #### Caso de uso 4: Rotacion hacia la izquierda
 
