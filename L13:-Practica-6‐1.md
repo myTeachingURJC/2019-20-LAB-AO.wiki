@@ -57,6 +57,7 @@
     * [Caso de uso 1: Aislar y obtener un campo de bits](#caso-de-uso-1-aislar-y-obtener-un-campo-de-bits)  
     * [Caso de uso 2: Poner un bit a 0](#caso-de-uso-2-poner-un-bit-a-0)  
     * [Caso de uso 3: Operación módulo n donde n es potencia de 2](#caso-de-uso-3-operaci%C3%B3n-m%C3%B3dulo-n-donde-n-es-potencia-de-2)  
+      * [Ejemplo: Contador módulo 2](#ejemplo-contador-m%C3%B3dulo-2)  
 
 🚧 TODO 🚧
 
