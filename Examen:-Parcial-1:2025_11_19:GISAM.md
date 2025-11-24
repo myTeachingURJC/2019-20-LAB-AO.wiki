@@ -206,21 +206,21 @@ Para comprobar tu solución sigue estas instrucciones:
 
 La estructura queda así:
 ```
-.
-└── Parcial2
-    ├── arquibot-0.2
-    │   ├── 2025-10-20-P1-run.py
-    │   └── arquibot
-    │       ├── ansi.py
-    │       ├── rars.py
-    │       └── util.py
-    └── term.s
+Parcial2/
+├── arquibot-0.4
+│   ├── 2025-11-19-P2-run.py
+│   └── arquibot
+│       ├── ansi.py
+│       ├── rars.py
+│       └── util.py
+├── sep.s
+└── system.s
 ```
 
-Ejecutamos el script **2025-10-20-P1-run.py**:
+Ejecutamos el script **2025-11-19-P2-run.py**:
 
 ```bash
-obijuan@JANEL:~/tmp/Parcial1/arquibot-0.2$ ./2025-10-20-P1-run.py 
+obijuan@JANEL:~/tmp/Parcial1/arquibot-0.2$ ./2025-10-19-P2-run.py 
 ────────────────────────────────────────
 ARQUI-BOT 0.2
 ────────────────────────────────────────
