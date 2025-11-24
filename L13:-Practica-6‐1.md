@@ -2982,12 +2982,69 @@ bucle:
 
 En esta **animación** se muestra el funcionaminto:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-prog5.gif)  
 
+##### Ejemplo: Contador módulo 4
+
+* N=2² ⇒ n=2. Hay que quedarse con los bits 0 y 1
+
+En este **ejemplo** se implementa el **contador módulo 4**, en bucle infinito
+
+```asm
+#------------------------------------------------
+#-- Caso de uso de AND:
+#-- Contador módulo 4
+#------------------------------------------------
+
+	#-- Servicios del sistema operativo
+	.include "servicios.s"
+
+	#-- Valor n en unario
+	#-- para modulo 4
+	.eqv n 0x3
+	
+	#-- Espera en ms
+	.eqv WAIT_ms 500
+
+	.text
+	
+	#-- Inicializar contador
+	li t0, 0
+	
+bucle:
+	#-- Obtener el modulo
+	andi t0, t0, n
+
+	#-- Imprimir contador actual
+	mv a0, t0
+	li a7, PRINT_INT
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Incrementar contador
+	addi t0, t0, 1
+	
+	#-- Esperar
+	li a0, WAIT_ms
+	li a7, SLEEP
+	ecall
+	
+	#-- Repetir
+	j bucle
+```
+
+En esta **animación** se muestra el funcionaminto:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-prog6.gif)  
 
 🚧 TODO 🚧  
 (DEBUG)
 
-* Ej. contador modulo 4, modulo 8....
+* contador modulo 8....
 
 #### Caso de uso 4: Rotacion hacia la izquierda
 
