@@ -3173,7 +3173,7 @@ bucle:
 	j bucle
 ```
 
-En esta animación se muestra el funcionamiento
+En esta **animación** se muestra el funcionamiento
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-prog9.gif)  
 
