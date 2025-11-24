@@ -2817,13 +2817,102 @@ En esta figura se muestra la generación de la máscara para el ejemplo de poner
 Este es el programa para generarla:
 
 ```asm
+#------------------------------------------------
+#-- Caso de uso de AND:
+#-- Generacion de una mascara para poner a 0
+#-- un bit
+#------------------------------------------------
+
+	#-- Servicios del sistema operativo
+	.include "servicios.s"
+
+	#-- BIT para el que generar la mascara
+	.eqv BIT 5
+
+	.text
+
+	#-- t0: Inicializado a 1 (para luego rotar)
+	li t0, 1
+	
+	#-- t1: Colocar el 1 en BIT
+	slli t1, t0, BIT
+	
+	#-- t2: Obtener la máscara aplicando un not
+	xori t2, t1, -1
+	
+	#-- Imprimir valor inicial
+	mv a0, t0
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Imprimir espacio
+	li a0, ' '
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Valor original en hexadecimal
+	mv a0, t0
+	li a7, PRINT_INT_HEX
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Imprimir el segundo valor
+	mv a0, t1
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Imprimir espacio
+	li a0, ' '
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- valor en hexadecimal
+	mv a0, t1
+	li a7, PRINT_INT_HEX
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Imprimir mascara
+	mv a0, t2
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Imprimir espacio
+	li a0, ' '
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Mascara en hexadecimal
+	mv a0, t2
+	li a7, PRINT_INT_HEX
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
 ```
 
+Este es el resultado:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-prog4.png)  
+
+#### Caso de uso 3: Operación módulo n, donde n es potencia de 2
 
 🚧 TODO 🚧  
 (DEBUG)
-
-#### Caso de uso 3: Operacion modulo n, donde n es potencia de 2
 
 * Ej. Contador modulo 2, modulo 4, modulo 8....
 
