@@ -59,6 +59,7 @@
     * [Caso de uso 3: Operación módulo n donde n es potencia de 2](#caso-de-uso-3-operaci%C3%B3n-m%C3%B3dulo-n-donde-n-es-potencia-de-2)  
       * [Ejemplo: Contador módulo 2](#ejemplo-contador-m%C3%B3dulo-2)  
       * [Ejemplo: Contador módulo 4](#ejemplo-contador-m%C3%B3dulo-4)  
+      * [Ejemplo: Contador módulo 8](#ejemplo-contador-m%C3%B3dulo-8)  
 
 🚧 TODO 🚧
 
