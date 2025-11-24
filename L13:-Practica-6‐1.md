@@ -2914,6 +2914,10 @@ Este es el resultado:
 
 Para implementar un **contador módulo N**, donde `N` es potencia de dos, basta con incrementar el contador y aplicar una operación **AND** para quedarse con los `n` bits de menor peso (N = $2^n$ )
 
+##### Ejemplo: Contador módulo 2
+
+N=2^1 ⇒ n=1
+
 🚧 TODO 🚧  
 (DEBUG)
 
