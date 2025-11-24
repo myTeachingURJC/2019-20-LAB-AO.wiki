@@ -2917,7 +2917,24 @@ Para implementar un **contador módulo N**, donde `N` es potencia de dos, basta 
 
 ##### Ejemplo: Contador módulo 2
 
-N=2¹ ⇒ n=1
+* N=2¹ ⇒ n=1. Hay que quedarse con el bit 0
+
+Este es el fragmento de programa:
+
+```asm
+li t0, 0  #-- Contador
+
+#-- Incrementar contador
+addi t0, t0, 1
+
+#-- Quedarse con el bit 0
+andi t0, t0, 1
+```
+
+En este **ejemplo** se implementa el **contador módulo 2**, en bucle infinito. La cuenta se realiza cada medio segundo
+
+```asm
+```
 
 🚧 TODO 🚧  
 (DEBUG)
