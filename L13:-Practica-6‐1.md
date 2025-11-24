@@ -3105,6 +3105,8 @@ En esta **animación** se muestra el funcionaminto:
 
 La **rotación hacia la izquierda** es un **desplazamiento lógico hacia la izquierda** en el que el bit de mayor peso se introduce de nuevo como el bit de menor peso. Es una **conexión en anillo**, en la que los bits rotan hacia la izquierda
 
+En esta figura se muestra un ejemplo de rotación de un **número de 4 bits**, donde el valor inicial es 1 (pero podría ser cualquiera)
+
 (Dibujo)  
 
 🚧 TODO 🚧  
