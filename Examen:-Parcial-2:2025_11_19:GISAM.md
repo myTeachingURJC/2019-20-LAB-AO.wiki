@@ -1,6 +1,6 @@
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-12-11-Examen-practicas-ASA2/Portada/Portada.png)
 
-# Examen Parcial 1: 2025-10-20. GISAM
+# Examen Parcial 2: 2025-11-19. GISAM
 
 * **Tiempo**: 35 minutos 
 * **Descripción**: Examen Parcial 2. Laboratorio. Grado en Ingeniería de Sistemas Audiovisuales y Multimedia
