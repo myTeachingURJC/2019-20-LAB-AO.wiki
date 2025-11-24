@@ -2912,6 +2912,8 @@ Este es el resultado:
 
 #### Caso de uso 3: Operación módulo n, donde n es potencia de 2
 
+Para implementar un **contador módulo N**, donde `N` es potencia de dos, basta con incrementar el contador y aplicar una operación **AND** para quedarse con los `n` bits de menor peso (N = $2^n$ )
+
 🚧 TODO 🚧  
 (DEBUG)
 
