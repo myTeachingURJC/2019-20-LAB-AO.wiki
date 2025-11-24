@@ -3174,15 +3174,12 @@ bucle:
 
 En esta animación se muestra el funcionamiento
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-prog9.gif)  
 
+### Instrucción OR
 
 🚧 TODO 🚧  
 (DEBUG)
-
-
-🚧 TODO 🚧
-
-### Instrucción OR
 
 #### Caso de uso 1: Poner un bit a 1
 
