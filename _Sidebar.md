@@ -79,7 +79,7 @@ Soluciones a los ejercicios planteados en cada sesión para practicar:
 [GISAM. Parcial 3. 2024-Dic-16](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-3:2024_12_16:GISAM)  
 [GISAM. Extra. 2025-Jun-17](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-2025_06_17:GISAM:TELECO)  
 [GISAM. Parcial 1. 2025-Oct-20](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-1:2025_10_20:GISAM)  
-[GISAM. Parcial 2. 2025-Nov-19](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-1:2025_11_19:GISAM)  
+[GISAM. Parcial 2. 2025-Nov-19](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-2:2025_11_19:GISAM)  
 [TELECO. Ordinario. 2019-Dic-13](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-2019_12_13:Teleco)  
 [TELECO. Extra. 2020-Jul-07](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-2020_07_07:Teleco)  
 [TELECO. Ordinario. 2021-Ene-21](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-2021_01_21:GISAM)  
