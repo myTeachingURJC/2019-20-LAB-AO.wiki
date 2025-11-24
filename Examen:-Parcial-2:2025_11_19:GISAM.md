@@ -220,36 +220,40 @@ Parcial2/
 Ejecutamos el script **2025-11-19-P2-run.py**:
 
 ```bash
-obijuan@JANEL:~/tmp/Parcial1/arquibot-0.2$ ./2025-10-19-P2-run.py 
+obijuan@JANEL:~/tmp/Parcial2/arquibot-0.4$ python3 2025-11-19-P2-run.py 
 ────────────────────────────────────────
-ARQUI-BOT 0.2
+ARQUI-BOT 0.4
 ────────────────────────────────────────
 > 🤚 RARS no existe
   > Descargando RARS
   > OK! 
 
 > ☑️  RARS EXISTE
-> ✅️ ../term.s existe
-> Probando: ../term.s
-> Ejecutando: java -jar rars1_6.jar x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13 x14 x15 x16 x17 x18 x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30 x31 nc me ic 10000 dump 0x10010000-0x10010010 HexText data.hex dump .text HexText text.hex ../term.s
+> ✅️ ../sep.s existe
+> ✅️ ../system.s existe
+> Probando: ../sep.s
+> Ejecutando: java -jar rars1_6.jar x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13 x14 x15 x16 x17 x18 x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30 x31 nc me ic 10000 dump 0x10010000-0x10010100 HexText data.hex dump .text HexText text.hex ../sep.s
 > ✅️ Hay segmento de datos
 > ✅️ Hay segmento de código
+  ──────── Comprobando cadenas
+> ✅️ Origen: "test*\n" 
+  ──────── Comprobando salida en consola
+Escribe una palabra: Caracteres: t-e-s-t-*
+
+> ✅️ ¡Salida exacta!
+  ──────── Comprobaciones finales
 > ✅️ Se termina con EXIT
-  ──────── Comprobando variables
-> ✅️ var0 = 3405691594 (0xcafebaca) 
-> ✅️ a = 10 (0xa) 
-> ✅️ b = 100 (0x64) 
-> ✅️ c = 57 (0x39) 
-> ✅️ Registro x9: 57
-> Instrucciones totales: 11
-> Ciclos de ejecución: 10
+> Instrucciones totales: 33
+> Ciclos de ejecución: 64
 > Comprobando BONUS...
-  > ✅️ Máximo de 11 instrucciones
+  > ✅️ Máximo de 64 ciclos
   > 🎖️  BONUS CONSEGUIDO!!!
 ────────────────────────────────────────
+
+obijuan@JANEL:~/tmp/Parcial2/arquibot-0.4$
 ```
 
-Este script primero comprueba si en el directorio está el fichero rars_1.6.jar. Si no es así, lo baja del repositorio. A continuación analiza el fichero `term.s` y muestra en la salida los resultados
+Este script primero comprueba si en el directorio está el fichero rars_1.6.jar. Si no es así, lo baja del repositorio. A continuación analiza los ficheros del programa y muestra en la salida los resultados
 
 El script es muy básico, y no detecta toda la casuistica, pero sí permite detectar las **violaciones de las ESPECIFICACIONES**
 
