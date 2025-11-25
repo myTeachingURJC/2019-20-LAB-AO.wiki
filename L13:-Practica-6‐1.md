@@ -3185,10 +3185,10 @@ En este ejemplo se aplica la máscara `0x000000FF` al valor `0xCAFEBACA` mediant
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/or-01.svg)  
 
+La instrucción `or` realiza la operación OR entre dos registros fuente (`rs1` y `rs2`), y deja el resultado en el registro destino `rd`. Este es su formato: `or rd, rs1, rs2` y esta es la operación realizada: `rd = rs1 | rs2`
+
 🚧 TODO 🚧  
 (DEBUG)
-
-La instrucción `and` realiza la operación AND entre dos registros fuente (`rs1` y `rs2`), y deja el resultado en el registro destino `rd`. Este es su formato: `and rd, rs1, rs2` y esta es la operación realizada: `rd = rs1 & rs2`
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-format.svg)  
 
