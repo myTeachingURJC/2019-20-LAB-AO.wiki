@@ -3268,10 +3268,10 @@ La instrucción **OR** se utiliza para poner bits a `1`. Muchas de las veces se 
 
 Al realizar la operación OR con esta máscara, la atraviesan todos los bits sin cambios, salvo el 5, que se transforma a `1`. Lo vemos en esta figura:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/or-casi-uso-1.svg)  
+
 🚧 TODO 🚧  
 (DEBUG)
-
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-caso-uso-2.svg)  
 
 Este es el programa que implementa ese ejemplo:
 
