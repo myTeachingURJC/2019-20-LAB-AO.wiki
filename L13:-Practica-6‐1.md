@@ -3368,10 +3368,12 @@ msg:	.string "\nOR:\n"
 
 Este es el **resultado**:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/or-prog2.png)  
+
 🚧 TODO 🚧  
 (DEBUG)
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-prog3.png)  
+
  
 La máscara se puede **generar automáticamente** a partir del número de bit. Esto permite hacer un código genérico, para poner a `0` cualquiera de los bits indicados (0-31)
 
