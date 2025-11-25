@@ -62,6 +62,7 @@
       * [Ejemplo: Contador módulo 8](#ejemplo-contador-m%C3%B3dulo-8)  
     * [Caso de uso 4: Rotación hacia la izquierda](#caso-de-uso-4-rotaci%C3%B3n-hacia-la-izquierda)  
   * [Instrucción OR](#instrucci%C3%B3n-or)  
+    * [Caso de uso 1: Poner un bit a 1](#caso-de-uso-1-poner-un-bit-a-1)  
 
 🚧 TODO 🚧
 
