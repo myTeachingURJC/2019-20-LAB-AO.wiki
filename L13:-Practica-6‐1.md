@@ -3468,47 +3468,45 @@ Esta operación se realiza mediante un **desplazamiento a la izquierda** para co
 
 El valor final contiene el **opcode** así como el **campo rd**, en sus posiciones
 
-🚧 TODO 🚧  
-(DEBUG)
+En este programa de ejemplo se construye el **código máquina** de la instrucción `addi x21, x0, 0`, partiendo de su **opcode** y del registro destino (campo rd). El código máquina obtenido es `0x00000a93` (que efectivamente se corresponde con `addi x21, x0, 0`)
 
-
-En este programa de ejemplo partimos de un valor que representa el **código máquina** de la instrucción `addi x21, x1, 0x7FF`, que usa el registro destino `x21`. Obtenemos el valor de este registro y lo imprimimos:
 
 ```asm
 #------------------------------------------------
-#-- Caso de uso de AND:
-#-- Obtener el campo rd de una instruccion RV
+#-- Caso de uso de OR:
+#-- Añadir el registro x21 al opcode addi
+#-- Se genera el codigo maquina de addi x21, x0, 0
+#-- (0x00000a93)
 #------------------------------------------------
 
 	#-- Servicios del sistema operativo
 	.include "servicios.s"
 
-	#-- Codigo maquina instruccion: addi x21, x1, 0x7FF
-	.eqv MCODE 0x7FF08A93
-	
-	#-- Máscara para leer el campo rd
-	.eqv RD_MASK 0x00000F80
+	#-- Opcode para addi
+	.eqv OPCODE_ADDI 0x00000013
 	
 	#-- Posicion del campo rd
 	.eqv RD_POS 7
+	
+	#-- Registro a meter en campo rd
+	.eqv REG 21
 
 	.data
-msg:	.string "\nAND:\n"
-msg2:   .string "\nCAMPO rd:\n"
+msg:	.string "\nOR:\n"
 
 	.text
 
-	#-- t0: Meter el codigo maquina
-	li t0, MCODE
+	#-- t0: Instruccion vacia, con opcode
+	li t0, OPCODE_ADDI
 	
-	#-- t1: Máscara a aplicar
-	li t1, RD_MASK
+	#-- t1: Campo rd: Registro x21
+	li t1, REG
 	
-	#-- t2: Valor filtrado
-	and t2, t0, t1
+	#-- t2: Colocar el campo en su posicion
+	slli t2, t1, RD_POS
 	
-	#-- t3: campo rd
-	srli t3, t2, RD_POS
+	#-- t3: Instruccion generada
+	or t3, t0, t2
 	
 	#-- Imprimir valor inicial
 	mv a0, t0
@@ -3520,28 +3518,8 @@ msg2:   .string "\nCAMPO rd:\n"
 	li a7, PRINT_CHAR
 	ecall
 	
-	#-- Imprimir la mascara
+	#-- Imprimir campo rd inicial
 	mv a0, t1
-	li a7, PRINT_INT_BINARY
-	ecall
-	
-	#-- And
-	la a0, msg
-	li a7, PRINT_STRING
-	ecall
-	
-	#-- Imprimir valor filtrado
-	mv a0, t2
-	li a7, PRINT_INT_BINARY
-	ecall
-	
-	#-- Imprimir mensaje
-	la a0, msg2
-	li a7, PRINT_STRING
-	ecall
-	
-	#-- Campos rd en binario
-	mv a0, t3
 	li a7, PRINT_INT_BINARY
 	ecall
 	
@@ -3550,9 +3528,29 @@ msg2:   .string "\nCAMPO rd:\n"
 	li a7, PRINT_CHAR
 	ecall
 	
-	#-- Imprimir rd en decimal
+	#-- Imprimir campo rd en posicion final
+	mv a0, t2
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- OR
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir instruccion final en binario
 	mv a0, t3
-	li a7, PRINT_INT
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Espacio
+	li a0, ' '
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Imprimir instruccion final en hexadecimal
+	mv a0, t3
+	li a7, PRINT_INT_HEX
 	ecall
 	
 	#-- Termina
@@ -3562,5 +3560,7 @@ msg2:   .string "\nCAMPO rd:\n"
 
 Este es el resultado:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-prog2.png)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/or-prog4.png)  
 
+🚧 TODO 🚧  
+(DEBUG)
