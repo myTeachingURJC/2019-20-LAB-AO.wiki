@@ -3267,6 +3267,225 @@ Este es el resultado:
 🚧 TODO 🚧  
 (DEBUG)
 
+
+La instrucción **AND** se utiliza para poner bits a `0`. Muchas de las veces se quiere poner un bit determinado a `0`. Como ejemplo, vamos a suponer que queremos poner a `0` el **bit 5** del valor `0xCAFEBA76` que se encuentra en el registro `t0`. Para ello necesitamos aplicar una máscara que tenga **TODOS** los bits a `1` salvo el bit 5, que tiene que estar a `0`. Esta máscara es: `0xFFFFFFDF`
+
+Al realizar la operación AND con esta máscara, pasan todos los bits salvo el 5, que se transforma a `0`. Lo vemos en esta figura:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-caso-uso-2.svg)  
+
+Este es el programa que implementa ese ejemplo:
+
+```asm
+#------------------------------------------------
+#-- Caso de uso de AND:
+#-- Poner el bit 5 a 0
+#------------------------------------------------
+
+	#-- Servicios del sistema operativo
+	.include "servicios.s"
+
+	#-- Valor original
+	.eqv VALOR_ORIG 0xCAFEBA76
+	
+	#-- Máscara para poner el bit 5 a 0
+	.eqv MASK 0xFFFFFFDF
+
+	.data
+msg:	.string "\nAND:\n"
+msg2:   .string "\nCAMPO rd:\n"
+
+	.text
+
+	#-- t0: Meter el valor a modificar
+	li t0, VALOR_ORIG
+	
+	#-- t1: Máscara a aplicar
+	li t1, MASK
+	
+	#-- t2: Valor final
+	and t2, t0, t1
+	
+	#-- Imprimir valor inicial
+	mv a0, t0
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Imprimir espacio
+	li a0, ' '
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Valor original en hexadecimal
+	mv a0, t0
+	li a7, PRINT_INT_HEX
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Imprimir la mascara
+	mv a0, t1
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Imprimir espacio
+	li a0, ' '
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- mascara en hexadecimal
+	mv a0, t1
+	li a7, PRINT_INT_HEX
+	ecall
+	
+	#-- And
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Imprimir valor final
+	mv a0, t2
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Imprimir espacio
+	li a0, ' '
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Valor final en hexadecimal
+	mv a0, t2
+	li a7, PRINT_INT_HEX
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+Este es el **resultado**:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-prog3.png)  
+ 
+La máscara se puede **generar automáticamente** a partir del número de bit. Esto permite hacer un código genérico, para poner a `0` cualquiera de los bits indicados (0-31)
+
+Estas son las operaciones necesarias para obtener la máscara. La constante BIT representa el número de bit a poner a 0 (de 0 a 31)
+
+```asm
+  li t0, 1
+  slli t0, t0, BIT  #-- Paso 1: (1 << BIT) Desplazar. Colorcar un 1 en el bit a modificar
+  xori t0, t0, -1   #-- Paso 2: not. Negar t0 para obtener la máscara (todos los bits a 1 menos el bit a modificar que queda a 0)
+```
+
+En esta figura se muestra la generación de la máscara para el ejemplo de poner el bit 5 a `0`
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-caso-uso-2-2.svg)  
+
+Este es el programa para generarla:
+
+```asm
+#------------------------------------------------
+#-- Caso de uso de AND:
+#-- Generacion de una mascara para poner a 0
+#-- un bit
+#------------------------------------------------
+
+	#-- Servicios del sistema operativo
+	.include "servicios.s"
+
+	#-- BIT para el que generar la mascara
+	.eqv BIT 5
+
+	.text
+
+	#-- t0: Inicializado a 1 (para luego rotar)
+	li t0, 1
+	
+	#-- t1: Colocar el 1 en BIT
+	slli t1, t0, BIT
+	
+	#-- t2: Obtener la máscara aplicando un not
+	xori t2, t1, -1
+	
+	#-- Imprimir valor inicial
+	mv a0, t0
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Imprimir espacio
+	li a0, ' '
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Valor original en hexadecimal
+	mv a0, t0
+	li a7, PRINT_INT_HEX
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Imprimir el segundo valor
+	mv a0, t1
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Imprimir espacio
+	li a0, ' '
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- valor en hexadecimal
+	mv a0, t1
+	li a7, PRINT_INT_HEX
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Imprimir mascara
+	mv a0, t2
+	li a7, PRINT_INT_BINARY
+	ecall
+	
+	#-- Imprimir espacio
+	li a0, ' '
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Mascara en hexadecimal
+	mv a0, t2
+	li a7, PRINT_INT_HEX
+	ecall
+	
+	#-- Salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
+
+Este es el resultado:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-prog4.png)  
+
+
+
 #### Caso de uso 2: Combinar campos
  
 
