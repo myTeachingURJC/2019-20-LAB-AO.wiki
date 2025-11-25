@@ -3574,12 +3574,9 @@ Este es el resultado:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/or-prog4.png)  
 
-
 # Conclusiones
 
-🚧 TODO 🚧  
-(DEBUG)
-
+Con esta sesión cerramos el estudio de la **arquitectura base RV32I**: el núcleo mínimo del que disponen todos los procesadores RISC-V, para implementar aplicaciones a **nivel de usuario**. En total se dispone de **37 instrucciones**, divididas en **Operaciones aritméticas**, **desplazamiento y manipulación de bits**, **Acceso a memoria (load y store)**, **Comparaciones con asinación**, **Saltos** y **Llamadas al sistema**
 
 # Ejercicios para practicar
 
