@@ -4,11 +4,11 @@
 
 * **Objetivos de la sesión**:
   * Completar el estudio de las 37 instrucciones del **RV32I**
-  * Explicar las Instrucciones LUI y AUIPC para el manejo de números de 20 bits
-  * Operaciones con números con signo y sin signo
-  * Presentar las instrucciones de comparación con asignación
-  * Instrucciones de desplazamiento de bits
-  * Instrucciones de manipulación de bits
+  * Explicar las Instrucciones `lui` y `auipc` para el manejo de **números de 20 bits**
+  * Operaciones con números **con signo** y **sin signo**
+  * Presentar las instrucciones de **comparación con asignación**
+  * Instrucciones de **desplazamiento de bits**
+  * Instrucciones de **manipulación de bits**
 
 ## Contenido
 
