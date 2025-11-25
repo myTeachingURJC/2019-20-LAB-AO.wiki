@@ -3183,12 +3183,10 @@ La operación **OR** nos permite **poner a 1** los bits indicados en la máscara
 
 En este ejemplo se aplica la máscara `0x000000FF` al valor `0xCAFEBACA` mediante la operación **OR**. En el valor obtenido todos los bits permanecen igual salvo el byte de menor peso (bits de 0 al 7), que pone todos sus bits a `1`. El resultado obtenido es el valor `0xCAFEBAFF`
 
-(Dibujo)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/or-01.svg)  
 
 🚧 TODO 🚧  
 (DEBUG)
-
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-01.svg)  
 
 La instrucción `and` realiza la operación AND entre dos registros fuente (`rs1` y `rs2`), y deja el resultado en el registro destino `rd`. Este es su formato: `and rd, rs1, rs2` y esta es la operación realizada: `rd = rs1 & rs2`
 
