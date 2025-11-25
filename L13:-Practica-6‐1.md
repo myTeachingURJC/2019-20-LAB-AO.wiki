@@ -64,6 +64,11 @@
   * [Instrucción OR](#instrucci%C3%B3n-or)  
     * [Caso de uso 1: Poner un bit a 1](#caso-de-uso-1-poner-un-bit-a-1)  
     * [Case de uso 2: Combinar campos](#caso-de-uso-2-combinar-campos)  
+* [Conclusiones](#conclusiones)  
+* [Ejercicios para practicar](#ejercicios-para-practicar)  
+* [Profesorado](#profesorado-1)  
+* [Licencia](#licencia)
+* [Enlaces](#enlaces)
 
 🚧 TODO 🚧
 
@@ -3562,5 +3567,30 @@ Este es el resultado:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/or-prog4.png)  
 
+
+# Conclusiones
+
 🚧 TODO 🚧  
 (DEBUG)
+
+
+# Ejercicios para practicar
+
+🚧 TODO 🚧  
+
+# Profesorado  
+* [Juan González-Gómez](https://obijuan.github.io/) (Obijuan)
+* [Miguel Ángel de Miguel Paraíso](https://github.com/midemig)  
+* [Javier Macias del Campo](https://github.com/javierMaciasGMAIL)  
+* [Juan Ignacio Pérez](https://github.com/jipandres)  
+* [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Portada/Logo-urjc-gsyc.svg)  
+
+# Licencia
+
+[![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Portada/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
+
+# Enlaces
+* [TODAS las instrucciones de RV32I](https://msyksphinz-self.github.io/riscv-isadoc/html/rvi.html)  
+* [Simulador RARs](https://github.com/TheThirdOne/rars): Simulador de RISC-V utilizado en este curso  
