@@ -2,7 +2,8 @@
 
 # L13: Sesión Laboratorio 13. RV32I: Resto de instrucciones
 
-🚧 TODO 🚧
+* **Objetivos de la sesión**:
+  * 🚧 TODO 🚧
 
 ## Contenido
 
@@ -70,7 +71,6 @@
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
-🚧 TODO 🚧
 
 ## Introducción
 
