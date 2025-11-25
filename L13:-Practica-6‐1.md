@@ -3464,12 +3464,13 @@ Una de las aplicaciones de la instrucción **OR** es la de combinar **campos de 
 
 Esta operación se realiza mediante un **desplazamiento a la izquierda** para colocar el **campo rd** en su lugar (esto ya lo hemos visto) y aplicar una **operacion OR** para fusionar ambos campos
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/or-caso-uso-2.svg)  
+
+El valor final contiene el **opcode** así como el **campo rd**, en sus posiciones
+
 🚧 TODO 🚧  
 (DEBUG)
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-caso-uso-1.svg)  
-
-Si esta valor filtrado lo **desplazamos** 8 posiciones **a la derecha**, obtenemos el número del registro destino
 
 En este programa de ejemplo partimos de un valor que representa el **código máquina** de la instrucción `addi x21, x1, 0x7FF`, que usa el registro destino `x21`. Obtenemos el valor de este registro y lo imprimimos:
 
