@@ -63,6 +63,7 @@
     * [Caso de uso 4: Rotación hacia la izquierda](#caso-de-uso-4-rotaci%C3%B3n-hacia-la-izquierda)  
   * [Instrucción OR](#instrucci%C3%B3n-or)  
     * [Caso de uso 1: Poner un bit a 1](#caso-de-uso-1-poner-un-bit-a-1)  
+    * [Case de uso 2: Combinar campos](#caso-de-uso-2-combinar-campos)  
 
 🚧 TODO 🚧
 
