@@ -3,7 +3,12 @@
 # L13: Sesión Laboratorio 13. RV32I: Resto de instrucciones
 
 * **Objetivos de la sesión**:
-  * 🚧 TODO 🚧
+  * Completar el estudio de las 37 instrucciones del **RV32I**
+  * Explicar las Instrucciones LUI y AUIPC para el manejo de números de 20 bits
+  * Operaciones con números con signo y sin signo
+  * Presentar las instrucciones de comparación con asignación
+  * Instrucciones de desplazamiento de bits
+  * Instrucciones de manipulación de bits
 
 ## Contenido
 
@@ -79,6 +84,8 @@ Comenzamos un nuevo bloque de sesiones de laboratorio donde vamos a seguir apren
 Las instrucciones que hemos ido aprendiendo se engloban dentro de la arquitectura base **RV32I**, con la excepción de la instrucción de multiplicación (mul) que usamos en la sesión L8, que pertenece a la **extensión M**
 
 En esta sesión vamos a presentar el **resto de instrucciones** que nos faltan, y los usos que tienen
+
+Haremos especial mención a las **Instrucciones de desplazamiento** y de **Manipulación de bits**, presentando los casos de uso típicos
 
 ## RV32I: Lista completa de instrucciones
 
