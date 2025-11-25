@@ -3259,12 +3259,12 @@ msg:	.string "OR:\n"
 
 Este es el resultado:
 
-![]()  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/or-prog1.png)  
+
+#### Caso de uso 1: Poner un bit a 1
 
 🚧 TODO 🚧  
 (DEBUG)
-
-#### Caso de uso 1: Poner un bit a 1
 
 #### Caso de uso 2: Combinar campos
  
