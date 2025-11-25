@@ -3270,14 +3270,11 @@ Al realizar la operación OR con esta máscara, la atraviesan todos los bits sin
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/or-casi-uso-1.svg)  
 
-🚧 TODO 🚧  
-(DEBUG)
-
 Este es el programa que implementa ese ejemplo:
 
 ```asm
 #------------------------------------------------
-#-- Caso de uso de AND:
+#-- Caso de uso de OR:
 #-- Poner el bit 5 a 0
 #------------------------------------------------
 
@@ -3285,14 +3282,13 @@ Este es el programa que implementa ese ejemplo:
 	.include "servicios.s"
 
 	#-- Valor original
-	.eqv VALOR_ORIG 0xCAFEBA76
+	.eqv VALOR_ORIG 0xCAFEBA06
 	
 	#-- Máscara para poner el bit 5 a 0
-	.eqv MASK 0xFFFFFFDF
+	.eqv MASK 0x00000020
 
 	.data
-msg:	.string "\nAND:\n"
-msg2:   .string "\nCAMPO rd:\n"
+msg:	.string "\nOR:\n"
 
 	.text
 
@@ -3303,7 +3299,7 @@ msg2:   .string "\nCAMPO rd:\n"
 	li t1, MASK
 	
 	#-- t2: Valor final
-	and t2, t0, t1
+	or t2, t0, t1
 	
 	#-- Imprimir valor inicial
 	mv a0, t0
@@ -3340,7 +3336,7 @@ msg2:   .string "\nCAMPO rd:\n"
 	li a7, PRINT_INT_HEX
 	ecall
 	
-	#-- And
+	#-- Or
 	la a0, msg
 	li a7, PRINT_STRING
 	ecall
@@ -3371,6 +3367,9 @@ msg2:   .string "\nCAMPO rd:\n"
 ```
 
 Este es el **resultado**:
+
+🚧 TODO 🚧  
+(DEBUG)
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-prog3.png)  
  
