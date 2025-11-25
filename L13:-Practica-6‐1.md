@@ -3384,15 +3384,12 @@ En esta figura se muestra la generación de la máscara para el ejemplo de poner
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/or-caso-uso-1-2.svg)  
 
-🚧 TODO 🚧  
-(DEBUG)
-
 Este es el programa para generarla:
 
 ```asm
 #------------------------------------------------
-#-- Caso de uso de AND:
-#-- Generacion de una mascara para poner a 0
+#-- Caso de uso de OR:
+#-- Generacion de una mascara para poner a 1
 #-- un bit
 #------------------------------------------------
 
@@ -3407,11 +3404,8 @@ Este es el programa para generarla:
 	#-- t0: Inicializado a 1 (para luego rotar)
 	li t0, 1
 	
-	#-- t1: Colocar el 1 en BIT
+	#-- Mascara: t1: Colocar el 1 en BIT
 	slli t1, t0, BIT
-	
-	#-- t2: Obtener la máscara aplicando un not
-	xori t2, t1, -1
 	
 	#-- Imprimir valor inicial
 	mv a0, t0
@@ -3433,7 +3427,7 @@ Este es el programa para generarla:
 	li a7, PRINT_CHAR
 	ecall
 	
-	#-- Imprimir el segundo valor
+	#-- Imprimir la mascara
 	mv a0, t1
 	li a7, PRINT_INT_BINARY
 	ecall
@@ -3453,26 +3447,6 @@ Este es el programa para generarla:
 	li a7, PRINT_CHAR
 	ecall
 	
-	#-- Imprimir mascara
-	mv a0, t2
-	li a7, PRINT_INT_BINARY
-	ecall
-	
-	#-- Imprimir espacio
-	li a0, ' '
-	li a7, PRINT_CHAR
-	ecall
-	
-	#-- Mascara en hexadecimal
-	mv a0, t2
-	li a7, PRINT_INT_HEX
-	ecall
-	
-	#-- Salto de linea
-	li a0, '\n'
-	li a7, PRINT_CHAR
-	ecall
-	
 	#-- Terminar
 	li a7, EXIT
 	ecall
@@ -3480,10 +3454,10 @@ Este es el programa para generarla:
 
 Este es el resultado:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-prog4.png)  
-
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/or-prog3.png)  
 
 
 #### Caso de uso 2: Combinar campos
  
-
+🚧 TODO 🚧  
+(DEBUG)
