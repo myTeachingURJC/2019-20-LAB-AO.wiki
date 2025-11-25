@@ -3191,16 +3191,17 @@ La instrucción `or` realiza la operación OR entre dos registros fuente (`rs1` 
 
 La instrucción `ori` aplica la operación and entre un **registro fuente** (`rs1`) y un **valor inmediato** de 12 bits y deja el resultado en el registro destino `rd`. Este es su formato: `ori rd, rs1, imm12`. Si el bit de mayor peso de `imm12` (El bit 11) está a `1`, como se realiza una extensión del signo, los bits 31-12 de la máscara **también estarán a 1**, por lo que todos esos bits se cambiarán de estado. La operación que se realiza es: `rd = rs1 | ext(rs2)`
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/ori-format.svg)  
+
+Este ejemplo es el mismo mostrado anteriormente: se aplica la máscara `0x000000FF` al valor `0xCAFEBACA` mediante la operación OR
+
+```asm
+```
+
 🚧 TODO 🚧  
 (DEBUG)
 
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/andi-format.svg)  
-
-Este ejemplo es el mismo mostrado anteriormente: se aplica la máscara `0x000000FF` al valor `0xCAFEBACA` mediante la operación AND
-
-```asm
-```
 
 Este es el resultado:
 
