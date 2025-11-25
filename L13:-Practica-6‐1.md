@@ -3382,10 +3382,10 @@ Estas son las operaciones necesarias para obtener la máscara. La constante BIT 
 
 En esta figura se muestra la generación de la máscara para el ejemplo de poner el bit 5 a `0`
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/or-caso-uso-1-2.svg)  
+
 🚧 TODO 🚧  
 (DEBUG)
-
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-caso-uso-2-2.svg)  
 
 Este es el programa para generarla:
 
