@@ -3181,6 +3181,29 @@ En esta **animación** se muestra el funcionamiento
 
 🚧 TODO 🚧  
 (DEBUG)
+La operación **AND** nos permite **preservar** los bits indicados en la máscara, y dejar a `0` el resto. Si aplicamos AND a un valor `a` con la máscara `m`, los bits a `1` de `m` dejan en su mismo estado los correspondientes bits de `a`. Los bits a `0` de `m`, dejan a `0` los correspondientes bits de `a`
+
+En este ejemplo se aplica la máscara `0x000000FF` al valor `0xCAFEBACA` mediante la operación **AND**. En el valor obtenido todos los bits están a `0` salvo el byte de menor peso (bits de 0 al 7)
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-01.svg)  
+
+La instrucción `and` realiza la operación AND entre dos registros fuente (`rs1` y `rs2`), y deja el resultado en el registro destino `rd`. Este es su formato: `and rd, rs1, rs2` y esta es la operación realizada: `rd = rs1 & rs2`
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-format.svg)  
+
+La instrucción `andi` aplica la operación and entre un **registro fuente** (`rs1`) y un **valor inmediato** de 12 bits y deja el resultado en el registro destino `rd`. Este es su formato: `andi rd, rs1, imm12`. Si el bit de mayor peso de `imm12` (El bit 11) está a `1`, como se realiza una extensión del signo, los bits 31-12 de la máscara **también estarán a 1**, por lo que todos esos bits se cambiarán de estado. La operación que se realiza es: `rd = rs1 & ext(rs2)`
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/andi-format.svg)  
+
+Este ejemplo es el mismo mostrado anteriormente: se aplica la máscara `0x000000FF` al valor `0xCAFEBACA` mediante la operación AND
+
+```asm
+```
+
+Este es el resultado:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/and-prog1.png)  
+
 
 #### Caso de uso 1: Poner un bit a 1
 
