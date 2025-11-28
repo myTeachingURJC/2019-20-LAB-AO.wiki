@@ -393,7 +393,7 @@ fact:
 	ecall
 	
 	#-- Ir al punto de salida
-	b fin
+	j fin
 
 
 	#--- Estamos en un nivel intermedio
