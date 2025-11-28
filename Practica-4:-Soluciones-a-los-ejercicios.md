@@ -289,7 +289,7 @@ bucle:
 	addi t0, t0, 1
 	
 	#-- Repetir bucle
-	b bucle
+	j bucle
 			
 	
 fin:	
@@ -379,7 +379,7 @@ bucle:
 	addi t2, t2, 1
 	
 	#-- Repetir bucle
-	b bucle
+	j bucle
 			
 	
 fin:	
@@ -482,7 +482,7 @@ bucle:
 	addi a0, a0, 1
 	
 	#-- Repetir el bucle
-	b bucle
+	j bucle
 
 fin:
 
@@ -591,7 +591,7 @@ next:
 	addi a0, a0, 1
 	
 	#-- Repetir el bucle
-	b bucle
+	j bucle
 
 fin:
 
@@ -827,7 +827,7 @@ bucle1:
 	
 	#-- Apuntar al siguiente caracter
 	addi t1, t1, 1
-	b bucle1
+	j bucle1
 	
 final_cadena:	
 	#-- t1 apunta al final de la cadena
@@ -855,7 +855,7 @@ bucle:
 	addi t1, t1, -1 #-- Puntero derecho
 	
 	#-- repetir
-	b bucle
+	j bucle
 	
 
 	#------- La palabra NO es un palindromo
@@ -863,7 +863,7 @@ no_palindromo:
 	#-- a0 = 0:  No es un palindromo
 	li a0, 0
 	
-	b fin
+	j fin
 
 						
 	#--------- La palabra SÍ es un palíndromo
@@ -931,7 +931,7 @@ bucle:
 	ecall
 	
 	#-- Repetir
-	b bucle
+	j bucle
 	
 
 	#------- La palabra NO es un palindromo
@@ -942,7 +942,7 @@ no_palindromo:
 	ecall
 
 	#-- Repetir	
-	b bucle
+	j bucle
 
 fin:	
 	# -- Terminar
@@ -987,7 +987,7 @@ bucle:
 	addi a0, a0, 1
 	
 	#-- Repetir
-	b bucle
+	j bucle
 
 fin:   
 	ret
@@ -1100,7 +1100,7 @@ next:
 	addi a0, a0, 1
 	
 	#-- Repetir
-	b bucle
+	j bucle
 
 	
 	#-- Punto de salida
@@ -1206,7 +1206,7 @@ next_car:
 	addi a0, a0, 1
 	
 	#-- Repetir
-	b next_car
+	j next_car
 	
 	#-- Punto de salida
 fin:
@@ -2207,7 +2207,7 @@ bucle:
 	addi a1, a1, -1
 	
 	#-- Repetir
-	b bucle
+	j bucle
 	
 fin:    #-- Imprimir el caracter de new line
 	li a0, '\n'
@@ -2271,7 +2271,7 @@ bucle:
 	addi s0, s0, -1
 	
 	#-- Siguiente linea
-	b bucle
+	j bucle
 
 fin:
 
@@ -2394,7 +2394,7 @@ bucle:
 	addi a0, a0, 1
 	
 	#-- Repetir
-	b bucle
+	j bucle
 	
 	#-- Copiar la cadena 2 a continuacion de la 1
 copiar:	
@@ -2412,7 +2412,7 @@ copiar:
 	addi a1, a1, 1
 	
 	#-- Repetir
-	b copiar
+	j copiar
 	
 fin:
 	#-- Terminar
@@ -2539,7 +2539,7 @@ bucle:
 	addi a0, a0, 1
 	
 	#-- Repetir
-	b bucle
+	j bucle
 	
 fin:
 	
@@ -2675,7 +2675,7 @@ len:
 	li a0, 0
 	
 	#-- Ir al punto de salida
-	b fin
+	j fin
 	
 	#-- No es el ultimo caracter
 	#-- La longitud será 1 + longitud de la cadena 
@@ -2776,7 +2776,7 @@ print_reverse:
 	bne t1, t0, reverse_rec
 	
 	#-- Es el último: retornar
-	b fin
+	j fin
 	
 	
 	#-- No es el ultimo caracter
@@ -2913,7 +2913,7 @@ count_char:
 	#-- Es el ultimo caracter
 	#-- Devolver 0
 	li a0, 0
-	b fin
+	j fin
 
 count_char_rec:
 
@@ -2944,7 +2944,7 @@ count_char_rec:
 	#-- El primer caracter no es el buscado
 	#-- En a0 esta el numero de caracteres encontrdos en la subcadena
 	
-	b terminar
+	j terminar
 
 encontrado:
 	#-- Incrementar a0 en una unidad: un caracter mas encontrado
@@ -3042,7 +3042,7 @@ conv:
 	#-- Devolver (0,0)
 	li a0, 0
 	li a1, 0
-	b fin
+	j fin
 	
 	#-- Caso general
 conv_rec:
@@ -3085,7 +3085,7 @@ conv_rec:
 	add a0, t2, a0 
 	
 	#-- Terminar
-	b terminar										
+	j terminar										
 
 peso_es_0:
 	mv a0, t0
@@ -3223,7 +3223,7 @@ cifrar:
 	sb zero, 1(a1)
 	
 	#-- Terminar
-	b fin
+	j fin
 	
 cifrar_rec:
 
@@ -3326,7 +3326,7 @@ maximo:
 	
 	#-- Si no hay mas elementos, devolver 0
 	li a0, 0
-	b fin
+	j fin
 	
 maximo_rec:
 
@@ -3431,7 +3431,7 @@ fibo:
 	
 	#-- Devolver 1
 	li a0, 1
-	b fin
+	j fin
 	
 fibo_rec:
 	#-- Reservar espacio pila
@@ -3532,7 +3532,7 @@ msg_error: .string "ERROR en la expresion"
 	li a7, PRINT_INT
 	ecall
 	
-	b fin
+	j fin
 	
 	#-- Error en la expresion
 error:	#-- Imprimir mensaje error
@@ -3583,7 +3583,7 @@ is_digit:
 	li a1, 0
 	
 	#-- Terminar
-	b fin
+	j fin
 
 error:
 	li a0, 0
@@ -3674,13 +3674,13 @@ evaluar:
 	#-- conversion ok
 	li a1,0
 	
-	b terminar
+	j terminar
 
 last_digit:
 	#-- Recuperar digito convertido
 	lw a0, 8(sp)	
 	li a1, 0
-	b terminar
+	j terminar
 		
 				
 	#-- Devolver a1 = 1 para indicar error
@@ -3813,7 +3813,7 @@ contar_up:
 	bne a0, t0, contar_rec
 	
 	#-- Terminar. No mas llamadas recursivas
-	b fin
+	j fin
 	
 	
 contar_rec:
@@ -3927,7 +3927,7 @@ contar_down:
 	bne a0, t0, contar_rec
 	
 	#-- Terminar. No mas llamadas recursivas
-	b fin
+	j fin
 	
 	
 contar_rec:
