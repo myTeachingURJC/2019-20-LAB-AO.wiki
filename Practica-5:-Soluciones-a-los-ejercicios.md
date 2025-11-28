@@ -61,7 +61,7 @@ next:
 	mv s0, a0
 	
 	#-- repetir
-	b next
+	j next
 	
 fin:
 	#----- Mensaje 2
@@ -180,7 +180,7 @@ next:
 	lw a0, NEXT(a0)
 	
 	#-- Repetir
-	b next
+	j next
 	
 fin:
 
@@ -231,7 +231,7 @@ next:
 	mv s0, a0
 	
 	#-- repetir
-	b next
+	j next
 	
 fin:
 	
@@ -350,7 +350,7 @@ next:
 	lw a0, NEXT(a0)
 	
 	#-- Repetir
-	b next
+	j next
 	
 fin:
 
@@ -401,7 +401,7 @@ next:
 	mv s0, a0
 	
 	#-- repetir
-	b next
+	j next
 	
 fin:
 	
@@ -539,7 +539,7 @@ next:
 	mv a0, t0
 	
 	#-- Repetir
-	b next
+	j next
 
 cont:	
 	#--- a0 apunta al último elemento de la lista
@@ -642,7 +642,7 @@ append:
 	mv a0, t0
 	jal append
 	
-	b fin
+	j fin
 	
 crear:  
 	
@@ -779,7 +779,7 @@ next:
 	lw t0, NEXT(t0)
 	
 	#-- Repetir
-	b next
+	j next
 	
 fin:
 	ret
@@ -895,7 +895,7 @@ bucle:
 	beq t0, t1, imprimir
 	
 	#-- Crear siguiente nodo de la lista
-	b bucle
+	j bucle
 	
 	
 	#-- Henmos terminado de introducir las cadenas
