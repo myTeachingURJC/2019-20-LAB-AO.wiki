@@ -28,7 +28,7 @@ Escribe un programa en ensamblador del Riscv para calcular el mínimo entre dos 
 
 * Función **min(n1,n2)**: Esta función calcula el valor mínimo entre dos números enteros, y lo devuelve. Tiene, por tanto, dos parámetros de entrada y una salida. NO imprime nada en la consola
 
-* Función **print_min(n1,n2)**. Función para imprimir en la consola el valor mínimo de dos números, en el formato: "Min(n1,n2)=min\n", donde n1 es el primer número introducido por el usuario, n2 el segundo y min es el valor mínimo entre ambos.  Se debe llamar a la función min(n1,n2) para calcular el valor mínimo, y luego imprimirlo en la consola en el formato indicado. La función NO tiene ningún parámetro de salida
+* Función **print_min(n1,n2)**. Función para imprimir en la consola el valor mínimo de dos números, en el formato: "\nMin(n1,n2)=min\n", donde n1 es el primer número introducido por el usuario, n2 el segundo y min es el valor mínimo entre ambos.  Se debe llamar a la función min(n1,n2) para calcular el valor mínimo, y luego imprimirlo en la consola en el formato indicado. La función NO tiene ningún parámetro de salida
 
 El **programa principal** implementa el siguiente algoritmo:
 
