@@ -298,8 +298,6 @@ La **evaluación** del programa se hace en **dos fases**:
 
 ### TEST automático
 
-🚧 TODO  🚧
-
 Los scripts de test están disponibles, por si quieres probarlos con tus programas para comprobar tu evaluación
 
 * **Script de Test**: [TEST.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2024-12-19-P3-TELECO/TEST.zip)  
