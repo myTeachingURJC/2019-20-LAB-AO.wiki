@@ -21,7 +21,7 @@
 ## Enunciado
 
 El examen se ha realizado a través de Aula virtual. Tiene sólo una parte: un **programa**
-* Descargar las plantillas: [Plantillas.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2023-12-20-P3-GISAM/Plantillas.zip)  
+* Descargar las plantillas: [Plantillas.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2023-12-20-P3-GISAM/Plantillas.zip)  
 
 ### Programa (10 ptos)
 
