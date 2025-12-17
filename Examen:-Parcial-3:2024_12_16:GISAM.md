@@ -27,7 +27,7 @@ El examen se ha realizado a través de Aula virtual
 
 Escribe un programa en ensamblador para un Riscv para calcular el número máximo entre dos números introducidos por el usuario. Este programa está compuesto por **un programa principal** y **2 funciones**
 
-* Función max(n1,n2): Esta función calcula el valor máximo entre dos números enteros datos, y lo devuelve. Tiene, por tanto, dos parámetros de entrada y una salida
+* Función max(n1,n2): Esta función calcula el valor máximo entre dos números enteros dados, y lo devuelve. Tiene, por tanto, dos parámetros de entrada y una salida
 
 * Función print_max(n1,n2,max). Función para imprimir una cadena formateada. Tiene 3 parámetros de entrada, el primer numero, el segundo y su valor máximo. No devuelve ningún valor de salida. La función imprime en la consola la siguiente cadena: "MAX(n1,n2)=max\n", donde n1,n2 y max son los 3 parámetros pasados. **NOTA**: Esta función NO calcula el valor máximo. Simplemente imprime los 3 parámetros con el formato indicado
 
