@@ -217,7 +217,7 @@ Ensamblamos el programa. Tiene un total de **14 instrucciones**
 
 Este es el resultado de la ejecución:
 
-
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej02-2-enter.gif)   
 
 🚧 TODO 🚧
 
