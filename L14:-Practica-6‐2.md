@@ -8,6 +8,7 @@
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)  
+* [Macros sin parámetros](#macros-sin-par%C3%A1metros)  
 🚧 TODO 🚧
 
 # Introducción
@@ -16,9 +17,9 @@
 
 # Macros sin parámetros
 
-🚧 TODO 🚧
+Comenzamos con las **macros más sencillas**: las que NO tienen parámetros. La vamos a introducir progresivamente, a partir de un **programa hola mundo** que conocemos muy bien
 
-# Primer ejemplo
+## Ejemplo hola mundo
 
 Vamos a comenzar con una versión del programa **Hola mundo**, que imprime una cadena en la consola y termina. Este programa ya lo conocemos y tenemos totalmente controlado
 
