@@ -2,7 +2,7 @@
 
 # L14: Macros
 
-* **Objetivos de la sesión**:
+* **Objetivos de la sesión**:  
 🚧 TODO 🚧
 
 # Contenido
