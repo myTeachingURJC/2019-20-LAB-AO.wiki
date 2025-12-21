@@ -108,6 +108,10 @@ Las dos últimas instrucciones son las que el ensamblador ha añadido a partir d
 
 Observa que aparecen los números `<7>` y `<8>` delante de estas instrucciones. Eso indica que esas instrucciones están en realidad definidas en una macro, cuya definición está en las líneas 7 y 8
 
+## Nomenclatura para macros
+
+🚧 TODO 🚧
+
 ## Usando la macro M_EXIT
 
 Para utilizar las macros hacemos lo mismo que con las constantes: las ponemos en un **archivo separado** que incluimos en el programa donde las vamos a usar. La macro **M_EXIT** está relacionada con el sistema operativo, por lo que lo colocamos en el mismo fichero donde tenemos las constantes del sistema operativo: `servicios.s`
