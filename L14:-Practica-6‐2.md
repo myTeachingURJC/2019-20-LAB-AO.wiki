@@ -19,6 +19,7 @@
     * [Usando la macro M_READ_CHAR](#usando-la-macro-m_read_char)  
     * [Expansión de las macros](#expansi%C3%B3n-de-las-macros)  
 * [Macros con parámetros](#macros-con-par%C3%A1metros)  
+  * [Ejemplo 3: Imprimir una fecha](#ejemplo-3-imprimir-una-fecha)  
 
 🚧 TODO 🚧
 
