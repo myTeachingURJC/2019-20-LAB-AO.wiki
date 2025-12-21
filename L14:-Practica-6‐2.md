@@ -43,7 +43,7 @@ El programa tiene 6 instrucciones:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej01-2-hello.png)  
 
-## Mi primera macro: SO_EXIT
+## Mi primera macro: M_EXIT
 
 Vamos a fijarnos en las dos instrucciones para **TERMINAR**:
 
@@ -56,16 +56,16 @@ Se trata de una llamada al sistema operativo, que ya conocemos de sobra. Siempre
 
 Es posible crear una especie de CONSTANTE que represente a estas dos instrucciones. Cuando el programa ensamblador lee esta "CONSTANTE", la sustituye por las dos instrucciones. Esta consante especial se denomina **MACRO**
 
-Vamos a definir la macro **SO_EXIT** que incluye esas dos instrucciones. Lo hacemos con las directivas `.macro` y `.end_macro`
+Vamos a definir la macro **M_EXIT** que incluye esas dos instrucciones. Lo hacemos con las directivas `.macro` y `.end_macro`
 
 ```asm
-.macro SO_EXIT
+.macro M_EXIT
   li a7, EXIT
   ecall
 .end_macro
 ```
 
-Una vez definida, cada vez que el ensamblador ve el identificador **SO_EXIT**, lo sustituye por esas dos instrucciones
+Una vez definida, cada vez que el ensamblador ve el identificador **M_EXIT**, lo sustituye por esas dos instrucciones
 
 Así, el programa hola mundo lo podemos reescribir de esta manera:
 
@@ -75,7 +75,7 @@ Así, el programa hola mundo lo podemos reescribir de esta manera:
 	.include "servicios.s"
 
 	#-- Definicion de la macro SO_EXIT
-	.macro SO_EXIT
+	.macro M_EXIT
 	  li a7, EXIT
 	  ecall
 	.end_macro
@@ -90,7 +90,7 @@ msg:	.string "Esto es una prueba"
 	ecall
 	
 	#-- Terminar
-	SO_EXIT
+	M_EXIT
 ```
 
 El resultado es el mismo. Así como el programa. Sigue teniendo 6 instrucciones:
