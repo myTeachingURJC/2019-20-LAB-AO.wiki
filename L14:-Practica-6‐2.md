@@ -312,8 +312,10 @@ El programa es **exactamente el mismo** que antes. Tiene las mismas **14 instruc
 
 ### Expansión de las macros
 
-🚧 TODO 🚧
+En el ejemplo 2 hay 3 macros. Lo primero que hace el ensamblador es **expandir** estas macros, para obtener el programa completo a ensamblar como se muestra en esta figura
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej02-3-enter.svg)  
 
+
+🚧 TODO 🚧
 
