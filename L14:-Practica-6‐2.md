@@ -168,8 +168,16 @@ msg:	.string "Esto es una prueba"
 
 ## Expansión de la macro M_EXIT
 
-🚧 TODO 🚧
+El proceso de sustituir el nombre de la macro por sus instrucciones equivalentes se llama **expansión de la macro**. Esta es una operación que realiza el **ensamblador**. A partir del programa original el ensamblador genera otro programa donde ya NO hay macros, sino código como si lo hubiesemos tecleado nosotros
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej01-4-hello-expansion.svg)  
+
+La forma de crear macros **NO** es parte de la **ISA DEL RISCV**. Esto significa que no está estandarizado y por tanto cada ensamblador define su propia sintáxis para implementar macros
+
+No todos los ensambladores tienen la capacidad de incluir macros. Los que sí la incluyen se denominan **macro-ensambladores**
+
+🚧 TODO 🚧
+
+
 
 
