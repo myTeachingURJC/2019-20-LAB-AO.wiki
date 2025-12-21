@@ -15,6 +15,7 @@
     * [Usando la macro M_EXIT](#usando-la-macro-m_exit)  
     * [Expansión de la macro M_EXIT](#expansi%C3%B3n-de-la-macro-m_exit)  
   * [Ejemplo 2: Pulsa ENTER](#ejemplo-2-pulsa-enter)  
+    * [Macro M_READ_CHAR](#macro-m_read_char)  
 
 🚧 TODO 🚧
 
