@@ -110,7 +110,7 @@ El programa funciona igual y tiene exactamente las mismas 6 instrucciones. Al en
 
 Las dos últimas instrucciones son las que el ensamblador ha añadido a partir de la macro M_EXIT. Es lo que se denomina la **expansión de la macro**
 
-Observa que aparecen los números `<7>` y `<8>` delante de estas instrucciones. Eso indica que esas instrucciones están en realidad definidas en una macro, cuya definición está en las líneas 7 y 8
+Observa que aparecen los números `<7>` y `<8>` delante de estas instrucciones. Eso indica que esas instrucciones están en realidad dentro de una macro, cuya definición está en las líneas 7 y 8
 
 ## Nomenclatura para macros
 
