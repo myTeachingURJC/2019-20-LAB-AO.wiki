@@ -124,19 +124,27 @@ Para utilizar las macros hacemos lo mismo que con las constantes: las ponemos en
 * **Fichero**: `servicios.s`
 
 ```asm
-	.include "servicios.s"
+	#-- Código de los servicios del sistema operativo
 
-	.data
-msg:	.string "Esto es una prueba"
-
-	.text
-	#-- Imprimir mensaje
-	la a0, msg
-	li a7, PRINT_STRING
-	ecall
+	.eqv PRINT_INT    1
+	.eqv READ_INT     5
+	.eqv PRINT_STRING 4
+	.eqv READ_STRING  8
+	.eqv PRINT_CHAR   11
+	.eqv READ_CHAR    12
+	.eqv EXIT         10
+	.eqv PRINT_INT_HEX 34
+	.eqv PRINT_INT_BINARY 35
+	.eqv SLEEP         32
 	
-	#-- Terminar
-	M_EXIT
+#--- Macros para acceder a los servicios
+#--- del sistema operativo
+
+#-- Servicio para terminar
+.macro M_EXIT
+    li a7, EXIT
+    ecall
+.end_macro
 ```
 
 A partir de ahora, para acceder al servicio EXIT del sistema operativo hay que incluir el fichero `servicios.s` y escribir **M_EXIT**. Así es como queda el **programa principal**
