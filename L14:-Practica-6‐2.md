@@ -14,6 +14,26 @@
 
 🚧 TODO 🚧
 
+# Primer ejemplo
+
+Vamos a comenzar con una versión del programa **Hola mundo**, que imprime una cadena en la consola y termina. Este programa ya lo conocemos y tenemos totalmente controlado
+
+```asm
+	.include "servicios.s"
+
+	.data
+msg:	.string "Esto es una prueba"
+
+	.text
+	#-- Imprimir mensaje
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
+```
 
 
 
