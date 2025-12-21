@@ -93,3 +93,5 @@ msg:	.string "Esto es una prueba"
 	SO_EXIT
 ```
 
+El resultado es el mismo. Así como el programa. Sigue teniendo 6 instrucciones:
+
