@@ -165,3 +165,7 @@ msg:	.string "Esto es una prueba"
 	M_EXIT
 ```
 
+## Expansión de la macro M_EXIT
+
+🚧 TODO 🚧
+
