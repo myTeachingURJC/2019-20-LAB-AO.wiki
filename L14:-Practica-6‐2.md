@@ -93,5 +93,8 @@ msg:	.string "Esto es una prueba"
 	M_EXIT
 ```
 
-El resultado es el mismo. Así como el programa. Sigue teniendo 6 instrucciones:
+El programa funciona igual y tiene exactamente las mismas 6 instrucciones. Al ensamblarlo vemos esto:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej01-3-hello.png)  
+
+Las dos últimas instrucciones son las que el ensamblador ha añadido a partir de la macro M_EXIT. Es lo que se denomina la **expansión de la macro**
