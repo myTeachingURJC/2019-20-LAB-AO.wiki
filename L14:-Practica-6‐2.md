@@ -35,6 +35,13 @@ msg:	.string "Esto es una prueba"
 	ecall
 ```
 
+Esto es lo que obtenemos al ejecutarlo:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej01-1-hello.png)  
 
+El programa tiene 6 instrucciones:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej01-2-hello.png)  
+
+## Mi primera macro: SO_EXIT
 
