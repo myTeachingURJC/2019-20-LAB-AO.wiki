@@ -275,6 +275,40 @@ Lo incluimos en el fichero `servicios.s`:
 
 ### Usando la macro M_READ_CHAR
 
+Así es como queda el programa principal, llamando a la nueva macro **M_READ_CHAR**:
+
+```asm
+	.include "servicios.s"
+
+	.data
+ msg1:	.string "Pulsa ENTER"
+ msg2:  .string "Pulsa ENTER otra vez"
+
+	.text
+	#-- Imprimir mensaje 1
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Esperar a que se apriete ENTER
+	M_READ_CHAR
+	
+	#-- Imprimir mensaje 2
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Esperar a que se apriete ENTER
+	M_READ_CHAR
+	
+	#-- Terminar
+	M_EXIT
+```
+
+El programa es **exactamente el mismo** que antes. Tiene las mismas **14 instrucciones**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej02-2-enter.png)  
+
 🚧 TODO 🚧
 
 
