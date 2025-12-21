@@ -10,10 +10,10 @@
 * [Introducción](#introducci%C3%B3n)  
 * [Macros sin parámetros](#macros-sin-par%C3%A1metros)  
   * [Ejemplo 1: hola mundo](#ejemplo-1-hola-mundo)  
-  * [Mi primera macro: M_EXIT](#mi-primera-macro-m_exit)  
-  * [Nomenclatura para macros](#nomenclatura-para-macros)  
-  * [Usando la macro M_EXIT](#usando-la-macro-m_exit)  
-  * [Expansión de la macro M_EXIT](#expansi%C3%B3n-de-la-macro-m_exit)  
+    * [Mi primera macro: M_EXIT](#mi-primera-macro-m_exit)  
+    * [Nomenclatura para macros](#nomenclatura-para-macros)  
+    * [Usando la macro M_EXIT](#usando-la-macro-m_exit)  
+    * [Expansión de la macro M_EXIT](#expansi%C3%B3n-de-la-macro-m_exit)  
   * [Ejemplo 2: Pulsa ENTER](#ejemplo-2-pulsa-enter)  
 
 🚧 TODO 🚧
@@ -55,7 +55,7 @@ El programa tiene 6 instrucciones:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej01-2-hello.png)  
 
-## Mi primera macro: M_EXIT
+### Mi primera macro: M_EXIT
 
 Vamos a fijarnos en las dos instrucciones para **TERMINAR**:
 
@@ -113,13 +113,13 @@ Las dos últimas instrucciones son las que el ensamblador ha añadido a partir d
 
 Observa que aparecen los números `<7>` y `<8>` delante de estas instrucciones. Eso indica que esas instrucciones están en realidad dentro de una macro, cuya definición está en las líneas 7 y 8
 
-## Nomenclatura para macros
+### Nomenclatura para macros
 
 El nombre asignado a una macro puede ser cualquiera. El mismo que podemos dar a cualquier etiqueta. Sin embargo, igual que sucede con las CONSTANTES, típicamente se usan nombres **EN MAYÚSCULAS**
 
 En esta sesión, además, las macros relaciondas con el **sistema operaitivo** llevan el **pefijo M_** seguido por el nombre del servicio (que es el que usamos con las constantes del sistema oeprativo). Así, para acceder al servicio exit, sabemos que la constante EXIT contiene el código de servicio y **M_EXIT** es el **nombre de la macro** para acceder a este servicio
 
-## Usando la macro M_EXIT
+### Usando la macro M_EXIT
 
 Para utilizar las macros hacemos lo mismo que con las constantes: las ponemos en un **archivo separado** que incluimos en el programa donde las vamos a usar. La macro **M_EXIT** está relacionada con el sistema operativo, por lo que lo colocamos en el mismo fichero donde tenemos las constantes del sistema operativo: `servicios.s`
 
@@ -167,7 +167,7 @@ msg:	.string "Esto es una prueba"
 	M_EXIT
 ```
 
-## Expansión de la macro M_EXIT
+### Expansión de la macro M_EXIT
 
 El proceso de sustituir el nombre de la macro por sus instrucciones equivalentes se llama **expansión de la macro**. Esta es una operación que realiza el **ensamblador**. A partir del programa original el ensamblador genera otro programa donde ya NO hay macros, sino código como si lo hubiesemos tecleado nosotros
 
