@@ -179,6 +179,46 @@ No todos los ensambladores tienen la capacidad de incluir macros. Los que sí la
 
 ## Ejemplo 2: Pulsa ENTER
 
+En este ejemplo se pide al usuario que apriete la tecla **ENTER** dos veces, y se imprimen dos mensajes diferentes. Para ello se llama al servicio `READ_CHAR` del sistema operativo
+
+```asm
+	.include "servicios.s"
+
+	.data
+ msg1:	.string "Pulsa ENTER"
+ msg2:  .string "Pulsa ENTER otra vez"
+
+	.text
+	#-- Imprimir mensaje 1
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Esperar a que se apriete ENTER
+	li a7, READ_CHAR
+	ecall
+	
+	#-- Imprimir mensaje 2
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Esperar a que se apriete ENTER
+	li a7, READ_CHAR
+	ecall
+	
+	#-- Terminar
+	M_EXIT
+```
+
+Ensamblamos el programa. Tiene un total de **14 instrucciones**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej02-1-enter.png)  
+
+Este es el resultado de la ejecución:
+
+
+
 🚧 TODO 🚧
 
 
