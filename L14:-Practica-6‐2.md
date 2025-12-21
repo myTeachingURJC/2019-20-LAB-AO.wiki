@@ -25,7 +25,7 @@
 
 Comenzamos con las **macros más sencillas**: las que NO tienen parámetros. La vamos a introducir progresivamente, a partir de un **programa hola mundo** que conocemos muy bien
 
-## Ejemplo hola mundo
+## Ejemplo 1: hola mundo
 
 Vamos a comenzar con una versión del programa **Hola mundo**, que imprime una cadena en la consola y termina. Este programa ya lo conocemos y tenemos totalmente controlado
 
@@ -175,6 +175,8 @@ El proceso de sustituir el nombre de la macro por sus instrucciones equivalentes
 La forma de crear macros **NO** es parte de la **ISA DEL RISCV**. Esto significa que no está estandarizado y por tanto cada ensamblador define su propia sintáxis para implementar macros
 
 No todos los ensambladores tienen la capacidad de incluir macros. Los que sí la incluyen se denominan **macro-ensambladores**
+
+## Ejemplo 2: Pulsa ENTER
 
 🚧 TODO 🚧
 
