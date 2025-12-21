@@ -57,3 +57,39 @@ Se trata de una llamada al sistema operativo, que ya conocemos de sobra. Siempre
 Es posible crear una especie de CONSTANTE que represente a estas dos instrucciones. Cuando el programa ensamblador lee esta "CONSTANTE", la sustituye por las dos instrucciones. Esta consante especial se denomina **MACRO**
 
 Vamos a definir la macro **SO_EXIT** que incluye esas dos instrucciones. Lo hacemos con las directivas `.macro` y `.end_macro`
+
+```asm
+.macro SO_EXIT
+  li a7, EXIT
+  ecall
+.end_macro
+```
+
+Una vez definida, cada vez que el ensamblador ve el identificador **SO_EXIT**, lo sustituye por esas dos instrucciones
+
+Así, el programa hola mundo lo podemos reescribir de esta manera:
+
+```asm
+#-- Ejemplo hola mundo
+	
+	.include "servicios.s"
+
+	#-- Definicion de la macro SO_EXIT
+	.macro SO_EXIT
+	  li a7, EXIT
+	  ecall
+	.end_macro
+
+	.data
+msg:	.string "Esto es una prueba"
+
+	.text
+	#-- Imprimir mensaje
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Terminar
+	SO_EXIT
+```
+
