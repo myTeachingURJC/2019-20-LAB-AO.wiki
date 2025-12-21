@@ -321,3 +321,5 @@ En el ejemplo 2 hay 3 macros. Lo primero que hace el ensamblador es **expandir**
 
 🚧 TODO 🚧
 
+* Ejemplo 3: Imprimir una fecha
+
