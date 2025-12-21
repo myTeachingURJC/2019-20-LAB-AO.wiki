@@ -319,7 +319,10 @@ En el ejemplo 2 hay 3 macros. Lo primero que hace el ensamblador es **expandir**
 
 # Macros con parámetros
 
+Las macros también pueden tener **parámetros**. Esto las hace mucho más útiles. Por ejemplo, las podemos utilizar para los servicios del sistema operativo PRINT_INT y PRINT_CHAR. En ellas hay que colocar en a0 el número o carácter a imprimir. La macro lo hace por nosotros
+
+## Ejemplo 3: Imprimir una fecha
+
 🚧 TODO 🚧
 
-* Ejemplo 3: Imprimir una fecha
 
