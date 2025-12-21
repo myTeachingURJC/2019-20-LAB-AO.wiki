@@ -222,6 +222,58 @@ Este es el resultado de la ejecución:
 
 ### Macro M_READ_CHAR
 
+Cada vez que llamamos al servicio **READ_CHAR** para leer un carácter hay que utilizar siempre estas dos instrucciones:
+
+```asm
+  li a7, READ_CHAR
+  ecall
+```
+
+Están pidiendo a gritos que las metamos en la macro M_READ_CHAR. Esta es su definición:
+
+```asm
+.macro M_READ_CHAR
+  li a7, READ_CHAR
+  ecall
+.end_macro	
+```
+
+Ahora desde el programa principal bastará con escribir **M_READ_CHAR** cada vez que queremos invocar el servicio READ_CHAR
+
+Lo incluimos en el fichero `servicios.s`:
+
+```asm
+#-- Código de los servicios del sistema operativo
+
+	.eqv PRINT_INT    1
+	.eqv READ_INT     5
+	.eqv PRINT_STRING 4
+	.eqv READ_STRING  8
+	.eqv PRINT_CHAR   11
+	.eqv READ_CHAR    12
+	.eqv EXIT         10
+	.eqv PRINT_INT_HEX 34
+	.eqv PRINT_INT_BINARY 35
+	.eqv SLEEP         32
+	
+#--- Macros para acceder a los servicios
+#--- del sistema operativo
+
+#-- Servicio para terminar
+.macro M_EXIT
+    li a7, EXIT
+    ecall
+.end_macro
+	
+#-- Servicio para leer caracter
+.macro M_READ_CHAR
+  li a7, READ_CHAR
+  ecall
+.end_macro	
+```
+
+### Usando la macro M_READ_CHAR
+
 🚧 TODO 🚧
 
 
