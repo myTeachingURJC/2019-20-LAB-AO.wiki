@@ -309,6 +309,8 @@ El programa es **exactamente el mismo** que antes. Tiene las mismas **14 instruc
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej02-2-enter.png)  
 
+### Expansión de las macros
+
 🚧 TODO 🚧
 
 
