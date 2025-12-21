@@ -14,6 +14,10 @@
 
 🚧 TODO 🚧
 
+# Macros sin parámetros
+
+🚧 TODO 🚧
+
 # Primer ejemplo
 
 Vamos a comenzar con una versión del programa **Hola mundo**, que imprime una cadena en la consola y termina. Este programa ya lo conocemos y tenemos totalmente controlado
