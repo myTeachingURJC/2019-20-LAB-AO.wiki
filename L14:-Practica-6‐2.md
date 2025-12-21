@@ -81,7 +81,7 @@ Así, el programa hola mundo lo podemos reescribir de esta manera:
 	
 	.include "servicios.s"
 
-	#-- Definicion de la macro SO_EXIT
+	#-- Definicion de la macro M_EXIT
 	.macro M_EXIT
 	  li a7, EXIT
 	  ecall
