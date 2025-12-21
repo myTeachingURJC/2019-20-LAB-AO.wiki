@@ -59,7 +59,7 @@ li a7, EXIT
 ecall
 ```
 
-Se trata de una llamada al sistema operativo, que ya conocemos de sobra. Siempre, en cada programa que queremos finalizar, tenemos que escribir estas dos instrucciones para devolver el control al sistema operativo. Y SIEMPRE SON LAS MISMAS DOS INSTRUCCIONES
+Se trata de una llamada al sistema operativo, que ya conocemos de sobra. Siempre, en cada programa que queremos finalizar, tenemos que escribir estas dos instrucciones para devolver el control al sistema operativo. Y **SIEMPRE SON LAS MISMAS DOS INSTRUCCIONES**
 
 Es posible crear una especie de CONSTANTE que represente a estas dos instrucciones. Cuando el programa ensamblador lee esta "CONSTANTE", la sustituye por las dos instrucciones. Esta consante especial se denomina **MACRO**
 
