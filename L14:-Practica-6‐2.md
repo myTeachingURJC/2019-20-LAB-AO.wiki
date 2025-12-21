@@ -316,6 +316,7 @@ En el ejemplo 2 hay 3 macros. Lo primero que hace el ensamblador es **expandir**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej02-3-enter.svg)  
 
+# Macros con parámetros
 
 🚧 TODO 🚧
 
