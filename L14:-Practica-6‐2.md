@@ -111,7 +111,9 @@ Observa que aparecen los números `<7>` y `<8>` delante de estas instrucciones. 
 
 ## Nomenclatura para macros
 
-🚧 TODO 🚧
+El nombre asignado a una macro puede ser cualquiera. El mismo que podemos dar a cualquier etiqueta. Sin embargo, igual que sucede con las CONSTANTES, típicamente se usan nombres **EN MAYÚSCULAS**
+
+En esta sesión, además, las macros relaciondas con el **sistema operaitivo** llevan el **pefijo M_** seguido por el nombre del servicio (que es el que usamos con las constantes del sistema oeprativo). Así, para acceder al servicio exit, sabemos que la constante EXIT contiene el código de servicio y **M_EXIT** es el **nombre de la macro** para acceder a este servicio
 
 ## Usando la macro M_EXIT
 
