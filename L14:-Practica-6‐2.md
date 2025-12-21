@@ -170,3 +170,6 @@ msg:	.string "Esto es una prueba"
 
 🚧 TODO 🚧
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej01-4-hello-expansion.svg)  
+
+
