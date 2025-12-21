@@ -98,3 +98,46 @@ El programa funciona igual y tiene exactamente las mismas 6 instrucciones. Al en
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej01-3-hello.png)  
 
 Las dos últimas instrucciones son las que el ensamblador ha añadido a partir de la macro M_EXIT. Es lo que se denomina la **expansión de la macro**
+
+Observa que aparecen los números `<7>` y `<8>` delante de estas instrucciones. Eso indica que esas instrucciones están en realidad definidas en una macro, cuya definición está en las líneas 7 y 8
+
+## Usando la macro M_EXIT
+
+Para utilizar las macros hacemos lo mismo que con las constantes: las ponemos en un **archivo separado** que incluimos en el programa donde las vamos a usar. La macro **M_EXIT** está relacionada con el sistema operativo, por lo que lo colocamos en el mismo fichero donde tenemos las constantes del sistema operativo: `servicios.s`
+
+* **Fichero**: `servicios.s`
+
+```asm
+	.include "servicios.s"
+
+	.data
+msg:	.string "Esto es una prueba"
+
+	.text
+	#-- Imprimir mensaje
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Terminar
+	M_EXIT
+```
+
+A partir de ahora, para acceder al servicio EXIT del sistema operativo hay que incluir el fichero `servicios.s` y escribir **M_EXIT**. Así es como queda el **programa principal**
+
+```asm
+	.include "servicios.s"
+
+	.data
+msg:	.string "Esto es una prueba"
+
+	.text
+	#-- Imprimir mensaje
+	la a0, msg
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Terminar
+	M_EXIT
+```
+
