@@ -1032,7 +1032,7 @@ label:
 	M_EXIT	
 ```
 
-Si ahora ensamblamos y miramos la **tabla de símbolos**, comprobamos que se han definido 3 etiquetas diferentes, cuyos nombres son `label_M0`, `label_M1` y `label_M3`. Se definen en ese orden
+Si ahora ensamblamos y miramos la **tabla de símbolos**, comprobamos que se han definido 3 etiquetas diferentes, cuyos nombres son `label_M0`, `label_M1` y `label_M3`. Se definen en ese orden. Las tres están en el **segmento de código**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej06-1-label.png)  
 
