@@ -1002,6 +1002,37 @@ Con esta macro es más fácil realizar las impresiones de cadenas. Sin embargo, 
 
 # Macros y etiquetas
 
+Dentro de las macros también podemos **definir etiquetas**. Sabemos que las etiquetas son ÚNICAS. No se pueden definir dos etiquetas con el mismo nombre. Esto generaría un error de ensamblado
+
+Por ello, las etiquetas definidas dentro de la macro son especiales. Se definen de la misma manera: con un texto terminado con el carćter `:`. PERO cuando se **expande la macro** se añade el sufijo `_M<i>` a la etiqueta, donde `<i>` es el número de la macro, comenzando por 0. 
+
+Cada vez que se expande una macro, se le asigna un nombre empezando en 0. Así, la primera macro es la `M0`, la segunda la `M1`, la tercer `M2`, etc...
+
+En este programa de ejemplo se define la macro **TEST_LABEL**. Contiene la etiqueta `label` y se añade la instrucción **nop**. Se colocan 3 de estas etiquetas para ver lo que ocurre
+
+```asm
+
+	.include "servicios.s"
+
+.macro TEST_LABEL
+label:
+	nop
+.end_macro
+
+	.text
+	
+	TEST_LABEL  #-- Macro 0 (M0)
+	TEST_LABEL  #-- Macro 1 (M1)
+	TEST_LABEL  #-- Macro 2 (M2)
+
+	#-- Terminar
+	M_EXIT	
+```
+
+Si ahora ensamblamos y miramos la **tabla de símbolos**, comprobamos que se han definido 3 etiquetas diferentes, cuyos nombres son `label_M0`, `label_M1` y `label_M3`. Se definen en ese orden
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej06-1-label.png)  
+
 🚧 TODO 🚧
 * PrintString:
   * Version colocando cadenas en segmento de datos
