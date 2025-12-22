@@ -370,6 +370,10 @@ La fecha que se imprime es `2025/12/21`. Esta es la salida en la consola:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej03-1-date.png)  
 
+El programa ensamblado tiene **20 instrucciones**:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej03-2-date.png)  
+
 🚧 TODO 🚧
 
 
