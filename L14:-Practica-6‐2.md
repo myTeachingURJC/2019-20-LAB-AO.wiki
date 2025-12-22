@@ -37,7 +37,6 @@
   
 
  
-
 🚧 TODO 🚧
 
 # Introducción
@@ -999,7 +998,7 @@ msg3:   .string "Fin"
 
 Con esta macro es más fácil realizar las impresiones de cadenas. Sin embargo, todavía se puede hacer aún más fácil, como veremos en las siguientes secciones
 
-
+# Macros y etiquetas
 
 🚧 TODO 🚧
 * PrintString:
