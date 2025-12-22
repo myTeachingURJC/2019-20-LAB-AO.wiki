@@ -797,6 +797,39 @@ Esta macro la incorporamos en el fichero **servicios.s**:
 
 ### Usando la macro M_SLEEP
 
+Así queda el ejemplo de la barra de progreso usando esta nueva macro:
+
+```asm
+#-- Barra de progreso
+
+	.include "servicios.s"
+	
+	.text
+	
+	#-- Contador del progreso
+	li t0, 5
+	
+next:
+	#-- Comprobar si ha terminado el progreso
+	beq t0, zero, fin
+	
+	#-- Progreso no terminado
+	#-- Imprimir siguiente caracter
+	M_PRINT_CHAR('*')
+	
+	#-- Decrementar progreso
+	addi t0, t0, -1
+	
+	#-- Pausa
+	M_SLEEP(400)
+	
+	#-- repetir
+	j next
+	
+fin:
+	#-- Terminar
+	M_EXIT
+```
 
 🚧 TODO 🚧
 * Macro para llamar a funciones
