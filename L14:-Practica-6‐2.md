@@ -679,9 +679,56 @@ En el ejemplo definimos las constantes **ANNO**, **MES** y **DIA**, y se las pas
 
 El resultado es el mismo, y por supuesto el programa ocupa las mismas instrucciones: **20**
 
+### Ejemplo 4: Barra de progreso
+
+En este ejemplo se simula una barra de progreso de 5 caracteres, que se actualiza cada 400ms:
+
+```asm
+#-- Barra de progreso
+
+	.include "servicios.s"
+	
+	.text
+	
+	#-- Contador del progreso
+	li t0, 5
+	
+next:
+	#-- Comprobar si ha terminado el progreso
+	beq t0, zero, fin
+	
+	#-- Progreso no terminado
+	#-- Imprimir siguiente caracter
+	M_PRINT_CHAR('*')
+	
+	#-- Decrementar progreso
+	addi t0, t0, -1
+	
+	#-- Pausa
+	li a0, 400
+	li a7, SLEEP
+	ecall
+	
+	#-- repetir
+	j next
+	
+fin:
+	#-- Terminar
+	M_EXIT
+```
+
+Este es el resultado:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej04-1-progress.gif)  
+
+La pausa se realiza llamando al servicio SLEEP del sistema operativo, y se le pasa como parámetro el tiempo en milisegundos. Esta llamada es la que vamos a convertir en una **macro**, pasándole como parámetro la **espera en milisegundos**
+
+### La macro M_SLEEP
+
+
+
 🚧 TODO 🚧
 * Macro para llamar a funciones
-* Servicio sleep en macro
 * PrintString:
   * Version normal
   * Version colocando cadenas en segmento de datos
