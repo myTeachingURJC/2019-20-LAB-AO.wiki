@@ -34,6 +34,8 @@
   * [Ejemplo 5: Impresión de mensajes](#ejemplo-5-impresi%C3%B3n-de-mensajes)  
     * [La macro M_PRINT_STRING](#la-macro-m_print_string)  
     * [Usando la macro M_PRINT_STRING](#usando-la-macro-m_print_string)  
+* [Macros y etiquetas](#macros-y-etiquetas)  
+
   
 
  
