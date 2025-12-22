@@ -445,6 +445,48 @@ Igual que hicimos con las macros anteriores, la metemos en el fichero **servicio
 
 ### Usando la macro M_PRINT_INT
 
+Con esta nueva macro el ejemplo 3 es **más corto**, y también **más legible**
+
+```asm
+#-- Imprimir una fecha
+
+	.include "servicios.s"
+
+	.text
+	#-- Imprimir año
+	M_PRINT_INT(2025)
+	
+	#-- Imprimir '/'
+	li a0, '/'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Imprimir mes
+	M_PRINT_INT(12)
+	
+	#-- Imprimir '/'
+	li a0, '/'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Imprimir dia
+	M_PRINT_INT(21)
+	
+	#-- Imprimir salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Terminar
+	M_EXIT
+```
+
+La salida en consola es exactamente la misma, y el programa sigue teniendo las mismas **20 instrucciones**:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej03-3-date.png)  
+
+Sin embargo hemos ganado en legibilidad. El código es más sencillo de escribir y de entender, sin incrementar su tamaño. ¡Todo son ganancias!
+
 🚧 TODO 🚧
 
 
