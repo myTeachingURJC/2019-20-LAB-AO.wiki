@@ -32,6 +32,8 @@
     * [La macro M_SLEEP](#la-macro-m_sleep)  
     * [Usando la macro M_SLEEP](#usando-la-macro-m_sleep)  
   * [Ejemplo 5: Impresión de mensajes](#ejemplo-5-impresi%C3%B3n-de-mensajes)  
+    * [La macro M_PRINT_STRING](#la-macro-m_print_string)  
+  
 
  
 
