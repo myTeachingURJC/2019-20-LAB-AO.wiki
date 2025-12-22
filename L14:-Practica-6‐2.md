@@ -28,6 +28,7 @@
     * [Usando la macro M_PRINT_CHAR](#usando-la-macro-m_print_char)  
     * [Expansión de las macros](#expansi%C3%B3n-de-las-macros-1)  
     * [Macros y constantes](#macros-y-constantes)  
+  * [Ejemplo 4: Barra de progreso](#ejemplo-4-barra-de-progreso)  
  
 
 🚧 TODO 🚧
