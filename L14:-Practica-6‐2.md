@@ -368,7 +368,7 @@ En este programa se imprime en la consola una fecha constante, en formado año/m
 
 La fecha que se imprime es `2025/12/21`. Esta es la salida en la consola:
 
-(Dibujo)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej03-1-date.png)  
 
 🚧 TODO 🚧
 
