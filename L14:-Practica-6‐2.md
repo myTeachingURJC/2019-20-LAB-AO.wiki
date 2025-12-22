@@ -877,6 +877,11 @@ El funcionamiento del programa es el siguiente:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej05-1-print1.gif)  
 
+El programa tiene **20 instrucciones**, y en el segmento de datos se han definido **3 etiquetas**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej05-2-print.png)  
+
+
 
 🚧 TODO 🚧
 * Macro para llamar a funciones
