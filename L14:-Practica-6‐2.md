@@ -548,8 +548,63 @@ Al ensamblarlo obtenemos este mensaje de error:
 El ejemplo de la impresión de la fecha todavía lo podemos simplificar más. Estamos llamando 3 veces al servicio PRINT_CHAR para imprimir dos caracteres `/` y un salto de línea `\n`. El servicio de impresión de un carácter también lo podemos convertir a una macro. En este caso el parámetro es ahora un carácter, por lo que lo llamamos `%car`. Así queda la macro definida:
 
 ```asm
-
+.macro M_PRINT_CHAR(%car)
+  li a0, %car
+  li a7, PRINT_CHAR
+  ecall
+.end_macro
 ```
+
+La metemos en el archivo **servicios.s**, que ahora queda así:
+
+```asm
+#-- Código de los servicios del sistema operativo
+
+	.eqv PRINT_INT    1
+	.eqv READ_INT     5
+	.eqv PRINT_STRING 4
+	.eqv READ_STRING  8
+	.eqv PRINT_CHAR   11
+	.eqv READ_CHAR    12
+	.eqv EXIT         10
+	.eqv PRINT_INT_HEX 34
+	.eqv PRINT_INT_BINARY 35
+	.eqv SLEEP         32
+	
+#--- Macros para acceder a los servicios
+#--- del sistema operativo
+
+#-- Servicio para terminar
+.macro M_EXIT
+    li a7, EXIT
+    ecall
+.end_macro
+	
+#-- Servicio para leer caracter
+.macro M_READ_CHAR
+  li a7, READ_CHAR
+  ecall
+.end_macro	
+
+#-- Servicio para imprimir un numero entero
+#-- Parametro: %num: Numero a imprimir
+#-- NOTA: %num tiene que ser un NUMERO CONSTANTE
+.macro M_PRINT_INT(%num)
+  li a0, %num
+  li a7, PRINT_INT
+  ecall
+.end_macro
+
+#-- Servicio para imprimir un caracter
+#-- Parametro: %car: Un carácter constante
+.macro M_PRINT_CHAR(%car)
+  li a0, %car
+  li a7, PRINT_CHAR
+  ecall
+.end_macro
+```
+
+### Usando la macro M_PRINT_CHAR  
 
 🚧 TODO 🚧
 * Expansion de las macros
