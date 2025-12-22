@@ -881,11 +881,121 @@ El programa tiene **20 instrucciones**, y en el segmento de datos se han definid
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej05-2-print.png)  
 
+### La macro M_PRINT_STRING
 
+Definimos la siguiente macro para el acceso al servicio PRINT_STRING:
+
+```asm
+.macro M_PRINT_STRING(%cad)
+  la a0, %cad
+  li a7, PRINT_STRING
+  ecall
+.end_macro
+```
+
+Y lo metemos en el fichero **servicios.s**:
+
+```asm
+#-- Código de los servicios del sistema operativo
+
+	.eqv PRINT_INT    1
+	.eqv READ_INT     5
+	.eqv PRINT_STRING 4
+	.eqv READ_STRING  8
+	.eqv PRINT_CHAR   11
+	.eqv READ_CHAR    12
+	.eqv EXIT         10
+	.eqv SLEEP            32
+	.eqv PRINT_INT_HEX    34
+	.eqv PRINT_INT_BINARY 35
+
+	
+#--- Macros para acceder a los servicios
+#--- del sistema operativo
+
+#-- Servicio para terminar
+.macro M_EXIT
+    li a7, EXIT
+    ecall
+.end_macro
+	
+#-- Servicio para leer caracter
+.macro M_READ_CHAR
+  li a7, READ_CHAR
+  ecall
+.end_macro	
+
+#-- Servicio para imprimir un numero entero
+#-- Parametro: %num: Numero a imprimir
+#-- NOTA: %num tiene que ser un NUMERO CONSTANTE
+.macro M_PRINT_INT(%num)
+  li a0, %num
+  li a7, PRINT_INT
+  ecall
+.end_macro
+
+#-- Servicio para imprimir un caracter
+#-- Parametro: %car: Un carácter constante
+.macro M_PRINT_CHAR(%car)
+  li a0, %car
+  li a7, PRINT_CHAR
+  ecall
+.end_macro
+
+#-- Servicio para realizar una espera
+#-- Parametro: %ms: Tiempo en milisegundos
+.macro M_SLEEP(%ms)
+  li a0, %ms
+  li a7, SLEEP
+  ecall
+.end_macro
+
+#-- Servicio para imprimir una cadena
+#-- Parametro: %cad: Puntero a la cadena
+.macro M_PRINT_STRING(%cad)
+  la a0, %cad
+  li a7, PRINT_STRING
+  ecall
+.end_macro
+```
+
+### Usando la macro M_PRINT_STRING
+
+El ejemplo lo reescribimos ahora de esta manera
+
+```asm
+
+	.include "servicios.s"
+	
+	.data
+msg1:	.string "Mensaje 1...\n"
+msg2:   .string "Mensaje 2...\n"
+msg3:   .string "Fin"
+
+	
+	.text
+	
+	#-- Imprimir primer mensaje
+	M_PRINT_STRING(msg1)
+	
+	#-- Esperar un segundo
+	M_SLEEP(1000)
+	
+	#-- Imprimir segundo mensaje
+	M_PRINT_STRING(msg2)
+	
+	#-- Esperar un segundo
+	M_SLEEP(1000)
+	
+	#-- Imprimir tercer mensaje
+	M_PRINT_STRING(msg3)
+	
+	#-- Terminar
+	M_EXIT
+```
 
 🚧 TODO 🚧
-* Macro para llamar a funciones
 * PrintString:
   * Version colocando cadenas en segmento de datos
-
+* Macro para llamar a funciones
 
