@@ -492,4 +492,8 @@ Sin embargo hemos ganado en legibilidad. El código es más sencillo de escribir
 
 🚧 TODO 🚧
 
+* Hay que tener cuidado a usar las macros, especialmente si las ha creado otra perosna y no las tenemos controladas. La macro M_PRINT_INT() sirve para imprimir un número entero, pero al verla como una macro podemos estar tentados a pasar cualquier argumento
 
+Por ejemplo, nos podría parecer intuitivo utilizarla para imprimir el número enterior que está almacenado en el registro t0:
+
+(programa ejemplo)  
