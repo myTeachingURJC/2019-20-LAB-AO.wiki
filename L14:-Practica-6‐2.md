@@ -834,6 +834,49 @@ fin:
 
 ## Ejemplo 5: Impresión de mensajes
 
+La impresión de mensajes en la consola se utiliza muchísimo. Por ello tiene todo el sentido usar también macros. En este ejemplo se imprimen 3 mensajes cada segundo:
+
+```asm
+
+	.include "servicios.s"
+	
+	.data
+msg1:	.string "Mensaje 1...\n"
+msg2:   .string "Mensaje 2...\n"
+msg3:   .string "Fin"
+	
+	.text
+	
+	#-- Imprimir primer mensaje
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Esperar un segundo
+	M_SLEEP(1000)
+	
+	#-- Imprimir segundo mensaje
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Esperar un segundo
+	M_SLEEP(1000)
+	
+	#-- Imprimir tercer mensaje
+	la a0, msg3
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Terminar
+	M_EXIT
+```
+
+El funcionamiento del programa es el siguiente:
+
+(animación)  
+
+
 🚧 TODO 🚧
 * Macro para llamar a funciones
 * PrintString:
