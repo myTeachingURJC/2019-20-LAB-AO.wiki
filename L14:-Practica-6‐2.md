@@ -487,6 +487,8 @@ La salida en consola es exactamente la misma, y el programa sigue teniendo las m
 
 Sin embargo hemos ganado en legibilidad. El código es más sencillo de escribir y de entender, sin incrementar su tamaño. ¡Todo son ganancias!
 
+### Error en el parámetro pasado
+
 🚧 TODO 🚧
 
 
