@@ -682,7 +682,7 @@ En el ejemplo definimos las constantes **ANNO**, **MES** y **DIA**, y se las pas
 
 El resultado es el mismo, y por supuesto el programa ocupa las mismas instrucciones: **20**
 
-### Ejemplo 4: Barra de progreso
+## Ejemplo 4: Barra de progreso
 
 En este ejemplo se simula una barra de progreso de 5 caracteres, que se actualiza cada 400ms:
 
@@ -831,10 +831,11 @@ fin:
 	M_EXIT
 ```
 
+## Ejemplo 5: Impresión de mensajes
+
 🚧 TODO 🚧
 * Macro para llamar a funciones
 * PrintString:
-  * Version normal
   * Version colocando cadenas en segmento de datos
 
 
