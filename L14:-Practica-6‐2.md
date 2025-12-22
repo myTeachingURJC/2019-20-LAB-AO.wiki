@@ -542,4 +542,8 @@ Al ensamblarlo obtenemos este mensaje de error:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej03-5-date-error.png)  
 
+### La macro M_PRINT_CHAR
+
 🚧 TODO 🚧
+* Expansion de las macros
+
