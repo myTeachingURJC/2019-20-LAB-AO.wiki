@@ -32,6 +32,7 @@
     * [La macro M_SLEEP](#la-macro-m_sleep)  
     * [Usando la macro M_SLEEP](#usando-la-macro-m_sleep)  
   * [Ejemplo 5: Impresión de mensajes](#ejemplo-5-impresi%C3%B3n-de-mensajes)  
+
  
 
 🚧 TODO 🚧
@@ -874,7 +875,7 @@ msg3:   .string "Fin"
 
 El funcionamiento del programa es el siguiente:
 
-(animación)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej05-1-print1.gif)  
 
 
 🚧 TODO 🚧
