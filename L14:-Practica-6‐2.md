@@ -391,8 +391,58 @@ Para **denotar parámetros** en una macro utilizamos el prefijo `%`. En esta mac
 .end_macro
 ```
 
-Si ahora, por ejemplo, queremos imprimir el número `2025`, basta con escribir `M_PRINT_INT(2025)` y el ensamblador automáticamente
+Si ahora, por ejemplo, queremos imprimir el número `2025`, basta con escribir `M_PRINT_INT(2025)` y el ensamblador automáticamente lo expande a este código:
 
+```asm
+  li a0, 2025
+  li a7, PRINT_INT
+  ecall
+```
+
+¡Nos ahorramos escribir esas 3 líneas!. La impresión de un número entero es ahora mucho más fácil, y se parece más a cómo lo hacemos en un lenguaje de alto nivel
+
+Igual que hicimos con las macros anteriores, la metemos en el fichero **servicios.s** para usarla con facilidad en nuestros programas
+
+```asm
+#-- Código de los servicios del sistema operativo
+
+	.eqv PRINT_INT    1
+	.eqv READ_INT     5
+	.eqv PRINT_STRING 4
+	.eqv READ_STRING  8
+	.eqv PRINT_CHAR   11
+	.eqv READ_CHAR    12
+	.eqv EXIT         10
+	.eqv PRINT_INT_HEX 34
+	.eqv PRINT_INT_BINARY 35
+	.eqv SLEEP         32
+	
+#--- Macros para acceder a los servicios
+#--- del sistema operativo
+
+#-- Servicio para terminar
+.macro M_EXIT
+    li a7, EXIT
+    ecall
+.end_macro
+	
+#-- Servicio para leer caracter
+.macro M_READ_CHAR
+  li a7, READ_CHAR
+  ecall
+.end_macro	
+
+#-- Servicio para imprimir un numero entero
+#-- Parametro: %num: Numero a imprimir
+#-- NOTA: %num tiene que ser un NUMERO CONSTANTE
+.macro M_PRINT_INT(%num)
+  li a0, %num
+  li a7, PRINT_INT
+  ecall
+.end_macro
+```
+
+### Usando la macro M_PRINT_INT
 
 🚧 TODO 🚧
 
