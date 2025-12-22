@@ -1064,6 +1064,9 @@ label:
 
 Este programa ensambla correctamente y se ejecuta sin problemas
 
+En esta figura se muestra el programa fuente origianl y el resultado de la expasión de las macros:
+
+(Dibujo)  
 
 
 🚧 TODO 🚧
