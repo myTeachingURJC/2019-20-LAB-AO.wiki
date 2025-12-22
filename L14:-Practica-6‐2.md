@@ -375,11 +375,24 @@ El programa ensamblado tiene **20 instrucciones**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej03-2-date.png)  
 
-Para la impresión de cada uno de los números de la fecha utilizamos 3 instrucciones. Todas son iguales salvo la primera, que tiene asigna al resigtro `a0` el número a imprimir. Tiene esta sintáxis: `li a0, <num>`, donde `<num>` es el número a guardar en a0, que es diferente en cada caso. Primero `2025`, luego `12` y por último `21`
+Para la impresión de cada uno de los números de la fecha utilizamos **3 instrucciones**. Todas son iguales salvo la primera, que tiene asigna al resigtro `a0` el número a imprimir. Tiene esta sintáxis: `li a0, <num>`, donde `<num>` es el número a guardar en a0, que es diferente en cada caso. Primero `2025`, luego `12` y por último `21`
 
 Ese número a guardar en `a0` es **nuestro parámetro**
 
 ### Macro con 1 parámetro: M_PRINT_INT
+
+Para **denotar parámetros** en una macro utilizamos el prefijo `%`. En esta macro tenemos un parámetro que representa a un **número constante**, que llamaremos `%num`. La macro la definimos así:
+
+```asm
+.macro M_PRINT_INT(%num)
+  li a0, %num
+  li a7, PRINT_INT
+  ecall
+.end_macro
+```
+
+Si ahora, por ejemplo, queremos imprimir el número `2025`, basta con escribir `M_PRINT_INT(2025)` y el ensamblador automáticamente
+
 
 🚧 TODO 🚧
 
