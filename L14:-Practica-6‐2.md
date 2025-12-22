@@ -647,8 +647,38 @@ En esta figura se muestra el programa fuente original y en la derecha el program
 
 Se comprueba gráficamente cómo el programa original es **más corto** y **compacto** que el final. Pero generan ambos generan el mismo código máquina. Por el hecho de meter las macros el programa no aumenta en tamaño. También tarda los mismos ciclos en ejecutarse, porque tiene las mismas instrucciones
 
+### Macros y constantes
+
+El programa de la fecha todavía se puede hacer aún más legible y más fácil de mantener. Para imprimir los números enteros podemos **usar constantes**. Estas constantes se las pasamos a la macro como parámetros. Es decir, que **podemos usar CONSTANTES como parámetros de las macros**
+
+En el ejemplo definimos las constantes **ANNO**, **MES** y **DIA**, y se las pasamos a la macro `M_PRINT_INT`
+
+```asm
+	.include "servicios.s"
+	
+	#-- Constantes con los datos de la fecha
+	.eqv ANNO 2025
+	.eqv MES  12
+	.eqv DIA  21
+
+	.text
+	#-- Imprimir la fecha. Formato AÑO/MES/DIA
+	M_PRINT_INT(ANNO)
+	M_PRINT_CHAR('/')
+	
+	M_PRINT_INT(MES)
+	M_PRINT_CHAR('/')
+	
+	M_PRINT_INT(DIA)
+	M_PRINT_CHAR('\n')
+	
+	#-- Terminar
+	M_EXIT
+```
+
+El resultado es el mismo, y por supuesto el programa ocupa las mismas instrucciones: **20**
+
 🚧 TODO 🚧
-* Utilizar constantes en la llamada a macros!!
 * Macro para llamar a funciones
 * Servicio sleep en macro
 * PrintString:
