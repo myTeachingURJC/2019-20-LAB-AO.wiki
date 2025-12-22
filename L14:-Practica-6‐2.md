@@ -31,6 +31,7 @@
   * [Ejemplo 4: Barra de progreso](#ejemplo-4-barra-de-progreso)  
     * [La macro M_SLEEP](#la-macro-m_sleep)  
     * [Usando la macro M_SLEEP](#usando-la-macro-m_sleep)  
+  * [Ejemplo 5: Impresión de mensajes](#ejemplo-5-impresi%C3%B3n-de-mensajes)  
  
 
 🚧 TODO 🚧
