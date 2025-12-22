@@ -374,6 +374,8 @@ El programa ensamblado tiene **20 instrucciones**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej03-2-date.png)  
 
+Para la impresión de cada uno de los números de la fecha utilizamos 3 instrucciones. Todas son iguales salvo la primera, que tiene asigna al resigtro `a0` el número a imprimir. Tiene esta sintáxis: `li a0, <num>`, donde `<num>` es el número a guardar en a0, que es diferente en cada caso. Primero `2025`, luego `12` y por último `21`
+
 🚧 TODO 🚧
 
 
