@@ -643,4 +643,9 @@ Sigue teniendo exactamente las mismas instrucciones que antes: 20
 🚧 TODO 🚧
 * Utilizar constantes en la llamada a macros!!
 * Macro para llamar a funciones
+* Servicio sleep en macro
+* PrintString:
+  * Version normal
+  * Version colocando cadenas en segmento de datos
+
 
