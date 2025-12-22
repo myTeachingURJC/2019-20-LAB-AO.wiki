@@ -519,4 +519,26 @@ El ensamblador al **expandir la macro** NO COMPRUEBA EL TIPO DE PARÁMETRO. Lo q
 
 El menesaje de error lo genera el ensamblador al intentar ensamblar la instrucción `li a0, t0`
 
+### Error: Ningún parámetro pasado
+
+De igual forma, si usamos la macro **M_PRINT_INT** sin pasarle ningún parámetro, se produce el mensaje de error: `forward reference or invalid parameters for macro "M_PRINT_INT"`
+
+Por ejemplo, tenemos este programa incorrecto:
+
+```asm
+	.include "servicios.s"
+	
+	.text
+	
+	#-- llamar a la macro sin parametros
+	M_PRINT_INT()
+	
+	#-- Terminar
+	M_EXIT
+```
+
+Al ensamblarlo obtenemos este mensaje de error:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej03-5-date-error.png)  
+
 🚧 TODO 🚧
