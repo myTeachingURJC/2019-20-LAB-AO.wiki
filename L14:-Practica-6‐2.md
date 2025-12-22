@@ -490,10 +490,33 @@ Sin embargo hemos ganado en legibilidad. El código es más sencillo de escribir
 
 ### Error en el parámetro pasado
 
-🚧 TODO 🚧
-
-* Hay que tener cuidado a usar las macros, especialmente si las ha creado otra perosna y no las tenemos controladas. La macro M_PRINT_INT() sirve para imprimir un número entero, pero al verla como una macro podemos estar tentados a pasar cualquier argumento
+Hay que **tener cuidado** al usar las macros, especialmente si las ha creado otra perosna y no las tenemos controladas. La macro **M_PRINT_INT()** sirve para **imprimir un número entero**, pero al verla como una macro podemos estar tentados a pasar cualquier argumento
 
 Por ejemplo, nos podría parecer intuitivo utilizarla para imprimir el número enterior que está almacenado en el registro t0:
 
-(programa ejemplo)  
+```asm
+	.include "servicios.s"
+	
+	.text
+	
+	#-- En t0 tenemos el entero a imprimir
+	li t0, 2025
+	
+	#-- Imprimir el entero de t0!
+	M_PRINT_INT(t0)
+	
+	#-- Terminar
+	M_EXIT
+```
+
+Sin embargo, al utilizarla de esta manera aparece un mensaje de error: `"t0": operand is of incorrect type´
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej03-4-date-error.png)  
+
+El RARs nos lleva al fichero donde está definida la macro y nos señala la línea del error. Pero lo que vemos ahí en principio no es incorrecto: `li a0, %num`. De hecho la macro es correcto. El problema está causado en cómo hemos usado la macro
+
+El ensamblador al **expandir la macro** NO COMPRUEBA EL TIPO DE PARÁMETRO. Lo que introduzcamos como parámetro lo mete directamente en la instrucción `li a0, %num`. Como hemos introducido `t0`, la expansión produce la instrucción `li a0, t0`, que **es INCORRECTA**
+
+El menesaje de error lo genera el ensamblador al intentar ensamblar la instrucción `li a0, t0`
+
+🚧 TODO 🚧
