@@ -21,6 +21,7 @@
 * [Macros con parámetros](#macros-con-par%C3%A1metros)  
   * [Ejemplo 3: Imprimir una fecha](#ejemplo-3-imprimir-una-fecha)  
     * [Macro con 1 parámetro: M_PRINT_INT](#macro-con-1-par%C3%A1metro-m_print_int)  
+    * [Usando la macro M_PRINT_INT](#usando-la-macro-m_print_int)  
 
 🚧 TODO 🚧
 
