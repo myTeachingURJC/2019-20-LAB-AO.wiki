@@ -997,6 +997,10 @@ msg3:   .string "Fin"
 	M_EXIT
 ```
 
+Con esta macro es más fácil realizar las impresiones de cadenas. Sin embargo, todavía se puede hacer aún más fácil, como veremos en las siguientes secciones
+
+
+
 🚧 TODO 🚧
 * PrintString:
   * Version colocando cadenas en segmento de datos
