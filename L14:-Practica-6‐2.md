@@ -20,6 +20,7 @@
     * [Expansión de las macros](#expansi%C3%B3n-de-las-macros)  
 * [Macros con parámetros](#macros-con-par%C3%A1metros)  
   * [Ejemplo 3: Imprimir una fecha](#ejemplo-3-imprimir-una-fecha)  
+    * [Macro con 1 parámetro: M_PRINT_INT](#macro-con-1-par%C3%A1metro-m_print_int)  
 
 🚧 TODO 🚧
 
