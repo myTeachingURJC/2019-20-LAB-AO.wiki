@@ -545,6 +545,12 @@ Al ensamblarlo obtenemos este mensaje de error:
 
 ### La macro M_PRINT_CHAR
 
+El ejemplo de la impresión de la fecha todavía lo podemos simplificar más. Estamos llamando 3 veces al servicio PRINT_CHAR para imprimir dos caracteres `/` y un salto de línea `\n`. El servicio de impresión de un carácter también lo podemos convertir a una macro. En este caso el parámetro es ahora un carácter, por lo que lo llamamos `%car`. Así queda la macro definida:
+
+```asm
+
+```
+
 🚧 TODO 🚧
 * Expansion de las macros
 
