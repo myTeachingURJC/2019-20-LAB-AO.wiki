@@ -27,6 +27,7 @@
     * [La macro M_PRINT_CHAR](#la-macro-m_print_char)  
     * [Usando la macro M_PRINT_CHAR](#usando-la-macro-m_print_char)  
     * [Expansión de las macros](#expansi%C3%B3n-de-las-macros-1)  
+ 
 
 🚧 TODO 🚧
 
@@ -639,6 +640,12 @@ Sigue teniendo exactamente las mismas instrucciones que antes: 20
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej03-6-date.png)  
 
 ### Expansión de las macros
+
+En esta figura se muestra el programa fuente original y en la derecha el programa generado por el ensamblador al **expandir las macros**
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej03-7-date-expansion.svg)  
+
+Se comprueba gráficamente cómo el programa original es **más corto** y **compacto** que el final. Pero generan ambos generan el mismo código máquina. Por el hecho de meter las macros el programa no aumenta en tamaño. También tarda los mismos ciclos en ejecutarse, porque tiene las mismas instrucciones
 
 🚧 TODO 🚧
 * Utilizar constantes en la llamada a macros!!
