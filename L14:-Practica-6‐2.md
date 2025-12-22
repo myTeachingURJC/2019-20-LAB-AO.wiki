@@ -607,6 +607,39 @@ La metemos en el archivo **servicios.s**, que ahora queda así:
 
 ### Usando la macro M_PRINT_CHAR  
 
+Así obtenemos la **versión final** del programa para imprimir la fecha. Queda mucho más reducido y compacto
+
+```asm
+#-- Imprimir una fecha
+
+	.include "servicios.s"
+
+	.text
+	#-- Imprimir año
+	M_PRINT_INT(2025)
+	M_PRINT_CHAR('/')
+	
+	#-- Imprimir mes
+	M_PRINT_INT(12)
+	M_PRINT_CHAR('/')
+	
+	#-- Imprimir dia
+	M_PRINT_INT(21)
+	M_PRINT_CHAR('\n')
+	
+	#-- Terminar
+	M_EXIT
+``` 
+
+¡Este programa es casi casi de alto nivel!
+
+Sigue teniendo exactamente las mismas instrucciones que antes: 20
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej03-6-date.png)  
+
+### Expansión de las macros
+
 🚧 TODO 🚧
-* Expansion de las macros
+* Utilizar constantes en la llamada a macros!!
+* Macro para llamar a funciones
 
