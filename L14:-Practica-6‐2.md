@@ -1036,6 +1036,36 @@ Si ahora ensamblamos y miramos la **tabla de símbolos**, comprobamos que se han
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej06-1-label.png)  
 
+Esas etiquetas definidas en la macro, son **etiquetas normales**. Es decir, que desde fuera de la macro las podríamos usar normalmente. Esto es algo que normalmente no se hace, pero es totalmente viable.
+
+Este es el programa modificado en el que se hace un salto a la etiqueta `label_M0` para comenzar a ejecutar la primera instrucción **nop**
+
+```asm
+	.include "servicios.s"
+
+.macro TEST_LABEL
+label:
+	nop
+.end_macro
+
+	.text
+	
+	#-- Saltar a la etiqueta label de la
+	#-- primera macro
+	j label_M0
+	
+	TEST_LABEL  #-- Macro 0 (M0)
+	TEST_LABEL  #-- Macro 1 (M1)
+	TEST_LABEL  #-- Macro 2 (M2)
+	
+	#-- Terminar
+	M_EXIT
+```
+
+Este programa ensambla correctamente y se ejecuta sin problemas
+
+
+
 🚧 TODO 🚧
 * PrintString:
   * Version colocando cadenas en segmento de datos
