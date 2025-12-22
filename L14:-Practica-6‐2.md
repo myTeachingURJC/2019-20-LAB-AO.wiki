@@ -1008,7 +1008,9 @@ Por ello, las etiquetas definidas dentro de la macro son especiales. Se definen 
 
 Cada vez que se expande una macro, se le asigna un nombre empezando en 0. Así, la primera macro es la `M0`, la segunda la `M1`, la tercer `M2`, etc...
 
-En este programa de ejemplo se define la macro **TEST_LABEL**. Contiene la etiqueta `label` y se añade la instrucción **nop**. Se colocan 3 de estas etiquetas para ver lo que ocurre
+## Etiquetas en el segmento de código
+
+En este programa de ejemplo se define la macro **TEST_LABEL** que contiene la etiqueta `label` delante de la instrucción **nop**. Se colocan 3 macros para ver lo que ocurre
 
 ```asm
 
