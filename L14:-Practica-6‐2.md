@@ -324,7 +324,7 @@ Las macros también pueden tener **parámetros**. Esto las hace mucho más útil
 
 ## Ejemplo 3: Imprimir una fecha
 
-En este programa se imprime en la consola una fecha constante, en formado año/mes/dia. Para ello llamamos a los servicios PRINT_INT y PRINT_CHAR
+En este programa se imprime en la consola **una fecha**, en formado **año/mes/dia**. Para ello llamamos a los servicios PRINT_INT y PRINT_CHAR
 
 ```asm
 #-- Imprimir una fecha
