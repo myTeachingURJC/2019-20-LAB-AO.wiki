@@ -24,6 +24,7 @@
     * [Usando la macro M_PRINT_INT](#usando-la-macro-m_print_int)  
     * [Error en el parámetro pasado](#error-en-el-par%C3%A1metro-pasado)  
     * [Error: Ningún parámetro pasado](#error-ning%C3%BAn-par%C3%A1metro-pasado)  
+    * [La macro M_PRINT_CHAR](#la-macro-m_print_char)  
 
 🚧 TODO 🚧
 
