@@ -36,6 +36,7 @@
     * [Usando la macro M_PRINT_STRING](#usando-la-macro-m_print_string)  
 * [Macros y etiquetas](#macros-y-etiquetas)  
   * [Etiquetas en el segmento de código](#etiquetas-en-el-segmento-de-c%C3%B3digo)  
+  * [Etiquetas en el segmento de datos](#etiquetas-en-el-segmento-de-datos)  
 
   
 
