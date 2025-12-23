@@ -1394,6 +1394,8 @@ La expansión de las macros se hace en 2 fases. En la primera se expande `MULTX4
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej09-2-multx4-expansion.svg)  
 
+# Macros y funciones
+
 🚧 TODO 🚧
 * Macros y funciones
   * Llamadas a funciones mediante macros
