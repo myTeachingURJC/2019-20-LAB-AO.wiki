@@ -1351,9 +1351,10 @@ A continuación, en el segmento de datos, se generan las instrucciones necesaria
 
 En esta figura se muestra la **expansión de las macros** y cómo este **hola mundo** super-simplificado se convierte en el hola mundo real
 
-(Dibujo)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej08-2-print-expansion.svg)  
+
 
 🚧 TODO 🚧
 * Macro para llamar a funciones
-* Macros acceso a las llamadas sistema operativo
 * Macro vs funcion?
+* Macros acceso a las llamadas sistema operativo
