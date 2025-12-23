@@ -1064,9 +1064,9 @@ label:
 
 Este programa ensambla correctamente y se ejecuta sin problemas
 
-En esta figura se muestra el programa fuente origianl y el resultado de la expasión de las macros:
+En esta figura se muestra el programa fuente original y el resultado de la expasión de las macros:
 
-(Dibujo)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej06-2-label-expansion.svg)    
 
 
 🚧 TODO 🚧
