@@ -1226,9 +1226,10 @@ La diferencia está en que este programa es más parecido a los de alto nivel. D
 
 En la siguiente sección veremos un ejemplo extremadamente útil de esta idea de colocar datos desde el segmento de código: una macro para imprimir cadenas constantes
 
+# La macro PRINT
 
 🚧 TODO 🚧
 * PrintString:
   * Version colocando cadenas en segmento de datos
 * Macro para llamar a funciones
-
+* Macros acceso a las llamadas sistema operativo
