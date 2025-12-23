@@ -1112,6 +1112,120 @@ Los vectores los podemos incluir en el segmento de datos de dos formas diferntes
 
 ### Macros en el segmento de datos
 
+Las macros se pueden colocar también en el segmento de datos, y puede utilizar las directivas del ensamblador. Para colocar un vector en el segmento de datos definimos una macro como esta:
+
+```asm
+.macro VEC(%x,%y,%z)
+  vec:  .word %x, %y, %z
+.end_macro
+```
+
+Tiene 3 parámetros: `%x`, `%y` y `%z`. Esta macro sitúa estos 3 números enteros en el segmento de datos, usando la directiva `.word`. Además, le asigna la etiqueta base `vec`, que luego en la expansión de la macro se convierte en `vec_M0` y `vec_M1`
+
+Así queda nuestro programa. Observa que la macro `VEC()` se ha puesto DENTRO DEL SEGMENTO DE DATOS 
+
+```asm
+
+	.include "servicios.s"	
+	
+	#-- Constantes para acceder a las coordenadas
+	#-- x,y,z de los vectores
+	.eqv X 0
+	.eqv Y 4
+	.eqv Z 8
+	
+#-- Insertar un vector en el segmento de datos
+.macro VEC(%x,%y,%z)
+  vec:  .word %x, %y, %z
+.end_macro
+	
+	.data
+	VEC(1,2,3)    #-- Primer vector
+	VEC(4,5,6)   #-- Segundo vector
+	
+	.text
+	
+	#-- Leer componentes x,y,z del primer vector
+	la s0, vec_M0
+	lw t0, X(s0)
+	lw t1, Y(s0)
+	lw t2, Z(s0)
+	
+	#-- Leer componentes del segundo vector
+	la s0, vec_M1
+	lw t3, X(s0)
+	lw t4, Y(s0)
+	lw t5, Z(s0)
+	
+	#-- Terminar
+	M_EXIT
+```
+
+El resultado al ensamblarlo y ejecutarlo es el mismo que el programa anterior, PERO las etiquetas que se generan en la expansión de las macros son `vec_M0` y `vec_M1`. En el programa original usábamos `vec0` y `vec1`
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej07-2-label-data.png)  
+
+### Macros en el segmento de código
+
+Sin embargo, el programa se puede simplificar aún más si incluimos las macros directamente en el segmento de código. Dentro de la macro ahora especificamos que lo que viene a continuación se debe situar en el segmento de datos, por lo que se coloca la directiva `.data`. Tras la colocación del vector se coloca la directiva `.text` para que las instrucciones que están tras la macro se coloquen en el segmento de código
+
+Así queda la nueva macro:
+
+```asm
+.macro VEC(%x,%y,%z)
+        .data
+  vec:  .word %x, %y, %z
+  	.text
+.end_macro
+```
+
+Y este es el nuevo programa:
+
+```asm
+
+	.include "servicios.s"	
+	
+	#-- Constantes para acceder a las coordenadas
+	#-- x,y,z de los vectores
+	.eqv X 0
+	.eqv Y 4
+	.eqv Z 8
+	
+#-- Insertar un vector en el segmento de datos
+.macro VEC(%x,%y,%z)
+        .data
+  vec:  .word %x, %y, %z
+  	.text
+.end_macro
+	
+	.text
+	
+	#-- Crear los vectores (en el segmento de datos)
+	VEC(1,2,3)    #-- Primer vector
+	VEC(4,5,6)    #-- Segundo vector
+	
+	#-- Leer componentes x,y,z del primer vector
+	la s0, vec_M0
+	lw t0, X(s0)
+	lw t1, Y(s0)
+	lw t2, Z(s0)
+	
+	#-- Leer componentes del segundo vector
+	la s0, vec_M1
+	lw t3, X(s0)
+	lw t4, Y(s0)
+	lw t5, Z(s0)
+	
+	#-- Terminar
+	M_EXIT
+```
+Este programa es **exactamente igual** al anterior. Tiene las mismas instrucciones y se almacenan en el segmento de datos los mismos vectores. La ejecución produce los mismos resultados
+
+La diferencia está en que este programa es más parecido a los de alto nivel. Dentro del propio código se definen dos vectores con las macros, y el ensamblador los sitúa directamente en el segmento de datos
+
+En la siguiente sección veremos un ejemplo extremadamente útil de esta idea de colocar datos desde el segmento de código: una macro para imprimir cadenas constantes
+
+
 🚧 TODO 🚧
 * PrintString:
   * Version colocando cadenas en segmento de datos
