@@ -1353,8 +1353,11 @@ En esta figura se muestra la **expansión de las macros** y cómo este **hola mu
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej08-2-print-expansion.svg)  
 
+# Macros dentro de macros
 
 🚧 TODO 🚧
 * Macro para llamar a funciones
 * Macro vs funcion?
 * Macros acceso a las llamadas sistema operativo
+
+
