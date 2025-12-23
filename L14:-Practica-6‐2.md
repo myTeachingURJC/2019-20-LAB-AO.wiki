@@ -1068,6 +1068,7 @@ En esta figura se muestra el programa fuente original y el resultado de la expas
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej06-2-label-expansion.svg)    
 
+## Etiquetas en el segmento de datos
 
 🚧 TODO 🚧
 * PrintString:
