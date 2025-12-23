@@ -38,6 +38,7 @@
   * [Etiquetas en el segmento de código](#etiquetas-en-el-segmento-de-c%C3%B3digo)  
   * [Etiquetas en el segmento de datos](#etiquetas-en-el-segmento-de-datos)  
     * [Macros en el segmento de datos](#macros-en-el-segmento-de-datos)  
+    * [Macros en el segmento de código](#macros-en-el-segmento-de-c%C3%B3digo)  
 
   
 
