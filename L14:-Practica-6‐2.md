@@ -1392,6 +1392,7 @@ Lo ensamblamos y comprobamos que el programa funciona. En el registro `a0` tenem
 
 La expansión de las macros se hace en 2 fases. En la primera se expande `MULTX4()` (y M_EXIT), y en la segunda `MULTX2()`:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej09-2-multx4-expansion.svg)  
 
 🚧 TODO 🚧
 * Macros y funciones
