@@ -1229,8 +1229,131 @@ En la siguiente sección veremos un ejemplo extremadamente útil de esta idea de
 
 # La macro PRINT
 
+La gran ventaja de las macros es que nos permite **simplificar** mucho la programación en ensamblador. Y en muchos casos logramos que se parezca bastante a la programación en alto nivel
+
+¿Recuerdas el [programa hola mundo](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1#mi-primer-programa-hola-mundo) que vimos en la primera sesión del laboratorio?  En su momento era un programa críptico y complicado de entender. Este programa lo fuimos desgranando poco a poco, en las sucesivas sesiones, para comprender todos los conceptos implicados
+
+Ahora, gracias a las macros, lo podemos simplificar muchísimo más. Este es el resultado:
+
+```asm
+#-- Programa "Hola mundo"
+#-- Super simplificado gracias a las MACROS
+
+	.include "servicios.s"
+			
+	.text
+	
+	PRINT("Hola mundo!")
+	
+	#-- Terminar
+	M_EXIT
+```
+
+Al ensamblarlo y ejecutarlo, esto es lo que obtenemos
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej08-1-print.png)  
+
+La magia de la nueva macro **PRINT** está en que sitúa automáticamente la cadena "Hola Mundo!" en el segmento de datos y llama al servicio PRINT_STRING pasando la dirección de esa cadena. Todo esto se hace de forma transparente. Así es como está definida la macro:
+
+```asm
+.macro PRINT(%str)
+        .data
+   msg: .string %str
+   
+   	.text
+   	la a0, msg
+   	li a7, PRINT_STRING
+   	ecall
+.end_macro	
+```
+
+La incluimos en el fichero **servicios.s**, que queda así:
+
+```asm
+#-- Código de los servicios del sistema operativo
+
+	.eqv PRINT_INT    1
+	.eqv READ_INT     5
+	.eqv PRINT_STRING 4
+	.eqv READ_STRING  8
+	.eqv PRINT_CHAR   11
+	.eqv READ_CHAR    12
+	.eqv EXIT         10
+	.eqv SLEEP            32
+	.eqv PRINT_INT_HEX    34
+	.eqv PRINT_INT_BINARY 35
+
+	
+#--- Macros para acceder a los servicios
+#--- del sistema operativo
+
+#-- Servicio para terminar
+.macro M_EXIT
+    li a7, EXIT
+    ecall
+.end_macro
+	
+#-- Servicio para leer caracter
+.macro M_READ_CHAR
+  li a7, READ_CHAR
+  ecall
+.end_macro	
+
+#-- Servicio para imprimir un numero entero
+#-- Parametro: %num: Numero a imprimir
+#-- NOTA: %num tiene que ser un NUMERO CONSTANTE
+.macro M_PRINT_INT(%num)
+  li a0, %num
+  li a7, PRINT_INT
+  ecall
+.end_macro
+
+#-- Servicio para imprimir un caracter
+#-- Parametro: %car: Un carácter constante
+.macro M_PRINT_CHAR(%car)
+  li a0, %car
+  li a7, PRINT_CHAR
+  ecall
+.end_macro
+
+#-- Servicio para realizar una espera
+#-- Parametro: %ms: Tiempo en milisegundos
+.macro M_SLEEP(%ms)
+  li a0, %ms
+  li a7, SLEEP
+  ecall
+.end_macro
+
+#-- Servicio para imprimir una cadena
+#-- Parametro: %cad: Puntero a la cadena
+.macro M_PRINT_STRING(%cad)
+  la a0, %cad
+  li a7, PRINT_STRING
+  ecall
+.end_macro
+
+#-- Servicio para imprimir una cadena
+#-- Parametro: %str: Cadena constante (Ej. "Hola")
+.macro PRINT(%str)
+        .data
+   msg: .string %str
+   
+   	.text
+   	la a0, msg
+   	li a7, PRINT_STRING
+   	ecall
+.end_macro	
+```
+
+La macro mete la cadena constante pasada como parámetro (%str) en el segmento de datos, y le asocia la etiqueta `msg`. Esta etiqueta sabemos que se expande como `msg_M0`. Pero dentro de la macro nos da igual. Referenciamos la cadena como `msg`
+
+A continuación, en el segmento de datos, se generan las instrucciones necesarias para invocar el servicio PRINT_STRING del sistema operativo, pasando a través de `a0` la dirección de la cadena, que está en la etiqueta `msg`
+
+En esta figura se muestra la **expansión de las macros** y cómo este **hola mundo** super-simplificado se convierte en el hola mundo real
+
+(Dibujo)  
+
 🚧 TODO 🚧
-* PrintString:
-  * Version colocando cadenas en segmento de datos
 * Macro para llamar a funciones
 * Macros acceso a las llamadas sistema operativo
+* Macro vs funcion?
