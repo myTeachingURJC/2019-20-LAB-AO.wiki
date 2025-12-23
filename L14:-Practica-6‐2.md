@@ -1356,8 +1356,9 @@ En esta figura se muestra la **expansión de las macros** y cómo este **hola mu
 # Macros dentro de macros
 
 🚧 TODO 🚧
-* Macro para llamar a funciones
-* Macro vs funcion?
+* Macros y funciones
+  * Llamadas a funciones mediante macros
+  * Macro vs funcion?
 * Macros acceso a las llamadas sistema operativo
 
 
