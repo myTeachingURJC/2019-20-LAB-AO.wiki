@@ -1070,6 +1070,42 @@ En esta figura se muestra el programa fuente original y el resultado de la expas
 
 ## Etiquetas en el segmento de datos
 
+Las macros también sirven para colocar información en el **segmento de datos**. Partimos de este programa de ejemplo en el que se definen **2 vectores** en el segmento de datos. Cada vector está compuesto por 3 palabras, correspondientes a sus coordenadas x,y,z. Desde el programa principal simplemente leemos estas componentes y las metemos en registros:
+
+```asm
+	
+	#-- Constantes para acceder a las coordenadas
+	#-- x,y,z de los vectores
+	.eqv X 0
+	.eqv Y 4
+	.eqv Z 8
+	
+	.data
+vec0:	.word 1,2,3   #-- Primer vector
+vec1:	.word 4,5,6   #-- Segundo vector
+	
+	.text
+	
+	#-- Leer componentes x,y,z del primer vector
+	la s0, vec0
+	lw t0, X(s0)
+	lw t1, Y(s0)
+	lw t2, Z(s0)
+	
+	#-- Leer componentes del segundo vector
+	la s0, vec1
+	lw t3, X(s0)
+	lw t4, Y(s0)
+	lw t5, Z(s0)
+	
+	#-- Terminar
+	M_EXIT
+```
+
+Lo ensamblamos y lo ejecutamos. Observamos que los vectores están en el segmento de datos y que al ejecutarse sus componentes se han leido en los vectores t0, t1, t2,  y t3, t4 y t5 respectivamente
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej07-1-label-data.png)  
+
 🚧 TODO 🚧
 * PrintString:
   * Version colocando cadenas en segmento de datos
