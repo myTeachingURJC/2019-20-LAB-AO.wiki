@@ -1355,6 +1355,44 @@ En esta figura se muestra la **expansión de las macros** y cómo este **hola mu
 
 # Macros dentro de macros
 
+Cuando se define una macro se puede invocar a cualquiera de las macros que hayan sido creadas anteriormente. Esto nos permite reutilizar código
+
+En este ejemplo se hace el cálculo de `5*4` y se guarda el resultado en `a0`. Para realizarlo se usa la macro `MULTX4()` que suma cuatro veces el registro `a0` y el resultado lo devuelve en `a0`. PERO esta macro está, a su vez, construida mediante llamadas a la macro `MULTX2()` que multiplica por 2 el registro `a0`
+
+Así es como queda el programa. Es importante **el orden** en el que se definen las macros. Primero hay que crear `MULTX2()` y luego `MULTX4()` que es la que usa `MULTX2():
+
+```asm
+
+	.include "servicios.s"
+	
+#-- Multiplicar por dos un registro
+.macro MULTX2(%reg)
+  add %reg, %reg, %reg
+.end_macro	
+	
+#-- Multiplicar por 4 un registro
+.macro MULTX4(%reg)
+  MULTX2(%reg)
+  MULTX2(%reg)
+ .end_macro	
+	
+	.text
+	
+	#-- Calcular 5 x 4
+	li a0, 5
+	MULTX4(a0)
+	
+	#-- Terminar
+	M_EXIT
+```
+
+Lo ensamblamos y comprobamos que el programa funciona. En el registro `a0` tenemos el valor `20`
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej09-1-multx4.png)  
+
+La expansión de las macros se hace en 2 fases. En la primera se expande `MULTX4()` (y M_EXIT), y en la segunda `MULTX2()`:
+
+
 🚧 TODO 🚧
 * Macros y funciones
   * Llamadas a funciones mediante macros
