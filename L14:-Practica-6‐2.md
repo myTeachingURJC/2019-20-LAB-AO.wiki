@@ -1107,6 +1107,10 @@ Lo ensamblamos y lo ejecutamos. Observamos que los vectores están en el segment
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej07-1-label-data.png)  
 
+Los vectores los podemos incluir en el segmento de datos de dos formas diferntes, que veremos en los siguientes apartados
+
+### Macros en el segmento de datos
+
 🚧 TODO 🚧
 * PrintString:
   * Version colocando cadenas en segmento de datos
