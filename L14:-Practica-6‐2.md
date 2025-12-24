@@ -1578,8 +1578,17 @@ fin:
 
 ## Macro vs funciones
 
+Las macros y funciones parecen cosas similares, pero NO lo son. La principal diferencia es que las macros **se expanden**. Es como si cada vez que aparece la macro se hace un **copy & paste** del código. Por ello, si definimos una macro muy grande, cada vez que la usamos se incluyen muchas instrucciones. El programa puede crecer mucho en tamaño sin darnos cuenta
+
+Las **funciones** son el elemento clave para **abordar la complejidad** de los proyectos. Nos permiten dividir algo complejo en trocitos más pequeños. Además, el código se reutiliza y es más fácil de mantener
+
+Las **macros** nos permite escribir menos líneas y ahorrar tiempo de desarrollo, pero nunca hay que usarlas como sustituto de las funciones. En la sección anterior hemos visto un ejemplo muy claro de cómo una macro nos facilita la llamada a una función
+
+Las macros típicamente se usan para compactar 2 ó 3 líneas de ensamblador. Si tienen más instrucciones entonces tal vez no sea una buena macro
+
+# Acceso al Sistema operativo mediante macros: so.s
 
 🚧 TODO 🚧
-* Macros acceso a las llamadas sistema operativo
+
 
 
