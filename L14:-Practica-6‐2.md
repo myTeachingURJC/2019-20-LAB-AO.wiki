@@ -42,6 +42,7 @@
 * [La macro PRINT](#la-macro-print)  
 * [Macros dentro de macros](#macros-dentro-de-macros)  
 * [Macros y funciones](#macros-y-funciones)  
+  * [Llamadas a funciones con macros](#llamadas-a-funciones-con-macros)  
   
 
  
