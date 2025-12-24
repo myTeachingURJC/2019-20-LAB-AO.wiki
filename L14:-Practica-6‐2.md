@@ -1625,7 +1625,7 @@ Así es cómo quedan definidos los servicios que hemos usado hasta ahora:
 Para acceder a cualquier servicio del sistema operativo siempre se utilizan estas dos instrucciones:
 
 ```asm
-  li a7, codigo
+  li a7, <codigo>
   ecall
 ```
 
