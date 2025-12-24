@@ -1603,13 +1603,21 @@ Los códigos de los servicios los definimos en constantes que comienzan con el p
 
 Así es cómo quedan definidos los servicios que hemos usado hasta ahora:
 
-🚧 TODO 🚧
-
 ```asm
-
+# ===============================================
+# Codigo de los servicios del sistema operativo
+# ===============================================
+    .eqv COD_PRINT_INT    1
+    .eqv COD_READ_INT     5
+    .eqv COD_PRINT_STRING 4
+    .eqv COD_READ_STRING  8
+    .eqv COD_PRINT_CHAR   11
+    .eqv COD_READ_CHAR    12
+    .eqv COD_EXIT         10
+    .eqv COD_SLEEP            32
+    .eqv COD_PRINT_INT_HEX    34
+    .eqv COD_PRINT_INT_BINARY 35
 ```
 
-
-
-
+🚧 TODO 🚧
 
