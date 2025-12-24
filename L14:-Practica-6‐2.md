@@ -1686,5 +1686,41 @@ Para cada servicio se define una macro con el **nombre del servicio**. El resto 
 .end_macro
 ```
 
+En este ejemplo se usan algunos servicios, como ejemplo. Lo importante es ver que con estas nuevas macros definidas podemos acceder a ellos exactamente igual que como lo hacíamos directamente con los códigos
+
+```asm
+
+	.include "so.s"
+	
+	.data
+msg:	.string "Mensaje de prueba\n"
+	
+	.text
+	
+	#-- Imprimir cadena
+	la a0, msg
+	PRINT_STRING
+	
+	#-- Imprimir numero entero
+	li a0, 200
+	PRINT_INT
+	
+	#-- Imprimir caracter
+	li a0, '\n'
+	PRINT_CHAR
+	
+	#-- Imprimir numero hexa
+	li a0, 0xFF
+	PRINT_INT_HEX
+	
+	#-- Terminar
+	EXIT
+```
+
+El resultado es el esperado:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej11-1-so-test.png)  
+
+
 🚧 TODO 🚧
 
