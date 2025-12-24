@@ -1402,7 +1402,71 @@ A primera vista las macros parecen similares a las funciones, ¡PERO NO LO SON!.
 
 ## Llamadas a funciones con macros
 
-Lo vemos con un ejemplos. Definimos la función **strconcat(dst, src1, src2)** que concatena dos cadenas y deja el resultado en el buffer indicado por el parámetro `dst`
+Lo vemos con un ejemplos. Definimos la función **strcp(dst, src)** que copia la cadena fuente en la destino. El programa principal copia la cadena "HOLI" en la cadena destino, y la imprime:
+
+```asm
+	.include "servicios.s"
+	
+	#-- Longitud maxima de la cadena destino
+	.eqv MAX 20
+	
+	.data
+src:	.string "HOLI"
+dst:	.space 20	
+	
+	.text
+	
+	#-- Copiar cadena
+	#-- strcp(dst, src)
+	la a0, dst
+	la a1, src
+	jal strcp
+	
+	#-- Imprimir la cadena resultante
+	la a0, dst
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Terminar
+	M_EXIT
+	
+#-------------------------------
+#-- strcp(dst, src)
+#--   Copiar cadena src en dst
+#--
+#-- ENTRADAS:
+#--   a0: Direccion cadena destino
+#--   a1: Direccion cadena fuente
+#-------------------------------
+strcp:
+	
+next:
+	#-- Leer caracter fuente
+	lb t1, 0(a1)
+	
+	#-- ¿Fin cadena?
+	beq t1, zero, fin
+	
+	#-- Copiar caracter en destino
+	sb t1, 0(a0)
+	
+	#-- Incrementar los punteros de las cadenas
+	addi a0, a0, 1
+	addi a1, a1, 1
+	
+	#-- Repetir
+	j next
+
+
+fin: 
+	#-- Copiar un zero en la cadena destino
+	sb zero, 0(a0)
+	ret
+```
+
+Este es el resultado al ejecutarlo:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej10-1-strcp.png)  
 
 🚧 TODO 🚧
 
