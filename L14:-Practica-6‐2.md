@@ -1590,6 +1590,22 @@ Las macros típicamente se usan para compactar 2 ó 3 líneas de ensamblador. Si
 
 # Acceso al Sistema operativo mediante macros: so.s
 
+Para aprender el uso de las macros hemos definidos macros que nos permiten llamar a los servicios del sistema operativo. Hemos partido del fichero `servicios.s` que contiene los códigos de los servicios en constantes y lo hemos ampliado con macros. Las diferenciamos mediante el prefijo `M_`
+
+En esta sección vamos a definir el **acceso al sistema operativo desde 0**, utilizando **constantes** y **macros**. Estas nuevas definiciones están disponibles en el fichero `so.s`. Así podremos utilizar en nuestros programas el antiguo `servicios.s` o el nuevo `so.s` según nos convenga
+
+## Código de los servicios del sistema operativo
+
+El acceso al sistema operativo lo haremos principalmente con macros, por lo que utilizaremos los nombres de los servicios para referirnos a ellas. Así, `EXIT` se refiere ahora a la macro que invoca el servicio exit, y NO al código de ese servicio
+
+Los códigos de los servicios los definimos en constantes que comienzan con el prefijo `COD_`
+
+Así es cómo quedan definidos los servicios que hemos usado hasta ahora:
+
+```asm
+
+```
+
 🚧 TODO 🚧
 
 
