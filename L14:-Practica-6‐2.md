@@ -43,6 +43,7 @@
 * [Macros dentro de macros](#macros-dentro-de-macros)  
 * [Macros y funciones](#macros-y-funciones)  
   * [Llamadas a funciones con macros](#llamadas-a-funciones-con-macros)  
+  * [Macro vs funciones](#macro-vs-funciones)  
   
 
  
