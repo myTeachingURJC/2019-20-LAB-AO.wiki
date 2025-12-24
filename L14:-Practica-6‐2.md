@@ -1732,9 +1732,8 @@ Para hacer más sencillo todavía el acceso a los servicios de sistema operativo
 | Macro           | Parámetro             | Descripcion            |
 |-----------------|-----------------------|------------------------|
 | PRINT_INT       | a0: Numero a imprimir | Acceso inmediato       | 
-| PRINT_INTI(num) | num: Numero inmediato | Ej. num=10, 0xaa...    |
-| PRINT_INTR(reg) | reg: Registro         | Ej. reg=t0,t1,a0,a1... |
-
+| PRINT_INTI(num) | num: Numero inmediato | Ej: PRINT_INTI(20)     |
+| PRINT_INTR(reg) | reg: Registro         | Ej: PRINT_INTR(t0)     |
 
 
 🚧 TODO 🚧
