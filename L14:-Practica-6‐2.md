@@ -1724,5 +1724,17 @@ El resultado es el esperado:
 
 ## Macros específicas
 
+Para hacer más sencillo todavía el acceso a los servicios de sistema operativo vamos a crear **nuevas macros** que usan las **macros de acceso directo**. En determinados servicios que hay que pasar un parámetro, vamos a diferencias si lo que se pasa es un **dato inmediato**, un **dato a través de registro** o una referencia a través de **una etiqueta**. Utilizaremos los sufijos `I`, `R` y `L` respectivamente
+
+### PRINT_INT
+
+| Macro           | Parámetro             | Descripcion            |
+|-----------------|-----------------------|------------------------|
+| PRINT_INT       | a0: Numero a imprimir | Acceso inmediato       | 
+| PRINT_INTI(num) | num: Numero inmediato | Ej. num=10, 0xaa...    |
+| PRINT_INTR(reg) | reg: Registro         | Ej. reg=t0,t1,a0,a1... |
+
+
+
 🚧 TODO 🚧
 
