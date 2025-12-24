@@ -1620,7 +1620,71 @@ Así es cómo quedan definidos los servicios que hemos usado hasta ahora:
     .eqv COD_PRINT_INT_BINARY 35
 ```
 
-## Macros de acceso a los servicios del sistema operativo
+## Macros de acceso directo a los servicios del sistema operativo
+
+Para acceder a cualquier servicio del sistema operativo siempre se utilizan estas dos instrucciones:
+
+```asm
+  li a7, codigo
+  ecall
+```
+
+Para cada servicio se define una macro con el **nombre del servicio**. El resto de parámetro se deben introducir por los registros correspondientes indicados en la documentación del sistema operativo. A estas macros las llamamos **macros de acceso directo**. Son las siguientes:
+
+```asm
+# -------------------------------------------
+# - Macros de acceso DIRECTO a los servicios 
+# -------------------------------------------
+.macro EXIT
+  li a7, COD_EXIT
+  ecall
+.end_macro
+
+.macro PRINT_INT
+  li a7, COD_PRINT_INT
+  ecall
+.end_macro
+
+.macro PRINT_CHAR
+  li a7, COD_PRINT_CHAR
+  ecall
+.end_macro
+
+.macro PRINT_STRING
+  li a7, COD_PRINT_STRING
+  ecall
+.end_macro
+
+.macro PRINT_INT_HEX
+  li a7, COD_PRINT_INT_HEX
+  ecall
+.end_macro
+
+.macro PRINT_INT_BIN
+  li a7, COD_PRINT_INT_BIN
+  ecall
+.end_macro
+
+.macro READ_INT
+  li a7, COD_READ_INT
+  ecall
+.end_macro
+
+.macro READ_STRING
+  li a7, COD_READ_STRING
+  ecall
+.end_macro
+
+.macro READ_CHAR
+  li a7, COD_READ_CHAR
+  ecall
+.end_macro
+
+.macro SLEEP
+  li a7, COD_SLEEP
+  ecall
+.end_macro
+```
 
 🚧 TODO 🚧
 
