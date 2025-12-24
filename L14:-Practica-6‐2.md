@@ -1686,7 +1686,7 @@ Para cada servicio se define una macro con el **nombre del servicio**. El resto 
 .end_macro
 ```
 
-En este ejemplo se usan algunos servicios, como ejemplo. Lo importante es ver que con estas nuevas macros definidas podemos acceder a ellos exactamente igual que como lo hacíamos directamente con los códigos
+En este programa se usan algunos servicios como ejemplo. Lo importante es ver que con estas nuevas macros definidas podemos acceder a ellos exactamente igual que como lo hacíamos directamente con los códigos
 
 ```asm
 
