@@ -44,6 +44,7 @@
 * [Macros y funciones](#macros-y-funciones)  
   * [Llamadas a funciones con macros](#llamadas-a-funciones-con-macros)  
   * [Macro vs funciones](#macro-vs-funciones)  
+* [Acceso al sistema operativo mediante macros: so.s](#acceso-al-sistema-operativo-mediante-macros-sos)  
   
 
  
