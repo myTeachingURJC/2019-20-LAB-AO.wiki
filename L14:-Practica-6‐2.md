@@ -1397,6 +1397,10 @@ La expansión de las macros se hace en 2 fases. En la primera se expande `MULTX4
 
 # Macros y funciones
 
+A primera vista las macros parecen similares a las funciones, ¡PERO NO LO SON!. De hecho, otro de los usos de las macros es simplificar la llamada a las funciones, como veremos en la siguiente sección
+
+## Llamadas a funciones con macros
+
 🚧 TODO 🚧
 * Macros y funciones
   * Llamadas a funciones mediante macros
