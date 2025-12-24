@@ -1402,10 +1402,11 @@ A primera vista las macros parecen similares a las funciones, ¡PERO NO LO SON!.
 
 ## Llamadas a funciones con macros
 
+Lo vemos con un ejemplos. Definimos la función **strconcat(dst, src1, src2)** que concatena dos cadenas y deja el resultado en el buffer indicado por el parámetro `dst`
+
 🚧 TODO 🚧
-* Macros y funciones
-  * Llamadas a funciones mediante macros
-  * Macro vs funcion?
+
+* Macro vs funcion?
 * Macros acceso a las llamadas sistema operativo
 
 
