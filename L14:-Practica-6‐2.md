@@ -1468,9 +1468,118 @@ Este es el resultado al ejecutarlo:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej10-1-strcp.png)  
 
-🚧 TODO 🚧
+Siempre que queramos copiar una cadena a partir de su etiqueta hay que realizar una llamada a la funcion `strcp(dst, src)`, que al escribirlo en ensamblador tiene esta pinta:
 
-* Macro vs funcion?
+```asm
+  la a0, dst
+  la a1, src
+  jal strcp
+```
+
+Podemos definir la macro `STRCP()` para sustituir esas tres instrucciones por esto:
+
+```asm
+  STRCP(dst, src)
+```
+
+que es mucho más legible y cercano al alto nivel
+
+Así es como queda la macro definida:
+
+```asm
+.macro STRCP(%dst, %src)
+  la a0, %dst
+  la a1, %src
+  jal strcp
+.end_macro
+```
+
+Y así es como queda ahora el **programa principal**. Mucho más claro:
+
+```asm
+	.text
+	
+	#-- Copiar cadena
+	STRCP(dst, src)
+	
+	#-- Imprimir la cadena resultante
+	la a0, dst
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Terminar
+	M_EXIT
+```
+
+Este es el ejemplo completo para probarlo directamente. Es exactamente igual que el original: tiene las mismas instrucciones y tarda el mismo tiempo:
+
+```asm
+	.include "servicios.s"
+	
+	#-- Longitud maxima de la cadena destino
+	.eqv MAX 20
+	
+.macro STRCP(%dst, %src)
+  la a0, %dst
+  la a1, %src
+  jal strcp
+.end_macro	
+	
+	.data
+src:	.string "HOLI"
+dst:	.space 20	
+	
+	.text
+	
+	#-- Copiar cadena
+	STRCP(dst, src)
+	
+	#-- Imprimir la cadena resultante
+	la a0, dst
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Terminar
+	M_EXIT
+	
+#-------------------------------
+#-- strcp(dst, src)
+#--   Copiar cadena src en dst
+#--
+#-- ENTRADAS:
+#--   a0: Direccion cadena destino
+#--   a1: Direccion cadena fuente
+#-------------------------------
+strcp:
+	
+next:
+	#-- Leer caracter fuente
+	lb t1, 0(a1)
+	
+	#-- ¿Fin cadena?
+	beq t1, zero, fin
+	
+	#-- Copiar caracter en destino
+	sb t1, 0(a0)
+	
+	#-- Incrementar los punteros de las cadenas
+	addi a0, a0, 1
+	addi a1, a1, 1
+	
+	#-- Repetir
+	j next
+
+
+fin: 
+	#-- Copiar un zero en la cadena destino
+	sb zero, 0(a0)
+	ret
+```
+
+## Macro vs funciones
+
+
+🚧 TODO 🚧
 * Macros acceso a las llamadas sistema operativo
 
 
