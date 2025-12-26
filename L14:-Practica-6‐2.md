@@ -53,6 +53,7 @@
     * [PRINT_INT_HEX](#print_int_hex)  
     * [PRINT_INT_BIN](#print_int_bin)  
     * [PRINT_STRING](#print_string)  
+    * [READ_INT](#read_int)  
   
 
  
