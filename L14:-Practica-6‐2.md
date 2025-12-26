@@ -1778,6 +1778,8 @@ Estas son las definiciones de las macros:
 
 * **Resultado**:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej13-1-print_char.png)  
+
 ### PRINT_INT
 
 Estas son todas las macros para acceder al servicio de **impresión de números enteros**
