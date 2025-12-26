@@ -1891,7 +1891,13 @@ Impresión de un número entero en hexadecimal
 
 ### PRINT_INT_BIN
 
-🚧 TODO 🚧
+Impresión de un número entero en binario
+
+| Macro               | Parámetro             | Descripcion            |
+|---------------------|-----------------------|------------------------|
+| PRINT_INT_BIN       | a0: Numero a imprimir | Acceso inmediato       | 
+| PRINT_INT_BINI(num) | num: Numero inmediato | Ej: PRINT_INT_HEX(20)  |
+| PRINT_INT_BINR(reg) | reg: Registro         | Ej: PRINT_INT_HEX(t0)  |
 
 * **Definiciones de las macros**:
 
@@ -1929,10 +1935,9 @@ Impresión de un número entero en hexadecimal
 
 ![]()  
 
-
 🚧 TODO 🚧
 
-### Servicio
+### READ_INT
 
 * **Definiciones de las macros**:
 
@@ -1949,3 +1954,64 @@ Impresión de un número entero en hexadecimal
 * **Resultado**:
 
 ![]()  
+
+🚧 TODO 🚧
+
+### READ_CHAR
+
+* **Definiciones de las macros**:
+
+
+```asm
+```
+
+* **Programa de ejemplo**:
+
+
+```asm
+```
+
+* **Resultado**:
+
+![]()  
+
+🚧 TODO 🚧
+
+### READ_STRING
+
+* **Definiciones de las macros**:
+
+
+```asm
+```
+
+* **Programa de ejemplo**:
+
+
+```asm
+```
+
+* **Resultado**:
+
+![]()  
+
+🚧 TODO 🚧
+
+### SLEEP
+
+* **Definiciones de las macros**:
+
+
+```asm
+```
+
+* **Programa de ejemplo**:
+
+
+```asm
+```
+
+* **Resultado**:
+
+![]()  
+
