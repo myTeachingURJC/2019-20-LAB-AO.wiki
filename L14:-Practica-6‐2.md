@@ -54,6 +54,7 @@
     * [PRINT_INT_BIN](#print_int_bin)  
     * [PRINT_STRING](#print_string)  
     * [READ_INT](#read_int)  
+    * [READ_CHAR](#read_char)  
   
 
  
