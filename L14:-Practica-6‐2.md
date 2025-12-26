@@ -50,6 +50,7 @@
   * [Macros específicas](#macros-espec%C3%ADficas)   
     * [PRINT_CHAR](#print_char)  
     * [PRINT_INT](#print_int)  
+    * [PRINT_INT_HEX](#print_int_hex)  
   
 
  
