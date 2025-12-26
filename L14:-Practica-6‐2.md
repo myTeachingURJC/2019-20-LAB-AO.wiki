@@ -1727,6 +1727,56 @@ El resultado es el esperado:
 
 Para hacer más sencillo todavía el acceso a los servicios de sistema operativo vamos a crear **nuevas macros** que usan las **macros de acceso directo**. En determinados servicios que hay que pasar un parámetro, vamos a diferencias si lo que se pasa es un **dato inmediato**, un **dato a través de registro** o una referencia a través de **una etiqueta**. Utilizaremos los sufijos `I`, `R` y `L` respectivamente
 
+### PRINT_CHAR
+
+Servicio de **impresión de un carácter**
+
+| Macro            | Parámetro               | Descripcion            |
+|------------------|-------------------------|------------------------|
+| PRINT_CHAR       | a0: Caracter a imprimir | Acceso inmediato       | 
+| PRINT_CHARI(car) | car: Caracter inmediato | Ej: PRINT_CHAR('A')    |
+| PRINT_CHARR(reg) | reg: Registro           | Ej: PRINT_CHAR(t0)     |
+
+La diferencia entre **PRINT_CHARI** y **PRINT_CHARR** es la instrucción usada para depositar el valor en el registro `a0`. En la primera macro es `li` y en la segunda `mv`
+
+Estas son las definiciones de las macros:
+
+```asm
+.macro PRINT_CHARI(%car)
+   li a0, %car
+   PRINT_CHAR
+.end_macro
+
+.macro PRINT_CHARR(%reg)
+   mv a0, %reg
+   PRINT_CHAR
+.end_macro
+```
+
+* **Programa de ejemplo**:
+
+```asm
+	.include "so.s"
+	
+	.text
+	
+	#-- Acceso directo
+	li a0, 'H'
+	PRINT_CHAR
+	
+	#-- Imprimir caracter inmediato
+	PRINT_CHARI('\n')
+	
+	#-- Imprimir Caracter en registro
+	li t0, 'I'
+	PRINT_CHARR(t0)
+	
+	#-- Terminar
+	EXIT
+```
+
+* **Resultado**:
+
 ### PRINT_INT
 
 Estas son todas las macros para acceder al servicio de **impresión de números enteros**
@@ -1781,9 +1831,15 @@ Este es un un programa de ejemplo para hacer las pruebas
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej12-1-print_int.png)  
 
+### PRINT_INT_HEX
 
+Impresión de un número entero en hexadecimal
 
-
+| Macro           | Parámetro             | Descripcion            |
+|-----------------|-----------------------|------------------------|
+| PRINT_INT       | a0: Numero a imprimir | Acceso inmediato       | 
+| PRINT_INTI(num) | num: Numero inmediato | Ej: PRINT_INTI(20)     |
+| PRINT_INTR(reg) | reg: Registro         | Ej: PRINT_INTR(t0)     |
 
 🚧 TODO 🚧
 
