@@ -1757,6 +1757,29 @@ Estas son las definiciones de las macros:
 
 Este es un un programa de ejemplo para hacer las pruebas
 
+```asm
+	.include "so.s"
+	
+	.text
+	
+	#-- Acceso directo
+	li a0, 1
+	PRINT_INT
+	
+	#-- Imprimir entero inmediato
+	PRINT_INTI(2)
+	
+	#-- Imprimir entero en registro
+	li t0, 3
+	PRINT_INTR(t0)
+	
+	#-- Terminar
+	EXIT
+```
+
+* **Resultado**:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej12-1-print_int.png)  
 
 
 
