@@ -1897,8 +1897,8 @@ Impresión de un número entero en binario
 | Macro               | Parámetro             | Descripcion            |
 |---------------------|-----------------------|------------------------|
 | PRINT_INT_BIN       | a0: Numero a imprimir | Acceso inmediato       | 
-| PRINT_INT_BINI(num) | num: Numero inmediato | Ej: PRINT_INT_HEX(20)  |
-| PRINT_INT_BINR(reg) | reg: Registro         | Ej: PRINT_INT_HEX(t0)  |
+| PRINT_INT_BINI(num) | num: Numero inmediato | Ej: PRINT_INT_BIN(20)  |
+| PRINT_INT_BINR(reg) | reg: Registro         | Ej: PRINT_INT_BIN(t0)  |
 
 * **Definiciones de las macros**:
 
