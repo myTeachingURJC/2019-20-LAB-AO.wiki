@@ -1729,11 +1729,37 @@ Para hacer más sencillo todavía el acceso a los servicios de sistema operativo
 
 ### PRINT_INT
 
+Estas son todas las macros para acceder al servicio de **impresión de números enteros**
+
 | Macro           | Parámetro             | Descripcion            |
 |-----------------|-----------------------|------------------------|
 | PRINT_INT       | a0: Numero a imprimir | Acceso inmediato       | 
 | PRINT_INTI(num) | num: Numero inmediato | Ej: PRINT_INTI(20)     |
 | PRINT_INTR(reg) | reg: Registro         | Ej: PRINT_INTR(t0)     |
+
+La diferencia entre **PRINT_INTI** y **PRINT_INTR** es la instrucción usada para depositar el valor en el registro `a0`. En la primera macro es `li` y en la segunda `mv`
+
+Estas son las definiciones de las macros:
+
+```asm
+#-- Impresión de un entero INMEDIATO (constante)
+.macro PRINT_INTI(%cte)
+  li a0, %cte
+  PRINT_INT
+.end_macro
+
+#-- Impresion de un entero en un registro
+.macro PRINT_INTR(%reg)
+  mv a0, %reg
+  PRINT_INT
+.end_macro
+```
+
+Este es un un programa de ejemplo para hacer las pruebas
+
+
+
+
 
 
 🚧 TODO 🚧
