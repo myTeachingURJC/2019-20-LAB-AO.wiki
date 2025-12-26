@@ -2093,32 +2093,88 @@ Lectura de un carácter introducido por el usuario. NO HAY MACROS específicas
 
 ### READ_STRING
 
-🚧 TODO 🚧
+Leer una cadena introducida por el usuario
+
+| Macro                    | Parámetro                                                | Descripcion               |
+|--------------------------|----------------------------------------------------------|---------------------------|
+| READ_STRING              | a0: Dirección de la cadena. a1: Tamaño máximo cadena     | Acceso inmediato          | 
+| READ_STRINGL(label,max)  | label: Etiqueta para cadena. max: Tamaño máximo cadena   | Ej: READ_STRING(cad, 40)  |
+| READ_STRINGR(reg,max)    | reg: Direccion cadena. max: Tamaño máximo cadena         | Ej: READ_STRING(t0, 50)   |
 
 * **Definiciones de las macros**:
 
-
 ```asm
+.macro READ_STRINGL(%label, %max)
+  la a0, %label
+  li a1, %max
+  READ_STRING
+.end_macro
+
+.macro READ_STRINGR(%reg, %max)
+  mv a0, %reg
+  li a1, %max
+  READ_STRING
+.end_macro
 ```
 
 * **Programa de ejemplo**:
 
 
 ```asm
+	.include "so.s"
+	
+	.eqv MAX 20
+	
+	.data
+cad:	.space MAX
+	
+	.text
+	
+	#-- Acceso directo
+	PRINT_STRINGI("Cadena 1? ")
+	la a0, cad
+	li a1, MAX
+	READ_STRING
+	PRINT_STRING
+	
+	#-- Cadena dada por etiqueta
+	PRINT_STRINGI("Cadena 2? ")
+	READ_STRINGL(cad, MAX)
+	PRINT_STRING
+	
+	#-- Cadena nada en registro
+	PRINT_STRINGI("Cadena 3? ")
+	la t3, cad
+	READ_STRINGR(t3, MAX)
+	PRINT_STRING
+	
+	#-- Terminar
+	EXIT
 ```
 
 * **Resultado**:
 
-![]()  
-
-🚧 TODO 🚧
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej19-1-read_string.png)  
 
 ### SLEEP
+
+🚧 TODO 🚧
 
 * **Definiciones de las macros**:
 
 
 ```asm
+.macro READ_STRINGL(%label, %max)
+  la a0, %label
+  li a1, %max
+  READ_STRING
+.end_macro
+
+.macro READ_STRINGR(%reg, %max)
+  mv a0, %reg
+  li a1, %max
+  READ_STRING
+.end_macro
 ```
 
 * **Programa de ejemplo**:
