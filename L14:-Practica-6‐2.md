@@ -1839,11 +1839,70 @@ Este es un un programa de ejemplo para hacer las pruebas
 
 Impresión de un número entero en hexadecimal
 
-| Macro           | Parámetro             | Descripcion            |
-|-----------------|-----------------------|------------------------|
-| PRINT_INT       | a0: Numero a imprimir | Acceso inmediato       | 
-| PRINT_INTI(num) | num: Numero inmediato | Ej: PRINT_INTI(20)     |
-| PRINT_INTR(reg) | reg: Registro         | Ej: PRINT_INTR(t0)     |
+| Macro               | Parámetro             | Descripcion            |
+|---------------------|-----------------------|------------------------|
+| PRINT_INT_HEX       | a0: Numero a imprimir | Acceso inmediato       | 
+| PRINT_INT_HEXI(num) | num: Numero inmediato | Ej: PRINT_INT_HEX(20)  |
+| PRINT_INT_HEXR(reg) | reg: Registro         | Ej: PRINT_INT_HEX(t0)  |
+
+* **Definiciones de las macros**:
+
+```asm
+#-- Impresión de un entero INMEDIATO (constante)
+.macro PRINT_INT_HEXI(%cte)
+  li a0, %cte
+  PRINT_INT_HEX
+.end_macro
+
+#-- Impresion de un entero en un registro
+.macro PRINT_INT_HEXR(%reg)
+  mv a0, %reg
+  PRINT_INT_HEX
+.end_macro
+```
+
+* **Programa de ejemplo**:
+
+```asm
+	.include "so.s"
+	
+	.text
+	
+	#-- Acceso directo
+	li a0, 0xFF
+	PRINT_INT_HEX
+	PRINT_CHARI('\n')
+	
+	#-- Imprimir entero inmediato
+	PRINT_INT_HEXI(1)
+	PRINT_CHARI('\n')
+	
+	#-- Imprimir entero en registro
+	li t1, 0x03
+	PRINT_INT_HEXR(t1)
+	
+	#-- Terminar
+	EXIT
+```
+
+* **Resultado**:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej14-1-print_int_hex.png)
 
 🚧 TODO 🚧
 
+* **Definiciones de las macros**:
+
+
+```asm
+```
+
+* **Programa de ejemplo**:
+
+
+```asm
+```
+
+* **Resultado**:
+
+![]()  
