@@ -55,6 +55,7 @@
     * [PRINT_STRING](#print_string)  
     * [READ_INT](#read_int)  
     * [READ_CHAR](#read_char)  
+    * [READ_STRING](#read_string)  
   
 
  
