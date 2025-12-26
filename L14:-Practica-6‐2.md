@@ -2157,22 +2157,27 @@ cad:	.space MAX
 
 ### SLEEP
 
-🚧 TODO 🚧
+Realizar una pausa en milisegundos
+
+| Macro                    | Parámetro                                                | Descripcion               |
+|--------------------------|----------------------------------------------------------|---------------------------|
+| SLEEP                    | a0: Tiempo en milisegundos                               | Acceso inmediato          | 
+| SLEEPI(delay)            | delay: Tiempo en milisegundos                            | Ej: SLEEPI(1000)          |
+| SLEEPR(reg)              | reg: Registro con el tiempo en milisegundos              | Ej: SLEEPR(t0)            |
+
 
 * **Definiciones de las macros**:
 
 
 ```asm
-.macro READ_STRINGL(%label, %max)
-  la a0, %label
-  li a1, %max
-  READ_STRING
+.macro SLEEPI(%cte)
+  li a0, %cte
+  SLEEP
 .end_macro
 
-.macro READ_STRINGR(%reg, %max)
+.macro SLEEPR(%reg)
   mv a0, %reg
-  li a1, %max
-  READ_STRING
+  SLEEP
 .end_macro
 ```
 
@@ -2180,9 +2185,29 @@ cad:	.space MAX
 
 
 ```asm
+	.include "so.s"
+	
+	.text
+	
+	#-- Acceso directo
+	PRINT_CHARI('*')
+	li a0, 1000
+	SLEEP
+	
+	#-- Pausa con numero inmediato
+	PRINT_CHARI('*')
+	SLEEPI(1000)
+	
+	#-- Pausa tiempo en registro
+	PRINT_CHARI('*')
+	li t4, 1000
+	SLEEPR(t4)
+	
+	#-- Terminar
+	EXIT
 ```
 
 * **Resultado**:
 
-![]()  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej20-1-sleep.png)  
 
