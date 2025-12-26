@@ -1950,27 +1950,76 @@ Impresión de un número entero en binario
 
 ### PRINT_STRING
 
-🚧 TODO 🚧
+Impresión de una cadena
+
+| Macro               | Parámetro                      | Descripcion               |
+|---------------------|--------------------------------|---------------------------|
+| PRINT_STRING        | a0: Dirección de la cadena     | Acceso inmediato          | 
+| PRINT_STRINGI(str)  | str: Cadena inmediata          | Ej: PRINT_STRINGI("Hola")  |
+| PRINT_STRINGL(label)| label: Etiqueta con cadena     | Ej: PRINT_STRINGL(msg1)    |
+| PRINT_STRINGR(reg)  | reg: Registro con la dirección | Ej: PRINT_STRINGR(t0)      |
 
 * **Definiciones de las macros**:
 
-
 ```asm
+.macro PRINT_STRINGI(%str)
+  .data
+  msg:  .string %str
+  .text
+  la a0, msg
+  PRINT_STRING
+.end_macro
+
+.macro PRINT_STRINGL(%label)
+  la a0, %label
+  PRINT_STRING
+.end_macro
+
+.macro PRINT_STRINGR(%reg)
+  mv a0, %reg
+  PRINT_STRING
+.end_macro
 ```
 
 * **Programa de ejemplo**:
 
 
 ```asm
+	.include "so.s"
+	
+	.data
+msg1:	.string "MSG1\n"
+msg3:   .string "MSG3\n"
+msg4:   .string "MSG4\n"
+	
+	.text
+	
+	#-- Acceso directo
+	la a0, msg1
+	PRINT_STRING
+	
+	#-- Imprimir cadena constante
+	PRINT_STRINGI("MSG2\n")
+	
+	#-- Imprimir cadena dada por etiqueta
+	PRINT_STRINGL(msg3)
+	
+	#-- Imprimir cadena dada por registro
+	la t2, msg4
+	PRINT_STRINGR(t2)
+	
+	#-- Terminar
+	EXIT
 ```
 
 * **Resultado**:
 
-![]()  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej16-1-print_string.png)  
 
-🚧 TODO 🚧
 
 ### READ_INT
+
+🚧 TODO 🚧
 
 * **Definiciones de las macros**:
 
