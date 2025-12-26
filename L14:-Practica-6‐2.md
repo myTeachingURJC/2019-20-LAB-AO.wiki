@@ -57,6 +57,7 @@
     * [READ_CHAR](#read_char)  
     * [READ_STRING](#read_string)  
     * [SLEEP](#sleep)  
+  * [Fichero so.s completo](#fichero-sos-completo)  
 * [Conclusiones](#conclusiones)  
 * [Ejercicios para practicar](#ejercicios-para-practicar)  
 * [Profesorado](#profesorado-1)  
