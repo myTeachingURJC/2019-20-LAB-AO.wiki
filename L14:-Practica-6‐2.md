@@ -2020,27 +2020,35 @@ msg4:   .string "MSG4\n"
 
 ### READ_INT
 
-🚧 TODO 🚧
+Lectura de un número entero introducido por el usuario. NO HAY MACROS específicas
 
-* **Definiciones de las macros**:
-
-
-```asm
-```
+| Macro               | Parámetro                      | Descripcion               |
+|---------------------|--------------------------------|---------------------------|
+| READ_INT            |                                | Acceso inmediato          | 
 
 * **Programa de ejemplo**:
 
-
 ```asm
+	.include "so.s"
+	
+	.text
+	
+	#-- Acceso directo
+	PRINT_STRINGI("Numero? ")
+	READ_INT
+	PRINT_INT
+	
+	#-- Terminar
+	EXIT
 ```
 
 * **Resultado**:
 
-![]()  
-
-🚧 TODO 🚧
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej17-1-read_int.png)  
 
 ### READ_CHAR
+
+🚧 TODO 🚧
 
 * **Definiciones de las macros**:
 
