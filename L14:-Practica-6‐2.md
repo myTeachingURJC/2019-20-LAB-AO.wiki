@@ -2049,27 +2049,50 @@ Lectura de un número entero introducido por el usuario. NO HAY MACROS específi
 
 ### READ_CHAR
 
-🚧 TODO 🚧
+Lectura de un carácter introducido por el usuario. NO HAY MACROS específicas
+
+| Macro               | Parámetro                      | Descripcion               |
+|---------------------|--------------------------------|---------------------------|
+| READ_CHAR           |                                | Acceso inmediato          | 
 
 * **Definiciones de las macros**:
 
 
 ```asm
+.macro READ_CHAR
+  li a7, COD_READ_CHAR
+  ecall
+.end_macro
 ```
 
 * **Programa de ejemplo**:
 
 
 ```asm
+	.include "so.s"
+	
+	.text
+	
+	#-- Acceso directo
+	PRINT_STRINGI("Caracter? ")
+	READ_CHAR
+	
+	#-- Imprimir caracter
+	mv t0, a0
+	PRINT_CHARI('\n')
+	PRINT_CHARR(t0)
+	
+	#-- Terminar
+	EXIT
 ```
 
 * **Resultado**:
 
-![]()  
-
-🚧 TODO 🚧
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej18-1-read_char.png)  
 
 ### READ_STRING
+
+🚧 TODO 🚧
 
 * **Definiciones de las macros**:
 
