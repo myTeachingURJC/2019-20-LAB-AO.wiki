@@ -2409,7 +2409,6 @@ Realizar una pausa en milisegundos
 [![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Portada/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
 
 # Enlaces
-🚧 TODO 🚧  
 * [TODAS las instrucciones de RV32I](https://msyksphinz-self.github.io/riscv-isadoc/html/rvi.html)  
 * [Simulador RARs](https://github.com/TheThirdOne/rars): Simulador de RISC-V utilizado en este curso  
 
