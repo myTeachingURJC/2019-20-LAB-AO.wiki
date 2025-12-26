@@ -1889,7 +1889,50 @@ Impresión de un número entero en hexadecimal
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej14-1-print_int_hex.png)
 
+### PRINT_INT_BIN
+
 🚧 TODO 🚧
+
+* **Definiciones de las macros**:
+
+
+```asm
+```
+
+* **Programa de ejemplo**:
+
+
+```asm
+```
+
+* **Resultado**:
+
+![]()  
+
+🚧 TODO 🚧
+
+### PRINT_STRING
+
+* **Definiciones de las macros**:
+
+
+```asm
+```
+
+* **Programa de ejemplo**:
+
+
+```asm
+```
+
+* **Resultado**:
+
+![]()  
+
+
+🚧 TODO 🚧
+
+### Servicio
 
 * **Definiciones de las macros**:
 
