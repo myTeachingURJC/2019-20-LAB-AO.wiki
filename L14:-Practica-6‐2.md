@@ -57,8 +57,12 @@
     * [READ_CHAR](#read_char)  
     * [READ_STRING](#read_string)  
     * [SLEEP](#sleep)  
-  
-🚧 TODO 🚧
+* [Conclusiones](#conclusiones)  
+* [Ejercicios para practicar](#ejercicios-para-practicar)  
+* [Profesorado](#profesorado-1)  
+* [Licencia](#licencia)
+* [Enlaces](#enlaces) 
+
 
 # Introducción
 
@@ -2210,4 +2214,30 @@ Realizar una pausa en milisegundos
 * **Resultado**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej20-1-sleep.png)  
+
+# Conclusiones
+
+🚧 TODO 🚧  
+
+# Ejercicios para practicar
+
+🚧 TODO 🚧  
+
+# Profesorado  
+* [Juan González-Gómez](https://obijuan.github.io/) (Obijuan)
+* [Miguel Ángel de Miguel Paraíso](https://github.com/midemig)  
+* [Javier Macias del Campo](https://github.com/javierMaciasGMAIL)  
+* [Juan Ignacio Pérez](https://github.com/jipandres)  
+* [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Portada/Logo-urjc-gsyc.svg)  
+
+# Licencia
+
+[![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Portada/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
+
+# Enlaces
+🚧 TODO 🚧  
+* [TODAS las instrucciones de RV32I](https://msyksphinz-self.github.io/riscv-isadoc/html/rvi.html)  
+* [Simulador RARs](https://github.com/TheThirdOne/rars): Simulador de RISC-V utilizado en este curso  
 
