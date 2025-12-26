@@ -48,6 +48,7 @@
   * [Código de los servicios del sistema operativo](#c%C3%B3digo-de-los-servicios-del-sistema-operativo)  
   * [Macros de acceso directo a los servicios del sistema operativo](#macros-de-acceso-directo-a-los-servicios-del-sistema-operativo)  
   * [Macros específicas](#macros-espec%C3%ADficas)   
+    * [PRINT_CHAR](#print_char)  
     * [PRINT_INT](#print_int)  
   
 
