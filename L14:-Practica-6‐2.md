@@ -1904,21 +1904,52 @@ Impresión de un número entero en binario
 
 
 ```asm
+#-- Impresión de un entero INMEDIATO (constante)
+.macro PRINT_INT_BINI(%cte)
+  li a0, %cte
+  PRINT_INT_BIN
+.end_macro
+
+#-- Impresion de un entero en un registro
+.macro PRINT_INT_BINR(%reg)
+  mv a0, %reg
+  PRINT_INT_BIN
+.end_macro
 ```
 
 * **Programa de ejemplo**:
 
 
 ```asm
+	.include "so.s"
+	
+	.text
+	
+	#-- Acceso directo
+	li a0, 0xFF
+	PRINT_INT_BIN
+	PRINT_CHARI('\n')
+	
+	#-- Imprimir entero inmediato
+	PRINT_INT_BINI(1)
+	PRINT_CHARI('\n')
+	
+	#-- Imprimir entero en registro
+	li t1, 0x03
+	PRINT_INT_BINR(t1)
+	
+	#-- Terminar
+	EXIT
 ```
 
 * **Resultado**:
 
-![]()  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej15-1-print_int_bin.png)  
 
-🚧 TODO 🚧
 
 ### PRINT_STRING
+
+🚧 TODO 🚧
 
 * **Definiciones de las macros**:
 
