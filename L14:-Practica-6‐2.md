@@ -69,7 +69,16 @@
 
 # Introducción
 
-🚧 TODO 🚧
+La programación en ensamblador es **tediosa**. Para hacer cosas simples, como por ejemplo **llamar a una función** a la que se le pasan parámetros, es necesario utilizar **varias instrucciones**. Lo mismo ocurre cuando invocamos los **servicios del sistema operativo**: hay que utilizar múltiples instrucciones. Además, la mayoría de las veces estos mecanismos son repetitivos, y siempre se utilizan de la misma manera
+
+Para **simplificar estas tareas repetitivas**, y hacer más fácil la programación en ensamblador, aparece el concepto de **macros**, que también se utiliza en los lenguajes de alto nivel, como C o Rust por ejemplo
+
+Las macros **NO están definidas en la ISA del RISCV**, y por tanto es algo que dependen del ensamblador utilizado. Cada uno tiene su propia sintáxis, aunque las ideas son comunes para todos ellos. En esta sesión aprenderemos a crear y utilizar **macros en el simulador RARs**
+
+Las macros son una **extensión de las constantes**. Funcionan de manera similar, pero son más potentes. Cuando el ensamblador lee el identificador de una macro previamente difinida, la sustituye por el código en ella indicada. Es como si hiciese un "copy & paste". Con esto crea un nuevo programa en ensamblador, que es el que se convertirá en código máquina en una segunda pasada
+
+En esta sesión aprenderemos a utilizar mácros a partir de ejemplos, empezando por las más sencillas: las que NO tienen parámetros. Luego veremos las que tienen parámetros, y cómo con ellas podemos hacer cosas más útiles. Finalmente crearemos una biblioteca de macros en el fichero `so.s` para acceder a los servicios del sistema operativo
+
 
 # Macros sin parámetros
 
@@ -2391,7 +2400,10 @@ Realizar una pausa en milisegundos
 
 # Conclusiones
 
-🚧 TODO 🚧  
+Gracias a las macros, nuestros programas en ensamblador son ahora un poco más claros y concisos. Y también más legibles. Cada vez que haya patrones de código que se repiten, utilizamos una macro, como por ejemplo las llamadas a funciones a las que hay que pasar parámetros o la invocación de servicios del sistema operativo
+
+A partir de ahora, en las sessiones siguientes, siempre utilizaremos el fichero `so.s` para acceder al sistema operativo, donde se definen macros directas y específicas para utilizar los servicios más frecuentes
+
 
 # Ejercicios para practicar
 
