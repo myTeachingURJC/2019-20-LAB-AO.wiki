@@ -16,7 +16,9 @@ La comunicación de información entre el procesador y el exterior es lo que con
 
 La consola la estamos utilizando a través del **sistema operativo**. Pero... ¿Cómo se programa a bajo nivel? ¿Cómo funciona esta comunicación?. Esto es lo que aprenderemos en esta sesión
 
-La programación de la consola es un tema importantísimo, y que sobre todo se utiliza mucho cuando programamos **sistemas empotrados**, a bajo nivel
+La programación de la consola es un tema importantísimo, y que sobre todo se utiliza mucho cuando programamos **sistemas empotrados**, a bajo nivel. También nos sirve para entender cómo se implementa esta parte en un sistema operativo, y así entender cómo funciona todo desde cero
 
 🚧 TODO 🚧
+
+* Enlaces:
 
