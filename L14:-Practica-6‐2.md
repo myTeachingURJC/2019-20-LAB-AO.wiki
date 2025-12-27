@@ -3,7 +3,9 @@
 # L14: Macros
 
 * **Objetivos de la sesión**:  
-🚧 TODO 🚧
+  * Entender el concepto de macro
+  * Aprender a hacer macros con el RARs
+  * Realizar llamadas al sistema mediante macros
 
 # Contenido
 
