@@ -18,7 +18,10 @@ La consola la estamos utilizando a través del **sistema operativo**. Pero... ¿
 
 La programación de la consola es un tema importantísimo, y que sobre todo se utiliza mucho cuando programamos **sistemas empotrados**, a bajo nivel. También nos sirve para entender cómo se implementa esta parte en un sistema operativo, y así entender cómo funciona todo desde cero
 
+Si quieres entender la historia de los terminales, y cómo ha ido evolucionando, puedes encontrar más información en este enlace: [Sesión L1: Terminales: De la pluma al terminal](https://github.com/Obijuan/Learn-computers/wiki/Terminales)  
+
 🚧 TODO 🚧
 
-* Enlaces:
-
+# Enlaces
+🚧 TODO 🚧
+  * [Sesión L1: Terminales: De la pluma al terminal](https://github.com/Obijuan/Learn-computers/wiki/Terminales)  
