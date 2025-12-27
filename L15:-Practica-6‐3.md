@@ -24,6 +24,7 @@ Si quieres entender la historia de los terminales, y cómo ha ido evolucionando,
 * Terminal y comunicación serie
 * UART
 * Registros de control y estatus
+* Fichero tx-01.s
 
 # Enlaces
 🚧 TODO 🚧
