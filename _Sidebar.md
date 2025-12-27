@@ -35,7 +35,7 @@
 ### SESIONES ADICIONALES  
 
 [L13: RV32I: Resto de instrucciones](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L13:-Practica-6%E2%80%901)  
-[L14: Macros](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L14:-Practica-6%E2%80%902)🚧  
+[L14: Macros](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L14:-Practica-6%E2%80%902)  
 Entrada/Salida a bajo nivel  
 Los registros de estado y control (CSR)  
 Interrupciones y excepciones  
