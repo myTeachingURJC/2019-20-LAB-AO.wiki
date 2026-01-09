@@ -385,7 +385,7 @@ Si estamos trabajando con **bytes sin signo**, ampliamos el dato añadiendo 24-b
 
 #### Extensión del signo
 
-Si estamos trabajando con **bytes con signo**, esta operación de **ampliación** del tamaño se denomina **extensión del signo**. Hay que mirar el bit de signo del byte (el bit de mayor peso) y copiarlo en los bits de mayor peso hasta alcanzar el tamaño garnde.
+Si estamos trabajando con **bytes con signo**, esta operación de **ampliación** del tamaño se denomina **extensión del signo**. Hay que mirar el bit de signo del byte (el bit de mayor peso) y copiarlo en los bits de mayor peso hasta alcanzar el tamaño grande.
 
 En el ejemplo que hemos puesto, hay que **añadir 24-bits** a `1`, porque 0x80 es un número negativo (su bit de signo es `1`). El valor que representa es -128. Al extender el signo, el nuevo número que aparece sigue siendo el -128, aunque ahora tiene más bits
 
