@@ -51,7 +51,7 @@ Se deben implementar las siguientes funciones en un RV32I
 
 Finalmente, necesitamos un **programa principal** que imprima los números del 0 al 15 en hexadecimal, llamando a la función print_hex1(n). Cada número se imprime en una linea separada. Este es el resultado que debe aparecer en la consola al ejecutarlo:
 
-![](main.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2026-01-09-P3-GISAM/main.png)
 
 Se pide:
 
