@@ -188,7 +188,7 @@ print_hex1:
 
 * **Fichero main.s**
 
-El programa principal debe mostrar los números del 1 al 15, en hexadecimal, llamando a la función `print_hex1()`
+El programa principal debe mostrar los números del 1 al 15, en hexadecimal, llamando a la función `print_hex1()`. Basta con realizar un bucle del 0 al 15
 
 ```asm
 
