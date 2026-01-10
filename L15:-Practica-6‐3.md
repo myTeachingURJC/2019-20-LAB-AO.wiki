@@ -27,7 +27,7 @@ Si quieres entender la historia de los terminales, y cómo ha ido evolucionando,
 
 La comunicación más básica entre un **humano** y un computador es mediante **un terminal**. En los sistemas empotrados, que normalmente no incluyen pantalla ni teclado, utilizamos un terminal externo, que típicamente es otro ordenador, para escribir comandos a través del teclado y ver los resultados en la pantalla. Al teclado y la pantalla nos referimos también como **la consola**
 
-(Dibujo)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Terminal-01.svg)  
 
 El RARs incluye su propio terminal, la **consola simulada** que vemos en la parte inferior, y que hemos estado utilizando desde el principio. La manera de interactuar con esta consola es **a través del sistema operativo**
 
