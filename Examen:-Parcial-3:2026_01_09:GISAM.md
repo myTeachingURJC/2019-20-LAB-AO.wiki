@@ -71,23 +71,160 @@ Se pide:
 
 ## Solución
 
-* **Fichero so.s**
+* **Fichero hex_digit.s**
+
+La clave para la resolución de este apartado es **seguir al pie de la letra** los pasos indicados en el algoritmo.
+Como se trata de una función hoja (no llama a otras funciones), no hay que crear la pila ni almacenar la dirección de retorno
 
 ```asm
 
+	.text
+	
+	.global hex_digit
+#---------------------------------------
+#-- hex_digit(n)
+#--
+#-- Convertir un numero (0-15) a su digito
+#-- hexadecimal correspondiente '0'-'F'
+#--
+#-- Ejemplos: 
+#--    hex_digit(5) = '5'
+#--    hex_digit(10) = 'A'
+#--
+#-- ENTRADA:
+#--   - a0 (n): Numero a convertir (0<= n <=15)
+#--
+#-- SALIDA:
+#--   - a0: Caracter ASCII del digito correspondiente
+#------------------------------------------
+hex_digit:
+
+	#-- 1. Si n > 9, saltar al paso 4
+	#-- a0: Variable n
+	li t0, 9
+	bgt a0, t0, paso_4
+	
+	#-- 2. Calcular: dig = n + '0'
+	#-- t1 = Variable dig
+	addi t1, a0, '0'
+	
+	#-- 3. Saltar al paso 5
+	j paso_5
+	
+paso_4:
+	#-- 4. Calcular: dig = n - 10 + 'A'
+	#-- t1: Variable dig
+	#-- a0: Variable n
+	addi t1, a0, -10  #-- dig = n - 10
+	addi t1, t1, 'A'  #-- dig = n - 10 + 'A'
+
+paso_5:
+    #-- 5. Devolver dig
+    mv a0, t1
+	ret
 ```
 
-* **Fichero max.s**
+* **Fichero print_hex1.s**
+
+Se trata de una función intermedia. Por tanto hay que crear la pila para guardar la dirección de retorno. Luego hay que seguir los pasos indicados por el algoritmo (pseudocódigo) proporcionado
 
 ```asm
+	
+	.global print_hex1
+	
+	#-- Servicios del sistema operativo
+	.eqv PRINT_STRING 4
+	.eqv PRINT_CHAR 11
+	
+	.data
+prefijo_0x: .string "0x"
+	
+	.text
+#-----------------------------------------------------------------
+#-- print_hex1(n)
+#--
+#--  Imprimir un numero hexadecimal con el prefijo '0x'
+#--
+#-- ENTRADA:
+#--   - a0 (n): Numero hexadecimal (0-15) a imprimir
+#--
+#-- SALIDA:
+#--   - Ninguna. La funcion no devuelve ningun valor
+#----------------------------------------------------------------
+print_hex1:
 
+	#-- Crear la pila
+	addi sp, sp, -16
+	
+	#-- Guardar direccion de retorno
+	sw ra, 12(sp)
+
+	#-- Guardar a0 (n) en la pila para no perderlo
+	sw a0, 0(sp)
+
+	#-- Imprimir prefijo
+	la a0, prefijo_0x
+	li a7, PRINT_STRING
+	ecall
+	
+	#-- Recuperar a0 de la pila
+	lw a0, 0(sp)
+
+	#-- Convertir n a caracter
+	jal hex_digit
+	#-- a0: Caracter con el digito
+	
+	#-- Imprimir el digito hexadecimal
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Recuperar direccion de retorno
+	lw ra, 12(sp)
+
+	#-- Liberar la pila
+	addi sp, sp, 16
+	ret
 ```
 
-* **Fichero print_max.s**
+* **Fichero main.s**
+
+El programa principal debe mostrar los números del 1 al 15, en hexadecimal, llamando a la función `print_hex1()`
 
 ```asm
 
+	#-- Servicios del sistema operativo
+	#-- Deben estar aqui por ESPECIFICACIONES
+	.eqv EXIT 10
+	.eqv PRINT_CHAR 11
 
+	.text
+	
+	#-- Programa principal
+	#-- Imprimir los numeros del 1 al 15 en hexadecimal
+	
+	#-- Inicializar contador de numeros (s0)
+	li s0, 0
+	
+bucle:
+	#-- Imprimir numero actual
+	mv a0, s0
+	jal print_hex1
+	
+	#-- Imprimir salto de linea
+	li a0, '\n'
+	li a7, PRINT_CHAR
+	ecall
+	
+	#-- Incrementar contador
+	addi s0, s0, 1
+	
+	#-- Si contador <= 15, repetir bucle
+	li t0, 15
+	ble s0, t0, bucle
+	
+	#-- Terminar
+	li a7, EXIT
+	ecall
 ```
 
 ## Evaluación
