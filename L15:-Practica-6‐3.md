@@ -31,8 +31,7 @@ La comunicación más básica entre un **humano** y un computador es mediante **
 
 El RARs incluye su propio terminal, la **consola simulada** que vemos en la parte inferior, y que hemos estado utilizando desde el principio. La manera de interactuar con esta consola es **a través del sistema operativo**
 
-Lo que nos interesa ahora es estudiar los **mecanismos de bajo nivel** para comunicarnos con el terminal y poder tanto **enviar** información para mostrarla en la **pantalla** como **recibir** caracteres de las **teclas** pulsadas en el teclado
-
+Lo que nos interesa ahora es estudiar los **mecanismos de bajo nivel** para comunicarnos con el terminal y poder tanto **enviar** información para mostrarla en la **pantalla** como **recibir** caracteres de las **teclas** pulsadas en el teclado, sin utilizar el sistema operativo
 
 ## Puertos de salida
 
