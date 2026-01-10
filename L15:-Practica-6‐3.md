@@ -20,6 +20,8 @@ La programación de la consola es un tema importantísimo, y que sobre todo se u
 
 Si quieres entender la historia de los terminales, y cómo ha ido evolucionando, puedes encontrar más información en este enlace: [Sesión L1: Terminales: De la pluma al terminal](https://github.com/Obijuan/Learn-computers/wiki/Terminales)  
 
+# Comunicación serie asíncrona entre circuitos
+
 🚧 TODO 🚧
 * Terminal y comunicación serie
 * UART
