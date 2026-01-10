@@ -8,7 +8,7 @@
 # Contenido
 
 * [Introducción](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L15:-Practica-6%E2%80%903#introducci%C3%B3n)  
-* [Comunicación serie asíncrona entre circuitos](#comunicaci%C3%B3n-serie-as%C3%ADncrona-entre-circuitos)  
+* [Comunicación serie entre circuitos](#comunicaci%C3%B3n-serie-entre-circuitos)  
 
 🚧 TODO 🚧
 
@@ -22,7 +22,7 @@ La programación de la consola es un tema importantísimo, y que sobre todo se u
 
 Si quieres entender la historia de los terminales, y cómo ha ido evolucionando, puedes encontrar más información en este enlace: [Sesión L1: Terminales: De la pluma al terminal](https://github.com/Obijuan/Learn-computers/wiki/Terminales)  
 
-# Comunicación serie asíncrona entre circuitos
+# Comunicación serie entre circuitos
 
 🚧 TODO 🚧
 * Terminal y comunicación serie
