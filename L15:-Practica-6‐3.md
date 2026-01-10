@@ -8,7 +8,7 @@
 # Contenido
 
 * [Introducción](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L15:-Practica-6%E2%80%903#introducci%C3%B3n)  
-* [Comunicación serie entre circuitos](#comunicaci%C3%B3n-serie-entre-circuitos)  
+
 
 🚧 TODO 🚧
 
@@ -22,7 +22,30 @@ La programación de la consola es un tema importantísimo, y que sobre todo se u
 
 Si quieres entender la historia de los terminales, y cómo ha ido evolucionando, puedes encontrar más información en este enlace: [Sesión L1: Terminales: De la pluma al terminal](https://github.com/Obijuan/Learn-computers/wiki/Terminales)  
 
-# Comunicación serie entre circuitos
+# Comunicación con humanos: El terminal
+
+La comunicación más básica entre un **humano** y un computador es mediante **un terminal**. En los sistemas empotrados, que normalmente no incluyen pantalla ni teclado, utilizamos un terminal externo, que típicamente es otro ordenador, para escribir comandos a través del teclado y ver los resultados en la pantalla. Al teclado y la pantalla nos referimos también como **la consola**
+
+(Dibujo)  
+
+El RARs incluye su propio terminal, la **consola simulada** que vemos en la parte inferior, y que hemos estado utilizando desde el principio. La manera de interactuar con esta consola es **a través del sistema operativo**
+
+Lo que nos interesa ahora es estudiar los **mecanismos de bajo nivel** para comunicarnos con el terminal y poder tanto **enviar** información para mostrarla en la **pantalla** como **recibir** caracteres de las **teclas** pulsadas en el teclado
+
+
+## Puertos de salida
+
+En la sesión [L4](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L4:-Practica-2) aprendimos el mecanismo básico, a bajo nivel, para sacar información hacia el exterior del computador: mediante un **puerto de salida**. Físicamente hay unos **pines** asociados a este puerto, a los que podemos conectar **LEDS** o **Displays de 7 segmentos**. Desde nuestros programas estos puertos de salida son **direcciones de memoria**. Utilizando inistrucciones **store** escribimos en esas direcciones y la información sale hacia el exterior
+
+(Dibujo)
+
+🚧 TODO 🚧
+
+# TODO
+
+* Comunicación básica de salida: Puerto de salida. Leds y displays de 7 segmentos. Información en paralelo
+* Comunicación con humanos: la consola (pantalla y teclado). Historicamente se conectar a través de un Terminal
+* Transmisión de información del computador al terminal. Pin TX. La información se transmite en serie, por un único cable
 
 🚧 TODO 🚧
 * Terminal y comunicación serie
