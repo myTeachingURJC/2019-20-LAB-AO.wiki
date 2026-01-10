@@ -8,6 +8,7 @@
 # Contenido
 
 * [Introducción](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L15:-Practica-6%E2%80%903#introducci%C3%B3n)  
+* [Comunicación con humanos: El terminal](#comunicaci%C3%B3n-con-humanos-el-terminal)  
 
 
 🚧 TODO 🚧
