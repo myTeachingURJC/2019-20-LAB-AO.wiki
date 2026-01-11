@@ -54,8 +54,6 @@ Sin embargo, en la comunicación con el **terminal**, los bits se envían **en s
 
 # TODO
 
-* Comunicación básica de salida: Puerto de salida. Leds y displays de 7 segmentos. Información en paralelo
-* Comunicación con humanos: la consola (pantalla y teclado). Historicamente se conectar a través de un Terminal
 * Transmisión de información del computador al terminal. Pin TX. La información se transmite en serie, por un único cable
 
 🚧 TODO 🚧
