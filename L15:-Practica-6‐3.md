@@ -35,9 +35,17 @@ Lo que nos interesa ahora es estudiar los **mecanismos de bajo nivel** para comu
 
 ## Puertos de salida
 
-En la sesión [L4](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L4:-Practica-2) aprendimos el mecanismo básico, a bajo nivel, para sacar información hacia el exterior del computador: mediante un **puerto de salida**. Físicamente hay unos **pines** asociados a este puerto, a los que podemos conectar **LEDS** o **Displays de 7 segmentos**. Desde nuestros programas estos puertos de salida son **direcciones de memoria**. Utilizando inistrucciones **store** escribimos en esas direcciones y la información sale hacia el exterior
+En la sesión [L4](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L4:-Practica-2) aprendimos el mecanismo básico, a bajo nivel, para sacar información hacia el exterior del computador: mediante un **puerto de salida**. Físicamente hay unos **pines** asociados a este puerto, a los que podemos conectar **LEDS** o **Displays de 7 segmentos**.
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Terminal-02-leds-7seg.svg)  
+
+Desde nuestros programas estos puertos de salida son **direcciones de memoria**. Utilizando inistrucciones **store** escribimos en esas direcciones y la información sale hacia el exterior
+
+En los puertos de salida los bits salen **en paralelo**. Se utiliza **un cable por cada bit** para la conexión del dispositivo. Por ejemplo, para el caso del display de 7 segmento hay que tirar 8 cables
+
+Sin embargo, en la comunicación con el **terminal**, los bits se envían **en serie**
+
+## Salida en pantalla por el terminal
 
 🚧 TODO 🚧
 
