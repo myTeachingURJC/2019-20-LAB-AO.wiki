@@ -50,6 +50,10 @@ Sin embargo, en la comunicación con el **terminal**, los bits se envían **en s
 
 ## Salida en pantalla por el terminal
 
+Para mostrar información en la **pantalla del terminal**, el computador envía los caracteres (de 1 byte) mediante una **comunicación serie**. Los bits del carácter salen uno a uno, **en serie**, por un **pin especial de transmisión serie** que recibe el nombre de **TX**. A este pin se conecta un cable hacia el **pin RX** del terminal, que es por donde se reciben los bits. El terminal cada vez que recibe un carácter completo lo muestra en la pantalla
+
+(Dibujo)
+
 🚧 TODO 🚧
 
 # TODO
