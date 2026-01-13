@@ -61,6 +61,10 @@ Por contra la transmisión serie es **más lenta**. Se mide en **bits por segund
 
 ## Entrada por el teclado del terminal
 
+La entrada se implementa mediante otro **cable serie**, que llega al **pin RX** del computador. Es decir, que para el manejo de la entrada/salida por terminal necesitamos **2 cables**: un para transmitir del computador a la pantalla y otro para recbir los datos del teclado. En total se necesita que haya en el computador los **2 pines**: **TX** y **RX**
+
+Cada vez que el usuario aprieta una tecla, como por ejemplo la `A`, el terminal envía los bits correspondientes a su código ASCII hacia el computador
+
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Terminal-04-RX.svg)  
 
 🚧 TODO 🚧
