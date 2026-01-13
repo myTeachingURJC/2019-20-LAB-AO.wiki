@@ -61,11 +61,11 @@ Por contra la transmisión serie es **más lenta**. Se mide en **bits por segund
 
 ## Entrada por el teclado del terminal
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Terminal-04-RX.svg)  
+
 🚧 TODO 🚧
 
 # TODO
-
-* Transmisión de información del computador al terminal. Pin TX. La información se transmite en serie, por un único cable
 
 🚧 TODO 🚧
 * Terminal y comunicación serie
