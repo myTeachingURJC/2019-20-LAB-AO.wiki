@@ -97,12 +97,13 @@ La recepción de datos se realiza **leyendo** el **registro de recepción**. Cad
 
 Vemos cómo la transmisión y recepción es tan simple como ejecutar instrucciones de load o store. Sin embargo, no se pueden realizar en cualquier momento. Hay que esperar a que tanto el transmisor como el receptor estén listos, y esto lo sabemos leyendo la información disponible en el **registro de estado** (status)
 
+## Registro de estado
+
 🚧 TODO 🚧
 
 # TODO
 
 🚧 TODO 🚧
-* Registros de control y estatus
 * Fichero tx-01.s
 
 # Enlaces
