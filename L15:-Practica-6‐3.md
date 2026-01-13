@@ -106,6 +106,8 @@ Dde la misma manera, cuando el bit RXREADY está a `0`, significa que todavía n
 
 Dependiendo del fabricante, algunas UARTS tiene registros de estado separados, uno para el transmisor y otro para el receptor
 
+# Entrasa/salida a bajo nivel en el RARs
+
 🚧 TODO 🚧
 
 # TODO
