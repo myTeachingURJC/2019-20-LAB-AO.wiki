@@ -15,6 +15,7 @@
 * [La UART](#la-uart)  
   * [Registros de configuración](#registros-de-configuraci%C3%B3n)  
   * [Registro de transmisión y recepción (datos)](#registros-de-transmisi%C3%B3n-y-recepci%C3%B3n-datos)  
+  * [Registro de estado](#registro-de-estado)  
 
 
 
