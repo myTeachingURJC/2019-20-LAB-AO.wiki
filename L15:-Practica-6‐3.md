@@ -88,6 +88,14 @@ Los **parámetros típicos** de comunicación, usados por ejemplo en placas como
 * Bit de paridad: Ninguno
 * Velocidades típicas (en baudios): 1200, 2400, 9600 y 115200
 
+## Registros de transmisión y recepción (datos)
+
+Para realizar la transmisión de un byte hay que **escribirlo** en el **registro de transmisión**. Es decir, que para nosotros, como programadores, enviar un carácter a la pantalla es simplemente escribir en la dirección de memoria donde esté mapeado el registro de transmisión. Al hacerse esa escritura la UART comienza su transmisión. Esto llevará sus tiempo, porque la transmisión serie es lenta en comparación con la ejecución de instrucciones de la cpu
+
+La recepción de datos se realiza **leyendo** el **registro de recepción**. Cada vez que se recibe un dato se almacena en este registro, y lo leemos con una instrucción de store
+
+Vemos cómo la transmisión y recepción es tan simple como ejecutar instrucciones de load o store. Sin embargo, no se pueden realizar en cualquier momento. Hay que esperar a que tanto el transmisor como el receptor estén listos, y esto lo sabemos leyendo la información disponible en el **registro de estado** (status)
+
 🚧 TODO 🚧
 
 # TODO
