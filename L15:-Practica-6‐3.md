@@ -109,7 +109,11 @@ Dependiendo del fabricante, algunas UARTS tiene registros de estado separados, u
 
 # Entrada/salida a bajo nivel en el RARs
 
+El RARs incluye un simulador de entrada/salida a bajo nivel, que incluye una UART. Se llama **Keyboard and Display MMIO Simulador** y está disponible desde el menú **Tools**
+
 🚧 TODO 🚧
+
+(Pantallazo)  
 
 # TODO
 
