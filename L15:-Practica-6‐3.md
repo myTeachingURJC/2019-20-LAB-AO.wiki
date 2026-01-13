@@ -96,9 +96,15 @@ Para realizar la transmisión de un byte hay que **escribirlo** en el **registro
 
 La recepción de datos se realiza **leyendo** el **registro de recepción**. Cada vez que se recibe un dato se almacena en este registro, y lo leemos con una instrucción de store
 
-Vemos cómo la transmisión y recepción es tan simple como ejecutar instrucciones de load o store. Sin embargo, no se pueden realizar en cualquier momento. Hay que esperar a que tanto el transmisor como el receptor estén listos, y esto lo sabemos leyendo la información disponible en el **registro de estado** (status)
+Vemos cómo realizar la transmisión y recepción es tan simple como ejecutar instrucciones de **load** o **store**. Sin embargo, no se pueden realizar en cualquier momento. Hay que esperar a que tanto el transmisor como el receptor estén **listos**, y esto lo sabemos leyendo la información disponible en el **registro de estado** (status)
 
 ## Registro de estado
+
+El registro de estado contiene información sobre cómo se encuentran tanto el transmisor como el receptore. Típicamente este registro tiene esta información codificada en **2 bits**, que reciben nombres como **TXREADY** y **RXREADY**. Si el bit TXREADY se pone a `1`, significa que el transmisor está **listo para enviar**. Es decir, que ahora es cuando se puede escribir en el **registro de transmisión**. Al realizar esta escritura comienza una nueva transmisión y TXREADY se pone a 0 para indicar que **No está disponible**
+
+Dde la misma manera, cuando el bit RXREADY está a `0`, significa que todavía no se ha recibido un carácter, y por tanto que no se puede leer. Cuando RXREADY está a `1`, el carácter se ha recibido y ya podemos leer
+
+Dependiendo del fabricante, algunas UARTS tiene registros de estado separados, uno para el transmisor y otro para el receptor
 
 🚧 TODO 🚧
 
