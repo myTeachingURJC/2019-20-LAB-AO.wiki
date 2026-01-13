@@ -11,6 +11,7 @@
 * [Comunicación con humanos: El terminal](#comunicaci%C3%B3n-con-humanos-el-terminal)  
   * [Puertos de salida](#puertos-de-salida)  
   * [Salida en pantalla por el terminal](#salida-en-pantalla-por-el-terminal)  
+  * [Entrada por el teclado del terminal](#entrada-por-el-teclado-del-terminal)  
 
 
 
