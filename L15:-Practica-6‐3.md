@@ -76,6 +76,8 @@ La comunicación serie la realiza un chip denominado **UART** (Universal Asynchr
 
 Estos registros dependen de la UART en concreto que tenga cada computador, así como las direcciones de memoria. En los siguientes apartamos describimos los registros típicos
 
+## Registros de configuración
+
 🚧 TODO 🚧
 
 # TODO
