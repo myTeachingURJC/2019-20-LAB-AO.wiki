@@ -67,13 +67,19 @@ Cada vez que el usuario aprieta una tecla, como por ejemplo la `A`, el terminal 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Terminal-04-RX.svg)  
 
+# La UART
+
+La comunicación serie la realiza un chip denominado **UART** (Universal Asynchronous Receiver and Transmitter), que se encuentra **mapeado en la memoria**. La visión que tenemos de él como programadores, son una serie de **registros** mapeados en la memoria, que desempeñan funciones como configurar la comunicación, transmitir el dato, almacenar el estado de la uart, etc... 
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Uart-01-mapeo.svg)  
+
+Estos registros dependen de la UART en concreto que tenga cada computador, así como las direcciones de memoria. En los siguientes apartamos describimos los registros típicos
+
 🚧 TODO 🚧
 
 # TODO
 
 🚧 TODO 🚧
-* Terminal y comunicación serie
-* UART
 * Registros de control y estatus
 * Fichero tx-01.s
 
