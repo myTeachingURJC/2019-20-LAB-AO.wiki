@@ -24,7 +24,7 @@
 
 # Introducción
 
-La comunicación de información entre el procesador y el exterior es lo que conocemos como **Entrada/Salida**. La más importante es **la consola**, donde se muestra información al usuario en la **pantalla**, y este nos introduce información a través del **teclado**
+La comunicación de información entre el procesador y el **exterior** es lo que conocemos como **Entrada/Salida**. La más importante es **la consola**, donde se muestra información al usuario en la **pantalla**, y este nos introduce información a través del **teclado**
 
 La consola la estamos utilizando a través del **sistema operativo**. Pero... ¿Cómo se programa a bajo nivel? ¿Cómo funciona esta comunicación?. Esto es lo que aprenderemos en esta sesión
 
