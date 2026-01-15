@@ -46,7 +46,7 @@
 * [Macros y funciones](#macros-y-funciones)  
   * [Llamadas a funciones con macros](#llamadas-a-funciones-con-macros)  
   * [Macro vs funciones](#macro-vs-funciones)  
-* [Acceso al sistema operativo mediante macros: so.s](#acceso-al-sistema-operativo-mediante-macros-sos)  
+* [Acceso al sistema operativo mediante macros: so.h](#acceso-al-sistema-operativo-mediante-macros-soh)  
   * [Código de los servicios del sistema operativo](#c%C3%B3digo-de-los-servicios-del-sistema-operativo)  
   * [Macros de acceso directo a los servicios del sistema operativo](#macros-de-acceso-directo-a-los-servicios-del-sistema-operativo)  
   * [Macros específicas](#macros-espec%C3%ADficas)   
@@ -1614,7 +1614,7 @@ Las **macros** nos permite escribir menos líneas y ahorrar tiempo de desarrollo
 
 Las macros típicamente se usan para compactar 2 ó 3 líneas de ensamblador. Si tienen más instrucciones entonces tal vez no sea una buena macro
 
-# Acceso al Sistema operativo mediante macros: so.s
+# Acceso al Sistema operativo mediante macros: so.h
 
 Para aprender el uso de las macros hemos definidos macros que nos permiten llamar a los servicios del sistema operativo. Hemos partido del fichero `servicios.s` que contiene los códigos de los servicios en constantes y lo hemos ampliado con macros. Las diferenciamos mediante el prefijo `M_`
 
