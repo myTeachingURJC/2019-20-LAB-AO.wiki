@@ -1618,7 +1618,9 @@ Las macros típicamente se usan para compactar 2 ó 3 líneas de ensamblador. Si
 
 Para aprender el uso de las macros hemos definidos macros que nos permiten llamar a los servicios del sistema operativo. Hemos partido del fichero `servicios.s` que contiene los códigos de los servicios en constantes y lo hemos ampliado con macros. Las diferenciamos mediante el prefijo `M_`
 
-En esta sección vamos a definir el **acceso al sistema operativo desde 0**, utilizando **constantes** y **macros**. Estas nuevas definiciones están disponibles en el fichero `so.s`. Así podremos utilizar en nuestros programas el antiguo `servicios.s` o el nuevo `so.s` según nos convenga
+En esta sección vamos a definir el **acceso al sistema operativo desde 0**, utilizando **constantes** y **macros**. Estas nuevas definiciones están disponibles en el fichero `so.h`. Así podremos utilizar en nuestros programas el antiguo `servicios.s` o el nuevo `so.h` según nos convenga
+
+También se cambia la extensión del fichero de `.s` a `.h`. De esta forma podemos diferenciar los ficheros que contienen ensamblador de los que sólo tienen constantes y macros. Es la misma nomenclatura utilizada que en el lenguaje **C**: Se utiliza `.h` para especificar los archivos que se pueden incluir, y que contiene definiciones
 
 ## Código de los servicios del sistema operativo
 
