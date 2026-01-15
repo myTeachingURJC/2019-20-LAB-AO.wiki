@@ -59,7 +59,7 @@
     * [READ_CHAR](#read_char)  
     * [READ_STRING](#read_string)  
     * [SLEEP](#sleep)  
-  * [Fichero so.s completo](#fichero-sos-completo)  
+  * [Fichero so.h completo](#fichero-soh-completo)  
 * [Conclusiones](#conclusiones)  
 * [Ejercicios para practicar](#ejercicios-para-practicar)  
 * [Profesorado](#profesorado-1)  
@@ -77,7 +77,7 @@ Las macros **NO están definidas en la ISA del RISCV**, y por tanto es algo que 
 
 Las macros son una **extensión de las constantes**. Funcionan de manera similar, pero son más potentes. Cuando el ensamblador lee el identificador de una macro previamente difinida, la sustituye por el código en ella indicada. Es como si hiciese un "copy & paste". Con esto crea un nuevo programa en ensamblador, que es el que se convertirá en código máquina en una segunda pasada
 
-En esta sesión aprenderemos a utilizar mácros a partir de ejemplos, empezando por las más sencillas: las que NO tienen parámetros. Luego veremos las que tienen parámetros, y cómo con ellas podemos hacer cosas más útiles. Finalmente crearemos una biblioteca de macros en el fichero `so.s` para acceder a los servicios del sistema operativo
+En esta sesión aprenderemos a utilizar mácros a partir de ejemplos, empezando por las más sencillas: las que NO tienen parámetros. Luego veremos las que tienen parámetros, y cómo con ellas podemos hacer cosas más útiles. Finalmente crearemos una biblioteca de macros en el fichero `so.h` para acceder a los servicios del sistema operativo
 
 
 # Macros sin parámetros
@@ -1716,7 +1716,7 @@ En este programa se usan algunos servicios como ejemplo. Lo importante es ver qu
 
 ```asm
 
-	.include "so.s"
+	.include "so.h"
 	
 	.data
 msg:	.string "Mensaje de prueba\n"
@@ -1780,7 +1780,7 @@ Estas son las definiciones de las macros:
 * **Programa de ejemplo**:
 
 ```asm
-	.include "so.s"
+	.include "so.h"
 	
 	.text
 	
@@ -1834,7 +1834,7 @@ Estas son las definiciones de las macros:
 Este es un un programa de ejemplo para hacer las pruebas
 
 ```asm
-	.include "so.s"
+	.include "so.h"
 	
 	.text
 	
@@ -1886,7 +1886,7 @@ Impresión de un número entero en hexadecimal
 * **Programa de ejemplo**:
 
 ```asm
-	.include "so.s"
+	.include "so.h"
 	
 	.text
 	
@@ -1942,7 +1942,7 @@ Impresión de un número entero en binario
 
 
 ```asm
-	.include "so.s"
+	.include "so.h"
 	
 	.text
 	
@@ -2005,7 +2005,7 @@ Impresión de una cadena
 
 
 ```asm
-	.include "so.s"
+	.include "so.h"
 	
 	.data
 msg1:	.string "MSG1\n"
@@ -2048,7 +2048,7 @@ Lectura de un número entero introducido por el usuario. NO HAY MACROS específi
 * **Programa de ejemplo**:
 
 ```asm
-	.include "so.s"
+	.include "so.h"
 	
 	.text
 	
@@ -2087,7 +2087,7 @@ Lectura de un carácter introducido por el usuario. NO HAY MACROS específicas
 
 
 ```asm
-	.include "so.s"
+	.include "so.h"
 	
 	.text
 	
@@ -2138,7 +2138,7 @@ Leer una cadena introducida por el usuario
 
 
 ```asm
-	.include "so.s"
+	.include "so.h"
 	
 	.eqv MAX 20
 	
@@ -2203,7 +2203,7 @@ Realizar una pausa en milisegundos
 
 
 ```asm
-	.include "so.s"
+	.include "so.h"
 	
 	.text
 	
@@ -2229,7 +2229,7 @@ Realizar una pausa en milisegundos
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L14/Ej20-1-sleep.png)  
 
-## Fichero so.s completo
+## Fichero so.h completo
 
 ```asm
 # ===============================================
@@ -2404,7 +2404,7 @@ Realizar una pausa en milisegundos
 
 Gracias a las macros, nuestros programas en ensamblador son ahora un poco más claros y concisos. Y también más legibles. Cada vez que haya patrones de código que se repiten, utilizamos una macro, como por ejemplo las llamadas a funciones a las que hay que pasar parámetros o la invocación de servicios del sistema operativo
 
-A partir de ahora, en las sessiones siguientes, siempre utilizaremos el fichero `so.s` para acceder al sistema operativo, donde se definen macros directas y específicas para utilizar los servicios más frecuentes
+A partir de ahora, en las sessiones siguientes, siempre utilizaremos el fichero `so.h` para acceder al sistema operativo, donde se definen macros directas y específicas para utilizar los servicios más frecuentes
 
 
 # Ejercicios para practicar
