@@ -34,7 +34,7 @@ Se deben implementar las siguientes funciones en un RV32I
 
   Esta funcion se debe implementar siguiente este algoritmo:
 1. Si n > 9, saltar al paso 4
-2. Calcular: dig = n + '0	
+2. Calcular: dig = n + '0'	
 3. Saltar al paso 5
 4. Calcular: dig = n - 10 + 'A'
 5. Devolver dig y terminar
