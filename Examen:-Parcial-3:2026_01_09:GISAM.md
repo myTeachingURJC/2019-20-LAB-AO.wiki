@@ -35,9 +35,9 @@ Se deben implementar las siguientes funciones en un RV32I
   Esta funcion se debe implementar siguiente este algoritmo:
 
   1. Si n > 9, saltar al paso 4
-	2. Calcular: dig = n + '0	
-	3. Saltar al paso 5
-	4. Calcular: dig = n - 10 + 'A'
+  2. Calcular: dig = n + '0	
+  3. Saltar al paso 5
+  4. Calcular: dig = n - 10 + 'A'
   5. Devolver dig y terminar
 
 * Funcion **print_hex1(n)**: Recibe como parámetro de entrada un número entre 0 y 15 y lo imprime en hexadecimal, colocando el prefijo "0x" delante. Esta función NO retorna ningúna valor. Por ejemplo, print_hex1(5) imprime en la consola "0x5" y print_hex(10) imprime "0xA". NO se imprime ningún salto de línea al final
