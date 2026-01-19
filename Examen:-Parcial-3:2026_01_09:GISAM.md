@@ -252,11 +252,168 @@ La **evaluación** del programa se hace en **dos fases**:
 
 ### TEST automático
 
-🚧 TODO 🚧  
+Para comprobar la funcionalidad se utiliza la herramienta [Arquibot](https://github.com/Obijuan/arquibot), que son un conjunto de programas **python** que ejecutan el simulador RARS en línea de comando y comprueban el funcionamiento correcto del programa en ensamblador entregado por el estudiantado
+
+Para comprobar tu solución sigue estas instrucciones:
+
+1. **Descarga** este fichero: [arquibot-0.5.zip](https://github.com/user-attachments/files/24716771/arquibot-0.5.zip)  
+2. Crea un directorio donde se realizarán las pruebas. Por ejemplo Parcial3
+3. Pon en ese directorio el programa realizado. Ficheros `hex_digit.s`, `print_hex1.s` y `main.s`, o puedes bajarte los ficheros ya solucionados:  [hex_digit.s](hhttps://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2026-01-09-P3-GISAM/hex_digit.s), [print_hex1.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2026-01-09-P3-GISAM/print_hex1.s), [main.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2026-01-09-P3-GISAM/main.s)      
+4. Descomprime en ese directorio el fichero arquibot-0.5.zip
+
+La estructura queda así:
+```
+Parcial3/
+├── arquibot-0.5
+│   ├── 2026-01-09-hex_digit_SOL.s
+│   ├── 2026-01-09-hex_digit_TB.s
+│   ├── 2026-01-09-print_hex1_SOL.s
+│   ├── 2026-01-09-print_hex1_TB.s
+│   ├── arquibot
+│   │   ├── ansi.py
+│   │   ├── __pycache__
+│   │   │   ├── ansi.cpython-312.pyc
+│   │   │   ├── rars.cpython-312.pyc
+│   │   │   └── util.cpython-312.pyc
+│   │   ├── rars.py
+│   │   └── util.py
+│   ├── run1.py
+│   ├── run2.py
+│   ├── run3.py
+│   ├── so.h
+│   └── test.h
+├── hex_digit.s
+├── main.s
+└── print_hex1.s
+```
+
+Ejecutamos el script **run1.py**:
+
+```bash
+obijuan@JANEL:~/test/Parcial3/arquibot-0.5$ ./run1.py 
+────────────────────────────────────────
+ARQUI-BOT 0.5
+────────────────────────────────────────
+> 🤚 RARS no existe
+  > Descargando RARS
+  > OK! 
+
+> ☑️  RARS EXISTE
+> ✅️ 2026-01-09-hex_digit_TB.s existe
+> ✅️ ../hex_digit.s existe
+> Probando: 2026-01-09-hex_digit_TB.s
+> Ejecutando: java -jar rars1_6.jar x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13 x14 x15 x16 x17 x18 x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30 x31 nc me ic 10000 dump 0x10010000-0x10010100 HexText data.hex dump .text HexText text.hex 2026-01-09-hex_digit_TB.s ../hex_digit.s
+> ☑️  Hay segmento de datos
+> ✅️ Hay segmento de código
+  ──────── Salida en consola
+* hex_digit(5): OK
+* Convenio: OK
+* hex_digit(10): OK
+* Convenio: OK
+
+  ──────── Resultado
+> ✅️ Test 1 OK
+> ✅️ Test 2 OK
+> ✅️ Test convenio OK
+────────────────────────────────────────
+```
+
+Este script primero comprueba si en el directorio está el fichero rars_1.6.jar. Si no es así, lo baja del repositorio. A continuación analiza los ficheros del programa y muestra en la salida los resultados
+
+* Ejecutamos el script **run2.py**:
+
+```bash
+obijuan@JANEL:~/test/Parcial3/arquibot-0.5$ ./run2.py 
+────────────────────────────────────────
+ARQUI-BOT 0.5
+────────────────────────────────────────
+> ☑️  RARS EXISTE
+> ✅️ 2026-01-09-print_hex1_TB.s existe
+> ✅️ ../print_hex1.s existe
+> ✅️ 2026-01-09-hex_digit_SOL.s existe
+> Probando: 2026-01-09-print_hex1_TB.s
+> Ejecutando: java -jar rars1_6.jar x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13 x14 x15 x16 x17 x18 x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30 x31 nc me ic 10000 dump 0x10010000-0x10010100 HexText data.hex dump .text HexText text.hex 2026-01-09-print_hex1_TB.s ../print_hex1.s 2026-01-09-hex_digit_SOL.s
+> ☑️  Hay segmento de datos
+> ✅️ Hay segmento de código
+  ──────── Salida en consola
+0x5
+* Convenio: OK
+0xA
+* Convenio: OK
+
+  ──────── Resultado
+> ✅️ prueba 1 OK!
+> ✅️ prueba 2 OK!
+> ✅️ Uso correcto de registros estaticos
+> ✅️ PERFECTO!!
+  ──────── Comprobaciones finales
+> ✅️ Se termina con EXIT
+> Instrucciones totales: 242
+> Ciclos de ejecución: 269
+────────────────────────────────────────
+```
+
+* Ejecutamos el script **run3.py**
+
+```bash
+obijuan@JANEL:~/test/Parcial3/arquibot-0.5$ ./run3.py 
+────────────────────────────────────────
+ARQUI-BOT 0.5
+────────────────────────────────────────
+> ☑️  RARS EXISTE
+> ✅️ ../main.s existe
+> ✅️ 2026-01-09-hex_digit_SOL.s existe
+> ✅️ 2026-01-09-print_hex1_SOL.s existe
+> Probando: ../main.s
+> Ejecutando: java -jar rars1_6.jar x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13 x14 x15 x16 x17 x18 x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30 x31 nc me ic 10000 dump 0x10010000-0x10010100 HexText data.hex dump .text HexText text.hex ../main.s 2026-01-09-hex_digit_SOL.s 2026-01-09-print_hex1_SOL.s
+> ☑️  Hay segmento de datos
+> ✅️ Hay segmento de código
+  ──────── Salida en consola
+0x0
+0x1
+0x2
+0x3
+0x4
+0x5
+0x6
+0x7
+0x8
+0x9
+0xA
+0xB
+0xC
+0xD
+0xE
+0xF
+
+  ──────── Comprobando salida en consola
+0x0
+0x1
+0x2
+0x3
+0x4
+0x5
+0x6
+0x7
+0x8
+0x9
+0xA
+0xB
+0xC
+0xD
+0xE
+0xF
+
+> ✅️ ¡Salida exacta!
+  ──────── Comprobaciones finales
+> ✅️ Se termina con EXIT
+> Instrucciones totales: 53
+> Ciclos de ejecución: 770
+────────────────────────────────────────
+```
 
 
 # Autores
-
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
 ![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
@@ -267,6 +424,7 @@ La **evaluación** del programa se hace en **dos fases**:
 
 # Enlaces
 
+* [Arquitbot](https://github.com/Obijuan/arquibot)  
 * [Documentación de la ABI del RISCV](https://github.com/riscv/riscv-elf-psabi-doc/blob/master/riscv-elf.md)
 * [Simulador RARS, en github](https://github.com/TheThirdOne/rars)
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
