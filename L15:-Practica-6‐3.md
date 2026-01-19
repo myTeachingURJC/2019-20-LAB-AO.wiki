@@ -133,9 +133,12 @@ El transmisor es el que nos permite **enviar información a la consola**, y verl
 ### Ejemplo 1: Mostrar el bit TXRDY
 
 
-
 🚧 TODO 🚧
-
+* Puesta en marcha del periférico
+* Acceso a la uart mediante dirección base
+* Al apretar RESET en el periférico se enciende y se pone a uno el bit TXRDY
+* Ejemplo 2: Esperar a que se active el transmisor
+* Ejemplo 3: Envío de un carácter (putchar)  
 
 # TODO
 
