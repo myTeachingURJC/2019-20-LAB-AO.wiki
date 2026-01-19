@@ -18,6 +18,7 @@
   * [Registro de estado](#registro-de-estado)  
 * [Entrada/Salida a bajo nivel en el RARs](#entradasalida-a-bajo-nivel-en-el-rars)  
   * [La UART del RARs](#la-uart-del-rars)  
+  * [El transmisor](#el-transmisor)  
 
 
 
