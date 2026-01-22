@@ -286,7 +286,7 @@ Dentro de cada apartado se evalúan 2 aspectos: funcionalidad y código. Cada un
 
 ### Errata en el enunciado
 
-En el enunciado del examen proporcionado a través de aula virtual había una errata: Apartado **a**, especificación de la función **cadbin()**, en el **paso 3** del algoritmo dice: Paso 3: Si n > 128 salta al paso 6. Debería decir: Paso 3: Si n **>=** 128 salta al paso 6
+En el enunciado del examen proporcionado a través de aula virtual había una errata: Apartado **a**, especificación de la función **cadbin()**, en el **paso 3** del algoritmo dice: "Paso 3: Si n > 128 salta al paso 6". Debería decir: "Paso 3: Si **n >= 128** salta al paso 6"
 
 El test automático proporcionado está hecho para la versión correcta
 
