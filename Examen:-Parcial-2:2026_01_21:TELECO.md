@@ -57,12 +57,12 @@ Implementar las 2 siguientes funciones y el programa principal en ensamblador de
 
 * **Programa principal**. Debe imprimir los números binarios del 0 al 15, uno por línea, utilizando un bucle. En cada pasada del bucle debe llamar a la función print_bin() para imprimir el número correspondiente en binario. La implementación se debe realizar siguiente este pseudo-codigo:
 
-  1. Inicializar contador a 0. cont = 0
-  2. Cuando cont es 16, terminar
-  3. Llamar a la funcion print_bin(cont), para imprimir en binario el valor actual del contador
-  4. Imprimir un salto de linea
-  5. Incrementar contador
-  6. Repetir desde el punto 2
+1. Inicializar contador a 0. cont = 0
+2. Cuando cont es 16, terminar
+3. Llamar a la funcion print_bin(cont), para imprimir en binario el valor actual del contador
+4. Imprimir un salto de linea
+5. Incrementar contador
+6. Repetir desde el punto 2
 
 En este pantallazo se muestra su salida al ejecutarlo:
 
