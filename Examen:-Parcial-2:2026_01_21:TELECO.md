@@ -286,10 +286,15 @@ Dentro de cada apartado se evalúan 2 aspectos: funcionalidad y código. Cada un
 
 ### Errata en el enunciado
 
-En el enunciado del examen proporcionado a través de aula virtual había una errata: Apartado **a**, especificación de la función **cadbin()**, en el **paso 3** del algoritmo dice: `Paso 3: Si n > 128 salta al paso 6`. Debería decir: `* Paso 3: Si n >= 128 salta al paso 6`
+En el enunciado del examen proporcionado a través de aula virtual había una errata: Apartado **a**, especificación de la función **cadbin()**, en el **paso 3** del algoritmo dice: "Paso 3: Si n > 128 salta al paso 6". Debería decir: "Paso 3: Si n **>=** 128 salta al paso 6"
+
+El test automático proporcionado está hecho para la versión correcta
+
+En la corrección de problema se dan por buenas ambas posibilidades: **n > 128** y **n >= 128**, así como todos sus efectos derivados en la salida en la consola. En la corrección del apartado c (programa principal) no se tiene en cuenta la salida por consola. Sólo se evalúa la lógica del código
 
 ### TEST automático
 
+🚧 TODO 🚧
 
 # Autores
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
