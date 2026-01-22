@@ -2,7 +2,7 @@
 
 # Examen Parcial 3: 2026-01-21. Teleco
 
-* **Tiempo**: 50 minutos 
+* **Tiempo**: 1 hora
 * **Descripción**: Examen Parcial 3. Laboratorio. Grados de Telecomunicaciones
 * **Fecha**: 2026/Enero/21
 * **Temario**: Sesiones L9,L10,L11
