@@ -33,17 +33,17 @@ Implementar las 2 siguientes funciones y el programa principal en ensamblador de
 
   Esta función se debe implementar siguiendo **al pie de la letra** este algoritmo:
 	
-	* Paso 1: Inicializar el contador de digitos: cont=8
-	* Paso 2: Si cont es 0, saltar al paso 12 (fin) 
-	* Paso 3: Si n >= 128 salta al paso 6
-	* Paso 4: Almacenar el caracter '0' en la posicion actual de la cadena
-	* Paso 5: Saltar al paso 8
+  * Paso 1: Inicializar el contador de digitos: cont=8
+  * Paso 2: Si cont es 0, saltar al paso 12 (fin) 
+  * Paso 3: Si n >= 128 salta al paso 6
+  * Paso 4: Almacenar el caracter '0' en la posicion actual de la cadena
+  * Paso 5: Saltar al paso 8
   * Paso_6: Almacenar el caracter '1' en la posicion actual de la cadena (cad)
-	* Paso_7: n = n - 128
-	* Paso 8: Apuntar al siguiente caracter de la cadena (cad = cad + 1)
-	* Paso 9: n = n + n
+  * Paso_7: n = n - 128
+  * Paso 8: Apuntar al siguiente caracter de la cadena (cad = cad + 1)
+  * Paso 9: n = n + n
   * Paso 10: cont = cont - 1
-	* Paso 11: Saltar al paso 2
+  * Paso 11: Saltar al paso 2
   * Paso 12: Fin
 
 
