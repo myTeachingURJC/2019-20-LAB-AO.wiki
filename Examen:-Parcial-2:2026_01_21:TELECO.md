@@ -65,7 +65,7 @@ Implementar las 2 siguientes funciones y el programa principal en ensamblador de
 
 En este pantallazo se muestra su salida al ejecutarlo:
 
-![](main.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2026-01-21-P3-Teleco/main.png)
 
 
 Se pide:
@@ -90,25 +90,169 @@ Se pide:
 
 ```asm
 
+	.global cadbin
+#-------------------------------------------------------------
+#-- cadbin(cad, n): Convertir un entero a un binario cadena 
+#--
+#-- ENTRADAS:
+#--    a0 (cad): Puntero a la cadena donde depositar el numero
+#--    a1 (n): Numero a convertir a binario
+#--
+#-- SALIDAS:
+#-     Ninguna
+#-------------------------------------------------------------
+cadbin:    
+        
+    #-- Paso 1: Inicializar el contador de digitos: cont=8
+    li t0, 8  #-- t0: cont
+    
+    #-- Paso 2: Si cont es 0, saltar al paso 12 (fin) 
+paso_2:
+    beq t0, zero, paso_12
+    
+    # Paso 3: Si n >= 128 salta al paso 6
+    li t1, 128
+    bge a1, t1, paso_6
+    
+    # Paso 4: Almacenar el caracter '0' en la posicion actual de la cadena
+    li t1, '0'
+    sb t1, 0(a0)
+    
+    # Paso 5: Saltar al paso 8
+    j paso_8
+    
+    # Paso 6: Almacenar el caracter '1' en la posicion actual de la cadena (cad)
+paso_6:
+    li t1, '1'
+    sb t1, 0(a0)
+
+    # Paso 7: n = n - 128
+    addi a1, a1, -128
+    
+    # Paso 8: Apuntar al siguiente caracter de la cadena (cad = cad + 1)
+paso_8:
+    addi a0, a0, 1
+
+    # Paso 9: n = n + n
+    add a1, a1, a1
+    
+    # Paso 10: cont = cont - 1
+    addi t0, t0, -1
+    
+    # Paso 11: Saltar al paso 2
+    j paso_2
+    
+    #-- Paso 12: Fin
+paso_12:
+    ret
 ```
 
 * Fichero **print_bin.s**:
 
 ```asm
 
+	#-- Servicios del sistema operativo
+	.eqv EXIT 10
+	.eqv PRINT_STRING 4
+
+	.data
+	
+	 # Reserva en el segmento de datos una cadena (cad) con espacio para 10 caracteres
+cad:	.space 10  #-- (ESPECIFICACIONES)
+prefix: .string "0b"	
+	.text
+
+	.global print_bin
+#-----------------------------------------------------------------------
+#-- print_bin(n): Imprimir en la consola un numero binario de 8 bits
+#--
+#-- ENTRADAS:
+#--   a0 (n): Numero entero
+#-- 
+#-- SALIDAS:
+#--   Ninguna
+#------------------------------------------------------------------------
+print_bin:
+
+  #-- Como es una funcion intermedia, hay que crear la pila
+  #-- para guardar la direccion de retorno
+  addi sp, sp, -16
+  sw ra, 12(sp)
+
+  #-- Guardar los parametros
+  mv t0, a0  #-- a0: numero n
+  
+  # Imprimir el prefijo "0b"
+  la a0, prefix
+  li a7, PRINT_STRING
+  ecall 
+  
+  # Llamar a cadbin(cad, n) para obtener la cadena con el numero n convertido a binario
+  la a0, cad
+  mv a1, t0
+  jal cadbin
+  
+  # Imprimir la cadena cad llamando al servicio PRINT_STRING del sistema operativo
+  la a0, cad
+  li a7, PRINT_STRING
+  ecall
+  
+  #-- Recuperar direccion de retorno
+  #-- y liberar la pila
+  lw ra, 12(sp)
+  addi sp, sp, 16
+  
+  # Retornar
+  ret
 ```
 
 * Fichero **main.s**:
 
 ```asm
 
+	#-- Servicios del sistema operativo
+	.eqv EXIT 10
+	.eqv PRINT_CHAR 11
+
+	.text
+	
+#-----------------------------
+#-- Programa principal
+#-----------------------------	
+	
+  	# 1. Inicializar contador a 0. cont = 0
+  	li s0, 0
+  
+  bucle:
+  	# 2. Cuando cont es 16, terminar
+  	li t0, 16
+  	beq s0, t0, fin
+  	
+  	# 3. Llamar a la funcion print_bin(cont), para imprimir en binario el valor actual del contador
+  	mv a0, s0
+  	jal print_bin
+  	
+  	# 4. Imprimir un salto de linea
+  	li a0, '\n'
+  	li a7, PRINT_CHAR
+  	ecall
+  	
+  	# 5. Incrementar contador
+  	addi s0, s0, 1
+  	
+  	# 6. Repetir desde el punto 2	
+  	j bucle
+	
+fin:
+	li a7, EXIT
+	ecall
 ```
 
 ## Evaluación
 
-La **evaluación** del programa se hace en **dos fases**:
+Dentro de cada apartado se evalúan 2 aspectos: funcionalidad y código. Cada uno tiene asignado la mitad de la puntuación del enunciado
 
-* **Funcionalidad** (2.5 ptos): Se comprueba si el programa funciona, y si **cumple con las especificaciones** (Nombre del fichero correcto, ensablado sin errores, sin errores en tiempo de ejecución, resultado correcto, variables definidas en sus posiciones de memoria especificadas, etc). Esto se hace mediante un **script de test**, que automatiza el proceso. Se quitan puntos según los **errores** encontrados:
+* **Funcionalidad**: Se comprueba si la función/programa funciona, y si **cumple con las especificaciones** (Nombre del fichero correcto, ensablado sin errores, sin errores en tiempo de ejecución, resultado correcto, variables definidas en sus posiciones de memoria especificadas, etc). Esto se hace mediante un **script de test**, que automatiza el proceso. Se quitan puntos según los **errores** encontrados:
   * Violación de especificaciones: -0.5
   * Programa no ensambla: -0.5
   * Warning en el ensamblado (-0.5)
@@ -122,7 +266,7 @@ La **evaluación** del programa se hace en **dos fases**:
   * ...
 
 
-* **Código** (2.5 ptos): Se inspecciona visualmente cómo está hecho el código: código limpio, claro, con comentarios, instrucciones correctas, fallos de programación, etc... Se restan puntos por **errores** encontrados en el código:
+* **Código**: Se inspecciona visualmente cómo está hecho el código: código limpio, claro, con comentarios, instrucciones correctas, fallos de programación, etc... Se restan puntos por **errores** encontrados en el código:
   * Código sin sentido (-0.5): Se ha introducido una instrucción, o directiva, que no tiene relación con el enunciado y no se da una explicación explícita de porqué se ha puesto
   * Comentario contradictorio (-0.5): La instrucción hace una cosa, pero en los comentarios se indica otra distinta
   * Comentarios no coherentes (-0.5): Se indica algo en los comentarios que no tiene nada que ver con el código que se está escribiendo
@@ -141,7 +285,7 @@ La **evaluación** del programa se hace en **dos fases**:
 
 ### Errata en el enunciado
 
-
+En el enunciado del examen proporcionado a través de aula virtual había una errata: Apartado **a**, especificación de la función **cadbin()**, en el **paso 3** del algoritmo dice: `Paso 3: Si n > 128 salta al paso 6`. Debería decir: `* Paso 3: Si n >= 128 salta al paso 6`
 
 ### TEST automático
 
