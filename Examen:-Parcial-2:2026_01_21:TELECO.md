@@ -334,25 +334,25 @@ Parcial3/
 Ejecutamos el script **run1.py**:
 
 ```bash
-obijuan@JANEL:~/test/Parcial3/arquibot-0.5$ ./run1.py 
+obijuan@JANEL:~/Parcial3/arquibot-0.6$ ./run1.py 
 ────────────────────────────────────────
-ARQUI-BOT 0.5
+ARQUI-BOT 0.6
 ────────────────────────────────────────
 > 🤚 RARS no existe
   > Descargando RARS
   > OK! 
 
 > ☑️  RARS EXISTE
-> ✅️ 2026-01-09-hex_digit_TB.s existe
-> ✅️ ../hex_digit.s existe
-> Probando: 2026-01-09-hex_digit_TB.s
-> Ejecutando: java -jar rars1_6.jar x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13 x14 x15 x16 x17 x18 x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30 x31 nc me ic 10000 dump 0x10010000-0x10010100 HexText data.hex dump .text HexText text.hex 2026-01-09-hex_digit_TB.s ../hex_digit.s
+> ✅️ 2026-01-21-cadbin_TB.s existe
+> ✅️ ../cadbin.s existe
+> Probando: 2026-01-21-cadbin_TB.s
+> Ejecutando: java -jar rars1_6.jar x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13 x14 x15 x16 x17 x18 x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30 x31 nc me ic 10000 dump 0x10010000-0x10010100 HexText data.hex dump .text HexText text.hex 2026-01-21-cadbin_TB.s ../cadbin.s
 > ☑️  Hay segmento de datos
 > ✅️ Hay segmento de código
   ──────── Salida en consola
-* hex_digit(5): OK
+* cadbin(cad, 255): OK
 * Convenio: OK
-* hex_digit(10): OK
+* cadbin(cad, 2): OK
 * Convenio: OK
 
   ──────── Resultado
@@ -367,22 +367,22 @@ Este script primero comprueba si en el directorio está el fichero rars_1.6.jar.
 * Ejecutamos el script **run2.py**:
 
 ```bash
-obijuan@JANEL:~/test/Parcial3/arquibot-0.5$ ./run2.py 
+obijuan@JANEL:~/Parcial3/arquibot-0.6$ ./run2.py 
 ────────────────────────────────────────
-ARQUI-BOT 0.5
+ARQUI-BOT 0.6
 ────────────────────────────────────────
 > ☑️  RARS EXISTE
-> ✅️ 2026-01-09-print_hex1_TB.s existe
-> ✅️ ../print_hex1.s existe
-> ✅️ 2026-01-09-hex_digit_SOL.s existe
-> Probando: 2026-01-09-print_hex1_TB.s
-> Ejecutando: java -jar rars1_6.jar x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13 x14 x15 x16 x17 x18 x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30 x31 nc me ic 10000 dump 0x10010000-0x10010100 HexText data.hex dump .text HexText text.hex 2026-01-09-print_hex1_TB.s ../print_hex1.s 2026-01-09-hex_digit_SOL.s
+> ✅️ 2026-01-21-print_bin_TB.s existe
+> ✅️ ../print_bin.s existe
+> ✅️ 2026-01-21-cadbin_SOL.s existe
+> Probando: 2026-01-21-print_bin_TB.s
+> Ejecutando: java -jar rars1_6.jar x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13 x14 x15 x16 x17 x18 x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30 x31 nc me ic 10000 dump 0x10010000-0x10010100 HexText data.hex dump .text HexText text.hex 2026-01-21-print_bin_TB.s ../print_bin.s 2026-01-21-cadbin_SOL.s
 > ☑️  Hay segmento de datos
 > ✅️ Hay segmento de código
   ──────── Salida en consola
-0x5
+0b11111111
 * Convenio: OK
-0xA
+0b00000010
 * Convenio: OK
 
   ──────── Resultado
@@ -392,67 +392,67 @@ ARQUI-BOT 0.5
 > ✅️ PERFECTO!!
   ──────── Comprobaciones finales
 > ✅️ Se termina con EXIT
-> Instrucciones totales: 242
-> Ciclos de ejecución: 269
+> Instrucciones totales: 233
+> Ciclos de ejecución: 391
 ────────────────────────────────────────
 ```
 
 * Ejecutamos el script **run3.py**
 
 ```bash
-obijuan@JANEL:~/test/Parcial3/arquibot-0.5$ ./run3.py 
+obijuan@JANEL:~/Parcial3/arquibot-0.6$ ./run3.py 
 ────────────────────────────────────────
-ARQUI-BOT 0.5
+ARQUI-BOT 0.6
 ────────────────────────────────────────
 > ☑️  RARS EXISTE
 > ✅️ ../main.s existe
-> ✅️ 2026-01-09-hex_digit_SOL.s existe
-> ✅️ 2026-01-09-print_hex1_SOL.s existe
+> ✅️ 2026-01-21-print_bin_SOL.s existe
+> ✅️ 2026-01-21-cadbin_SOL.s existe
 > Probando: ../main.s
-> Ejecutando: java -jar rars1_6.jar x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13 x14 x15 x16 x17 x18 x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30 x31 nc me ic 10000 dump 0x10010000-0x10010100 HexText data.hex dump .text HexText text.hex ../main.s 2026-01-09-hex_digit_SOL.s 2026-01-09-print_hex1_SOL.s
+> Ejecutando: java -jar rars1_6.jar x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13 x14 x15 x16 x17 x18 x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30 x31 nc me ic 10000 dump 0x10010000-0x10010100 HexText data.hex dump .text HexText text.hex ../main.s 2026-01-21-print_bin_SOL.s 2026-01-21-cadbin_SOL.s
 > ☑️  Hay segmento de datos
 > ✅️ Hay segmento de código
   ──────── Salida en consola
-0x0
-0x1
-0x2
-0x3
-0x4
-0x5
-0x6
-0x7
-0x8
-0x9
-0xA
-0xB
-0xC
-0xD
-0xE
-0xF
+0b00000000
+0b00000001
+0b00000010
+0b00000011
+0b00000100
+0b00000101
+0b00000110
+0b00000111
+0b00001000
+0b00001001
+0b00001010
+0b00001011
+0b00001100
+0b00001101
+0b00001110
+0b00001111
 
   ──────── Comprobando salida en consola
-0x0
-0x1
-0x2
-0x3
-0x4
-0x5
-0x6
-0x7
-0x8
-0x9
-0xA
-0xB
-0xC
-0xD
-0xE
-0xF
+0b00000000
+0b00000001
+0b00000010
+0b00000011
+0b00000100
+0b00000101
+0b00000110
+0b00000111
+0b00001000
+0b00001001
+0b00001010
+0b00001011
+0b00001100
+0b00001101
+0b00001110
+0b00001111
 
 > ✅️ ¡Salida exacta!
   ──────── Comprobaciones finales
 > ✅️ Se termina con EXIT
-> Instrucciones totales: 53
-> Ciclos de ejecución: 770
+> Instrucciones totales: 45
+> Ciclos de ejecución: 1764
 ────────────────────────────────────────
 ```
 
