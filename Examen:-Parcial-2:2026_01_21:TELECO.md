@@ -308,11 +308,11 @@ Para comprobar tu solución sigue estas instrucciones:
 La estructura queda así:
 ```
 Parcial3/
-├── arquibot-0.5
-│   ├── 2026-01-09-hex_digit_SOL.s
-│   ├── 2026-01-09-hex_digit_TB.s
-│   ├── 2026-01-09-print_hex1_SOL.s
-│   ├── 2026-01-09-print_hex1_TB.s
+├── arquibot-0.6
+│   ├── 2026-01-21-cadbin_SOL.s
+│   ├── 2026-01-21-cadbin_TB.s
+│   ├── 2026-01-21-print_bin_SOL.s
+│   ├── 2026-01-21-print_bin_TB.s
 │   ├── arquibot
 │   │   ├── ansi.py
 │   │   ├── __pycache__
@@ -326,9 +326,9 @@ Parcial3/
 │   ├── run3.py
 │   ├── so.h
 │   └── test.h
-├── hex_digit.s
+├── cadbin.s
 ├── main.s
-└── print_hex1.s
+└── print_bin.s
 ```
 
 Ejecutamos el script **run1.py**:
