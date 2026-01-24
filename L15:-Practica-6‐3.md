@@ -136,6 +136,10 @@ Vamos a aprender a usar el transmisor mediante **ejemplos** graduales, en los qu
 
 En este primer ejemplo ponemos en marcha la UART. Lazamos el **Keyboard and Display MMIO Simulador** y pinchamos en el botón **Connect to Programm**. En ese momento todos los registros del periférico ya están disponibles en el mapa de memoria
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/rars-io-04-connect.png)  
+
+Al conectarse el botón cambia y muestra el mensaje **Disconnect from program**. Así es como dejaremos la ventana durante la ejecución de todos los ejemplos
+
 (imagen)  
 
 El primer programa lo vamos a usar para monitorizar el **registro de control** del transmisor. 
