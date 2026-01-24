@@ -26,6 +26,7 @@
 
 
 
+
 🚧 TODO 🚧
 
 # Introducción
@@ -492,7 +493,9 @@ wait_tx:
 
 Este es el **resultado** tras su ejecución:
 
-(pantallazo)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex04-1-run.png)  
+
+Comprobamos que efectivametne el bit de READY se pone a 0 y luego a 1. Es decir, que queda listo para enviar otro carácter
 
 🚧 TODO 🚧
 
