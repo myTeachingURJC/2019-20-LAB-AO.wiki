@@ -201,6 +201,15 @@ bucle:
 
 Lo ensamblamos y lo ejecutamos. Observamos que inicialmente el **registro de estado está a 0**
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex01-1-run.png)  
+
+Esto es debido a que al compilar e iniciar un programa, el RARs pone a 0 todas las posiciones de memoria, incluidas las de los periféricos mapeados. Para que la UART comience con su **funcionamiento normal** hay que apretar el botón de **RESET** del periférico.
+
+(Dibujo)  
+
+
+ En ese momento observamos cómo el registro de control se **pone a 1**, indicando que el transmisor está listo para enviar datos
+
 
 
 
