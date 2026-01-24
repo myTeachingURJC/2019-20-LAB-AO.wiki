@@ -407,6 +407,13 @@ En esta **animación** se muestra el proceso:
 
 ### Ejemplo 4: Envío de un carácter a la pantalla y comprobación del bit de READY
 
+En este ejemplo vamos a terminar de entender el funcionamiento del **bit READY del transmisor**. Tras una escribura en el **registro de datos**, el bit READY se pone a **0** porque el transmisor **está ocupa** con la transmisión del carácter. Transcurridos unos ciclos (5 por defecto), se supone que el carácter ya se ha enviado y por tanto el transmisor está de nuevo listo para transmitir el siguiente. Por elllo del bit READY se pone a **1**
+
+La moraleja es que el bit de READY se pone automáticamente a **1** transcurridos unos ciclos tras la escritura en el registro de datos. Esto ocurre así salvo al comienzo, que permanece a `0` indefinidamente hasta que se inicializa la UART. En el hardware real ocurre lo mismo. Hasta que no se inicializa la UART los bits del registro de control y estado no están activos
+
+(programa)  
+(pantallazo)  
+
 🚧 TODO 🚧
 
 # TODO
