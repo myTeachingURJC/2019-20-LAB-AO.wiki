@@ -226,7 +226,7 @@ En este ejemplo se implementa un bucle que está constantemente leyendo el bit T
 
 Esta técnica se denomina **espera activa**. La CPU se queda **bloqueada** en este bucle, y no puede hacer nada más, hasta que el transmisor esté disponbile
 
-Este es el programa completo:
+Este es el **programa completo**:
 
 ```asm
 #-------------------------------------------------------
