@@ -209,15 +209,12 @@ Esto es debido a que al compilar e iniciar un programa, el RARs pone a 0 todas l
 
  En ese momento observamos cómo el registro de control se **pone a 1**, indicando que el transmisor está listo para enviar datos
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex01-3-run2.png)  
 
-
-
+### Ejemplo 2: Esperar a que el transmisor esté disponible
 
 🚧 TODO 🚧
-* Puesta en marcha del periférico
-* Acceso a la uart mediante dirección base
-* Al apretar RESET en el periférico se enciende y se pone a uno el bit TXRDY
-* Ejemplo 2: Esperar a que se active el transmisor
+
 * Ejemplo 3: Envío de un carácter (putchar)  
 
 # TODO
