@@ -497,6 +497,8 @@ Este es el **resultado** tras su ejecución:
 
 Comprobamos que efectivametne el bit de READY se pone a 0 y luego a 1. Es decir, que queda listo para enviar otro carácter
 
+### Ejemplo 5: Envío de dos caracteres
+
 🚧 TODO 🚧
 
 # TODO
