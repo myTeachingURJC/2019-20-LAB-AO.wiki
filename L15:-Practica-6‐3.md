@@ -390,12 +390,25 @@ wait_tx:
 	EXIT
 ```
 
+Al ejecutar el ejemplo, el programa se queda esperando a que se active la UART, igual que en el ejemplo anterior:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex03-1-run.png)  
+
+Pulsamos en **RESET** para inicializar la UART. En ese momento se activa el **bit TX_READY** y se transmite el carácter **A**:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex03-2-run.png)  
+
+El carácter aparece en la pantalla y por último se termina
+
+En esta **animación** se muestra el proceso:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex03-3-run3.gif)  
+
 🚧 TODO 🚧
 
 # TODO
 
 🚧 TODO 🚧
-* Fichero tx-01.s
 
 # Enlaces
 🚧 TODO 🚧
