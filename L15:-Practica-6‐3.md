@@ -130,8 +130,15 @@ La **UART** del simulador RARs disponde de un **transmisor** y un **receptor** *
 
 El transmisor es el que nos permite **enviar información a la consola**, y verla en la pantalla. Para enviar un byte lo primero que hay que hacer es comprobar si el transmisor está listo. Esto se hace comprobando el bit **TXRDY** (transmisor listo) del **registro de control del transmisor**, que se encuentra en la dirección **0xFFFF0008**. Una vez que este bit se **pone a 1**, ya podemos escribir el byte a enviar en el **registro de datos del transmisor**, en la dirección **0xFFFF000C**
 
+Vamos a aprender a usar el transmisor mediante **ejemplos** graduales, en los que se van introduciendo los conceptos y las ideas poco a poco
+
 ### Ejemplo 1: Mostrar el bit TXRDY
 
+En este primer ejemplo ponemos en marcha la UART. Lazamos el **Keyboard and Display MMIO Simulador** y pinchamos en el botón **Connect to Programm**. En ese momento todos los registros del periférico ya están disponibles en el mapa de memoria
+
+(imagen)  
+
+El primer programa lo vamos a usar para monitorizar el **registro de control** del transmisor. 
 
 🚧 TODO 🚧
 * Puesta en marcha del periférico
