@@ -20,6 +20,7 @@
   * [La UART del RARs](#la-uart-del-rars)  
   * [El transmisor](#el-transmisor)  
     * [Ejemplo 1: Mostrar el bit TXRDY](#ejemplo-1-mostrar-el-bit-txrdy)  
+    * [Ejemplo 2: Esperar a que el transmisor esté disponible](#ejemplo-2-esperar-a-que-el-transmisor-est%C3%A9-disponible)  
 
 
 
