@@ -615,11 +615,15 @@ Este es el **resultado** tras la ejecución:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex05-1-run.png)  
 
+### Ejemplo 6: putchar(): envío de caracteres individuales
+
 🚧 TODO 🚧
 
 # TODO
 
 🚧 TODO 🚧
+
+
 
 # Enlaces
 🚧 TODO 🚧
