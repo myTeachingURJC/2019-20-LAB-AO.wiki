@@ -142,7 +142,67 @@ Al conectarse el botón cambia y muestra el mensaje **Disconnect from program**.
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/rars-io-05-connect.png)  
 
-El primer programa lo vamos a usar para monitorizar el **registro de control** del transmisor
+El primer programa lo vamos a usar para monitorizar el **registro de control** del transmisor. Lo primero es definir las direcciones de interés. Definimos la dirección base de la UART en la constante **UART_BASE**, y el desplazamiento relativo del registro de control del transmisor **TX_CTRL**
+
+```asm
+  #--- Direccion base de la UART
+  .eqv UART_BASE 0xFFFF0000
+	
+  #------ Offset de los registros
+  #-- Registro de control del transmisor
+  .eqv TX_CTRL 0x08
+```
+
+Usamos el **registro S0** para almacenar esta dirección base. Para leer el registro de control usamos esta instrucción: `lw t0, TX_CTRL(s0)`. Mediante un bucle infinito leemos este registro **cada segundo** y lo imprimimos en la consola. Usamos las **macros** definidas en la sesión anterior. Este es el **programa completo**:
+
+```asm
+#-------------------------------------------------------
+#--  Pruebas del transmisor de la UART del RARs
+#--  Se muestra el registro de control del transmisor  
+#--
+#--  La información se muestra en la consola original
+#--  del RARs, cada segundo. El programa no termina nunca
+#--  Es necesario detenerlo manualmente
+#-------------------------------------------------------
+
+
+	#-- Servicios del sistema operativo
+	.include "so.h"
+	
+	#--- Direccion base de la UART
+	.eqv UART_BASE 0xFFFF0000
+	
+	#------ Offset de los registros
+	#-- Registro de control del transmisor
+	.eqv TX_CTRL 0x08
+	
+	
+	.text
+	
+	#-- Direccion de acceso a la uart
+	li s0, UART_BASE
+	
+	#-- Bucle infinito
+bucle:
+	#-- Leer el registro de control del transmisor
+	lw t0, TX_CTRL(s0)
+	
+	#-- Imprimir su valor en la consola, 
+	#-- a través del sistema operativo
+	PRINT_INTR(t0)
+	PRINT_CHARI('\n')
+	
+	#-- Esperar un segundo
+	SLEEPI(1000)
+	
+	#-- Repetir
+	j bucle
+```
+
+Lo ensamblamos y lo ejecutamos. Observamos que inicialmente el **registro de estado está a 0**
+
+
+
 
 🚧 TODO 🚧
 * Puesta en marcha del periférico
