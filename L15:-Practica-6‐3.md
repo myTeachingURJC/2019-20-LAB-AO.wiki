@@ -500,6 +500,121 @@ Comprobamos que efectivametne el bit de READY se pone a 0 y luego a 1. Es decir,
 
 ### Ejemplo 5: Envío de dos caracteres
 
+En este ejemplo se envían dos caracteres a la pantalla a través de la UART: 'A' y 'B'. Como hay que **esperar** dos veces a que el bit de **READY** del transmisor se ponga a **1**, definimos las función **uart_wait_tx_ready()** que hace justamente eso: 
+
+```asm
+#--------------------------------------------------------------
+#-- uart_wait_tx_ready()
+#--
+#-- Esperar hasta que el bit READY del transmisor
+#-- se ponga a 1
+#--
+#-- El registro gp debe contener la direccion base de la uart
+#--------------------------------------------------------------
+uart_wait_tx_ready:
+
+wait_tx:
+	#-- Leer el registro de control del transmisor
+	lw t0, TX_CTRL(gp)
+	
+	#-- Aislar el bit TX_READY
+	andi t0, t0, TX_READY
+	
+	#-- Si el bit es 0, el transmisor no esta listo
+	#-- repetimos la accion hasta que se ponga a 1
+	beq t0, zero, wait_tx
+
+	#-- Trasmisor listo!
+	ret
+```
+
+La dirección base de la uart es algo que se debería pasar como parámetro, pero **para simplificar**, supondremos que se encuentra en el **registro gp**
+
+Para enciar el primer carácter llamamos primero a `uart_wait_tx_ready()`, luego se escribe `A` en el registro de datos, despúes se vuelve a llamar a `uart_wait_tx_ready()` y se escribe nuevamente en el registro de datos
+
+Para garantizar que el segundo carácter llega correctamente a la pantalla, realizamos una tercera llamada a `uart_wait_tx_ready()`. Esto nos garantiza que se ha terminado de enviar y que por tanto podemos salir del programa con seguridad (y ya no hace falta utilizar las instrucciones **nop**)
+
+Este es el **programa completo**
+
+```asm
+#-------------------------------------------------------
+#--  Pruebas del transmisor de la UART del RARs
+#--  Envío de dos caracteres seguidos
+#-------------------------------------------------------
+
+	#-- Servicios del sistema operativo
+	.include "so.h"
+	
+	#--- Direccion base de la UART
+	.eqv UART_BASE 0xFFFF0000
+	
+	#---------- Offset de los registros
+	#----- Registro de control del transmisor
+	.eqv TX_CTRL 0x08
+	
+	#-- Registro de DATOS del transmisor
+	.eqv TX_DATA 0x0C
+	
+	#-- Máscaras de acceso a los bits
+	#-- Bit Ready del transmisor
+	.eqv TX_READY 0x01  
+	
+	.text
+	
+	#-- Direccion de acceso a la uart
+	li gp, UART_BASE
+	
+	PRINT_STRINGI("Esperando al transmisor...")
+	
+	#----- Envio del primer caracter
+	#-- Esperar a que el transmisor este listo
+	jal uart_wait_tx_ready
+	
+	#-- para enviar un carácter
+	li t0, 'A'
+	sw t0, TX_DATA(gp)
+	
+	#---- Envío del segundo caracter
+	jal uart_wait_tx_ready
+	li t0, 'B'
+	sw t0, TX_DATA(gp)
+	
+	#--- Esperar hasta que se envie el segundo caracter
+	jal uart_wait_tx_ready
+	
+	#-- Terminar
+	EXIT
+	
+	
+#--------------------------------------------------------------
+#-- uart_wait_tx_ready()
+#--
+#-- Esperar hasta que el bit READY del transmisor
+#-- se ponga a 1
+#--
+#-- El registro gp debe contener la direccion base de la uart
+#--------------------------------------------------------------
+uart_wait_tx_ready:
+
+wait_tx:
+	#-- Leer el registro de control del transmisor
+	lw t0, TX_CTRL(gp)
+	
+	#-- Aislar el bit TX_READY
+	andi t0, t0, TX_READY
+	
+	#-- Si el bit es 0, el transmisor no esta listo
+	#-- repetimos la accion hasta que se ponga a 1
+	beq t0, zero, wait_tx
+
+	#-- Trasmisor listo!
+	ret
+```
+
+Este es el **resultado** tras la ejecución:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex05-1-run.png)  
+
 🚧 TODO 🚧
 
 # TODO
