@@ -21,6 +21,7 @@
   * [El transmisor](#el-transmisor)  
     * [Ejemplo 1: Mostrar el bit TXRDY](#ejemplo-1-mostrar-el-bit-txrdy)  
     * [Ejemplo 2: Esperar a que el transmisor esté disponible](#ejemplo-2-esperar-a-que-el-transmisor-est%C3%A9-disponible)  
+    * [Ejemplo 3: Envío de un carácter a la pantalla](#ejemplo-3-env%C3%ADo-de-un-car%C3%A1cter-a-la-pantalla)  
 
 
 
