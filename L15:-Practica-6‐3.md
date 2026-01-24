@@ -292,7 +292,7 @@ Para **arrancar la UART** es necesario apretar el **botón de RESET** del panel 
 
 En esta **animación** se muestra el proceso completo:
 
-(Animación)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex02-3-run3.gif)  
 
 🚧 TODO 🚧
 
