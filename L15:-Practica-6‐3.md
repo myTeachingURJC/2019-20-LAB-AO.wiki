@@ -140,9 +140,9 @@ En este primer ejemplo ponemos en marcha la UART. Lazamos el **Keyboard and Disp
 
 Al conectarse el botón cambia y muestra el mensaje **Disconnect from program**. Así es como dejaremos la ventana durante la ejecución de todos los ejemplos
 
-(imagen)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/rars-io-05-connect.png)  
 
-El primer programa lo vamos a usar para monitorizar el **registro de control** del transmisor. 
+El primer programa lo vamos a usar para monitorizar el **registro de control** del transmisor
 
 🚧 TODO 🚧
 * Puesta en marcha del periférico
