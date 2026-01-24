@@ -294,9 +294,9 @@ En esta **animación** se muestra el proceso completo:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex02-3-run3.gif)  
 
-🚧 TODO 🚧
+### Ejemplo 3: Envío de un carácter a la pantalla
 
-* Ejemplo 3: Envío de un carácter (putchar)  
+🚧 TODO 🚧
 
 # TODO
 
