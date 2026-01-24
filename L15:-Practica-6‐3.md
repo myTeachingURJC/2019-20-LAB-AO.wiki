@@ -404,6 +404,8 @@ En esta **animación** se muestra el proceso:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex03-3-run3.gif)  
 
+### Ejemplo 4: Envío de un carácter a la pantalla y comprobación del bit de READY
+
 🚧 TODO 🚧
 
 # TODO
