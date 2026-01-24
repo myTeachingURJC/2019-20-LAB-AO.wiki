@@ -24,6 +24,7 @@
     * [Ejemplo 3: Envío de un carácter a la pantalla](#ejemplo-3-env%C3%ADo-de-un-car%C3%A1cter-a-la-pantalla)  
     * [Ejemplo 4: Envío de un carácter a la pantalla y comprobación del bit de READY](#ejemplo-4-env%C3%ADo-de-un-car%C3%A1cter-a-la-pantalla-y-comprobaci%C3%B3n-del-bit-de-ready)   
     * [Ejemplo 5: Envío de dos caracteres](#ejemplo-5-env%C3%ADo-de-dos-caracteres)  
+    * [Ejemplo 6: putchar(): envío de caracteres individuales](#ejemplo-6-putchar-env%C3%ADo-de-caracteres-individuales)  
 
 
 
