@@ -128,7 +128,7 @@ La **UART** del simulador RARs disponde de un **transmisor** y un **receptor** *
 
 ## El transmisor
 
-El transmisor es el que nos permite **enviar información a la consola**, y verla en la pantalla. Para enviar un byte lo primero que hay que hacer es comprobar si el transmisor está listo. Esto se hace comprobando el bit **TXREADY** del **registro de control del transmisor**, que se encuentra en la dirección **0xFFFF0008**. Una vez que este bit se **pone a 1**, ya podemos escribir el byte a enviar en el **registro de datos del transmisor**, en la dirección **0xFFFF000C**
+El transmisor es el que nos permite **enviar información a la consola**, y verla en la pantalla. Para enviar un byte lo primero que hay que hacer es comprobar si el transmisor está listo. Esto se hace comprobando el bit **TXRDY** (transmisor listo) del **registro de control del transmisor**, que se encuentra en la dirección **0xFFFF0008**. Una vez que este bit se **pone a 1**, ya podemos escribir el byte a enviar en el **registro de datos del transmisor**, en la dirección **0xFFFF000C**
 
 ### Ejemplo 1: Mostrar el bit TXRDY
 
