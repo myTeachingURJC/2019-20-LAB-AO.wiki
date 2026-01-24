@@ -407,11 +407,91 @@ En esta **animación** se muestra el proceso:
 
 ### Ejemplo 4: Envío de un carácter a la pantalla y comprobación del bit de READY
 
-En este ejemplo vamos a terminar de entender el funcionamiento del **bit READY del transmisor**. Tras una escribura en el **registro de datos**, el bit READY se pone a **0** porque el transmisor **está ocupa** con la transmisión del carácter. Transcurridos unos ciclos (5 por defecto), se supone que el carácter ya se ha enviado y por tanto el transmisor está de nuevo listo para transmitir el siguiente. Por elllo del bit READY se pone a **1**
+En este ejemplo vamos a terminar de entender el funcionamiento del **bit READY del transmisor**. Tras una escribura en el **registro de datos**, el bit READY se pone a **0** porque el transmisor **está ocupado** con la transmisión del carácter. Transcurridos unos ciclos (5 por defecto),  el carácter ya se ha enviado y por tanto el transmisor está de nuevo listo para transmitir el siguiente. Por elllo del bit READY se pone a **1**
 
-La moraleja es que el bit de READY se pone automáticamente a **1** transcurridos unos ciclos tras la escritura en el registro de datos. Esto ocurre así salvo al comienzo, que permanece a `0` indefinidamente hasta que se inicializa la UART. En el hardware real ocurre lo mismo. Hasta que no se inicializa la UART los bits del registro de control y estado no están activos
+En este ejemplo se envía el carácter 'A' a la pantalla (una vez que la UART se ha inicializado) y justo tras la escritura del carácter se lee el bit de READY. Su valor es de 0. Luego se espera unos ciclos y se vuelve a leer el bit, comprobándose que efectivamente su valor vuelve a 1
 
-(programa)  
+```asm
+#-------------------------------------------------------
+#--  Pruebas del transmisor de la UART del RARs
+#--  Envío de un carácter y lectura del bit de READY
+#--  para comprobar su evolucion
+#-------------------------------------------------------
+
+
+	#-- Servicios del sistema operativo
+	.include "so.h"
+	
+	#--- Direccion base de la UART
+	.eqv UART_BASE 0xFFFF0000
+	
+	#---------- Offset de los registros
+	#----- Registro de control del transmisor
+	.eqv TX_CTRL 0x08
+	
+	#-- Registro de DATOS del transmisor
+	.eqv TX_DATA 0x0C
+	
+	#-- Máscaras de acceso a los bits
+	#-- Bit Ready del transmisor
+	.eqv TX_READY 0x01  
+	
+	.text
+	
+	#-- Direccion de acceso a la uart
+	li s0, UART_BASE
+	
+	PRINT_STRINGI("Esperando al transmisor...")
+	
+	#-- Esperar a que el transmisor este listo
+wait_tx:
+	#-- Leer el registro de control del transmisor
+	lw t0, TX_CTRL(s0)
+	
+	#-- Aislar el bit TX_READY
+	andi t0, t0, TX_READY
+	
+	#-- Si el bit es 0, el transmisor no esta listo
+	#-- repetimos la accion hasta que se ponga a 1
+	beq t0, zero, wait_tx
+	
+	#-- El transmisor está listo!!! 
+	#-- Escribir en el registro de datos del transmisor
+	#-- para enviar un carácter
+	li t0, 'A'
+	sw t0, TX_DATA(s0)
+	
+	#--- Ahora vamos a comprobar el funcionamiento del bit READY
+	#--- Nada mas escribir un caracter el transmisor esta OCUPADO
+	#-- Leer el bit READY
+	lw t0, TX_CTRL(s0)
+	
+	#-- Imprimir el bit READy
+	PRINT_CHARI('\n')
+	PRINT_INTR(t0)
+	PRINT_CHARI('\n')
+	
+	#-- Esperar un tiempo
+	nop
+	nop
+	nop
+	nop
+	nop
+	
+	#-- Transcurrido un tiempo, el carácter se termina de transmitir,
+	#-- se imprime en la pantall. El bit de READY se pone a 1 para
+	#-- indicar que ya está listo de nuevo
+	#-- Volver a imprimir el bit READY
+	lw t0, TX_CTRL(s0)
+	PRINT_INTR(t0)
+	PRINT_CHARI('\n')
+	
+	#-- Terminar
+	EXIT
+```
+
+Este es el **resultado** tras su ejecución:
+
 (pantallazo)  
 
 🚧 TODO 🚧
