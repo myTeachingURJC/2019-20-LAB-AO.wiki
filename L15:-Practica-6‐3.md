@@ -769,6 +769,8 @@ En esta **animación** se muestra la mecánica que hay que realizar para volver 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex06-2-run2.gif)  
 
+## El receptor
+
 🚧 TODO 🚧
 
 # TODO
