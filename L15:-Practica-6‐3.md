@@ -918,7 +918,9 @@ Pinchamos en el panel inferior del simulador de teclado y pantalla para seleccio
 
 En esta **animación** se muestra el proceso completo:
 
-![]()  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex08-3-run.gif)  
+
+### Ejemplo 9: Recepción de un carácter
 
 
 🚧 TODO 🚧
