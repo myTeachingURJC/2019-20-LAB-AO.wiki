@@ -1011,10 +1011,7 @@ Al ejecutar el ejemplo, el programa se queda esperando a recibir el carácter, i
 
 En esta **animación** se muestra el proceso:
 
-![]()  
-
-🚧 TODO 🚧
-
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex09-2-run.gif)  
 
 
 
