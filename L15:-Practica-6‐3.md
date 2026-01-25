@@ -779,6 +779,61 @@ Igual que con el transmisor, vamos a aprender a usar el receptor mediante **ejem
 
 ### Ejemplo 7: Mostrar el bit RXRDY
 
+Comenzamos monitorizando el **registro de control** del receptor. Lo primero es definir las direcciones de interés mediante constantes. El offset para el registro de control del receptor es **0**. Uamos la constante **RX_CTRL**
+
+```asm
+  #--- Direccion base de la UART
+  .eqv UART_BASE 0xFFFF0000
+	
+  #---------- Offset de los registros
+  #----- Registro de control del receptor
+  .eqv RX_CTRL 0x00
+```
+
+Usamos el **registro gp** para almacenar la dirección base de la UART. Para leer el registro de control usamos esta instrucción: `lw t0, RX_CTRL(g0)`. Mediante un bucle infinito leemos este registro **cada segundo** y lo imprimimos en la consola. Usamos las **macros** definidas en la sesión anterior. Este es el **programa completo**:
+
+```asm
+#-------------------------------------------------------
+#--  Pruebas del receptor de la UART del RARs
+#--  Se muestra el registro de control del receptor 
+#--
+#--  La información se muestra en la consola original
+#--  del RARs, cada segundo. El programa no termina nunca
+#--  Es necesario detenerlo manualmente
+#-------------------------------------------------------
+
+	#-- Servicios del sistema operativo
+	.include "so.h"
+	
+	#--- Direccion base de la UART
+	.eqv UART_BASE 0xFFFF0000
+	
+	#---------- Offset de los registros
+	#----- Registro de control del receptor
+	.eqv RX_CTRL 0x00
+	
+	.text
+	
+	#-- Direccion de acceso a la uart
+	li gp, UART_BASE
+	
+	#-- Bucle infinito
+bucle:
+	#-- Leer el registro de control del receptor
+	lw t0, RX_CTRL(gp)
+	
+	#-- Imprimir su valor en la consola, 
+	#-- a través del sistema operativo
+	PRINT_INTR(t0)
+	PRINT_CHARI('\n')
+	
+	#-- Esperar un segundo
+	SLEEPI(1000)
+	
+	#-- Repetir
+	j bucle
+```
+
 🚧 TODO 🚧
 
 # TODO
