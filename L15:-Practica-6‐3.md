@@ -834,6 +834,10 @@ bucle:
 	j bucle
 ```
 
+Ensamblamos el ejemplo y lo ejecutamos. Observamos que en la consola el registro de control vale **0**. Esto nos indica que **NO SE HA RECIBIDO** ningún carácter
+
+(pantalla)
+
 🚧 TODO 🚧
 
 # TODO
