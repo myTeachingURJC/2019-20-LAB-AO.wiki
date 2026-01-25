@@ -756,7 +756,7 @@ putchar:
 	ret
 ```
 
-Este es el **resutlado** al ejecutarlo:
+Este es el **resultado** al ejecutarlo:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex06-1-run.png)  
 
