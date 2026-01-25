@@ -836,7 +836,11 @@ bucle:
 
 Ensamblamos el ejemplo y lo ejecutamos. Observamos que en la consola el registro de control vale **0**. Esto nos indica que **NO SE HA RECIBIDO** ningún carácter
 
-(pantalla)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex07-1-run.png)  
+
+Ahora apretamos una tecla, por ejeplo la `a`. Al hacelo la vemos en el **panel inferior** de la ventana del simulador de teclado y pantalla. También comprobamos que el registro de control tiene ahora el valor **1** para indicarnos que ya hay un carácter recibido, listo para leerse
+
+(pantalla)  
 
 🚧 TODO 🚧
 
