@@ -845,6 +845,84 @@ Ahora apretamos una tecla, por ejeplo la `a`. Al hacelo la vemos en el **panel i
 
 ### Ejemplo 8: Esperar a que llegue un carácter
 
+Para recibir un carácter primero tenemos que esperar a que se active el **bit de READY** del receptor. Se encuentra en el **bit 0** del **registro de control** del receptor. Para leer este carácter definimos la **máscara RX_READY**:
+
+```asm
+  #-- Máscaras de acceso a los bits
+  #-- Bit Ready del receptor
+ .eqv RX_READY 0x01   
+```
+
+En este ejemplo se implementa un bucle que está constantemente leyendo el bit RX_READY. Mientras su valor sea 0, se sigue esperando. Pero en cuanto se pone a **1** se termina el bucle. Es decir, usamos la tecnica de la **espera activa**. La CPU no hace nada hasta que no se reciba el carácter. Esto también recibe el nombre de **espera bloqueante**
+
+Este es el **programa completo**:
+
+```asm
+#-------------------------------------------------------
+#--  Pruebas del receptor de la UART del RARs
+#--  Esperar a que se reciba un caracter por la UART
+#--  En cuanto se recibe se termina el programa
+#-------------------------------------------------------
+
+	#-- Servicios del sistema operativo
+	.include "so.h"
+	
+	#--- Direccion base de la UART
+	.eqv UART_BASE 0xFFFF0000
+	
+	#---------- Offset de los registros
+	#----- Registro de control del receptor
+	.eqv RX_CTRL 0x00
+	
+	#-- Máscaras de acceso a los bits
+	#-- Bit Ready del receptor
+	.eqv RX_READY 0x01  
+	
+	
+	.text
+	
+	#-- Direccion de acceso a la uart
+	li gp, UART_BASE
+	
+	PRINT_STRINGI("Esperando caracter...")
+	
+	#-- Esperar a que el receptor este listo
+	#-- Es decir, que reciba una tecla
+wait_rx:
+	#-- Leer el registro de control del transmisor
+	lw t0, RX_CTRL(gp)
+	
+	#-- Aislar el bit RX_READY
+	andi t0, t0, RX_READY
+	
+	#-- Si el bit es 0, no se ha recibido ningun caracter
+	#-- (el receptor NO está listo)
+	#-- repetimos la accion hasta que se ponga a 1
+	beq t0, zero, wait_rx
+	
+	#-- Caracter recibido!!! 
+	PRINT_STRINGI("\n")
+	PRINT_STRINGI("Caracter RECIBIDO!\n")
+
+	#-- Terminar	
+	EXIT
+```
+
+Ejecutamos el programa. Se imprime el mensaje "Esperando caracter..." y se queda esperando
+
+🚧 TODO 🚧
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex02-1-run1.png)  
+
+Para **arrancar la UART** es necesario apretar el **botón de RESET** del panel **Keyboard and Display MMIO Simulador**, como hemos visto antes. Al hacerlo el **bit TX_READY se pone a 1**, el programa lo detecta, imprime el mensaje en la consola y termina
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex02-2-run2.png)  
+
+En esta **animación** se muestra el proceso completo:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex02-3-run3.gif)  
+
+
 🚧 TODO 🚧
 
 # TODO
