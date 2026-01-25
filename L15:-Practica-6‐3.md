@@ -618,7 +618,7 @@ Este es el **resultado** tras la ejecución:
 
 ### Ejemplo 6: putchar(): envío de caracteres individuales
 
-Ahora que ya sabemos cómo enviar caracteres, es el momento de **encapsular este código** en su propia función: **putchar()**. Recibe como parámetro el carácter a enviar, y finaliza cuando se ha escrito en el registro de datos. Esta función no sólo nos permite reutilizar código y hacerlo más fácil de usar, sino que **define un nuevo nivel de abstracción**
+Ahora que ya sabemos cómo enviar caracteres, es el momento de **encapsular este código** en su propia función: **putchar()**. Recibe como parámetro el **carácter a enviar**, y finaliza cuando se ha escrito en el **registro de datos del transmisor**. Esta función no sólo nos permite reutilizar código y hacerlo más fácil de usar, sino que **define un nuevo nivel de abstracción**
 
 La función **putchar()** contiene el conocimiento, a bajo nivel, para imprimir un carácter en la pantalla. Las funciones que se escriban por encima, y que llamen a *putchar()*, **NO CONOCEN los detalles** de cómo se imprime el carácter en la pantalla. Da igual si hay una UART, o si se usa un sistema operativo
 
