@@ -767,7 +767,7 @@ En esta **animación** se muestra la mecánica que hay que realizar para volver 
 3. Ejecutar el botón de Play para ejecutar de nuevo el programa
 4. Apretar RESET en el simulador de teclado y pantalla para inicializar la UART
 
-(Animacion)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex06-2-run2.gif)  
 
 🚧 TODO 🚧
 
