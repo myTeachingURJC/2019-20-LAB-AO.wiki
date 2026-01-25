@@ -1005,17 +1005,18 @@ wait_rx:
 	EXIT
 ```
 
-Al ejecutar el ejemplo, el programa se queda esperando a recibir el carácter, igual que en el ejemplo anterior. Apretamos, por ejemplo, el carácter `a`. Se imprime el mensaje *Caracter RECIBIDO: a*
+Al ejecutar el ejemplo, el programa se queda esperando a recibir el carácter, igual que en el ejemplo anterior. Apretamos, por ejemplo, el carácter `a`. Se imprime el mensaje *Caracter RECIBIDO: a* y se termina
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex09-1-run.png)  
+
+En esta **animación** se muestra el proceso:
+
+![]()  
 
 🚧 TODO 🚧
 
 
 
-El carácter aparece en la pantalla y por último se termina
-
-En esta **animación** se muestra el proceso:
-
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex03-3-run3.gif)  
 
 🚧 TODO 🚧
 
