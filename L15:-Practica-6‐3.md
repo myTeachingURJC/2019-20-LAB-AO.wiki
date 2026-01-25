@@ -910,17 +910,15 @@ wait_rx:
 
 Ejecutamos el programa. Se imprime el mensaje "Esperando caracter..." y se queda esperando
 
-🚧 TODO 🚧
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex08-1-run.png)  
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex02-1-run1.png)  
+Pinchamos en el panel inferior del simulador de teclado y pantalla para seleccionarlo y apretamos, por ejemplo, la tecla `a`. En ese momento se activa el bit **RXREAY** y la espera acaba. Se imprime el mensaje "Carácter RECIBIDO!"
 
-Para **arrancar la UART** es necesario apretar el **botón de RESET** del panel **Keyboard and Display MMIO Simulador**, como hemos visto antes. Al hacerlo el **bit TX_READY se pone a 1**, el programa lo detecta, imprime el mensaje en la consola y termina
-
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex02-2-run2.png)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex08-2-run.png)  
 
 En esta **animación** se muestra el proceso completo:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex02-3-run3.gif)  
+![]()  
 
 
 🚧 TODO 🚧
