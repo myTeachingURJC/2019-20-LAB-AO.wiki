@@ -765,7 +765,7 @@ En esta **animación** se muestra la mecánica que hay que realizar para volver 
 1. Apretar RESET en el simulador del teclado y pantalla, para que se borre la pantalla
 2. Hacer reset del RARS
 3. Ejecutar el botón de Play para ejecutar de nuevo el programa
-4. Apretar RESET en el simulador de teclado y pantall para inicializar la UART
+4. Apretar RESET en el simulador de teclado y pantalla para inicializar la UART
 
 (Animacion)  
 
