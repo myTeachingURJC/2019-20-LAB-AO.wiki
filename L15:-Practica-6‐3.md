@@ -618,6 +618,157 @@ Este es el **resultado** tras la ejecución:
 
 ### Ejemplo 6: putchar(): envío de caracteres individuales
 
+Ahora que ya sabemos cómo enviar caracteres, es el momento de encapsular este código en su propia función: **putchar()**. Recibe como parámetro el carácter a enviar, y finaliza cuando se ha escrito en el registro de datos. Esta función no sólo nos permite reutilizar código y hacerlo más fácil de usar, sino que **define un nuevo nivel de abstracción**
+
+La función **putchar()** contiene el conocimiento, a bajo nivel, para imprimir un carácter en la pantalla. Las funciones que se escriban por encima, y que llamen a *putchar()*, **NO CONOCEN los detalles** de cómo se imprime el carácter en la pantalla. Da igual si hay una UART, o si se usa un sistema operativo
+
+Por ello, podemos tener diferentes funciones **putchar()** asociados a cada sistema de entrada. Habrá una *putchar()* para realizar E/S con la UART. Pero podemos crear otra *putchar()* que usa el servicio PRINT_CHAR del sistema operativo de RARS. En cualquier caso, esto es algo que es **INDIFERENTE** para las funciones de nivel superior. Decimos que hemos hecho **ABSTRACCION** de los detalles
+
+Esta es la implementación de **putchar()** a bajo nivel, usando la UART. Seguimos suponiendo que la dirección base de la UART está situada en el registro `gp`
+
+```asm
+#---------------------------------------------------------------
+#-- putchar(c): Imprimir un caracter
+#--
+#-- ENTRADA:
+#--   - a0 (c): Carácter a imprimir
+#--
+#-- El registro gp debe contener la direccion base de la uart
+#---------------------------------------------------------------
+putchar:
+
+	#-- Crear la pila y guardar la direccion de retorno
+	addi sp, sp, -16
+	sw ra, 12(sp)
+	
+	#-- Esperar a que el transmisor esté listo
+	jal uart_wait_tx_ready
+	
+	#-- Escribir el caracter en el registro de datos
+	sw a0, TX_DATA(gp)
+	
+	#-- Recuperar la dirección de retorno y liberar la pila
+	lw ra, 12(sp)
+	addi sp, sp, 16
+	ret
+```
+
+En el siguiente programa de ejemplo se imprime la palabra `HOLA` llamando 4 veces a *putchar()*. Este es el programa completo:
+
+```asm
+#-------------------------------------------------------
+#--  Pruebas del transmisor de la UART del RARs
+#--  Envío de caracteres individuales mediante la
+#--  funcion putchar()
+#-------------------------------------------------------
+
+	#-- Servicios del sistema operativo
+	.include "so.h"
+	
+	#--- Direccion base de la UART
+	.eqv UART_BASE 0xFFFF0000
+	
+	#---------- Offset de los registros
+	#----- Registro de control del transmisor
+	.eqv TX_CTRL 0x08
+	
+	#-- Registro de DATOS del transmisor
+	.eqv TX_DATA 0x0C
+	
+	#-- Máscaras de acceso a los bits
+	#-- Bit Ready del transmisor
+	.eqv TX_READY 0x01  
+	
+	.text
+	
+	#-- Direccion de acceso a la uart
+	li gp, UART_BASE
+	
+	PRINT_STRINGI("Esperando al transmisor...")
+	
+	#----- Enviar caracteres individuales
+	li a0, 'H'
+	jal putchar
+	
+	li a0, 'O'
+	jal putchar
+	
+	li a0, 'L'
+	jal putchar
+	
+	li a0, 'A'
+	jal putchar
+	
+	#--- Esperar hasta que se envie el ultimo caracter
+	jal uart_wait_tx_ready
+	
+	#-- Terminar
+	EXIT
+	
+	
+#--------------------------------------------------------------
+#-- uart_wait_tx_ready()
+#--
+#-- Esperar hasta que el bit READY del transmisor
+#-- se ponga a 1
+#--
+#-- El registro gp debe contener la direccion base de la uart
+#--------------------------------------------------------------
+uart_wait_tx_ready:
+
+wait_tx:
+	#-- Leer el registro de control del transmisor
+	lw t0, TX_CTRL(gp)
+	
+	#-- Aislar el bit TX_READY
+	andi t0, t0, TX_READY
+	
+	#-- Si el bit es 0, el transmisor no esta listo
+	#-- repetimos la accion hasta que se ponga a 1
+	beq t0, zero, wait_tx
+
+	#-- Trasmisor listo!
+	ret
+	
+#---------------------------------------------------------------
+#-- putchar(c): Imprimir un caracter
+#--
+#-- ENTRADA:
+#--   - a0 (c): Carácter a imprimir
+#--
+#-- El registro gp debe contener la direccion base de la uart
+#---------------------------------------------------------------
+putchar:
+
+	#-- Crear la pila y guardar la direccion de retorno
+	addi sp, sp, -16
+	sw ra, 12(sp)
+	
+	#-- Esperar a que el transmisor esté listo
+	jal uart_wait_tx_ready
+	
+	#-- Escribir el caracter en el registro de datos
+	sw a0, TX_DATA(gp)
+	
+	#-- Recuperar la dirección de retorno y liberar la pila
+	lw ra, 12(sp)
+	addi sp, sp, 16
+	ret
+```
+
+Este es el resutlado al ejecutarlo:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex06-1-run.png)  
+
+En esta **animación** se muestra la mecánica que hay que realizar para volver a ejecutarlos. Hay que seguir estos pasos:
+
+1. Apretar RESET en el simulador del teclado y pantalla, para que se borre la pantalla
+2. Hacer reset del RARS
+3. Ejecutar el botón de Play para ejecutar de nuevo el programa
+4. Apretar RESET en el simulador de teclado y pantall para inicializar la UART
+
+(Animacion)  
+
 🚧 TODO 🚧
 
 # TODO
