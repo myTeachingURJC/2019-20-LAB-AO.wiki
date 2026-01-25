@@ -31,6 +31,7 @@
     * [Ejemplo 9: Recepción de un carácter](#ejemplo-9-recepci%C3%B3n-de-un-car%C3%A1cter)  
     * [Ejemplo 10: Función keypressed(): Tecla pulsada](#ejemplo-10-funci%C3%B3n-keypressed-tecla-pulsada)  
     * [Ejemplo 11: Función uart_wait_rx(): Esperando una tecla](#ejemplo-11-funci%C3%B3n-uart_wait_rx-esperando-una-tecla)  
+    * [Ejemplo 12: La función getchar()](#ejemplo-12-la-funci%C3%B3n-getchar-leyendo-una-tecla)  
 
 
 
