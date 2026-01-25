@@ -653,7 +653,7 @@ putchar:
 	ret
 ```
 
-En el siguiente programa de ejemplo se imprime la palabra `HOLA` llamando 4 veces a *putchar()*. Este es el programa completo:
+En el siguiente programa de ejemplo se imprime la palabra `HOLA` llamando 4 veces a *putchar()*. Este es el **programa completo**:
 
 ```asm
 #-------------------------------------------------------
