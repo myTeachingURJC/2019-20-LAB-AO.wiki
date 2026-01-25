@@ -1267,6 +1267,8 @@ keypressed:
 
 El resultado es el mismo que el ejemplo 9
 
+### Ejemplo 12: La función getchar(): Leyendo una tecla
+
 🚧 TODO 🚧
 
 # TODO
