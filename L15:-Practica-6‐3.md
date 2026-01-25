@@ -1016,6 +1016,31 @@ En esta **animación** se muestra el proceso:
 
 ### Ejemplo 10: Función keypressed(): Tecla pulsada
 
+Para comprobar si se ha pulsado una tecla hay que leer el bit **RX_READY**. Este comportamiento lo encapsulamos en la función **Keypressed()**, que devuelve `1` si se ha pulsado una tecla y `0` en caso contrario
+
+```asm
+#-------------------------------------------------------
+#-- keypressed()
+#--   Detectar si hay una tecla pulsada
+#--
+#-- SALIDA:
+#--   0: Tecla no pulsada
+#--   1: Tecla pulsada
+#--
+#-- Se supone que el registro gp contiene la direccion
+#--   base de la UART
+#------------------------------------------------------
+keypressed:
+
+	#-- Leer el registro de control del transmisor
+	lw a0, RX_CTRL(gp)
+	
+	#-- Quedarse solo con el bit 0
+	andi a0, a0, RX_READY
+	
+	#-- y devolverlo
+	ret
+```
 
 🚧 TODO 🚧
 
