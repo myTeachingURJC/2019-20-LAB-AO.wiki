@@ -27,6 +27,7 @@
     * [Ejemplo 6: putchar(): envío de caracteres individuales](#ejemplo-6-putchar-env%C3%ADo-de-caracteres-individuales)  
   * [El receptor](#el-receptor)  
     * [Ejemplo 7: Mostrar el bit RXRDY](#ejemplo-7-mostrar-el-bit-rxrdy)  
+    * [Ejemplo 8: Esperar a que llegue un carácter](#ejemplo-8-esperar-a-que-llegue-un-car%C3%A1cter)  
 
 
 
