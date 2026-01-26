@@ -1443,7 +1443,7 @@ Este es el resultado cuando el usuario aprieta las teclas `a` y luego `b`:
 
 En esta **animación** se muestra el funcionamiento:
 
-(Animacion)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex12-2-run.gif)  
 
 🚧 TODO 🚧
 
