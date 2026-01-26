@@ -1439,7 +1439,7 @@ keypressed:
 
 Este es el resultado cuando el usuario aprieta las teclas `a` y luego `b`:
 
-(Pantallazo)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex12-1-run.png)  
 
 En esta **animación** se muestra el funcionamiento:
 
