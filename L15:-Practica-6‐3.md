@@ -1454,7 +1454,7 @@ Pero el resto de funciones realizan la entrada/salida de forma  **independiente 
 
 Lo importante es que las funciones de alto nivel son **portables** a cualquier sistema RISC-V. Dos de estas funciones son **puts()**, para imprimir una cadena en la pantalla, y **gets()** para leer una cadena introducida por el usuario
 
-## Funcion puts(): Impresión de una cadena
+## Función puts(): Impresión de una cadena
 
 🚧 TODO 🚧
 
