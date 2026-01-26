@@ -1448,7 +1448,7 @@ En esta **animación** se muestra el funcionamiento:
 
 # Funciones de alto nivel
 
-La **entrada/salida de bajo nivel** depende de la **configuración** de cada computador y de su UART. Pada cada máquina hay que implementar las funciones **getchar()** y **putchar()**, que permiten recibir un carácter y enviarlo a la pantalla respectivamente. En cada sistema hay una UART distinta, que estará mapeada en una dirección diferente y que tendrá sus propiors registros
+La **entrada/salida de bajo nivel** depende de la **configuración** de cada computador y de su UART. Para cada máquina hay que implementar las funciones **getchar()** y **putchar()**, que permiten recibir un carácter y enviarlo a la pantalla respectivamente. En cada sistema hay una UART distinta, que estará mapeada en una dirección diferente y que tendrá sus propiors registros
 
 Pero el resto de funciones realizan la entrada/salida de forma  **independiente de la configuración**. En última instancia llaman a las funciones de bajo nivel, *putchar()* y *getchar()*, que es donde se implementan los detalles. Decimos que son **funciones de más alto nivel**, porque son portables a cualquier sistema, y hacen **abstracción** de los detalles de la comunicación
 
