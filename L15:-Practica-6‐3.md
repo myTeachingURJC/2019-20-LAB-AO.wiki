@@ -1274,6 +1274,16 @@ El resultado es el mismo que el ejemplo 9
 
 # TODO
 
+* Imprimiendo cadenas: puts()
+* Leyendo cadenas crudas: gets_raw()
+* Leyendo cadenas canonicas: gets() (¿?)
+* Bibliotecas de alto nivel: Independientes del mecanismos de acceso a la IO
+  - Dos formas de acceso a consola en RARs: a través de la uart o a través del so
+  - Ej. Biblioteca de bajo nivle: io_rars_uart.s
+  - Ej. biblioteca de bajo nivel: io_rars_os.s
+* Portando a otros sistemas: io_pico2_uart1.s
+
+
 🚧 TODO 🚧
 
 
