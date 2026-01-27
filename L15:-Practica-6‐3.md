@@ -1450,7 +1450,7 @@ En esta **animación** se muestra el funcionamiento:
 
 # Biblioteca de entrada/salida de bajo nivel: io_rars_uart.s
 
-Vamos a **encapsular** las funciones *putchar()* y *getchar()*, así como todas sus dependencias, en un nuevo **módulo** llamado **io_rars_uart.s**. Este módulo dependen del computador donde se ejecute. En este caso es válido para la uart del **simulador RARS**, pero no sería válido, por ejemplo, para una placa como la **Raspberry pi Pico 2**. Decimos que es una biblioteca de bajo nivel, y que por tanto es dependiente de los detalles del computador
+Vamos a **encapsular** las funciones *putchar()* y *getchar()*, así como todas sus dependencias, en un nuevo **módulo** llamado **io_rars_uart.s**. Este módulo depende del computador donde se ejecute. En este caso es válido para la uart del **simulador RARS**, pero no sería válido, por ejemplo, para una placa como la **Raspberry pi Pico 2**. Decimos que es una biblioteca de bajo nivel, y que por tanto es dependiente de los detalles del computador
 
 
 
