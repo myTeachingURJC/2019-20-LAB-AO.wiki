@@ -1448,7 +1448,7 @@ En esta **animación** se muestra el funcionamiento:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex12-2-run.gif)  
 
-# Programa de eco (ejemplo 13)
+# Biblioteca de entrada/salida de bajo nivel: io_rars_uart.s
 
 🚧 TODO 🚧
 
