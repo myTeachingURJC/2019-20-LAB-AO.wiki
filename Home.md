@@ -123,9 +123,18 @@ Este es el primero. Haz click en la imagen para verlo
 
 # Feedback recibido
 
-* ```
-Antes de nada, quería agradeceros la asignatura y la forma de darla. He asistido a todas las clases porque, sinceramente, me parecían muy entretenidas y sentía que siempre se aprendía algo nuevo. La manera en la que habéis planteado la asignatura, partiendo desde cero y sin dar nada por sabido y avanzando poco a poco, ha hecho que resulte muy motivadora. De hecho, gracias a esto he descubierto que el lenguaje ensamblador me gusta bastante, sobre todo por la sensación de control que tienes sobre lo que estás haciendo a bajo nivel
-```
+* Mensaje:
+
+> *Antes de nada, quería agradeceros la asignatura y la forma de darla. He asistido a todas las clases porque, sinceramente, me parecían muy entretenidas y sentía que siempre se aprendía algo nuevo. La manera en la que habéis planteado la asignatura, partiendo desde cero y sin dar nada por sabido y avanzando poco a poco, ha hecho que resulte muy motivadora. De hecho, gracias a esto he descubierto que el lenguaje ensamblador me gusta bastante, sobre todo por la sensación de control que tienes sobre lo que estás haciendo a bajo nivel*
+
+* Mensaje:
+> *Quería escribirte este correo para darte las gracias por tu trabajo en las clases de Arquitectura de Computadores a lo largo de este cuatrimestre*  
+> *Cuando comencé la carrera no tenía muy claro a lo que me iba a enfrentar y no tenía ni idea de programación. Con el paso de los años he ido aprendiendo poco a poco a programar (más o menos, todavía no se me da muy bien), pero este ha sido el primer año que he tenido una experiencia realmente buena con un profesor de programación*  
+> *No solo es la forma en la que explicas los conceptos en clase, sino también la buena energía que transmites todos los viernes y la facilidad que ofreces para resolver dudas. Además, la wiki y los videos que has subido me han parecido una herramienta de lo más útil para guiar el aprendizaje y aprender poco a poco*  
+> *Personalmente, no ha sido un cuatrimestre especialmente fácil y me hubiera gustado haber sabido gestionar mejor mi tiempo entre las asingaturas de telecomunicaciones y aeroespacial para poder reflejar mejor en mis notas todo lo que he aprendido*   
+> *Creo sinceramente que cuando algo se hace bien, hay que agradecerlo. Espero que pasen los años y más generaciones de estudiantes puedan disfrutar de tus clases*  
+> *Muchas gracias por el cuatrimestre y un saludo*  
+
 
 # Bibliografía
 
