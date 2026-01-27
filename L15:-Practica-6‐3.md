@@ -1762,12 +1762,16 @@ fin:
 	EXIT
 ```
 
-En este pantallazo se muestra el
+En este pantallazo se muestra el **resultado**. Esto es lo que ocurre cuando se introduce una frase por el teclado:
 
-En esta **animación** se muestra el funcionamiento
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex13-1-run.png)  
 
-(animación)  
-d
+El panel inferior siempre vemos lo que se está tecleando. Es lo que se denomina **eco local**. En el panel superior sólo vemos lo que envía el programa a la pantalla. Por ejemplo, sabemos que se ha apretado la tecla '0' porque la vemos en la parte inferior, pero NO está en la pantalla superior
+
+En esta **animación** se muestra el funcionamiento 
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex13-1-run.png)  
+
 🚧 TODO 🚧
 
 # Funciones de alto nivel
