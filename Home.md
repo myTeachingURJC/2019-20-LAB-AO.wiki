@@ -121,6 +121,12 @@ Este es el primero. Haz click en la imagen para verlo
     * [Vídeo 52](https://www.youtube.com/watch?v=y1wQK9fEXYI&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=52). Recorriendo una lista de manera recursiva
 * [Vídeo 53: DESPEDIDA](https://www.youtube.com/watch?v=_rgiGgKmmjo&list=PLmnz0JqIMEzVxJhT6F046jaz7mObMujmx&index=53)
 
+# Feedback recibido
+
+* ```
+Antes de nada, quería agradeceros la asignatura y la forma de darla. He asistido a todas las clases porque, sinceramente, me parecían muy entretenidas y sentía que siempre se aprendía algo nuevo. La manera en la que habéis planteado la asignatura, partiendo desde cero y sin dar nada por sabido y avanzando poco a poco, ha hecho que resulte muy motivadora. De hecho, gracias a esto he descubierto que el lenguaje ensamblador me gusta bastante, sobre todo por la sensación de control que tienes sobre lo que estás haciendo a bajo nivel
+```
+
 # Bibliografía
 
 * "Computer organization and design. The hardware/software Interface. RISC-V Edition". David A. Patteron, John L. Hennessy. Ed. Morgan Kaufmann. 2018
