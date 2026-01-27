@@ -1879,11 +1879,11 @@ fin:
 
 Este es el **resultado**. Primero se aprieta '1', luego '2' y por último 'q' para terminar. Este es el **resultado**:
 
-(imagen)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex14-1-run.png)  
 
 En esta **animación** se muestra el funcionamiento
 
-(animación)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex14-2-run.gif)  
 
 🚧 TODO 🚧
 
