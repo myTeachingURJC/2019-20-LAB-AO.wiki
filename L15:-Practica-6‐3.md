@@ -32,7 +32,7 @@
     * [Ejemplo 10: Función keypressed(): Tecla pulsada](#ejemplo-10-funci%C3%B3n-keypressed-tecla-pulsada)  
     * [Ejemplo 11: Función uart_wait_rx(): Esperando una tecla](#ejemplo-11-funci%C3%B3n-uart_wait_rx-esperando-una-tecla)  
     * [Ejemplo 12: La función getchar()](#ejemplo-12-la-funci%C3%B3n-getchar-leyendo-una-tecla)  
-* [Programa de eco (Ejemplo 13)](#programa-de-eco-ejemplo-13)  
+* [Biblioteca de entrada/salida de bajo nivel: io_rars_uart](#biblioteca-de-entradasalida-de-bajo-nivel-io_rars_uarts)  
 * [Funciones de alto nivel](#funciones-de-alto-nivel)  
   * [Función puts(): Impresión de una cadena](#funci%C3%B3n-puts-impresi%C3%B3n-de-una-cadena)  
 
