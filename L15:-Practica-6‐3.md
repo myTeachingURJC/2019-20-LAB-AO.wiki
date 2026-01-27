@@ -1762,10 +1762,12 @@ fin:
 	EXIT
 ```
 
+En este pantallazo se muestra el
+
 En esta **animación** se muestra el funcionamiento
 
 (animación)  
-
+d
 🚧 TODO 🚧
 
 # Funciones de alto nivel
