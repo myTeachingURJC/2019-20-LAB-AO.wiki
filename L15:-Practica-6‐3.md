@@ -1770,7 +1770,7 @@ El panel inferior siempre vemos lo que se está tecleando. Es lo que se denomina
 
 En esta **animación** se muestra el funcionamiento 
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex13-1-run.png)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex13-2-run.gif)  
 
 🚧 TODO 🚧
 
