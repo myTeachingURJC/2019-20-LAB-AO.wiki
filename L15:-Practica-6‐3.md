@@ -39,6 +39,7 @@
   * [Ejemplo 14: Opciones](#ejemplo-14-opciones)  
 * [Biblioteca de alto nivel: stdio.s](#biblioteca-de-alto-nivel-stdios)  
   * [Función puts(): Impresión de una cadena](#funci%C3%B3n-puts-impresi%C3%B3n-de-una-cadena)  
+  * [Función gets(): Leer una cadena cruda del teclado](#funci%C3%B3n-gets-leer-una-cadena-cruda-del-teclado)  
 
 
 
