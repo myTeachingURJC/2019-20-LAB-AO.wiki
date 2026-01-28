@@ -37,9 +37,7 @@
   * [Implementación del módulo](#implementaci%C3%B3n-del-m%C3%B3dulo)  
   * [Ejemplo 13: Programa de Eco](#ejemplo-13-programa-de-eco)  
   * [Ejemplo 14: Opciones](#ejemplo-14-opciones)  
-* [Funciones de alto nivel](#funciones-de-alto-nivel)  
-  * [Función puts(): Impresión de una cadena](#funci%C3%B3n-puts-impresi%C3%B3n-de-una-cadena)  
-
+* [Biblioteca de alto nivel: stdio.s](#biblioteca-de-alto-nivel-stdios)  
 
 
 
