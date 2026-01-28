@@ -40,6 +40,7 @@
 * [Biblioteca de alto nivel: stdio.s](#biblioteca-de-alto-nivel-stdios)  
   * [Función puts(): Impresión de una cadena](#funci%C3%B3n-puts-impresi%C3%B3n-de-una-cadena)  
   * [Función gets(): Leer una cadena cruda del teclado](#funci%C3%B3n-gets-leer-una-cadena-cruda-del-teclado)  
+  * [Implementación de stdio.s](#implementaci%C3%B3n-de-stdios)  
   * [Ejemplo 15: Hola mundo](#ejemplo-15-hola-mundo)  
 
 
