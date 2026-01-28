@@ -39,8 +39,9 @@
   * [Ejemplo 14: Opciones](#ejemplo-14-opciones)  
 * [Biblioteca de alto nivel: stdio.s](#biblioteca-de-alto-nivel-stdios)  
   * [Función puts(): Impresión de una cadena](#funci%C3%B3n-puts-impresi%C3%B3n-de-una-cadena)  
-  * [Ejemplo 15: Hola mundo](#ejemplo-15-hola-mundo)  
   * [Función gets(): Leer una cadena cruda del teclado](#funci%C3%B3n-gets-leer-una-cadena-cruda-del-teclado)  
+  * [Ejemplo 15: Hola mundo](#ejemplo-15-hola-mundo)  
+
 
 
 
@@ -1946,6 +1947,12 @@ puts:
 	addi sp, sp, 16
 	ret
 ```
+
+## Función gets(): Leer una cadena cruda del teclado
+
+
+🚧 TODO 🚧
+* stdio.s
 
 ## Ejemplo 15: Hola Mundo!
 
