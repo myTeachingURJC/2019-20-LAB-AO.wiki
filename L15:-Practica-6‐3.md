@@ -1950,49 +1950,96 @@ puts:
 
 ## Función gets(): Leer una cadena cruda del teclado
 
+La función **gets()** lee una cadena desde el teclado (introducida por el usuario) y la guarda en el buffer de memoria pasado como parámetro. También se le pasa el tamaño máximo de este buffer, para no desbordarlo
 
-🚧 TODO 🚧
-* stdio.s
-
-## Ejemplo 15: Hola Mundo!
-
-Este es el **ejemplo hola mundo**, donde se imprime la cadena `Hola Mundo!\n` en la consola. Este es el **programa completo**:
+La función se implementa mediante un bucle en el que se lee un carácter y se almacena en su posición correspondiente. La tecla ENTER se guarda como '\n' (Igual que el servicio READ_STRING del sistema operativo del RARs)
 
 ```asm
-#-------------------------------------------------------
-#--  Prueba de la funcion puts()
-#--  Ejemplo "hola mundo"
-#-------------------------------------------------------
-	
-	#-- Servicios del sistema operativo
-	.include "so.h"
-	
-	
-	.data
-msg1:  .string "Hola Mundo!\n"
-	
-	.text
-	 
-main:
-	
-	#-- Configurar el modulo E/S de bajo nivel
-	jal io_init
+#-----------------------------------------------------------------
+#-- gets(cad): Leer una cadena (cruda) desde el teclado	
+#--
+#-- ENTRADA:
+#--   - a0 (cad): Buffer donde guardar la cadena
+#--   - a1 (max): Numero maximo de caracteres para la cadena
+#--               (incluyendo el '\n' y '\0' finales)
+#--
+#-- SALIDA:
+#--   - Ninguna
+#----------------------------------------------------------------
+.global gets
+gets:
+    #-- Crear la pila y guardar la direccion de retorno
+    addi sp, sp, -16
+    sw ra, 12(sp)
+    
+    #-- Salvar registros estaticos usados
+    sw s0, 0(sp)
+    sw s1, 4(sp)
+    
+    #-- Guardar el puntero en so
+    mv s0, a0
+    
+    #-- Caso particular
+    #-- El tamaño del buffer tiene que ser al menos 1, para
+    #-- guardar el \0 final
+    li t0, 2
+    blt a1, t0, gets_end
+    
+    #-- Guardar el numero de caracteres (menos uno) en s1
+    #-- (Hay que dejar 1 byte para el \0 final)
+    addi s1, a1, -1
 
-	#-- Imprmir una cadena
-	la a0, msg1
-	jal puts
+gets_next:
+	#-- Leer un caracter
+	jal getchar
+	
+	#-- Almacenar el carácter en la posicion actual
+	sb a0, 0(s0)
+	
+	#-- Apuntar a la siguiente posicion
+	addi s0, s0, 1
+	
+	#-- Si el caracter es '\n', hemos terminado
+	li t0, '\n'
+	beq a0, t0, gets_end
+	
+	#-- Decrementar contador de caracters
+	addi s1, s1, -1
+	
+	#-- Ya no caben más caracteres: terminar
+	beq s1, zero, gets_end
+	
+	#-- Repetir
+	j gets_next
+	
+	
+gets_end:
 
-    #-- Cerrar la salida de bajo nivel
-	jal io_close
-	EXIT
+	#-- Almacenar el '\0' final
+	sb zero, 0(s0)
 	
-	
+	#-- Recuperar registros estaticos
+	lw s0, 0(sp)
+	lw s1, 4(sp)
+
+	#-- Recuperar direccion de retorno y liberar pila
+	lw ra, 12(sp)
+	addi sp, sp, 16
+	ret		
+```
+
+## Implementación de stdio.s
+
+Este es el contenido del fichero **stdio.s**, con las dos funciones de alto nivel **gets()** y **puts()**. Se pone aquí para usarlo directamente haciendo copy & paste
+
+```asm
 #--------------------------------------------------
 #-- puts(cad): Imprimir una cadena en la consola
 #--
 #-- ENTRADA:
 #--   - a0 (cad): Puntero a la cadena a imprimir
 #-------------------------------------------------
+.global puts
 puts:
     
     #-- Crear la pila y guardar la direccion de retorno
@@ -2030,13 +2077,119 @@ puts:
 	lw ra, 12(sp)
 	addi sp, sp, 16
 	ret
+	
+	
+#-----------------------------------------------------------------
+#-- gets(cad): Leer una cadena (cruda) desde el teclado	
+#--
+#-- ENTRADA:
+#--   - a0 (cad): Buffer donde guardar la cadena
+#--   - a1 (max): Numero maximo de caracteres para la cadena
+#--               (incluyendo el '\n' y '\0' finales)
+#--
+#-- SALIDA:
+#--   - Ninguna
+#----------------------------------------------------------------
+.global gets
+gets:
+    #-- Crear la pila y guardar la direccion de retorno
+    addi sp, sp, -16
+    sw ra, 12(sp)
+    
+    #-- Salvar registros estaticos usados
+    sw s0, 0(sp)
+    sw s1, 4(sp)
+    
+    #-- Guardar el puntero en so
+    mv s0, a0
+    
+    #-- Caso particular
+    #-- El tamaño del buffer tiene que ser al menos 1, para
+    #-- guardar el \0 final
+    li t0, 2
+    blt a1, t0, gets_end
+    
+    #-- Guardar el numero de caracteres (menos uno) en s1
+    #-- (Hay que dejar 1 byte para el \0 final)
+    addi s1, a1, -1
+
+gets_next:
+	#-- Leer un caracter
+	jal getchar
+	
+	#-- Almacenar el carácter en la posicion actual
+	sb a0, 0(s0)
+	
+	#-- Apuntar a la siguiente posicion
+	addi s0, s0, 1
+	
+	#-- Si el caracter es '\n', hemos terminado
+	li t0, '\n'
+	beq a0, t0, gets_end
+	
+	#-- Decrementar contador de caracters
+	addi s1, s1, -1
+	
+	#-- Ya no caben más caracteres: terminar
+	beq s1, zero, gets_end
+	
+	#-- Repetir
+	j gets_next
+	
+	
+gets_end:
+
+	#-- Almacenar el '\0' final
+	sb zero, 0(s0)
+	
+	#-- Recuperar registros estaticos
+	lw s0, 0(sp)
+	lw s1, 4(sp)
+
+	#-- Recuperar direccion de retorno y liberar pila
+	lw ra, 12(sp)
+	addi sp, sp, 16
+	ret		
+```
+
+## Ejemplo 15: Hola Mundo!
+
+Este es el **ejemplo hola mundo**, donde se imprime la cadena `Hola Mundo!\n` en la consola
+
+```asm
+#-------------------------------------------------------
+#--  Prueba de la funcion puts()
+#--  Ejemplo "hola mundo"
+#-------------------------------------------------------
+	
+	#-- Servicios del sistema operativo
+	.include "so.h"
+	
+	
+	.data
+msg1:  .string "Hola Mundo!\n"
+	
+	.text
+	 
+main:
+	
+	#-- Configurar el modulo E/S de bajo nivel
+	jal io_init
+
+	#-- Imprmir una cadena
+	la a0, msg1
+	jal puts
+
+    #-- Cerrar la salida de bajo nivel
+	jal io_close
+	EXIT
 ```
 
 Este es el **resultado**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex15-1-run.png)   
 
-## Función gets(): Leer una cadena cruda del teclado
+## Ejemplo 16: Login
 
 🚧 TODO 🚧
 
