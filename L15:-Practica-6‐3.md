@@ -2025,12 +2025,13 @@ Este es el **resultado**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex15-1-run.png)   
 
+## Función gets(): Leer una cadena cruda del teclado
+
 🚧 TODO 🚧
 
 # TODO
 
 * Imprimiendo cadenas: puts()
-* Leyendo cadenas crudas: gets_raw()
 * Leyendo cadenas canonicas: gets() (¿?)
 * Bibliotecas de alto nivel: Independientes del mecanismos de acceso a la IO
   - Dos formas de acceso a consola en RARs: a través de la uart o a través del so
