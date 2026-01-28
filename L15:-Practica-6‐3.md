@@ -2247,7 +2247,7 @@ Este es el **resultado**, cuando el usuario introduce el Login `obijuan`:
 
 En esta **animación** se muestra su funcionamiento:
 
-(animación)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex16-2-run.gif)  
 
 🚧 TODO 🚧
 
