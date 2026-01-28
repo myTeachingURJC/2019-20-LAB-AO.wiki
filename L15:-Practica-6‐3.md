@@ -2196,8 +2196,6 @@ Este es el **resultado**:
 🚧 TODO 🚧
 
 # TODO
-
-* Implementación de stdio.s
 * Ejemplo: Menu de opciones
 * Acceso a través del sistema operativo del rars
 * Portando a otros sistemas: io_pico2_uart1.s
