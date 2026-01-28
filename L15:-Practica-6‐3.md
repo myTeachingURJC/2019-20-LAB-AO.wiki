@@ -1886,14 +1886,13 @@ En esta **animación** se muestra el funcionamiento
 
 # Biblioteca de alto nivel: stdio.s
 
-🚧 TODO 🚧
+Una vez resuelta la comunicación a bajo nivel, que contiene básicamente la implementación de las funciones para **enviar un carácter a la pantalla**, y para **leer un carácter del teclado** (*putchar()* y *getchar()*), ahora podemos definir **funciones de más alto nivel**. Cuando decimos que son de **más alto nivel** nos referimos a que se hace **abstracción** de los mecanismos necesarios para realizar la entrada/salida. Es decir, que estas funciones no tienen que saber nada sobre cómo está implementada esta comunicación
 
+Estas funciones de alto nivel utilizan en última instancia las funciones *putchar()* y *getchar()*. La gran ventaja de estas funciones de alto nivel es que **son portables**. Como no dependen de los mecanismos de entrada/salida, las podemos emplear en cualquier computador. Basta con tener disponibles en este computador las funciones *putchar()* y *getchar()*
 
-La **entrada/salida de bajo nivel** depende de la **configuración** de cada computador y de su UART. Para cada máquina hay que implementar las funciones **getchar()** y **putchar()**, que permiten recibir un carácter y enviarlo a la pantalla respectivamente. En cada sistema hay una UART distinta, que estará mapeada en una dirección diferente y que tendrá sus propiors registros
+Así, por ejemplo, las podemos utilizar en el RARs pero también en una **Raspberry pi pico2**, siempre y cuando dispongamos de las funciones *getchar()* y *putchar()* en esta plataforma
 
-Pero el resto de funciones realizan la entrada/salida de forma  **independiente de la configuración**. En última instancia llaman a las funciones de bajo nivel, *putchar()* y *getchar()*, que es donde se implementan los detalles. Decimos que son **funciones de más alto nivel**, porque son portables a cualquier sistema, y hacen **abstracción** de los detalles de la comunicación
-
-Lo importante es que las funciones de alto nivel son **portables** a cualquier sistema RISC-V. Dos de estas funciones son **puts()**, para imprimir una cadena en la pantalla, y **gets()** para leer una cadena introducida por el usuario
+En esta sección vamos a crear dos funciones de alto nivel: **puts()**, para imprimir una cadena y **gets()** para leer una cadena (cruda) del teclado. Estas funciones las vamos a englobar en la biblioteca **stdio.s**, en ampliaremos en las lecciones siguientes
 
 ## Función puts(): Impresión de una cadena
 
