@@ -1886,9 +1886,10 @@ En esta **animación** se muestra el funcionamiento
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex14-2-run.gif)  
 
+# Biblioteca de alto nivel: stdio.s
+
 🚧 TODO 🚧
 
-# Funciones de alto nivel
 
 La **entrada/salida de bajo nivel** depende de la **configuración** de cada computador y de su UART. Para cada máquina hay que implementar las funciones **getchar()** y **putchar()**, que permiten recibir un carácter y enviarlo a la pantalla respectivamente. En cada sistema hay una UART distinta, que estará mapeada en una dirección diferente y que tendrá sus propiors registros
 
