@@ -1897,6 +1897,134 @@ En esta sección vamos a crear dos funciones de alto nivel: **puts()**, para imp
 
 ## Función puts(): Impresión de una cadena
 
+La función **puts()** toma como argumento la dirección de una cadena situada en memoria y la imprime en la consola, llamando a **putchar()**. La función recorre la cadena a imprimir hasta que llega al final (detectando el caraćter '\0'). En cada pasada del buclse se imprime el carácter correspondiente con **putchar()**
+
+```asm
+#--------------------------------------------------
+#-- puts(cad): Imprimir una cadena en la consola
+#--
+#-- ENTRADA:
+#--   - a0 (cad): Puntero a la cadena a imprimir
+#-------------------------------------------------
+puts:
+    
+    #-- Crear la pila y guardar la direccion de retorno
+    addi sp, sp, -16
+    sw ra, 12(sp)
+    
+    #-- Guardar s0
+    sw s0, 0(sp)
+    
+    #-- s0: Puntero a la cadena
+    mv s0, a0
+    
+  puts_next:
+    #-- Leer caracter de la memoria
+    lb a0, 0(s0)
+    
+    #-- Si el caracter es '\0', terminar
+    beq a0, zero, puts_end
+    
+    #-- Imprimir caracter actual
+    jal putchar
+    
+    #-- Apuntar al siguiente caracter
+    addi s0, s0, 1
+    
+    #-- Repetir
+    j puts_next
+
+
+  puts_end:
+	#-- Recuperar s0
+	lw s0, 0(sp)
+	
+	#-- Recuperar direccion de retorno y liberar pila
+	lw ra, 12(sp)
+	addi sp, sp, 16
+	ret
+```
+
+Este es el **ejemplo hola mundo**, donde se imprime la cadena `Hola Mundo!\n` en la consola. Este es el **programa completo**:
+
+```asm
+#-------------------------------------------------------
+#--  Prueba de la funcion puts()
+#--  Ejemplo "hola mundo"
+#-------------------------------------------------------
+	
+	#-- Servicios del sistema operativo
+	.include "so.h"
+	
+	
+	.data
+msg1:  .string "Hola Mundo!\n"
+	
+	.text
+	 
+main:
+	
+	#-- Configurar el modulo E/S de bajo nivel
+	jal io_init
+
+	#-- Imprmir una cadena
+	la a0, msg1
+	jal puts
+
+    #-- Cerrar la salida de bajo nivel
+	jal io_close
+	EXIT
+	
+	
+#--------------------------------------------------
+#-- puts(cad): Imprimir una cadena en la consola
+#--
+#-- ENTRADA:
+#--   - a0 (cad): Puntero a la cadena a imprimir
+#-------------------------------------------------
+puts:
+    
+    #-- Crear la pila y guardar la direccion de retorno
+    addi sp, sp, -16
+    sw ra, 12(sp)
+    
+    #-- Guardar s0
+    sw s0, 0(sp)
+    
+    #-- s0: Puntero a la cadena
+    mv s0, a0
+    
+  puts_next:
+    #-- Leer caracter de la memoria
+    lb a0, 0(s0)
+    
+    #-- Si el caracter es '\0', terminar
+    beq a0, zero, puts_end
+    
+    #-- Imprimir caracter actual
+    jal putchar
+    
+    #-- Apuntar al siguiente caracter
+    addi s0, s0, 1
+    
+    #-- Repetir
+    j puts_next
+
+
+  puts_end:
+	#-- Recuperar s0
+	lw s0, 0(sp)
+	
+	#-- Recuperar direccion de retorno y liberar pila
+	lw ra, 12(sp)
+	addi sp, sp, 16
+	ret
+```
+
+Este es el **resultado**:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex15-1-run.png)   
+
 🚧 TODO 🚧
 
 # TODO
