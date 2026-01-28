@@ -2252,10 +2252,9 @@ En esta **animación** se muestra su funcionamiento:
 🚧 TODO 🚧
 
 # TODO
-* Ejemplo: Menu de opciones
-* Acceso a través del sistema operativo del rars
-* Portando a otros sistemas: io_pico2_uart1.s
-
+* Ejemplo 17: Menu de opciones
+* Biblioteca io_rars_so.s
+* Arquitectura de entrada/salida en el rars: Poner todas las ideas de forma gráfica
 
 🚧 TODO 🚧
 
