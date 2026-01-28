@@ -1892,7 +1892,7 @@ Estas funciones de alto nivel utilizan en última instancia las funciones *putch
 
 Así, por ejemplo, las podemos utilizar en el RARs pero también en una **Raspberry pi pico2**, siempre y cuando dispongamos de las funciones *getchar()* y *putchar()* en esta plataforma
 
-En esta sección vamos a crear dos funciones de alto nivel: **puts()**, para imprimir una cadena y **gets()** para leer una cadena (cruda) del teclado. Estas funciones las vamos a englobar en la biblioteca **stdio.s**, en ampliaremos en las lecciones siguientes
+En esta sección vamos a crear dos funciones de alto nivel: **puts()**, para imprimir una cadena y **gets()** para leer una cadena (cruda) del teclado. Estas funciones las vamos a englobar en la biblioteca **stdio.s**, que ampliaremos en las lecciones siguientes
 
 ## Función puts(): Impresión de una cadena
 
