@@ -2340,10 +2340,11 @@ En esta **animación** se ve en acción:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex17-2-run.gif)  
 
+# Biblioteca io_rars_os.s
+
 🚧 TODO 🚧
 
 # TODO
-* Biblioteca io_rars_so.s
 * Arquitectura de entrada/salida en el rars: Poner todas las ideas de forma gráfica
 
 🚧 TODO 🚧
