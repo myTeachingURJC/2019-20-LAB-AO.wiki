@@ -43,6 +43,7 @@
   * [Implementación de stdio.s](#implementaci%C3%B3n-de-stdios)  
   * [Ejemplo 15: Hola mundo](#ejemplo-15-hola-mundo)  
   * [Ejemplo 16: Login](#ejemplo-16-login)  
+  * [Ejemplo 17: Menu de opciones](#ejemplo-17-menu-de-opciones)  
 
 
 
