@@ -2331,7 +2331,11 @@ fin:
 	EXIT
 ```
 
-Esto es lo que se aparece al arrancar el programa:
+Esto es lo que se aparece al arrancar el programa y ejecutar todas las opciones. Primero la opción 2, después la 1 y por último se termina
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex17-1-run.png)  
+
+En esta **animación** se ve en acción:
 
 
 
