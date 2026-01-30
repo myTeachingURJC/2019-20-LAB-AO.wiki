@@ -2337,12 +2337,11 @@ Esto es lo que se aparece al arrancar el programa y ejecutar todas las opciones.
 
 En esta **animación** se ve en acción:
 
-
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex17-2-run.gif)  
 
 🚧 TODO 🚧
 
 # TODO
-* Ejemplo 17: Menu de opciones
 * Biblioteca io_rars_so.s
 * Arquitectura de entrada/salida en el rars: Poner todas las ideas de forma gráfica
 
