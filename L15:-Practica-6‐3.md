@@ -442,8 +442,6 @@ En esta **animación** se muestra el proceso:
 
 En este ejemplo vamos a terminar de entender el funcionamiento del **bit READY del transmisor**. Tras una escribura en el **registro de datos**, el bit READY se pone a **0** porque el transmisor **está ocupado** con la transmisión del carácter. Transcurridos unos ciclos (5 por defecto),  el carácter ya se ha enviado y por tanto el transmisor está de nuevo listo para transmitir el siguiente. Por elllo del bit READY se pone a **1**
 
-🚧 TODO 🚧  
-
 En este ejemplo se envía el carácter `A` a la pantalla (una vez que la UART se ha inicializado) y justo tras la escritura del carácter se lee el bit de READY. Su valor es de 0. Luego se espera unos ciclos y se vuelve a leer el bit, comprobándose que efectivamente su valor vuelve a 1
 
 ```asm
@@ -532,6 +530,8 @@ Este es el **resultado** tras su ejecución:
 Comprobamos que efectivametne el bit de READY se pone a 0 y luego a 1. Es decir, que queda listo para enviar otro carácter
 
 ### Ejemplo 5: Envío de dos caracteres
+
+🚧 TODO 🚧  
 
 En este ejemplo se envían dos caracteres a la pantalla a través de la UART: 'A' y 'B'. Como hay que **esperar** dos veces a que el bit de **READY** del transmisor se ponga a **1**, definimos las función **uart_wait_tx_ready()** que hace justamente eso: 
 
