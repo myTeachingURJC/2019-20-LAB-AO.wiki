@@ -1904,9 +1904,9 @@ En esta **animación** se muestra el funcionamiento
 
 # Biblioteca de alto nivel: stdio.s
 
-🚧 TODO 🚧  
+Una vez resuelta la comunicación a bajo nivel, que contiene básicamente la implementación de las funciones para **enviar un carácter a la pantalla**, y para **leer un carácter del teclado** (*putchar()* y *getchar()*), ahora podemos definir **funciones de más alto nivel**. Cuando decimos que son de **más alto nivel** nos referimos a que se hace **abstracción** de los mecanismos necesarios para realizar la entrada/salida. Es decir, que estas funciones **no tienen que saber nada sobre cómo está implementada esta comunicación**
 
-Una vez resuelta la comunicación a bajo nivel, que contiene básicamente la implementación de las funciones para **enviar un carácter a la pantalla**, y para **leer un carácter del teclado** (*putchar()* y *getchar()*), ahora podemos definir **funciones de más alto nivel**. Cuando decimos que son de **más alto nivel** nos referimos a que se hace **abstracción** de los mecanismos necesarios para realizar la entrada/salida. Es decir, que estas funciones no tienen que saber nada sobre cómo está implementada esta comunicación
+🚧 TODO 🚧  
 
 Estas funciones de alto nivel utilizan en última instancia las funciones *putchar()* y *getchar()*. La gran ventaja de estas funciones de alto nivel es que **son portables**. Como no dependen de los mecanismos de entrada/salida, las podemos emplear en cualquier computador. Basta con tener disponibles en este computador las funciones *putchar()* y *getchar()*
 
