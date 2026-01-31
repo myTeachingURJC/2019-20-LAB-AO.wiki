@@ -1736,11 +1736,10 @@ keypressed:
 
 ## Ejemplo 13: Programa de Eco
 
-🚧 TODO 🚧  
 
 Cuando se trabaja con una UART, en cualquier computador, una de las primeras pruebas es lo que se denomina un **programa de Eco**. Todos los caracteres recibidos se transmiten de vuelta. El resultado es que todo lo que se escribe en el teclado, se muetra en la pantalla
 
-Este ejemplo está haciendo **eco** todo el rato de los caracteres, hasta que se pulsa '0', momento en el que se termina programa
+Este ejemplo está haciendo **eco** todo el rato de los caracteres, hasta que se pulsa `0`, momento en el que se termina programa
 
 ```asm
 #-------------------------------------------------------
@@ -1779,6 +1778,8 @@ fin:
 	jal io_close
 	EXIT
 ```
+
+🚧 TODO 🚧  
 
 En este pantallazo se muestra el **resultado**. Esto es lo que ocurre cuando se introduce una frase por el teclado:
 
