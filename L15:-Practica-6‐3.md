@@ -790,8 +790,6 @@ Este es el **resultado** al ejecutarlo:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex06-1-run.png)  
 
-🚧 TODO 🚧  
-
 En esta **animación** se muestra la mecánica que hay que realizar para volver a ejecutarlo. Hay que seguir estos pasos:
 
 1. Apretar **RESET** en el **simulador del teclado y pantalla**, para que se borre la pantalla
@@ -802,6 +800,8 @@ En esta **animación** se muestra la mecánica que hay que realizar para volver 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex06-2-run2.gif)  
 
 ## El receptor
+
+🚧 TODO 🚧  
 
 El **receptor** es el que nos permite recibir información de la consola. Es decir, leer los **caracteres** que llegan desde **el teclado**. Para leer una tecla lo primero es comprobar **cuándo** se ha pulsado. Esto se hace comprobando el **bit RXRDY** (receptor listo) del **registro de control del receptor**, que se encuentra en la dirección **0xFFFF0000**. Una vez que este **bit se pone a 1**, ya podemos leer el carácter pulsado en el teclado en el **registro de datos del receptor**, situado en la dirección **0xFFFF0004**
 
