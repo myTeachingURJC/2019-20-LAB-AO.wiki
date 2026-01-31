@@ -1154,8 +1154,6 @@ En esta **animación** se muestra el funcionamiento
 
 ### Ejemplo 11: Función uart_wait_rx(): Esperando una tecla
 
-🚧 TODO 🚧  
-
 En este ejemplo se encapsula la función *uart_wait_rx()*, que se queda esperando a que se reciba una tecla. Esta es la función:
 
 ```asm
@@ -1293,6 +1291,8 @@ keypressed:
 El resultado es el mismo que el ejemplo 9
 
 ### Ejemplo 12: La función getchar(): Leyendo una tecla
+
+🚧 TODO 🚧  
 
 Vamos a encapsular la **lectura bloqueante** de una tecla en la función **getchar()**. Al llamar a esta funcińo la CPU se queda esperando a recibir un carácter. Cuando llega se devuelve y el programa continua. Esta es la función:
 
