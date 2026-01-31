@@ -122,7 +122,7 @@ Estos registros dependen de la UART en concreto que tenga cada computador, así 
 
 🚧 TODO 🚧  
 
-La comunicación serie se tiene que **configurar**. Hay que especificar la **velocidad de transmisión** de los bits (baudios) y el formato del envío de bits: **bits de datos**, **bits de stop**, **bits de paridad**... Estas configuraciones se realizan escribiendo en los **registros de configuración**. No vamos a entrar en los detalles técnicos de la comunicación serie, ya que para no son necesarios a nivel de programación. Y también porque la UART del RARs no los incluye
+La comunicación serie se tiene que **configurar**. Hay que especificar la **velocidad de transmisión** de los bits (baudios) y el formato del envío de bits: **bits de datos**, **bits de stop**, **bits de paridad**... Estas configuraciones se realizan escribiendo en los **registros de configuración**. No vamos a entrar en los detalles técnicos de la comunicación serie, ya que no son necesarios a nivel de programación. Y también porque la UART del RARs no los incluye
 
 Los **parámetros típicos** de comunicación, usados por ejemplo en placas como Arduino, son:
 * Bits de stop: 1
