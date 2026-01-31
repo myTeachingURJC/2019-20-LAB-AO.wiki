@@ -2483,9 +2483,7 @@ En lecciones posteriores, mejoraremos este mecanismo utilizando **interrupciones
 
 Para que nuesro software sea portable, difinimos una interfaz con el bajo nivel, que en nuestro caso son fundamentalmente las funciones **putchar()** y **getchar()**. Desde la biblioteca de alto nivel **stdio.s** implementamos funciones que llaman a estas funciones de interfaz. Así las hacemos **independientes** de los mecanismos concretos de la E/S y por tanto, ese mismo software nos vale para otras plataformas
 
-Para migrar a otro sistema, sólo tendremos que **reimplementar** las funciones de la interfaz de bajo nivel. El resto del programa quedará intacto
-
-Para demostrar esa idea hemos definido en esta lección dos bibliotecas de bajo nivel: io_rars_uart.s y io_rars_os.s. El software de alto nivel funcionará de igual manera con ellas
+Para **migrar** a otro sistema, sólo tendremos que **reimplementar** las funciones de **la interfaz de bajo nivel**. El resto del programa quedará intacto. para demostrar esa idea hemos definido en esta lección dos bibliotecas de bajo nivel: **io_rars_uart.s** y **io_rars_os.s**. El **software de alto nivel** funcionará de igual manera con ellas
 
 Es el momento de ampliar nuestra biblioteca de alto nivel **stdio.s** para poder imprimir números, y así podemos depurar mejor nuestros programas. Es lo que veremos en la siguiente lección
 
