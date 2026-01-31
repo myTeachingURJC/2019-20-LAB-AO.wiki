@@ -50,12 +50,11 @@
     * [Ejemplo 15: Hola mundo](#ejemplo-15-hola-mundo-1)  
     * [Ejemplo 16: Login](#ejemplo-16-login-1)  
     * [Ejemplo 17: Menu de opciones](#ejemplo-17-men%C3%BA-de-opciones)  
- 
-
-
-
-
-🚧 TODO 🚧
+* [Conclusiones](#conclusiones)  
+* [Ejercicios para practicar](#ejercicios-para-practicar)  
+* [Profesorado](#profesorado-1)  
+* [Licencia](#licencia)
+* [Enlaces](#enlaces) 
 
 # Introducción
 
@@ -2469,7 +2468,25 @@ Al ejecutarlo vemos el mensaje `Hola mundo!` en la **consola del RARs**. Cuando 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/rars-io-os-04-Ej17.svg)  
 
+# Conclusiones
+
+🚧 TODO 🚧  
+
+# Ejercicios para practicar
+
+🚧 TODO 🚧  
+
+# Profesorado  
+* [Juan González-Gómez](https://obijuan.github.io/) (Obijuan)
+* [Miguel Ángel de Miguel Paraíso](https://github.com/midemig)  
+* [Javier Macias del Campo](https://github.com/javierMaciasGMAIL)  
+* [Juan Ignacio Pérez](https://github.com/jipandres)  
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Portada/Logo-urjc-gsyc.svg)  
+
+# Licencia
+
+[![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Portada/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
 
 # Enlaces
-🚧 TODO 🚧
-  * [Sesión L1: Terminales: De la pluma al terminal](https://github.com/Obijuan/Learn-computers/wiki/Terminales)  
+* [Simulador RARs](https://github.com/TheThirdOne/rars): Simulador de RISC-V utilizado en este curso  
