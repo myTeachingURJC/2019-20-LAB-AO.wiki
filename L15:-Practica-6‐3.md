@@ -1791,8 +1791,6 @@ En esta **animación** se muestra el funcionamiento
 
 ## Ejemplo 14: Opciones
 
-🚧 TODO 🚧  
-
 En este ejemplo se espera a que el usuario pulse las teclas `1`, `2` o `q`. Según la que se apriete se realiza una acción un otra. Con la tecla `1` se imprimen los dígitos del `0` al `9`. Con la tecla `2` las letras de la `A` a la `F` y con la `q` se termina
 
 ```asm
@@ -1896,7 +1894,9 @@ fin:
 	EXIT
 ```
 
-Este es el **resultado**. Primero se aprieta '1', luego '2' y por último 'q' para terminar. Este es el **resultado**:
+🚧 TODO 🚧  
+
+Este es el **resultado**. Primero se aprieta  `1`, luego `2` y por último `q` para terminar. Este es el **resultado**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex14-1-run.png)  
 
