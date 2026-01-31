@@ -440,11 +440,11 @@ En esta **animación** se muestra el proceso:
 
 ### Ejemplo 4: Envío de un carácter a la pantalla y comprobación del bit de READY
 
-🚧 TODO 🚧  
-
 En este ejemplo vamos a terminar de entender el funcionamiento del **bit READY del transmisor**. Tras una escribura en el **registro de datos**, el bit READY se pone a **0** porque el transmisor **está ocupado** con la transmisión del carácter. Transcurridos unos ciclos (5 por defecto),  el carácter ya se ha enviado y por tanto el transmisor está de nuevo listo para transmitir el siguiente. Por elllo del bit READY se pone a **1**
 
-En este ejemplo se envía el carácter 'A' a la pantalla (una vez que la UART se ha inicializado) y justo tras la escritura del carácter se lee el bit de READY. Su valor es de 0. Luego se espera unos ciclos y se vuelve a leer el bit, comprobándose que efectivamente su valor vuelve a 1
+🚧 TODO 🚧  
+
+En este ejemplo se envía el carácter `A` a la pantalla (una vez que la UART se ha inicializado) y justo tras la escritura del carácter se lee el bit de READY. Su valor es de 0. Luego se espera unos ciclos y se vuelve a leer el bit, comprobándose que efectivamente su valor vuelve a 1
 
 ```asm
 #-------------------------------------------------------
