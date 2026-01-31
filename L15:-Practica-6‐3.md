@@ -1524,8 +1524,6 @@ io_close:
 
 ## Implementación del módulo
 
-🚧 TODO 🚧  
-
 Este es el contenido completo del fichero **io_rars_uart.s**:
 
 ```asm
@@ -1737,6 +1735,8 @@ keypressed:
 ```
 
 ## Ejemplo 13: Programa de Eco
+
+🚧 TODO 🚧  
 
 Cuando se trabaja con una UART, en cualquier computador, una de las primeras pruebas es lo que se denomina un **programa de Eco**. Todos los caracteres recibidos se transmiten de vuelta. El resultado es que todo lo que se escribe en el teclado, se muetra en la pantalla
 
