@@ -171,7 +171,7 @@ Vamos a aprender a usar el transmisor mediante **ejemplos** graduales, en los qu
 
 🚧 TODO 🚧  
 
-En este primer ejemplo ponemos en marcha la UART. Lazamos el **Keyboard and Display MMIO Simulator** y pinchamos en el botón **Connect to Programm**. En ese momento todos los registros del periférico ya están disponibles en el mapa de memoria
+En este primer ejemplo ponemos en marcha la UART. Lazamos el **Keyboard and Display MMIO Simulator** y pinchamos en el botón **Connect to Program**. En ese momento todos los registros del periférico ya están disponibles en el mapa de memoria
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/rars-io-04-connect.png)  
 
