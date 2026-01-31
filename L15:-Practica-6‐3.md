@@ -179,7 +179,7 @@ Al conectarse, el botón cambia y muestra el mensaje **Disconnect from program**
 
 🚧 TODO 🚧  
 
-El primer programa lo vamos a usar para monitorizar el **registro de control** del transmisor. Lo primero es definir las direcciones de interés. Definimos **la dirección base de la UART** en la constante **UART_BASE**, y el desplazamiento relativo del registro de control del transmisor **TX_CTRL**
+El primer programa lo vamos a usar para monitorizar el **registro de control** del transmisor. Lo primero es definir las direcciones de interés. Definimos **la dirección base de la UART** en la constante **UART_BASE**, y **el desplazamiento relativo del registro de control** del transmisor **TX_CTRL**
 
 ```asm
   #--- Direccion base de la UART
