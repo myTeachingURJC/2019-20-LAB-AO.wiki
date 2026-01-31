@@ -1916,7 +1916,7 @@ En esta sección vamos a crear dos funciones de alto nivel: **puts()**, para imp
 
 🚧 TODO 🚧  
 
-La función **puts()** toma como argumento la dirección de una cadena situada en memoria y la imprime en la consola, llamando a **putchar()**. La función recorre la cadena a imprimir hasta que llega al final (detectando el caraćter '\0'). En cada pasada del buclse se imprime el carácter correspondiente con **putchar()**
+La función **puts()** toma como argumento la dirección de una cadena situada en memoria y la imprime en la consola, llamando a **putchar()**. La función recorre la cadena a imprimir hasta que llega al final (detectando el caraćter '\0'). En cada pasada del bucle se imprime el carácter correspondiente con **putchar()**
 
 ```asm
 #--------------------------------------------------
