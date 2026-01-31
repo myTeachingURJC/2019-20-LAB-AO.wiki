@@ -801,13 +801,13 @@ En esta **animación** se muestra la mecánica que hay que realizar para volver 
 
 ## El receptor
 
-🚧 TODO 🚧  
-
 El **receptor** es el componente que nos permite **recibir información** de la consola. Es decir, leer los **caracteres** que llegan desde **el teclado**. Para leer una tecla lo primero es comprobar **cuándo** se ha pulsado. Esto se hace comprobando el **bit RXRDY** (receptor listo) del **registro de control del receptor**, que se encuentra en la dirección **0xFFFF0000**. Una vez que este **bit se pone a 1**, ya podemos leer el carácter pulsado en el teclado en el **registro de datos del receptor**, situado en la dirección **0xFFFF0004**
 
 Igual que con el transmisor, vamos a aprender a usar el receptor mediante **ejemplos graduales**, en los que se van incorporando conceptos poco a poco
 
 ### Ejemplo 7: Mostrar el bit RXRDY
+
+🚧 TODO 🚧  
 
 Comenzamos monitorizando el **registro de control** del receptor. Lo primero es definir las direcciones de interés mediante constantes. El offset para el registro de control del receptor es **0**. Uamos la constante **RX_CTRL**
 
@@ -2478,6 +2478,8 @@ Al ejecutarlo vemos el mensaje `Hola mundo!` en la **consola del RARs**. Cuando 
 # Conclusiones
 
 🚧 TODO 🚧  
+
+* Espera activa! (vs interrupciones)
 
 # Ejercicios para practicar
 
