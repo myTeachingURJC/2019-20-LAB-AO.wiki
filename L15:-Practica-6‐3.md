@@ -561,8 +561,6 @@ wait_tx:
 
 La dirección base de la uart es algo que se debería pasar como parámetro, pero **para simplificar**, supondremos que se encuentra en el **registro gp**
 
-🚧 TODO 🚧  
-
 Para enviar el primer carácter, llamamos primero a `uart_wait_tx_ready()`, luego se escribe `A` en el registro de datos, despúes se vuelve a llamar a `uart_wait_tx_ready()` y se escribe nuevamente en el registro de datos
 
 Para garantizar que el segundo carácter llega correctamente a la pantalla, realizamos una tercera llamada a `uart_wait_tx_ready()`. Esto nos garantiza que se ha terminado de enviar y que por tanto podemos salir del programa con seguridad (y ya no hace falta utilizar las instrucciones **nop**)
@@ -649,6 +647,8 @@ Este es el **resultado** tras la ejecución:
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex05-1-run.png)  
 
 ### Ejemplo 6: putchar(): envío de caracteres individuales
+
+🚧 TODO 🚧  
 
 Ahora que ya sabemos cómo enviar caracteres, es el momento de **encapsular este código** en su propia función: **putchar()**. Recibe como parámetro el **carácter a enviar**, y finaliza cuando se ha escrito en el **registro de datos del transmisor**. Esta función no sólo nos permite reutilizar código y hacerlo más fácil de usar, sino que **define un nuevo nivel de abstracción**
 
