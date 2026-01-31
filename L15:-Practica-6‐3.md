@@ -149,7 +149,7 @@ Dependiendo del fabricante, algunas UARTS tiene registros de control y estado **
 
 🚧 TODO 🚧  
 
-El RARs dispone de un simulador de entrada/salida a bajo nivel, que incluye una **UART**. Se llama **Keyboard and Display MMIO Simulador** y está disponible desde el menú **Tools**
+El RARs dispone de un simulador de entrada/salida a bajo nivel, que incluye una **UART**. Se llama **Keyboard and Display MMIO Simulator** (Simulador de teclado y pantalla) y está disponible desde el menú **Tools**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/rars-io-01-menu.png)  
 
