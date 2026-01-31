@@ -533,7 +533,7 @@ Comprobamos que efectivametne el bit de READY se pone a 0 y luego a 1. Es decir,
 
 🚧 TODO 🚧  
 
-En este ejemplo se envían dos caracteres a la pantalla a través de la UART: 'A' y 'B'. Como hay que **esperar** dos veces a que el bit de **READY** del transmisor se ponga a **1**, definimos las función **uart_wait_tx_ready()** que hace justamente eso: 
+En este ejemplo se envían dos caracteres a la pantalla a través de la UART: ´A´ y ´B´. Como hay que **esperar** dos veces a que el bit de **READY** del transmisor se ponga a **1**, definimos las función **uart_wait_tx_ready()** que hace justamente eso: 
 
 ```asm
 #--------------------------------------------------------------
