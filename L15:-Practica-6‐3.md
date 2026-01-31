@@ -2359,7 +2359,7 @@ En el RARs hemos visto que hay **dos sistemas** para realizar la entrada/salida.
 
 La biblioteca **stdio.s** y los ejemplos que la usan (Ejemplos 15, 16 y 17) son **independientes** del sistema de entrada/salida. En última instancia llaman a las funciones **putchar()** y **getchar()**. Y por tanto, decimos que son funciones **portables**
 
-Para demostrar este concepto, vamos a **implementar estas funciones de entrada/salida** usando llamadas al sistema. En esta arquitectura tenemos partes independientes de la salida (stdio.s y los programas de ejemplo), y dos módulos que dependen del sistema en concreto. Lo esquematizamos en esta figura:
+Para demostrar este concepto, vamos a hacer una **segunda implementación estas funciones de entrada/salida** usando **llamadas al sistema**. En esta arquitectura tenemos partes independientes de la salida (stdio.s y los programas de ejemplo), y dos módulos que dependen del sistema en concreto. Lo esquematizamos en esta figura:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/rars-io-os-01-arquitectura.svg)  
 
