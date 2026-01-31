@@ -2207,7 +2207,7 @@ Este es el **resultado**:
 
 🚧 TODO 🚧  
 
-Ejemplo para **probar la función gets()**. Se solicita al usuario su nombre de usuario para hacer un Login al sistema. Luego se imprime un mensaje con su nombre, para darle la bienvvenida
+Ejemplo para **probar la función gets()**. Se solicita al usuario su nombre para hacer un Login al sistema. Luego se imprime un mensaje con su nombre, para darle la bienvvenida
 
 ```asm
 #-------------------------------------------------------
