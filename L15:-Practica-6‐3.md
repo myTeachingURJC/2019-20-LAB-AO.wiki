@@ -2,8 +2,11 @@
 
 # L15: Entrada/Salida a bajo nivel
 
-* **Objetivos de la sesión**:  
-🚧 TODO 🚧
+* **Objetivos de la sesión**: 
+* Estudiar los mecanismos de E/S a bajo nivel
+* Aprender el funcionamiento de las UARTs
+* Implementar Funciones de alto nivel independientes de la plataforma
+* Entender la Arquitectura para hacer sistemas de E/S portables
 
 # Contenido
 
@@ -2490,3 +2493,5 @@ Al ejecutarlo vemos el mensaje `Hola mundo!` en la **consola del RARs**. Cuando 
 
 # Enlaces
 * [Simulador RARs](https://github.com/TheThirdOne/rars): Simulador de RISC-V utilizado en este curso  
+* [Sesión L1: Terminales: De la pluma al terminal](https://github.com/Obijuan/Learn-computers/wiki/Terminales)   
+
