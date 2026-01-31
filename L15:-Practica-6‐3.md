@@ -807,8 +807,6 @@ Igual que con el transmisor, vamos a aprender a usar el receptor mediante **ejem
 
 ### Ejemplo 7: Mostrar el bit RXRDY
 
-🚧 TODO 🚧  
-
 Comenzamos monitorizando el **registro de control** del receptor. Lo primero es definir las direcciones de interés mediante constantes. El offset para el registro de control del receptor es **0**. Uamos la constante **RX_CTRL**
 
 ```asm
@@ -873,6 +871,8 @@ Ahora apretamos una tecla, por ejeplo la `a`. Al hacelo la vemos en el **panel i
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex07-2-run.png)  
 
 ### Ejemplo 8: Esperar a que llegue un carácter
+
+🚧 TODO 🚧  
 
 Para recibir un carácter primero tenemos que esperar a que se active el **bit de READY** del receptor. Se encuentra en el **bit 0** del **registro de control** del receptor. Para leer este carácter definimos la **máscara RX_READY**:
 
