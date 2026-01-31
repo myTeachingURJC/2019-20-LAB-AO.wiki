@@ -2351,6 +2351,100 @@ Para demostrar este concepto, vamos a **implementar estas funciones de entrada/s
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/rars-io-os-01-arquitectura.svg)  
 
+Los módulos de **bajo nivel** son los que lidian con **los detalles** de la entrada/salida, y es necesario implementarlos para cada sistema. En esta sesión estamos usando el simulador RARs, que tiene 2 sistemas diferentes de E/S. Es necesario implementar estos detalles en cada módulo. Si quisiéramos utilizar otro computador, como por ejemplo la **raspberry pi pico 2**, habría que crear un módulo especifico de bajo nivale para ella (Que se podría llamar, por ejemplo io_pico2_uart1.s)
+
+Estas son las **funciones de interfaz** a implementar para cada sistema:
+
+* **io_init()**
+* **io_close()**
+* **putchar()**
+* **getchar()**
+
+## Implementación del módulo
+
+Esta es la implementación de las funciones de interfaz de entrada/salida del módulo **io_rars_os.s**:
+
+```asm
+#----------------------------------------------------------------
+#-- Modulo io_rars_so
+#--   Entrada/salida a traves del sistema operativo del rars
+#--
+#----------------------------------------------------------------
+.include "so.h"
+
+#-------------------------------------------------------------
+#-- io_init()
+#--
+#--  Configurar el modulo de Entrada/salida de bajo nivel
+#--  Se debe llamar antes de ejecutar cualquier otra funcion
+#--  de este modulo
+#--
+#--  En la implementacion usando el so de RARs, no hace
+#--  falta configurar nada, por lo que esta funcion
+#--  simplemente retorna
+#-------------------------------------------------------------
+.global io_init
+io_init:
+
+	#-- No es necesario configurar nada
+
+	ret	
+	
+	
+#-------------------------------------------------------------
+#-- io_close()
+#--
+#-- Terminar de usar el modulo de entrada/salida. Finalizar
+#-- las operaciones pendientes
+#-------------------------------------------------------------
+.global io_close
+io_close:
+	
+	#-- En esta implementacion no es necesario
+	#-- hacer nada
+	ret
+	
+	
+#---------------------------------------------------------------
+#-- putchar(c): Imprimir un caracter
+#--
+#-- ENTRADA:
+#--   - a0 (c): Carácter a imprimir
+#--
+#---------------------------------------------------------------
+.global putchar
+putchar:
+
+    #-- Llamar al servicio del so
+    #-- para imprimir un caracter
+    PRINT_CHAR
+   
+	ret
+
+#--------------------------------------------------------
+#-- getchar()
+#--
+#-- Esperar a que se pulse una tecla
+#-- Esta funcion es BLOQUEANTE
+#--
+#-- SALIDA:
+#--   a0 (car): Caracter introducido por el usuario
+#--
+#-------------------------------------------------------
+.global getchar
+getchar:
+
+    #-- Llamar al servicio del so
+    #-- para leer un caracter
+    READ_CHAR
+    
+	ret
+```
+
+## Pruebas multiplataforma
+
+
+
 🚧 TODO 🚧
 
 
