@@ -2349,12 +2349,7 @@ La biblioteca **stdio.s** y los ejemplos que la usan (Ejemplos 15, 16 y 17) son 
 
 Para demostrar este concepto, vamos a **implementar estas funciones de entrada/salida** usando llamadas al sistema. En esta arquitectura tenemos partes independientes de la salida (stdio.s y los programas de ejemplo), y dos módulos que dependen del sistema en concreto. Lo esquematizamos en esta figura:
 
-(Dibujo)  
-
-🚧 TODO 🚧
-
-# TODO
-* Arquitectura de entrada/salida en el rars: Poner todas las ideas de forma gráfica
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/rars-io-os-01-arquitectura.svg)  
 
 🚧 TODO 🚧
 
