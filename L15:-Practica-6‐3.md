@@ -49,6 +49,7 @@
   * [Pruebas multiplataforma](#pruebas-multiplataforma)  
     * [Ejemplo 15: Hola mundo](#ejemplo-15-hola-mundo-1)  
     * [Ejemplo 16: Login](#ejemplo-16-login-1)  
+ 
 
 
 
@@ -2461,7 +2462,7 @@ Al ejecutarlo vemos el mensaje `Hola mundo!` en la **consola del RARs**. Cuando 
 
 ### Ejemplo 16: Login
 
-🚧 TODO 🚧
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/rars-io-os-03-Ej16.png)  
 
 ### Ejemplo 17: Menú de opciones
 
