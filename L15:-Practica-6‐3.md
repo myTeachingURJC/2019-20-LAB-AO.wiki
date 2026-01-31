@@ -2453,11 +2453,17 @@ Para demostrarlo vamos a ejecutar en el RARs los ejemplos 15, 16 y 17 usando el 
 
 ### Ejemplo 15: Hola mundo
 
+Al ejecutarlo vemos el mensaje `Hola mundo!` en la **consola del RARs**. Cuando usamos la otra biblioteca, este mensaje se muestra en el **simulador de teclado y pantalla**. ¡No ha habido que tocar nada del código del ejemplo 15 ni de la biblioteca stdio!
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/rars-io-os-02-Ej15.png)  
+
+### Ejemplo 16: Login
 
 🚧 TODO 🚧
 
+### Ejemplo 17: Menú de opciones
 
+🚧 TODO 🚧
 
 # Enlaces
 🚧 TODO 🚧
