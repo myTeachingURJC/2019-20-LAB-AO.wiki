@@ -967,8 +967,6 @@ Para leer un carácter primero esperamos a que se **active el bit RX_READY**, y 
 	.eqv RX_READY 0x01  
 ```
 
-🚧 TODO 🚧  
-
 En este ejemplo se imprime en la consola normal el carácter recibido, y se termina. La lectura del carácter se realiza con la instrucción `lw t0, RX_DATA(gp)`
 
 Este es el **programa completo**:
@@ -1041,6 +1039,8 @@ En esta **animación** se muestra el proceso:
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex09-2-run.gif)  
 
 ### Ejemplo 10: Función keypressed(): Tecla pulsada
+
+🚧 TODO 🚧  
 
 Para comprobar si se ha pulsado una tecla hay que leer el bit **RX_READY**. Este comportamiento lo encapsulamos en la función **Keypressed()**, que devuelve `1` si se ha pulsado una tecla y `0` en caso contrario
 
