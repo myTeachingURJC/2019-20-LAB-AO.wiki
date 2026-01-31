@@ -1294,7 +1294,7 @@ El resultado es el mismo que el ejemplo 9
 
 🚧 TODO 🚧  
 
-Vamos a encapsular la **lectura bloqueante** de una tecla en la función **getchar()**. Al llamar a esta funcińo la CPU se queda esperando a recibir un carácter. Cuando llega se devuelve y el programa continua. Esta es la función:
+Vamos a encapsular la **lectura bloqueante** de una tecla en la función **getchar()**. Al llamar a esta función la CPU se queda esperando a recibir un carácter. Cuando llega se devuelve y el programa continua. Esta es la función:
 
 ```asm
 #--------------------------------------------------------
