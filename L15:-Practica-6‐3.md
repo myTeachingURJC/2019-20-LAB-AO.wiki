@@ -18,7 +18,7 @@
 * [La UART](#la-uart)  
   * [Registros de configuración](#registros-de-configuraci%C3%B3n)  
   * [Registro de transmisión y recepción (datos)](#registros-de-transmisi%C3%B3n-y-recepci%C3%B3n-datos)  
-  * [Registro de estado y control](#registro-de-estado-y-control)  
+  * [Registro de estado y control](#registro-de-control-y-estado)  
 * [Entrada/Salida a bajo nivel en el RARs](#entradasalida-a-bajo-nivel-en-el-rars)  
   * [La UART del RARs](#la-uart-del-rars)  
   * [El transmisor](#el-transmisor)  
@@ -139,7 +139,7 @@ Vemos cómo realizar la transmisión y recepción es tan simple como ejecutar in
 
 ## Registro de control y estado
 
-El **registro de estado y control** contiene información sobre cómo se encuentran tanto el transmisor como el receptore. Típicamente este registro tiene esta información codificada en **2 bits**, que reciben nombres como **TXREADY** y **RXREADY**. Si el bit TXREADY se pone a `1`, significa que el transmisor está **listo para enviar**. Es decir, que ahora es cuando se puede escribir en el **registro de transmisión**. Al realizar esta escritura comienza una nueva transmisión y TXREADY se pone a 0 para indicar que **No está disponible**
+El **registro de control y estado** contiene información sobre cómo se encuentran tanto el transmisor como el receptore. Típicamente este registro tiene esta información codificada en **2 bits**, que reciben nombres como **TXREADY** y **RXREADY**. Si el bit TXREADY se pone a `1`, significa que el transmisor está **listo para enviar**. Es decir, que ahora es cuando se puede escribir en el **registro de transmisión**. Al realizar esta escritura comienza una nueva transmisión y TXREADY se pone a 0 para indicar que **No está disponible**
 
 🚧 TODO 🚧  
 
