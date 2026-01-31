@@ -3,10 +3,10 @@
 # L15: Entrada/Salida a bajo nivel
 
 * **Objetivos de la sesión**: 
-* Estudiar los mecanismos de E/S a bajo nivel
-* Aprender el funcionamiento de las UARTs
-* Implementar Funciones de alto nivel independientes de la plataforma
-* Entender la Arquitectura para hacer sistemas de E/S portables
+  * Estudiar los mecanismos de E/S a bajo nivel
+  * Aprender el funcionamiento de las UARTs
+  * Implementar Funciones de alto nivel independientes de la plataforma
+  * Entender la Arquitectura para hacer sistemas de E/S portables
 
 # Contenido
 
