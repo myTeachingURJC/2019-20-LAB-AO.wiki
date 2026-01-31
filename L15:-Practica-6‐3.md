@@ -151,13 +151,13 @@ El RARs dispone de un simulador de entrada/salida a bajo nivel, que incluye una 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/rars-io-01-menu.png)  
 
-🚧 TODO 🚧  
-
-Esta es la pinta que tiene. En la **parte superior** tenemos **la pantalla**: todos los caracteres enviados por la **UART** se muestran en esa parte. La **parte inferior** es por donde **tecleamos** los caracters que queremos enviar a la CPU
+Esta es la pinta que tiene. En la **parte superior** tenemos **la pantalla**: todos los caracteres enviados por la **UART** se muestran en esa parte. La **parte inferior** es por donde **tecleamos** los caracteres que queremos enviar a la CPU
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/rars-io-02-panel.png)  
 
 ## La UART del RARs
+
+🚧 TODO 🚧  
 
 La **UART** del simulador RARs disponde de un **transmisor** y un **receptor** **independientes**. Cada uno tiene **2 registros**: Un registro de datos y un registro de control. El bit de menor peso (bit 0) de los registros de control es el **bit de ready**
 
