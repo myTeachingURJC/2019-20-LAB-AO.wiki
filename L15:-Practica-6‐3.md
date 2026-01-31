@@ -177,8 +177,6 @@ Al conectarse, el botón cambia y muestra el mensaje **Disconnect from program**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/rars-io-05-connect.png)  
 
-🚧 TODO 🚧  
-
 El primer programa lo vamos a usar para monitorizar el **registro de control** del transmisor. Lo primero es definir las direcciones de interés. Definimos **la dirección base de la UART** en la constante **UART_BASE**, y **el desplazamiento relativo del registro de control** del transmisor **TX_CTRL**
 
 ```asm
@@ -236,7 +234,9 @@ bucle:
 	j bucle
 ```
 
-Lo ensamblamos y lo ejecutamos. Observamos que inicialmente el **registro de estado está a 0**
+🚧 TODO 🚧  
+
+Lo ensamblamos y lo ejecutamos. Observamos que inicialmente el **registro de control está a 0**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex01-1-run.png)  
 
