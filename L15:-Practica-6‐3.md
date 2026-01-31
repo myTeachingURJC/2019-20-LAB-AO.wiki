@@ -2044,8 +2044,6 @@ gets_end:
 
 ## Implementación de stdio.s
 
-🚧 TODO 🚧  
-
 Este es el contenido del fichero **stdio.s**, con las dos funciones de alto nivel **gets()** y **puts()**. Se pone aquí para usarlo directamente haciendo copy & paste
 
 ```asm
@@ -2170,7 +2168,9 @@ gets_end:
 
 ## Ejemplo 15: Hola Mundo!
 
-Este es el **ejemplo hola mundo**, donde se imprime la cadena `Hola Mundo!\n` en la consola
+🚧 TODO 🚧  
+
+Comenzamos a hacer programa de ejemplo para usar las funciones de **stdio.s**. Este es el **ejemplo hola mundo**, donde se imprime la cadena `Hola Mundo!\n` en la consola
 
 ```asm
 #-------------------------------------------------------
