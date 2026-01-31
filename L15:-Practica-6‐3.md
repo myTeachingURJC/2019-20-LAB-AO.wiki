@@ -1292,8 +1292,6 @@ El resultado es el mismo que el ejemplo 9
 
 ### Ejemplo 12: La función getchar(): Leyendo una tecla
 
-🚧 TODO 🚧  
-
 Vamos a encapsular la **lectura bloqueante** de una tecla en la función **getchar()**. Al llamar a esta función la CPU se queda esperando a recibir un carácter. Cuando llega se devuelve y el programa continua. Esta es la función:
 
 ```asm
@@ -1470,6 +1468,8 @@ En esta **animación** se muestra el funcionamiento:
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex12-2-run.gif)  
 
 # Biblioteca de entrada/salida de bajo nivel: io_rars_uart.s
+
+🚧 TODO 🚧  
 
 Vamos a **encapsular** las funciones *putchar()* y *getchar()*, así como todas sus dependencias, en un nuevo **módulo** llamado **io_rars_uart.s**. Este módulo depende del computador donde se ejecute. En este caso es válido para la uart del **simulador RARS**, pero NO SERIA VÁLIDO, por ejemplo, para una placa como la **Raspberry pi Pico 2**. Decimos que es una biblioteca de bajo nivel, y que por tanto es dependiente de los detalles del computador
 
