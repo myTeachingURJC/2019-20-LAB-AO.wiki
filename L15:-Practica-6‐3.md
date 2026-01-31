@@ -2475,11 +2475,19 @@ Al ejecutarlo vemos el mensaje `Hola mundo!` en la **consola del RARs**. Cuando 
 
 # Conclusiones
 
-🚧 TODO 🚧  
+La **comunicación a bajo nivel** con la consola se realiza mediante una **UART**, que tiene una serie de **registros mapeados en la memoria**. Para **imprimir un carácter** hay que **esperar** a que **el transmisor esté listo**, comprobando su **bit de READY** del **registro de control**. Luego se escribe su **registro de datos**. Para leer un carácter el proceso es similar. Primero se espera a que el **bit del READY del receptor** se active, en su **registro de control**, y luego se lee el **registro de datos**
 
-* Implementación a bajo nivel
-* Espera activa! (vs interrupciones)
-* Funciones de alto nivel
+Tanto para transmitir como para recbir caracteres, hay por tanto que **esperar**. Hay momento en los que la cpu **NO REALIZA NINGUN TRABAJO UTIL**. Es decir, sólo espera que el periférico esté disponible. Este mecanismo es el más sencillo, y se conoce con el nombre de **ESPERA ACTIVA** (polling). En el caso de la lectura, se dice que es **bloqueante**
+
+En lecciones posteriores, mejoraremos este mecanismo utilizando **interrupciones**, que nos permiten que la CPU realice otras tareas mientras se está esperando a los bits de READY
+
+Para que nuesro software sea portable, difinimos una interfaz con el bajo nivel, que en nuestro caso son fundamentalmente las funciones **putchar()** y **getchar()**. Desde la biblioteca de alto nivel **stdio.s** implementamos funciones que llaman a estas funciones de interfaz. Así las hacemos **independientes** de los mecanismos concretos de la E/S y por tanto, ese mismo software nos vale para otras plataformas
+
+Para migrar a otro sistema, sólo tendremos que **reimplementar** las funciones de la interfaz de bajo nivel. El resto del programa quedará intacto
+
+Para demostrar esa idea hemos definido en esta lección dos bibliotecas de bajo nivel: io_rars_uart.s y io_rars_os.s. El software de alto nivel funcionará de igual manera con ellas
+
+Es el momento de ampliar nuestra biblioteca de alto nivel **stdio.s** para poder imprimir números, y así podemos depurar mejor nuestros programas. Es lo que veremos en la siguiente lección
 
 # Ejercicios para practicar
 
