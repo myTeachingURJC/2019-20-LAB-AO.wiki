@@ -147,11 +147,11 @@ Dependiendo del fabricante, algunas UARTS tiene registros de control y estado **
 
 # Entrada/salida a bajo nivel en el RARs
 
-🚧 TODO 🚧  
-
 El RARs dispone de un simulador de entrada/salida a bajo nivel, que incluye una **UART**. Se llama **Keyboard and Display MMIO Simulator** (Simulador de teclado y pantalla) y está disponible desde el menú **Tools**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/rars-io-01-menu.png)  
+
+🚧 TODO 🚧  
 
 Esta es la pinta que tiene. En la **parte superior** tenemos **la pantalla**: todos los caracteres enviados por la **UART** se muestran en esa parte. La **parte inferior** es por donde **tecleamos** los caracters que queremos enviar a la CPU
 
