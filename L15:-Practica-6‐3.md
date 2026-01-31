@@ -794,10 +794,10 @@ Este es el **resultado** al ejecutarlo:
 
 En esta **animación** se muestra la mecánica que hay que realizar para volver a ejecutarlo. Hay que seguir estos pasos:
 
-1. Apretar RESET en el simulador del teclado y pantalla, para que se borre la pantalla
-2. Hacer reset del RARS
-3. Ejecutar el botón de Play para ejecutar de nuevo el programa
-4. Apretar RESET en el simulador de teclado y pantalla para inicializar la UART
+1. Apretar **RESET** en el **simulador del teclado y pantalla**, para que se borre la pantalla
+2. Hacer **reset del RARS**
+3. Pulsar el **botón de Play** para ejecutar de nuevo el programa
+4. Apretar **RESET** de nuevo en el simulador de teclado y pantalla para inicializar la UART
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex06-2-run2.gif)  
 
