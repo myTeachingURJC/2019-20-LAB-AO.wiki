@@ -141,7 +141,7 @@ Vemos cómo realizar la transmisión y recepción es tan simple como ejecutar in
 
 🚧 TODO 🚧  
 
-El registro de estado contiene información sobre cómo se encuentran tanto el transmisor como el receptore. Típicamente este registro tiene esta información codificada en **2 bits**, que reciben nombres como **TXREADY** y **RXREADY**. Si el bit TXREADY se pone a `1`, significa que el transmisor está **listo para enviar**. Es decir, que ahora es cuando se puede escribir en el **registro de transmisión**. Al realizar esta escritura comienza una nueva transmisión y TXREADY se pone a 0 para indicar que **No está disponible**
+El **registro de estado y control** contiene información sobre cómo se encuentran tanto el transmisor como el receptore. Típicamente este registro tiene esta información codificada en **2 bits**, que reciben nombres como **TXREADY** y **RXREADY**. Si el bit TXREADY se pone a `1`, significa que el transmisor está **listo para enviar**. Es decir, que ahora es cuando se puede escribir en el **registro de transmisión**. Al realizar esta escritura comienza una nueva transmisión y TXREADY se pone a 0 para indicar que **No está disponible**
 
 Dde la misma manera, cuando el bit RXREADY está a `0`, significa que todavía no se ha recibido un carácter, y por tanto que no se puede leer. Cuando RXREADY está a `1`, el carácter se ha recibido y ya podemos leer
 
