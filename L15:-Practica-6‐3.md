@@ -1779,8 +1779,6 @@ fin:
 	EXIT
 ```
 
-🚧 TODO 🚧  
-
 En este pantallazo se muestra el **resultado**. Esto es lo que ocurre cuando se introduce una frase por el teclado:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex13-1-run.png)  
@@ -1792,6 +1790,8 @@ En esta **animación** se muestra el funcionamiento
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex13-2-run.gif)  
 
 ## Ejemplo 14: Opciones
+
+🚧 TODO 🚧  
 
 En este ejemplo se espera a que el usuario pulse las teclas '1', '2' o 'q'. Según la que se pariete se realiza una acción un otra. Con la tecla '1' se imprimen los dígitos del '0' al '0'. Con la tecla '2' las letras de la 'A' a la 'F' y con la 'q' se termina
 
