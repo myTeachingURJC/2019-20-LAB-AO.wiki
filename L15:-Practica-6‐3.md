@@ -1906,8 +1906,6 @@ En esta **animación** se muestra el funcionamiento
 
 Una vez resuelta la comunicación a bajo nivel, que contiene básicamente la implementación de las funciones para **enviar un carácter a la pantalla**, y para **leer un carácter del teclado** (*putchar()* y *getchar()*), ahora podemos definir **funciones de más alto nivel**. Cuando decimos que son de **más alto nivel** nos referimos a que se hace **abstracción** de los mecanismos necesarios para realizar la entrada/salida. Es decir, que estas funciones **no tienen que saber nada sobre cómo está implementada esta comunicación**
 
-🚧 TODO 🚧  
-
 Estas funciones de alto nivel utilizan en última instancia las funciones *putchar()* y *getchar()*. La gran ventaja de estas funciones de alto nivel es que **son portables**. Como no dependen de los mecanismos de entrada/salida, las podemos emplear en cualquier computador. Basta con tener disponibles en este computador las funciones *putchar()* y *getchar()*
 
 Así, por ejemplo, las podemos utilizar en el RARs pero también en una **Raspberry pi pico2**, siempre y cuando dispongamos de las funciones *getchar()* y *putchar()* en esta plataforma
@@ -1915,6 +1913,8 @@ Así, por ejemplo, las podemos utilizar en el RARs pero también en una **Raspbe
 En esta sección vamos a crear dos funciones de alto nivel: **puts()**, para imprimir una cadena y **gets()** para leer una cadena (cruda) del teclado. Estas funciones las vamos a englobar en la biblioteca **stdio.s**, que ampliaremos en las lecciones siguientes
 
 ## Función puts(): Impresión de una cadena
+
+🚧 TODO 🚧  
 
 La función **puts()** toma como argumento la dirección de una cadena situada en memoria y la imprime en la consola, llamando a **putchar()**. La función recorre la cadena a imprimir hasta que llega al final (detectando el caraćter '\0'). En cada pasada del buclse se imprime el carácter correspondiente con **putchar()**
 
