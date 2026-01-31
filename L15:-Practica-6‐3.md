@@ -1793,7 +1793,7 @@ En esta **animación** se muestra el funcionamiento
 
 🚧 TODO 🚧  
 
-En este ejemplo se espera a que el usuario pulse las teclas `1`, `2` o `q`. Según la que se pariete se realiza una acción un otra. Con la tecla `1` se imprimen los dígitos del `0` al `9`. Con la tecla `2` las letras de la `A` a la `F` y con la `q` se termina
+En este ejemplo se espera a que el usuario pulse las teclas `1`, `2` o `q`. Según la que se apriete se realiza una acción un otra. Con la tecla `1` se imprimen los dígitos del `0` al `9`. Con la tecla `2` las letras de la `A` a la `F` y con la `q` se termina
 
 ```asm
 #-------------------------------------------------------
