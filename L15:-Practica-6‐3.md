@@ -234,8 +234,6 @@ bucle:
 	j bucle
 ```
 
-🚧 TODO 🚧  
-
 Lo ensamblamos y lo ejecutamos. Observamos que inicialmente el **registro de control está a 0**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex01-1-run.png)  
@@ -249,6 +247,8 @@ Esto es debido a que al compilar e iniciar un programa, el RARs pone a 0 todas l
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex01-3-run2.png)  
 
 ### Ejemplo 2: Esperar a que el transmisor esté disponible
+
+🚧 TODO 🚧  
 
 Para poder transmitir un carácter a la pantalla hay que **esperar** a que el **transmisor esté listo**. Sabemos que esto ocurre cuando se pone a **1** el bit **TX_READY**. Por la documentación del RARs sabemos que este bit se encuentra en el **bit 0** del registro de control. Para leer este bit definimos la **máscara TX_READY**:
 
