@@ -2168,8 +2168,6 @@ gets_end:
 
 ## Ejemplo 15: Hola Mundo!
 
-🚧 TODO 🚧  
-
 Comenzamos a hacer programa de ejemplo para usar las funciones de **stdio.s**. Este es el **ejemplo hola mundo**, donde se imprime la cadena `Hola Mundo!\n` en la consola
 
 ```asm
@@ -2207,7 +2205,9 @@ Este es el **resultado**:
 
 ## Ejemplo 16: Login
 
-Ejemplo para probar la función gets(). Se solicita al usuario su nombre de usuario para hacer un Login al sistema. Luego se imprime un mensaje con su nombre, para darle la bienvvenida
+🚧 TODO 🚧  
+
+Ejemplo para **probar la función gets()**. Se solicita al usuario su nombre de usuario para hacer un Login al sistema. Luego se imprime un mensaje con su nombre, para darle la bienvvenida
 
 ```asm
 #-------------------------------------------------------
