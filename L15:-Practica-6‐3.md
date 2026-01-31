@@ -1156,7 +1156,7 @@ En esta **animación** se muestra el funcionamiento
 
 🚧 TODO 🚧  
 
-En este ejemplo se encapsula la función *uart_wait_rx()*, que se queda esperando a que se recib a una tecla. Esta es la función:
+En este ejemplo se encapsula la función *uart_wait_rx()*, que se queda esperando a que se reciba una tecla. Esta es la función:
 
 ```asm
 #-------------------------------------------------------
