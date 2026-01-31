@@ -2479,7 +2479,9 @@ Al ejecutarlo vemos el mensaje `Hola mundo!` en la **consola del RARs**. Cuando 
 
 🚧 TODO 🚧  
 
+* Implementación a bajo nivel
 * Espera activa! (vs interrupciones)
+* Funciones de alto nivel
 
 # Ejercicios para practicar
 
