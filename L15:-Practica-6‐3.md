@@ -141,13 +141,13 @@ Vemos cómo realizar la transmisión y recepción es tan simple como ejecutar in
 
 El **registro de control y estado** contiene información sobre cómo se encuentran tanto el transmisor como el receptore. Típicamente este registro tiene esta información codificada en **2 bits**, que reciben nombres como **TXREADY** y **RXREADY**. Si el bit TXREADY se pone a `1`, significa que el transmisor está **listo para enviar**. Es decir, que ahora es cuando se puede escribir en el **registro de transmisión**. Al realizar esta escritura comienza una nueva transmisión y TXREADY se pone a 0 para indicar que **No está disponible**
 
-🚧 TODO 🚧  
-
 De la misma manera, cuando el bit RXREADY está a `0`, significa que todavía no se ha recibido un carácter, y por tanto que no se puede leer. Cuando RXREADY está a `1`, el carácter se ha recibido y ya podemos leer
 
 Dependiendo del fabricante, algunas UARTS tiene registros de control y estado **separados**, uno para el transmisor y otro para el receptor
 
 # Entrada/salida a bajo nivel en el RARs
+
+🚧 TODO 🚧  
 
 El RARs dispone de un simulador de entrada/salida a bajo nivel, que incluye una **UART**. Se llama **Keyboard and Display MMIO Simulador** y está disponible desde el menú **Tools**
 
