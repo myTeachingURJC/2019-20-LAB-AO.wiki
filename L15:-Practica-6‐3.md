@@ -872,8 +872,6 @@ Ahora apretamos una tecla, por ejeplo la `a`. Al hacelo la vemos en el **panel i
 
 ### Ejemplo 8: Esperar a que llegue un carácter
 
-🚧 TODO 🚧  
-
 Para recibir un carácter primero tenemos que esperar a que se active el **bit de READY** del receptor. Se encuentra en el **bit 0** del **registro de control** del receptor. Para leer este carácter definimos la **máscara RX_READY**:
 
 ```asm
@@ -950,6 +948,8 @@ En esta **animación** se muestra el proceso completo:
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex08-3-run.gif)  
 
 ### Ejemplo 9: Recepción de un carácter
+
+🚧 TODO 🚧  
 
 Para leer un carácter primero esperamos a que se **active el bit RX_READY**, y luego **leemos** el carácter del **registro de datos**. Para acceder a este registro definimos la constante **RX_DATA**. Así es como quedan las definiciones del receptor:
 
