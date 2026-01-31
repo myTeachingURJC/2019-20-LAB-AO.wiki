@@ -2263,8 +2263,6 @@ En esta **animación** se muestra su funcionamiento:
 
 ## Ejemplo 17: Menu de opciones
 
-🚧 TODO 🚧  
-
 En este ejemplo se muestra un menú de opciones con 3 posibilidades: volver a sacar el menú, imprimir un mensaje de prueba y terminar. El objetivo es comprobar la interactividad con la aplicación
 
 Este es el programa:
@@ -2354,6 +2352,8 @@ En esta **animación** se ve en acción:
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex17-2-run.gif)  
 
 # Biblioteca io_rars_os.s
+
+🚧 TODO 🚧  
 
 En el RARs hemos visto que hay **dos sistemas** para realizar la entrada/salida. Uno es el que ya conocíamos desde el principio: las **llamadas al sistema operativo**. El otro es el que hemos visto en esta sesición: **acceso directo a la UART**
 
