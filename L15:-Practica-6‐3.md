@@ -120,8 +120,6 @@ Estos registros dependen de la UART en concreto que tenga cada computador, así 
 
 ## Registros de configuración
 
-🚧 TODO 🚧  
-
 La comunicación serie se tiene que **configurar**. Hay que especificar la **velocidad de transmisión** de los bits (baudios) y el formato del envío de bits: **bits de datos**, **bits de stop**, **bits de paridad**... Estas configuraciones se realizan escribiendo en los **registros de configuración**. No vamos a entrar en los detalles técnicos de la comunicación serie, ya que no son necesarios a nivel de programación. Y también porque la UART del RARs no los incluye
 
 Los **parámetros típicos** de comunicación, usados por ejemplo en placas como Arduino, son:
@@ -133,7 +131,9 @@ Los **parámetros típicos** de comunicación, usados por ejemplo en placas como
 
 ## Registros de transmisión y recepción (datos)
 
-Para realizar la transmisión de un byte hay que **escribirlo** en el **registro de transmisión**. Es decir, que para nosotros, como programadores, enviar un carácter a la pantalla es simplemente escribir en la dirección de memoria donde esté mapeado el registro de transmisión. Al hacerse esa escritura la UART comienza su transmisión. Esto llevará sus tiempo, porque la transmisión serie es lenta en comparación con la ejecución de instrucciones de la cpu
+🚧 TODO 🚧  
+
+Para realizar la transmisión de un byte hay que **escribirlo** en el **registro de transmisión**. Es decir, que para nosotros, como programadores, enviar un carácter a la pantalla es simplemente escribir en la dirección de memoria donde esté mapeado el registro de transmisión. Al hacerse esa escritura, la UART comienza su transmisión. Esto llevará sus tiempo, porque la transmisión serie es lenta en comparación con la ejecución de instrucciones de la cpu
 
 La recepción de datos se realiza **leyendo** el **registro de recepción**. Cada vez que se recibe un dato se almacena en este registro, y lo leemos con una instrucción de store
 
