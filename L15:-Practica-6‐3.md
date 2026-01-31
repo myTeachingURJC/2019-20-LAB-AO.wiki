@@ -2205,8 +2205,6 @@ Este es el **resultado**:
 
 ## Ejemplo 16: Login
 
-🚧 TODO 🚧  
-
 Ejemplo para **probar la función gets()**. Se solicita al usuario su nombre para hacer un Login al sistema. Luego se imprime un mensaje con su nombre, para darle la bienvenida
 
 ```asm
@@ -2264,6 +2262,8 @@ En esta **animación** se muestra su funcionamiento:
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex16-2-run.gif)  
 
 ## Ejemplo 17: Menu de opciones
+
+🚧 TODO 🚧  
 
 En este ejemplo se muestra un menú de opciones con 3 posibilidades: volver a sacar el menú, imprimir un mensaje de prueba y terminar. El objetivo es comprobar la interactividad con la aplicación
 
