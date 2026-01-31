@@ -248,8 +248,6 @@ Esto es debido a que al compilar e iniciar un programa, el RARs pone a 0 todas l
 
 ### Ejemplo 2: Esperar a que el transmisor esté disponible
 
-🚧 TODO 🚧  
-
 Para poder transmitir un carácter a la pantalla hay que **esperar** a que el **transmisor esté listo**. Sabemos que esto ocurre cuando se pone a **1** el bit **TX_READY**. Por la documentación del RARs sabemos que este bit se encuentra en el **bit 0** del registro de control. Para leer este bit definimos la **máscara TX_READY**:
 
 ```asm
@@ -259,6 +257,8 @@ Para poder transmitir un carácter a la pantalla hay que **esperar** a que el **
 ```
 
 En este ejemplo se implementa un bucle que está constantemente leyendo el bit TX_READY. Mientras su valor sea 0, se sigue esperando. Pero en cuanto se pone a **1** se termina el bucle
+
+🚧 TODO 🚧  
 
 Esta técnica se denomina **espera activa**. La CPU se queda **bloqueada** en este bucle, y no puede hacer nada más, hasta que el transmisor esté disponbile
 
