@@ -46,6 +46,7 @@
   * [Ejemplo 17: Menu de opciones](#ejemplo-17-menu-de-opciones)  
 * [Biblioteca io_rars_os](#biblioteca-io_rars_oss)  
   * [Implementación del módulo](#implementaci%C3%B3n-del-m%C3%B3dulo-1)  
+  * [Pruebas multiplataforma](#pruebas-multiplataforma)  
 
 
 
