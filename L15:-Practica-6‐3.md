@@ -1040,8 +1040,6 @@ En esta **animación** se muestra el proceso:
 
 ### Ejemplo 10: Función keypressed(): Tecla pulsada
 
-🚧 TODO 🚧  
-
 Para comprobar si se ha pulsado una tecla hay que leer el bit **RX_READY**. Este comportamiento lo encapsulamos en la función **Keypressed()**, que devuelve `1` si se ha pulsado una tecla y `0` en caso contrario
 
 ```asm
@@ -1155,6 +1153,8 @@ En esta **animación** se muestra el funcionamiento
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex10-2-run.gif)  
 
 ### Ejemplo 11: Función uart_wait_rx(): Esperando una tecla
+
+🚧 TODO 🚧  
 
 En este ejemplo se encapsula la función *uart_wait_rx()*, que se queda esperando a que se recib a una tecla. Esta es la función:
 
