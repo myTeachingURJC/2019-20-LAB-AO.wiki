@@ -1894,8 +1894,6 @@ fin:
 	EXIT
 ```
 
-🚧 TODO 🚧  
-
 Este es el **resultado**. Primero se aprieta  `1`, luego `2` y por último `q` para terminar. Este es el **resultado**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex14-1-run.png)  
@@ -1905,6 +1903,8 @@ En esta **animación** se muestra el funcionamiento
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex14-2-run.gif)  
 
 # Biblioteca de alto nivel: stdio.s
+
+🚧 TODO 🚧  
 
 Una vez resuelta la comunicación a bajo nivel, que contiene básicamente la implementación de las funciones para **enviar un carácter a la pantalla**, y para **leer un carácter del teclado** (*putchar()* y *getchar()*), ahora podemos definir **funciones de más alto nivel**. Cuando decimos que son de **más alto nivel** nos referimos a que se hace **abstracción** de los mecanismos necesarios para realizar la entrada/salida. Es decir, que estas funciones no tienen que saber nada sobre cómo está implementada esta comunicación
 
