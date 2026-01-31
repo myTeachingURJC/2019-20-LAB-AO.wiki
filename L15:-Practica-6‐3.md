@@ -97,11 +97,12 @@ Para mostrar información en la **pantalla del terminal**, el computador envía 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Terminal-03-TX.svg)  
 
-🚧 TODO 🚧  
 
 Este tipo de transmisión es **muy sencilla**, y sólo requiere de un cable entre el transmisor y el receptor. Por ello prácticamente todos los sistemas empotrados y microcontroladores incluyen los pines de comunicaciones serie
 
-Por contra la transmisión serie es **más lenta**. Se mide en **bits por segundos**, que en este contexto es igual a los **baudios**. Hasta que no se ha terminado de enviar el último bit, la pantalla no recibe el dato completo y por tanto no lo puede mostrar
+🚧 TODO 🚧  
+
+Por contra, la transmisión serie es **más lenta**. Se mide en **bits por segundos**, que en este contexto es igual a los **baudios**. Hasta que no se ha terminado de enviar el último bit, la pantalla no recibe el dato completo y por tanto no lo puede mostrar
 
 ## Entrada por el teclado del terminal
 
