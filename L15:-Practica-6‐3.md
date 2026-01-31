@@ -114,7 +114,7 @@ Cada vez que el usuario aprieta una tecla, como por ejemplo la `A`, el terminal 
 
 🚧 TODO 🚧  
 
-La comunicación serie la realiza un chip denominado **UART** (Universal Asynchronous Receiver and Transmitter), que se encuentra **mapeado en la memoria**. La visión que tenemos como programadores, es la de una serie de **registros** mapeados en la memoria, que desempeñan funciones como configurar la comunicación, transmitir el dato, almacenar el estado de la uart, etc... 
+La comunicación serie la realiza un chip denominado **UART** (Universal Asynchronous Receiver and Transmitter), que se encuentra **mapeado en la memoria**. La visión que tenemos como programadores, es la de una serie de **registros mapeados en la memoria**, que desempeñan funciones como configurar la comunicación, transmitir el dato, almacenar el estado de la uart, etc... 
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Uart-01-mapeo.svg)  
 
