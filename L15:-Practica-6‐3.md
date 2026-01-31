@@ -320,8 +320,6 @@ Ejecutamos el programa. Observamos que el programa no termina, sino que se queda
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex02-1-run1.png)  
 
-🚧 TODO 🚧  
-
 Para **arrancar la UART** es necesario apretar el **botón de RESET** del panel **Keyboard and Display MMIO Simulator**, como hemos visto antes. Al hacerlo el **bit TX_READY se pone a 1**, el programa lo detecta, imprime el mensaje en la consola y termina
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex02-2-run2.png)  
@@ -331,6 +329,8 @@ En esta **animación** se muestra el proceso completo:
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/Ex02-3-run3.gif)  
 
 ### Ejemplo 3: Envío de un carácter a la pantalla
+
+🚧 TODO 🚧  
 
 Para **mostrar un carácter en la pantalla** primero esperamos a que se **active el bit TX_READY**, y luego **escribimos** el carácter en el **registro de datos**. Para acceder a este registro definimos la constante **TX_DATA**. Así es como quedan las definiciones del transmisor:
 
