@@ -52,7 +52,7 @@
     * [Ejemplo 17: Menu de opciones](#ejemplo-17-men%C3%BA-de-opciones)  
 * [Conclusiones](#conclusiones)  
 * [Ejercicios para practicar](#ejercicios-para-practicar)  
-* [Profesorado](#profesorado-1)  
+* [Profesorado](#profesorado)  
 * [Licencia](#licencia)
 * [Enlaces](#enlaces) 
 
