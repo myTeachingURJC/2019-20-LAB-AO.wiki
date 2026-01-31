@@ -949,8 +949,6 @@ En esta **animación** se muestra el proceso completo:
 
 ### Ejemplo 9: Recepción de un carácter
 
-🚧 TODO 🚧  
-
 Para leer un carácter primero esperamos a que se **active el bit RX_READY**, y luego **leemos** el carácter del **registro de datos**. Para acceder a este registro definimos la constante **RX_DATA**. Así es como quedan las definiciones del receptor:
 
 ```asm
@@ -969,8 +967,9 @@ Para leer un carácter primero esperamos a que se **active el bit RX_READY**, y 
 	.eqv RX_READY 0x01  
 ```
 
+🚧 TODO 🚧  
 
-En este ejemplo imprime en la consola normal el carácter recibido, y se termina. La lectura del carácter se realiza con la instrucción `lw t0, RX_DATA(gp)`
+En este ejemplo se imprime en la consola normal el carácter recibido, y se termina. La lectura del carácter se realiza con la instrucción `lw t0, RX_DATA(gp)`
 
 Este es el **programa completo**:
 
