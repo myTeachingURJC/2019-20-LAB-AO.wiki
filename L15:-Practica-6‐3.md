@@ -2357,7 +2357,7 @@ En esta **animación** se ve en acción:
 
 En el RARs hemos visto que hay **dos sistemas** para realizar la entrada/salida. Uno es el que ya conocíamos desde el principio: las **llamadas al sistema operativo**. El otro es el que hemos visto en esta sesición: **acceso directo a la UART**
 
-La biblioteca **stdio.s** y los ejemplos que la usan (Ejemplos 15, 16 y 17) son **independientes** del sistema de entrada/salida. En última instancia llaman a las funciones **putchar()** y **getchar()**. Y por tanto, decimos que son funciones portables a otros sistemas
+La biblioteca **stdio.s** y los ejemplos que la usan (Ejemplos 15, 16 y 17) son **independientes** del sistema de entrada/salida. En última instancia llaman a las funciones **putchar()** y **getchar()**. Y por tanto, decimos que son funciones **portables**
 
 Para demostrar este concepto, vamos a **implementar estas funciones de entrada/salida** usando llamadas al sistema. En esta arquitectura tenemos partes independientes de la salida (stdio.s y los programas de ejemplo), y dos módulos que dependen del sistema en concreto. Lo esquematizamos en esta figura:
 
