@@ -2455,8 +2455,6 @@ En esta implementación, no es necesario hacer nada en las funcione **io_init()*
 
 ## Pruebas multiplataforma
 
-🚧 TODO 🚧  
-
 Lo interesante de esta separación en **Alto** y **bajo** nivel, es que los ejemplos 15, 16 y 17, la biblioteca **stdio.s** y cualquier otro programa que use *stdio.s* compilan perfectamente si cambiamos el sistema de entrada/salida. NO hay que reescribir nada de código. Decimos que se trata de un software **portable**
 
 Para demostrarlo vamos a ejecutar en el RARs los ejemplos 15, 16 y 17 usando el nuevo módulo **io_rars_os.s**
