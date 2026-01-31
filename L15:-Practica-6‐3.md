@@ -157,13 +157,13 @@ Esta es la pinta que tiene. En la **parte superior** tenemos **la pantalla**: to
 
 ## La UART del RARs
 
-🚧 TODO 🚧  
-
-La **UART** del simulador RARs disponde de un **transmisor** y un **receptor** **independientes**. Cada uno tiene **2 registros**: Un registro de datos y un registro de control. El bit de menor peso (bit 0) de los registros de control es el **bit de ready**
+La **UART** del simulador RARs disponde de un **transmisor** y un **receptor** **independientes**. Cada uno tiene **2 registros**: Un **registro de datos** y un **registro de control**. El bit de menor peso (bit 0) de los registros de control es el **bit de ready**
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/rars-io-03-registros.svg)  
 
 ## El transmisor
+
+🚧 TODO 🚧  
 
 El transmisor es el que nos permite **enviar información a la consola**, y verla en la pantalla. Para enviar un byte lo primero que hay que hacer es comprobar si el transmisor está listo. Esto se hace comprobando el bit **TXRDY** (transmisor listo) del **registro de control del transmisor**, que se encuentra en la dirección **0xFFFF0008**. Una vez que este bit se **pone a 1**, ya podemos escribir el byte a enviar en el **registro de datos del transmisor**, en la dirección **0xFFFF000C**
 
