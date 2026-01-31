@@ -330,7 +330,6 @@ En esta **animación** se muestra el proceso completo:
 
 ### Ejemplo 3: Envío de un carácter a la pantalla
 
-🚧 TODO 🚧  
 
 Para **mostrar un carácter en la pantalla** primero esperamos a que se **active el bit TX_READY**, y luego **escribimos** el carácter en el **registro de datos**. Para acceder a este registro definimos la constante **TX_DATA**. Así es como quedan las definiciones del transmisor:
 
@@ -355,7 +354,9 @@ En este ejemplo se imprime el carácter `A` en la pantalla, y se termina. La tra
 > [!IMPORTANT]
 > El RARS simula un retraso real en el transmisor, que por defecto es de 5 ciclos. Es decir, que hasta que no pasan 5 ciclos no se muestra el carácter en el pantalla. Debido a esto, si llamamos al servicio EXIT antes de 5 ciclos, NO SE MOSTRARÁ NADA EN LA PANTALLA
 
-Antes de terminar realizamos una **espera de 5 ciclos** con instrucciones **nop**, para dar tiempo al carácter a mostrar en la pantalla
+Antes de terminar realizamos una **espera de 5 ciclos** con instrucciones **nop**, para dar tiempo al carácter a mostrarse en la pantalla
+
+🚧 TODO 🚧  
 
 Este es el **programa completo**:
 
