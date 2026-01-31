@@ -2353,8 +2353,6 @@ En esta **animación** se ve en acción:
 
 # Biblioteca io_rars_os.s
 
-🚧 TODO 🚧  
-
 En el RARs hemos visto que hay **dos sistemas** para realizar la entrada/salida. Uno es el que ya conocíamos desde el principio: las **llamadas al sistema operativo**. El otro es el que hemos visto en esta sesición: **acceso directo a la UART**
 
 La biblioteca **stdio.s** y los ejemplos que la usan (Ejemplos 15, 16 y 17) son **independientes** del sistema de entrada/salida. En última instancia llaman a las funciones **putchar()** y **getchar()**. Y por tanto, decimos que son funciones **portables**
@@ -2456,6 +2454,8 @@ getchar:
 En esta implementación, no es necesario hacer nada en las funcione **io_init()** e **io_close()**, pero deben estar para que se ensamblen correctamente con el código de alto nivel
 
 ## Pruebas multiplataforma
+
+🚧 TODO 🚧  
 
 Lo interesante de esta separación en **Alto** y **bajo** nivel, es que los ejemplos 15, 16 y 17, la biblioteca **stdio.s** y cualquier otro programa que use *stdio.s* compilan perfectamente si cambiamos el sistema de entrada/salida. NO hay que reescribir nada de código. Decimos que se trata de un software **portable**
 
