@@ -803,7 +803,7 @@ En esta **animación** se muestra la mecánica que hay que realizar para volver 
 
 🚧 TODO 🚧  
 
-El **receptor** es el que nos permite recibir información de la consola. Es decir, leer los **caracteres** que llegan desde **el teclado**. Para leer una tecla lo primero es comprobar **cuándo** se ha pulsado. Esto se hace comprobando el **bit RXRDY** (receptor listo) del **registro de control del receptor**, que se encuentra en la dirección **0xFFFF0000**. Una vez que este **bit se pone a 1**, ya podemos leer el carácter pulsado en el teclado en el **registro de datos del receptor**, situado en la dirección **0xFFFF0004**
+El **receptor** es el componente que nos permite **recibir información** de la consola. Es decir, leer los **caracteres** que llegan desde **el teclado**. Para leer una tecla lo primero es comprobar **cuándo** se ha pulsado. Esto se hace comprobando el **bit RXRDY** (receptor listo) del **registro de control del receptor**, que se encuentra en la dirección **0xFFFF0000**. Una vez que este **bit se pone a 1**, ya podemos leer el carácter pulsado en el teclado en el **registro de datos del receptor**, situado en la dirección **0xFFFF0004**
 
 Igual que con el transmisor, vamos a aprender a usar el receptor mediante **ejemplos graduales**, en los que se van incorporando conceptos poco a poco
 
