@@ -100,13 +100,13 @@ Para mostrar información en la **pantalla del terminal**, el computador envía 
 
 Este tipo de transmisión es **muy sencilla**, y sólo requiere de un cable entre el transmisor y el receptor. Por ello prácticamente todos los sistemas empotrados y microcontroladores incluyen los pines de comunicaciones serie
 
-🚧 TODO 🚧  
-
 Por contra, la transmisión serie es **más lenta**. Se mide en **bits por segundos**, que en este contexto es igual a los **baudios**. Hasta que no se ha terminado de enviar el último bit, la pantalla no recibe el dato completo y por tanto no lo puede mostrar
 
 ## Entrada por el teclado del terminal
 
-La entrada se implementa mediante otro **cable serie**, que llega al **pin RX** del computador. Es decir, que para el manejo de la entrada/salida por terminal necesitamos **2 cables**: un para transmitir del computador a la pantalla y otro para recbir los datos del teclado. En total se necesita que haya en el computador los **2 pines**: **TX** y **RX**
+🚧 TODO 🚧  
+
+La entrada se implementa mediante otro **cable serie**, que llega al **pin RX** del computador. Es decir, que para el manejo de la entrada/salida por terminal necesitamos **2 cables**: uno para transmitir del computador a la pantalla y otro para recbir los datos del teclado. En total se necesita que haya en el computador los **2 pines**: **TX** y **RX**
 
 Cada vez que el usuario aprieta una tecla, como por ejemplo la `A`, el terminal envía los bits correspondientes a su código ASCII hacia el computador
 
