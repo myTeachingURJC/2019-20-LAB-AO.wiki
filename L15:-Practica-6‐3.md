@@ -2467,7 +2467,8 @@ Al ejecutarlo vemos el mensaje `Hola mundo!` en la **consola del RARs**. Cuando 
 
 ### Ejemplo 17: Menú de opciones
 
-🚧 TODO 🚧
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L15/rars-io-os-04-Ej17.svg)  
+
 
 # Enlaces
 🚧 TODO 🚧
