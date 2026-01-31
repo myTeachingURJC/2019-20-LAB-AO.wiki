@@ -1962,8 +1962,6 @@ puts:
 	ret
 ```
 
-🚧 TODO 🚧  
-
 ## Función gets(): Leer una cadena cruda del teclado
 
 La función **gets()** lee una cadena desde el teclado (introducida por el usuario) y la guarda en el buffer de memoria pasado como parámetro. También se le pasa el tamaño máximo de este buffer, para no desbordarlo
@@ -2045,6 +2043,8 @@ gets_end:
 ```
 
 ## Implementación de stdio.s
+
+🚧 TODO 🚧  
 
 Este es el contenido del fichero **stdio.s**, con las dos funciones de alto nivel **gets()** y **puts()**. Se pone aquí para usarlo directamente haciendo copy & paste
 
