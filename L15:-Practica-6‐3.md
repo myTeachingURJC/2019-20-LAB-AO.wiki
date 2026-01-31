@@ -137,7 +137,7 @@ La recepción de datos se realiza **leyendo** el **registro de recepción**. Cad
 
 Vemos cómo realizar la transmisión y recepción es tan simple como ejecutar instrucciones de **load** o **store**. Sin embargo, no se pueden realizar en cualquier momento. Hay que esperar a que tanto el transmisor como el receptor estén **listos**, y esto lo sabemos leyendo la información disponible en el **registro de estado y control**
 
-## Registro de estado y control
+## Registro de control y estado
 
 El **registro de estado y control** contiene información sobre cómo se encuentran tanto el transmisor como el receptore. Típicamente este registro tiene esta información codificada en **2 bits**, que reciben nombres como **TXREADY** y **RXREADY**. Si el bit TXREADY se pone a `1`, significa que el transmisor está **listo para enviar**. Es decir, que ahora es cuando se puede escribir en el **registro de transmisión**. Al realizar esta escritura comienza una nueva transmisión y TXREADY se pone a 0 para indicar que **No está disponible**
 
@@ -145,7 +145,7 @@ El **registro de estado y control** contiene información sobre cómo se encuent
 
 De la misma manera, cuando el bit RXREADY está a `0`, significa que todavía no se ha recibido un carácter, y por tanto que no se puede leer. Cuando RXREADY está a `1`, el carácter se ha recibido y ya podemos leer
 
-Dependiendo del fabricante, algunas UARTS tiene registros de estado separados, uno para el transmisor y otro para el receptor
+Dependiendo del fabricante, algunas UARTS tiene registros de control y estado **separados**, uno para el transmisor y otro para el receptor
 
 # Entrada/salida a bajo nivel en el RARs
 
