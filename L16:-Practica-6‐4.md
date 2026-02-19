@@ -45,14 +45,17 @@ La siguiente opción de depuración es utilizar **la consola** a través de la *
 
 Las consolas son de caracteres. Nos permiten mostrar caracteres fácilmente... sin embargo, **¿Cómo podemos mostrar números?** ¿Cómo podemos mostrar en la consola el valor de un registro?. Esto **NO es trivial**. Internamente, la información está almacenada en binario. Necesitamos **convertir** estos números binarios en **caracteres**. Así por ejemplo, supongamos que una determinada variable de memoria tiene almacenado el valor `200`. En realidad se trata de 1 byte, que está en binario `11001000`
 
-Para mostrárselo al usuario, hay que convertir este byte en los **3 dígitos** que componen el número en decimal: `200`: el carácter '2' seguido de dos caracteres `0`. Pero también lo podríamos convertir en **8 digitos** en el caso de mostrarlo en binario, o en los dígitos `C8` para mostrarlo en hexadecimal. Al final, el binario 11001000 hay que convertilos a **una cadena**: "110010000" (cadena con dígitos binarios), "C8" (hexadecimal), ó "200" en decimal
-
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/Intro-01-numeros-consola.svg)  
+
+Para mostrárselo al usuario, hay que convertir este byte en sus diferentes **dígitos**. Esto depende de cómo lo queramos representar en la consola. Si se hace, por ejemplo, en el sistema decinal, necesitaremos **3 dígitos**, es decir, **3 caracteres**: El `2`, el `0` y el `0`. Si lo queremos mostrar en binario, nececitaremos **8 caracteres**
+
+En esta sesión veremos cómo se implementan las funciones para lograr esta **conversión de binario a cadena**
+
 
 🚧 TODO 🚧
 
 * Pruebas unitarias
-* Depuración --> Una de las primeras cosas es conocer el valor de los registros, o de ciertas posiciones de memoria. También el valor de nuestras variables. Antes de implementar cualquier otra cosa, necesitas implementar la salida, para ayudarnos con la depuración
+
 
 
 
