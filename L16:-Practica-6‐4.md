@@ -168,9 +168,10 @@ Este es el resultado:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/Ej02-01-puts-macros.png)  
 
+# Imprimiendo en memoria
+
 🚧 TODO 🚧
 
-* Impresión en cadenas
 * Pruebas unitarias
 * Dígitos BCD
 
