@@ -439,7 +439,6 @@ De momento es la única macro definida en [unittest.h](https://github.com/myTeac
 
 🚧 TODO 🚧
 
-* Pruebas unitarias
 * Dígitos BCD
 
 
