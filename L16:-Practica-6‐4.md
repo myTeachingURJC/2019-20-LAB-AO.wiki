@@ -47,8 +47,7 @@ Las consolas son de caracteres. Nos permiten mostrar caracteres fácilmente... s
 
 Para mostrárselo al usuario, hay que convertir este byte en los **3 dígitos** que componen el número en decimal: `200`: el carácter '2' seguido de dos caracteres `0`. Pero también lo podríamos convertir en **8 digitos** en el caso de mostrarlo en binario, o en los dígitos `C8` para mostrarlo en hexadecimal. Al final, el binario 11001000 hay que convertilos a **una cadena**: "110010000" (cadena con dígitos binarios), "C8" (hexadecimal), ó "200" en decimal
 
-
-
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/Intro-01-numeros-consola.svg)  
 
 🚧 TODO 🚧
 
