@@ -404,7 +404,7 @@ Para realizar **las pruebas unitarias** de las funciones de la biblioteca **stdi
 
 ## Biblioteca unittest.s
 
-Las funciones para comprobar los resultados de las pruebas las agrupamos dentro del fichero [unittest.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/Examples/unittest.s)  
+Las funciones para comprobar los resultados de las pruebas las agrupamos dentro del fichero [unittest.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/Examples/unittest.s?raw=true)  
 
 De momento, para comprobar las funciones de **stdio.s** lo que necesitamos es la función de **comparar cadenas**:
 
@@ -414,6 +414,28 @@ En este fichero iremos añadiendo, en el futuro, nuevas funciones para realizar 
 
 ## Macros de pruebas: unittest.h
 
+Para facilitar la **creación de los test unitarios**, definimos la macro **ASSERT_STR_EQUAL(label, string)** donde le pasamos como parámetros las dos cadenas: la devuelta y la esperada. La esperada se identifica mediante su etiqueta, mientras que la esperada es una cadena litera. Así por ejemplo, para verificar que la conversión de 255 a binario da lugar a `"11111111"`, escribimos `ASSERT_STR_EQUAL(buffer, "11111111")
+
+De momento es la única macro definida en [unittest.h](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/Examples/unittest.h?raw=true)  
+
+* **Fichero**: unittest.h
+
+```asm
+#-----------------------------------------
+#-- Comparar que dos cadenas son iguales
+#-- La cadena izquierda es una etiqueta
+#-- La cadena derecha es un literal
+#-----------------------------------------
+.macro ASSERT_STR_EQUAL(%buffer, %str)
+	.data
+ result: .string %str
+
+	.text
+	la a0, %buffer
+	la a1, result
+	jal assert_str_equal
+.end_macro
+```
 
 🚧 TODO 🚧
 
