@@ -22,7 +22,7 @@
   * [Liberación de la pila](#liberaci%C3%B3n-de-la-pila)  
   * [Almacenamiento y recuperación en pila de 16 bytes](#almacenamiento-y-recuperaci%C3%B3n-en-pila-de-16-bytes)  
   * [Almacenamiento y recuperación en pila de 32 bytes](#almacenamiento-y-recuperaci%C3%B3n-en-pila-de-32-bytes)  
-* [Test unitarios](#test-unaritarios)  
+* [Tests unitarios](#tests-unaritarios)  
 
 🚧 TODO 🚧
 
@@ -390,9 +390,9 @@ Para el caso de una pila de 32 bytes podemos almacenar hasta 7 registros. Según
 .end_macro
 ```
 
-# Test unaritarios
+# Tests unaritarios
 
-
+Siempre que construimos funciones necesitamos un **procedimiento** para garantizar que **funcionan correctamente**. Lo que hacemos es crear una o varias **funciones nuevas**, que llamamos **funciones de test** o **tests unitarios**, que llamen a la función original y comprueben si los resultados devueltos son correctos
 
 🚧 TODO 🚧
 
