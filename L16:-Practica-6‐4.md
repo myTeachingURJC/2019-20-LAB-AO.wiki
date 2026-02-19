@@ -17,7 +17,7 @@ En la [sesión anterior](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L
 
 También vimos cómo implementar la función *puts()*, de **alto nivel**, para imprimir una cadena de caracteres en la pantalla. Esta función la situamos en una biblioteca denominada **stdio.s**
 
-En esta sesión ampliaremos la **biblioteca stdio.s** para imprimir **números** en diferentes bases: unario, binario, octar, decimal y hexadecimal. Todas estas funciones son de alto nivel y en última instancia tienen que llamar a *putchar()*
+En esta sesión ampliaremos la **biblioteca stdio.s** para imprimir **números** en diferentes bases: unario, binario, octal, decimal y hexadecimal. Todas estas funciones son de alto nivel y en última instancia tienen que llamar a *putchar()*
 
 Nuestra misión es **implementar desde cero** todo el software para convertir un computador RISCV en una erramienta útil. Todos las bibliotecas de entrada/salidas nos las proporciona el fabricante, cuando programamos los sistemas empotrados. Nuestro interés es **crearlas nosotros mismos**, desde cero, para comprenderlas perfectamente
 
