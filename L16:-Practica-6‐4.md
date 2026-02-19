@@ -22,11 +22,8 @@ En esta sesión ampliaremos la **biblioteca stdio.s** para imprimir **números**
 Nuestra misión es **implementar desde cero** todo el software para convertir un computador RISCV en una herramienta útil. Cuando trabajos en **sistemas reales**, todos las bibliotecas de entrada/salidas nos las proporciona el **fabricante**. Nuestro interés es **crearlas nosotros mismos**, desde cero, para comprenderlas perfectamente
 
 🚧 TODO 🚧
-* Nos centramos en la salida
-* Bajo nivel: salida de caracteres (putchar)
-* puts: salida de cadenas de caracteres
-* ¿Números? Unario, binario, octal, decimal, hexadecimal
+
 * Pruebas unitarias
-* Impresión en cadenas...
-* Salida desde 0
+
+
 
