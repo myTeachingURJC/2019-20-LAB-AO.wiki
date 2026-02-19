@@ -51,11 +51,13 @@ Para mostrárselo al usuario, hay que convertir este byte en sus diferentes **d�
 
 En esta sesión veremos cómo se implementan las funciones para lograr esta **conversión de binario a cadena**
 
+# puts(): Imprimiendo cadenas
 
 🚧 TODO 🚧
 
+* puts(): Hola mundo: Puesta en marcha. Apartado anterior. Usamos el sistema operativo como biblioteca bajo nivel
+* Impresión en cadenas
 * Pruebas unitarias
-* Impresión en cadena
 * Dígitos BCD
 
 
