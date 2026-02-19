@@ -19,6 +19,8 @@
 * [Imprimiendo en memoria](#imprimiendo-en-memoria)  
 * [Macros de acceso a la pila: stack.h](#macros-de-acceso-a-la-pila-stackh)   
   * [Almacenamiento y recuperación en pila de 16 bytes](#almacenamiento-y-recuperaci%C3%B3n-en-pila-de-16-bytes)  
+  * [Almacenamiento y recuperación en pila de 32 bytes](#almacenamiento-y-recuperaci%C3%B3n-en-pila-de-32-bytes)  
+
 
 🚧 TODO 🚧
 
