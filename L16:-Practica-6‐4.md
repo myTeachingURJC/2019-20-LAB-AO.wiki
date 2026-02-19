@@ -9,6 +9,7 @@
 
 * [Introducción](#introducci%C3%B3n)  
 * [Depuración](#depuraci%C3%B3n)  
+  * [Encendido de un LED](#encendido-de-un-led)  
 
 🚧 TODO 🚧
 
