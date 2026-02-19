@@ -10,6 +10,7 @@
 * [Introducción](#introducci%C3%B3n)  
 * [Depuración](#depuraci%C3%B3n)  
   * [Encendido de un LED](#encendido-de-un-led)  
+  * [Encendido de varios LEDs](#encendido-de-varios-leds-n%C3%BAmeros-en-binario)  
 
 🚧 TODO 🚧
 
