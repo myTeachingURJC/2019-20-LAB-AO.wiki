@@ -8,6 +8,7 @@
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)  
+* [Depuración](#depuraci%C3%B3n)  
 
 🚧 TODO 🚧
 
@@ -22,6 +23,22 @@ En esta sesión ampliaremos la **biblioteca stdio.s** para imprimir **números**
 Nuestra misión es **implementar desde cero** todo el software para convertir un computador RISCV en una herramienta útil. Cuando trabajos en **sistemas reales**, todos las bibliotecas de entrada/salidas nos las proporciona el **fabricante**. Nuestro interés es **crearlas nosotros mismos**, desde cero, para comprenderlas perfectamente
 
 # Depuración
+
+Supongamos que estamos programando un **sistema desde cero**, basado en el RISCV, por ejemplo una **raspberry pi pico 2**. Una de las primeras cosas que hay que implementar es la comunicación mínima con el exterior para indicar que **estamos vivos**. Necesitamos una confirmación de que nuestro software se está ejecutando, y que, por tanto, el hardware está funcionando. Esto típicamente se realiza mediante **el encendido de un LED**
+
+## Encendido de un LED
+
+Esta es la forma más básica de **depuración**. Una vez que somos capaces de encender un LED, ya podemos saber qué parte de nuestro código se ha ejecutado, y cuáles no. También podemos hacer que parpadee a diferentes frecuencas para indicas diferentes situaciones. Para encender un LED ya sabemos que basta con conocer la dirección del puerto se salida y escribir un valor en ella
+
+## Encendido de varios LEDs: Números en binario
+
+Sin embargo, con un LED nuestra **capacidad de depuración** es todavía **muy limitada**. Si queremos saber el valor de un registro, o de una variable, necesitamos **varios LEDs**. Típicamente los LEDs se conectan a un **puerto de salida de 8 bits**, por lo que podemos conocer el valor de un **byte** en **binario**
+
+## Depuración mediante consola
+
+Utilizar 8 LEDs es todavía muy limitado. Sólo podemos observar valores de 8 bits en binario. Tanto los registros como las direcciones son de 32-bits, por lo que se queda corto. Podríamos conectar 32 LEDs. Sin embargo en la mayoría de sistemas empotrados no hay suficientes pines libres para esto
+
+
 
 🚧 TODO 🚧
 
