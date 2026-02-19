@@ -17,6 +17,7 @@
   * [Fichero stdio.h: Macros](#fichero-stdioh-macros)  
   * [Ejemplo 2: Imprimirnedo cadenas con macros](#ejemplo-2-imprimiendo-cadenas-con-macros)  
 * [Imprimiendo en memoria](#imprimiendo-en-memoria)  
+* [Macros de acceso a la pila: stack.h](#macros-de-acceso-a-la-pila-stackh)   
 
 🚧 TODO 🚧
 
