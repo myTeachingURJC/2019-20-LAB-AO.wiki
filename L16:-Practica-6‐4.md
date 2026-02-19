@@ -182,6 +182,12 @@ Las funciones que imprimen en memoria comienzan con el prefijo `s` de **string**
 
 # Macros de acceso a la pila: stack.h
 
+Todas las **funciones intermedias** que necesitamos tienen que **crear la pila** para guardar la dirección de retorno, y luego **recupearla** y **liberar** la pila. Es decir, que esta operación de crear y liberar la pila la tenemos que hacer con mucha frecuencia. Por ello, resulta muy cómodo llevarlo a macros
+
+Este es el objetivo del fichero **stack.h**: contener todas las macros relacionadas con el acceso a la pila. La utilización de macros **es opcional**. Como estamos programando directamente en ensamblador y es una operación a realizar con mucha frecuencia, es preferible usar las macros. Pero se podría perfectamente implementar las funciones sin estas macros
+
+
+
 
 
 🚧 TODO 🚧
