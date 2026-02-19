@@ -12,5 +12,10 @@
 # Introducción
 
 🚧 TODO 🚧
-
+* Nos centramos en la salida
+* Bajo nivel: salida de caracteres (putchar)
+* puts: salida de cadenas de caracteres
+* ¿Números? Unario, binario, octal, decimal, hexadecimal
+* Pruebas unitarias
+* Impresión en cadenas...
 
