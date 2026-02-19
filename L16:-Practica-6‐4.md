@@ -25,6 +25,7 @@
 * [Tests unitarios](#tests-unaritarios)  
   * [Biblioteca unittest.s](#biblioteca-unittests)  
   * [Macros de pruebas: unittest.h](#macros-de-pruebas-unittesth)  
+* [Dígitos BCD](#d%C3%ADgitos-bcd)  
 
 🚧 TODO 🚧
 
