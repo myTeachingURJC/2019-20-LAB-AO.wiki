@@ -12,7 +12,7 @@
   * [Encendido de un LED](#encendido-de-un-led)  
   * [Encendido de varios LEDs](#encendido-de-varios-leds-n%C3%BAmeros-en-binario)  
   * [Depuración mediante consola](#depuraci%C3%B3n-mediante-consola)  
-* [Función puts()](#funci%C3%B3n-puts-imprimiendo-cadenas)  
+* [Función puts(): Imprimiendo cadenas](#funci%C3%B3n-puts-imprimiendo-cadenas)  
 
 🚧 TODO 🚧
 
