@@ -21,6 +21,8 @@ En esta sesión ampliaremos la **biblioteca stdio.s** para imprimir **números**
 
 Nuestra misión es **implementar desde cero** todo el software para convertir un computador RISCV en una herramienta útil. Cuando trabajos en **sistemas reales**, todos las bibliotecas de entrada/salidas nos las proporciona el **fabricante**. Nuestro interés es **crearlas nosotros mismos**, desde cero, para comprenderlas perfectamente
 
+# Depuración
+
 🚧 TODO 🚧
 
 * Pruebas unitarias
