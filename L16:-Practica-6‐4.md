@@ -13,6 +13,7 @@
   * [Encendido de varios LEDs](#encendido-de-varios-leds-n%C3%BAmeros-en-binario)  
   * [Depuración mediante consola](#depuraci%C3%B3n-mediante-consola)  
 * [Función puts(): Imprimiendo cadenas](#funci%C3%B3n-puts-imprimiendo-cadenas)  
+  * [Ejemplo 1: Hola mundo](#ejemplo-1-hola-mundo)  
 
 🚧 TODO 🚧
 
