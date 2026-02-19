@@ -18,4 +18,5 @@
 * ¿Números? Unario, binario, octal, decimal, hexadecimal
 * Pruebas unitarias
 * Impresión en cadenas...
+* Salida desde 0
 
