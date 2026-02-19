@@ -212,7 +212,33 @@ El tamaño de la pila depende de la cantida de información que necesitemos guar
 .end_macro
 ```
 
+## Liberación de la pila
 
+Para realizar la operación inversa: recuperar la dirección de retorno y liberar la pila, utilizamos las macros **UNSTACK16** y **UNSTACK32**:
+
+```asm
+#----------------------------------------
+#-- Liberar la pila de 16 bytes
+#-- Recuperar la direccion de retorno
+#-- RETORNAR DE LA FUNCION!
+#----------------------------------------
+.macro UNSTACK16
+  lw ra, 12(sp)
+  addi sp, sp, 16
+  ret
+.end_macro
+
+#----------------------------------------
+#-- Liberar la pila de 32 bytes
+#-- Recuperar la direccion de retorno
+#-- RETORNAR DE LA FUNCION!
+#----------------------------------------
+.macro UNSTACK32
+  lw ra, 28(sp)
+  addi sp, sp, 32
+  ret
+.end_macro
+```
 
 🚧 TODO 🚧
 
