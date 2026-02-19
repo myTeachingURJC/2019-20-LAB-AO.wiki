@@ -14,6 +14,7 @@
   * [Depuración mediante consola](#depuraci%C3%B3n-mediante-consola)  
 * [Función puts(): Imprimiendo cadenas](#funci%C3%B3n-puts-imprimiendo-cadenas)  
   * [Ejemplo 1: Hola mundo](#ejemplo-1-hola-mundo)  
+  * [Fichero stdio.h: Macros](#fichero-stdioh-macros)  
 
 🚧 TODO 🚧
 
