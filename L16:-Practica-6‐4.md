@@ -444,6 +444,14 @@ De momento es la única macro definida en [unittest.h](https://github.com/myTeac
 
 🚧 TODO 🚧
 
+* valor --> BCD -->  cadena
+* Tamaño del BCD es variable
+  - binario: 1
+  - octal: 3
+  - decimal: 4
+  - hexa: 4
+* BCD_get_digit(value, pos, size): Obtener el digito BCD situado en la posicion pos. Los digitos bcd son de tamaño size
+  - 
 
 
 
