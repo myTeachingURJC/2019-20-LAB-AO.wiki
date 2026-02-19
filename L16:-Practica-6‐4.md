@@ -59,6 +59,38 @@ Comenzamos la **implementación de stdio.s** por donde lo habíamos dejado. La p
 
 ## Ejemplo 1: Hola mundo
 
+Los ejemplos que mostraremos utilizan 3 ficheros: Uno es el **programa principal**, que en este ejemplo se llama **Ej01-hola-mundo.s**. El otro es la propia biblioteca **stdio.s**, donde iremos colocando las funciones que vayamos desarrollando. Y el último es el **módulo de entrada/salida de bajo nivel**. En esta sesión utilizaremos **io_rars_so.s**: Es decir, que para imprimir un carácter se llama directamente al servicio del sistema operativo
+
+Si bien vimos en la sesión anterior que para trabajar de manera multiplataforma hay que llamar primero a la función **io_init()** y al terminar a **io_close()**, en estos ejemplos lo vamos a omitir, ya que no es realmente necesario si estamos usando el sistema operativo del RARs. Y así hacemos el código más corto. Sin embargo, si lo queremos hacer multiplataforma sería necesario incluirlos
+
+* **Fichero**: Ej01-hola-mundo.s
+
+```asm
+
+	.include "so.h"
+
+	  .data
+msg:  .string "Hola Mundo!\n"
+
+	.text
+	
+	#-- Imprimir mensaje
+	la a0, msg
+	jal puts
+	
+	#-- Terminar
+	EXIT
+```
+
+Para probarlo abrimos en 3 perstaños los ficheros mencionados anteriormente:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/Ej01-01-hola-mundo.png)  
+
+Lo ensamblamos y lo ejecutamos. Comprobamos que se obteiene el mensaje `Hola Mundo!` en la consola
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/Ej01-02-hola-mundo.png)  
+
+¡Ya tenemos el entorno listo!
 
 
 🚧 TODO 🚧
