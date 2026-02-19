@@ -12,6 +12,7 @@
   * [Encendido de un LED](#encendido-de-un-led)  
   * [Encendido de varios LEDs](#encendido-de-varios-leds-n%C3%BAmeros-en-binario)  
   * [Depuración mediante consola](#depuraci%C3%B3n-mediante-consola)  
+* [Función puts()](#puts-imprimiendo-cadenas)  
 
 🚧 TODO 🚧
 
@@ -51,7 +52,7 @@ Para mostrárselo al usuario, hay que convertir este byte en sus diferentes **d�
 
 En esta sesión veremos cómo se implementan las funciones para lograr esta **conversión de binario a cadena**
 
-# puts(): Imprimiendo cadenas
+# Función puts(): Imprimiendo cadenas  
 
 🚧 TODO 🚧
 
