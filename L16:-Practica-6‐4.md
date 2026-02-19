@@ -171,6 +171,16 @@ Este es el resultado:
 
 # Imprimiendo en memoria
 
+Todas las funciones de stdio que vamos a implementar **NO IMPRIMEN DIRECTAMENTE** en la consola, sino que usaremos otro enfoque: **imprimir en la memoria**. Es decir, que las cadenas de caracteres que se tienen que generar, para representar los dígitos de los números, se almacenarán en un **buffer** de memoria. Luego, este buffer se imprime en la consola mediante **puts()**. Lo que hacemos es **dividir** el proceso de impresión en dos partes: una es la **generación** de la cadena de caracteres, y el segundo es su impresión en la consola
+
+Por un lado, este enfoque es **más flexible** y permite que los programas puedan generar mensajes en los que se **combinan textos con números**. Basta con ir "imprimiendo en memoria" las distintas partes del mensajes (textos, números...) para obtener la cadena final. Esto simplifica mucho la creación de aplicaciones que usan la consola extensivamente (como por ejemplo el volcado de una zona de memoria)
+
+PERO por otro podemos utilizar **TESTS UNITARIOS** para **verificar** que las funciones **se comportan correctamente**. Basta con **chequear** que **las cadenas generadas en memoria son correctas**. Si se imprimen directamente en la consola, no tenemos forma, desde el RARs, de comprobar si el texto sacado es válido o no
+
+Las funciones que imprimen en memoria comienzan con el prefijo `s` de **string**, precisamente para indicar que su salida es una impresión en memoria en vez de en consola
+
+
+
 🚧 TODO 🚧
 
 * Pruebas unitarias
