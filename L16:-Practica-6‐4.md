@@ -54,6 +54,12 @@ En esta sesión veremos cómo se implementan las funciones para lograr esta **co
 
 # Función puts(): Imprimiendo cadenas  
 
+Comenzamos la **implementación de stdio.s** por donde lo habíamos dejado. La primera función (que ya está implementada) es **puts()** que permite imprimir una cadena. Para la impresión de los caracteres se llama a la función de bajo nivel **putchar()**. De las dos implementaciones que teníamos en la sesión anterior, vamos a usar la más cómoda: **io_rars_os.s**. Así veremos la salida en la consola integrada del RARs y **NO** hay que activar la herramienta **Keyboard and Display MMIO Simulator**
+
+## Ejemplo 1: Hola mundo
+
+
+
 🚧 TODO 🚧
 
 * puts(): Hola mundo: Puesta en marcha. Apartado anterior. Usamos el sistema operativo como biblioteca bajo nivel
