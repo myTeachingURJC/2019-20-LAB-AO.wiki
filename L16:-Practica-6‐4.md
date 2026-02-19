@@ -186,7 +186,31 @@ Todas las **funciones intermedias** que necesitamos tienen que **crear la pila**
 
 Este es el objetivo del fichero **stack.h**: contener todas las macros relacionadas con el acceso a la pila. La utilización de macros **es opcional**. Como estamos programando directamente en ensamblador y es una operación a realizar con mucha frecuencia, es preferible usar las macros. Pero se podría perfectamente implementar las funciones sin estas macros
 
+## Creación de la pila
 
+El tamaño de la pila depende de la cantida de información que necesitemos guardar (incluida la dirección de retorno: registro ra). Típicamente hemos usados dos tamaños, pilas de 16 (4 palabras) y 32 (8 palabras). En ambas hay que guardar la dirección de retorno en los offsets 12 y 28 respectivamente. Estas operaciones las hacemos con las macros **STACK16** y **STACK32**:
+
+```bash
+#-------------------------------------------------------
+#-- Crear una pila de 16 bytes
+#-- Espacio para 4 registros (offsets 0 - 8)
+#-- La direccion de retorno se guarda en el offset 12
+#-------------------------------------------------------
+.macro STACK16
+  addi sp, sp, -16
+  sw ra, 12(sp)
+.end_macro
+
+#-------------------------------------------------------
+#-- Crear una pila de 32 bytes
+#-- Espacio para 8 registros (offsets 0 - 24)
+#-- La direccion de retorno se guarda en el offset 28
+#-------------------------------------------------------
+.macro STACK32
+  addi sp, sp, -32
+  sw ra, 28(sp)
+.end_macro
+```
 
 
 
