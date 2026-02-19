@@ -92,11 +92,82 @@ Lo ensamblamos y lo ejecutamos. Comprobamos que se obteiene el mensaje `Hola Mun
 
 ¡Ya tenemos el entorno listo!
 
-# Fichero stdio.h: Macros
+## Fichero stdio.h: Macros
+
+Para simplificar la programación y llamar de manera más sencillas a las funciones de la **bilioteca stdio**, vamos a crear **macros** en el fichero **stdio.h**. Utilizaremos la notación de usar el **nombre de la función EN MAYÚSCULAS** seguido del sufijo I, R ó L para indicar que el parámetro pasado es una **L**iteral, **R**egistro o **L**abel (Etiqueta)
+
+Para acceder a la función **puts()** definimos estas macros:
+
+```asm
+#------------------------ PUTS ---------------------------
+#------------------------------------------------
+#-- Imprimir cadena cuya direccion esta indicada
+#-- en el registro proporcionado
+#------------------------------------------------
+.macro PUTSR(%reg)
+  mv a0, %reg
+  jal puts
+.end_macro
+
+#----------------------------------------
+#-- Se pasa como parametro la etiqueta
+#----------------------------------------
+.macro PUTSL(%label)
+  la a0, %label
+  jal puts
+.end_macro
+
+#-----------------------------------------------
+#-- Se pasa como paramtro una cadena LITERAL  
+#-----------------------------------------------
+.macro PUTSI(%str)
+	 .data
+msg: .string %str
+
+	.text
+	la a0, msg
+	jal puts
+.end_macro
+```
+
+## Ejemplo 2: Imprimiendo cadenas con macros
+
+En este ejemplo se imprimen 3 cadenas de texto utilizando las 3 macros asociadas a la función puts(): **PUTSL**, **PUTSR** y **PUTSI**
+
+* **Ficheros**: Ej02-mensajes-macros.s
+
+```asm
+#-- Acceso a puts() mediante macros
+
+	.include "so.h"
+	.include "stdio.h"
+
+	  .data
+msg1:  .string "Mensaje-1\n"
+msg2:  .string "Mensaje-2\n"
+
+	.text
+	
+	#-- Imprimir mensaje pasando como parametro la etiqueta
+	PUTSL(msg1)
+	
+	#-- Imprimir mensaje pasando la cadena por el registro t0
+	la t0, msg2
+	PUTSR(t0)
+	
+	#-- Imprimir mensaje mediante cadena INMEDIATA
+	PUTSI("Mensaje-3\n")
+	
+	#-- Terminar
+	EXIT
+```
+
+Este es el resultado:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/Ej02-01-puts-macros.png)  
 
 🚧 TODO 🚧
 
-* puts(): Hola mundo: Puesta en marcha. Apartado anterior. Usamos el sistema operativo como biblioteca bajo nivel
 * Impresión en cadenas
 * Pruebas unitarias
 * Dígitos BCD
