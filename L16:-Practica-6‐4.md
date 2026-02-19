@@ -177,7 +177,7 @@ Por un lado, este enfoque es **más flexible** y permite que los programas pueda
 
 PERO por otro este enfoque nos permite utilizar **TESTS UNITARIOS** para **verificar** que las funciones **se comportan correctamente**. Basta con **chequear** que **las cadenas generadas en memoria son correctas**. Si se imprimen directamente en la consola, no tenemos forma, desde el RARs, de comprobar si el texto sacado es válido o no
 
-Las funciones que imprimen en memoria comienzan con el prefijo `s` de **string**, precisamente para indicar que su salida es una impresión en memoria en vez de en consola
+Las funciones que imprimen en memoria comienzan con el prefijo `s` de **string**, precisamente para indicar que su salida es una impresión en memoria en vez de en consola. Así, por ejemplo la función *sputs()* imprime una cadena en memoria, en vez de en la consola
 
 
 
