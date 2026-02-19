@@ -24,6 +24,8 @@ Nuestra misión es **implementar desde cero** todo el software para convertir un
 🚧 TODO 🚧
 
 * Pruebas unitarias
+* Depuración --> Una de las primeras cosas es conocer el valor de los registros, o de ciertas posiciones de memoria. También el valor de nuestras variables. Antes de implementar cualquier otra cosa, necesitas implementar la salida, para ayudarnos con la depuración
+
 
 
 
