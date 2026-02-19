@@ -394,6 +394,19 @@ Para el caso de una pila de 32 bytes podemos almacenar hasta 7 registros. Según
 
 Siempre que construimos funciones necesitamos un **procedimiento** para garantizar que **funcionan correctamente**. Lo que hacemos es crear una o varias **funciones nuevas**, que llamamos **funciones de test** o **tests unitarios**, que llamen a la función original y comprueben si los resultados devueltos son correctos
 
+Por ejemplo, para comprobar la función que imprime un número en binario, sabemos que si la aplicamos al valor 255, lo que se obtiene es "11111111". Esta sería una prueba a realizar. Si no se obtiene ese resultado, la prueba falla, y sabemos que hay algo mal en la función. Típicamente se suelen probar 4 ó 5 casos. Si bien esto no garantiza al 100% que la función es correcta, nos da una seguridad bastante alta
+
+Si en el futuro hacemos un cambio en la función, basta con pasar los test para comprobar si hemos roto algo o no
+
+Para realizar **las pruebas unitarias** de las funciones de la biblioteca **stdio.s** necesitamos comprobar si la cadena devuelta por ellas (recordemos que vamos a imprimir en memoria) es la esperada. Creamos la función **assert_str_equal(str_result, str_expected)** donde se le pasan dos cadenas: la **devuelta por la función** que estamos probando, y la **cadena esperada** (la correcta). Esta función simplemente las compara, y si son diferentes, es que ha ocurrido un error
+
+## Biblioteca unittest.s
+
+
+
+
+
+
 🚧 TODO 🚧
 
 * Pruebas unitarias
