@@ -55,6 +55,9 @@ En esta sesión veremos cómo se implementan las funciones para lograr esta **co
 🚧 TODO 🚧
 
 * Pruebas unitarias
+* Impresión en cadena
+* Dígitos BCD
+
 
 
 
