@@ -19,7 +19,7 @@ También vimos cómo implementar la función *puts()*, de **alto nivel**, para i
 
 En esta sesión ampliaremos la **biblioteca stdio.s** para imprimir **números** en diferentes bases: unario, binario, octal, decimal y hexadecimal. Todas estas funciones son de alto nivel y en última instancia tienen que llamar a *putchar()*. Nos centraremos únicamente en **la salida**
 
-Nuestra misión es **implementar desde cero** todo el software para convertir un computador RISCV en una erramienta útil. Todos las bibliotecas de entrada/salidas nos las proporciona el fabricante, cuando programamos los sistemas empotrados. Nuestro interés es **crearlas nosotros mismos**, desde cero, para comprenderlas perfectamente
+Nuestra misión es **implementar desde cero** todo el software para convertir un computador RISCV en una herramienta útil. Cuando trabajos en **sistemas reales**, todos las bibliotecas de entrada/salidas nos las proporciona el **fabricante**. Nuestro interés es **crearlas nosotros mismos**, desde cero, para comprenderlas perfectamente
 
 🚧 TODO 🚧
 * Nos centramos en la salida
