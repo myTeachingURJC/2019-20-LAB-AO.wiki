@@ -92,6 +92,7 @@ Lo ensamblamos y lo ejecutamos. Comprobamos que se obteiene el mensaje `Hola Mun
 
 ¡Ya tenemos el entorno listo!
 
+# Fichero stdio.h: Macros
 
 🚧 TODO 🚧
 
