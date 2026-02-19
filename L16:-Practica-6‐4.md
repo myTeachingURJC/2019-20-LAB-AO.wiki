@@ -409,7 +409,9 @@ De momento, para comprobar las funciones de **stdio.s** lo que necesitamos es la
 
 * **assert_str_equal(str1, str2)**: Comprobar que la **cadena devuelta** por la función es igual a la **cadena esperada**
 
+En este fichero iremos añadiendo, en el futuro, nuevas funciones para realizar las comprobaciones
 
+## Macros de pruebas: unittest.h
 
 
 🚧 TODO 🚧
