@@ -451,9 +451,12 @@ De momento es la única macro definida en [unittest.h](https://github.com/myTeac
   - decimal: 4
   - hexa: 4
 * BCD_get_digit(value, pos, size): Obtener el digito BCD situado en la posicion pos. Los digitos bcd son de tamaño size
-  - 
-
-
+  - BCD_get_digit(0x1F, 0, 4) = 0xF. Digito hexa de la posicion 0
+  - BCD_get_digit(0xCAFEBACA, 7, 4) = 0xC. Digito hexa de la posicion 7
+  - BCD_get_digit(0b10011001, 3, 1) = 1. Digito binario de la posicion 3
+  - BCD_get_digit(0b10011001, 4, 1) = 1. Digito binario de la posicion 4
+  - BCD_get_digit(0b10011001, 7, 1) = 1. Digito binario de la posicion 7
+  - BCD_get_digit(0o764, 2, 3) = 7. Digito octal de la posicion 2
 
 
 
