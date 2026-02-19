@@ -190,7 +190,7 @@ Este es el objetivo del fichero **stack.h**: contener todas las macros relaciona
 
 El tamaño de la pila depende de la cantida de información que necesitemos guardar (incluida la dirección de retorno: registro ra). Típicamente hemos usados dos tamaños, pilas de 16 (4 palabras) y 32 (8 palabras). En ambas hay que guardar la dirección de retorno en los offsets 12 y 28 respectivamente. Estas operaciones las hacemos con las macros **STACK16** y **STACK32**:
 
-```bash
+```asm
 #-------------------------------------------------------
 #-- Crear una pila de 16 bytes
 #-- Espacio para 4 registros (offsets 0 - 8)
