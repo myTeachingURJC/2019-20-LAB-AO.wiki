@@ -15,3 +15,9 @@
 
 🚧 TODO 🚧
 
+* Multiplicacion: Algoritmo basico
+* Multiplicacion: Algoritmo mejorado
+* Divisiones mediantes restas sucesivas
+* Tests unitarios
+* Fichero: unittest.s
+
