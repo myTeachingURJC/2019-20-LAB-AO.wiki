@@ -1,6 +1,6 @@
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L13/Portada/Portada.svg)
 
-# L16: Biblioteca stdio: Salida a alto nivel
+# L17: Biblioteca stdio: Salida a alto nivel
 
 * **Objetivos de la sesión**: 
   * 🚧 TODO 🚧
