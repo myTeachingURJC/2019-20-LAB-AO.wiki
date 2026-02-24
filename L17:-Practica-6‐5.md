@@ -59,7 +59,7 @@ La siguiente opción de depuración es utilizar **la consola** a través de la *
 
 Las consolas son de caracteres. Nos permiten mostrar caracteres fácilmente... sin embargo, **¿Cómo podemos mostrar números?** ¿Cómo podemos mostrar en la consola el valor de un registro?. Esto **NO es trivial**. Internamente, la información está almacenada en binario. Necesitamos **convertir** estos números binarios en **caracteres**. Así por ejemplo, supongamos que una determinada variable de memoria tiene almacenado el valor `200`. En realidad se trata de 1 byte, que está en binario `11001000`
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/Intro-01-numeros-consola.svg)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L17/Intro-01-numeros-consola.svg)  
 
 Para mostrárselo al usuario, hay que convertir este byte en sus diferentes **dígitos**. Esto depende de cómo lo queramos representar en la consola. Si se hace, por ejemplo, en el sistema decinal, necesitaremos **3 dígitos**, es decir, **3 caracteres**: El `2`, el `0` y el `0`. Si lo queremos mostrar en binario, nececitaremos **8 caracteres**
 
@@ -96,11 +96,11 @@ msg:  .string "Hola Mundo!\n"
 
 Para probarlo abrimos en 3 perstaños los ficheros mencionados anteriormente:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/Ej01-01-hola-mundo.png)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L17/Ej01-01-hola-mundo.png)  
 
 Lo ensamblamos y lo ejecutamos. Comprobamos que se obteiene el mensaje `Hola Mundo!` en la consola
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/Ej01-02-hola-mundo.png)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L17/Ej01-02-hola-mundo.png)  
 
 ¡Ya tenemos el entorno listo!
 
@@ -176,7 +176,7 @@ msg2:  .string "Mensaje-2\n"
 
 Este es el resultado:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/Ej02-01-puts-macros.png)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L17/Ej02-01-puts-macros.png)  
 
 # Imprimiendo en memoria
 
@@ -192,7 +192,7 @@ Las funciones que imprimen en memoria comienzan con el prefijo `s` de **string**
 
 Todas las **funciones intermedias** que necesitamos tienen que **crear la pila** para guardar la dirección de retorno, y luego **recupearla** y **liberar** la pila. Es decir, que esta operación de crear y liberar la pila la tenemos que hacer con mucha frecuencia. Por ello, resulta muy cómodo llevarlo a macros
 
-Este es el objetivo del fichero [stack.h](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/Examples/stack.h?raw=true): contener todas las macros relacionadas con el acceso a la pila. La utilización de macros **es opcional**. Como estamos programando directamente en ensamblador y es una operación a realizar con mucha frecuencia, es preferible usar las macros. Pero se podría perfectamente implementar las funciones sin estas macros
+Este es el objetivo del fichero [stack.h](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L17/Examples/stack.h?raw=true): contener todas las macros relacionadas con el acceso a la pila. La utilización de macros **es opcional**. Como estamos programando directamente en ensamblador y es una operación a realizar con mucha frecuencia, es preferible usar las macros. Pero se podría perfectamente implementar las funciones sin estas macros
 
 ## Creación de la pila
 
@@ -405,7 +405,7 @@ Para realizar **las pruebas unitarias** de las funciones de la biblioteca **stdi
 
 ## Biblioteca unittest.s
 
-Las funciones para comprobar los resultados de las pruebas las agrupamos dentro del fichero [unittest.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/Examples/unittest.s?raw=true)  
+Las funciones para comprobar los resultados de las pruebas las agrupamos dentro del fichero [unittest.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L17/Examples/unittest.s?raw=true)  
 
 De momento, para comprobar las funciones de **stdio.s** lo que necesitamos es la función de **comparar cadenas**:
 
@@ -417,7 +417,7 @@ En este fichero iremos añadiendo, en el futuro, nuevas funciones para realizar 
 
 Para facilitar la **creación de los test unitarios**, definimos la macro **ASSERT_STR_EQUAL(label, string)** donde le pasamos como parámetros las dos cadenas: la devuelta y la esperada. La esperada se identifica mediante su etiqueta, mientras que la esperada es una cadena litera. Así por ejemplo, para verificar que la conversión de 255 a binario da lugar a `"11111111"`, escribimos `ASSERT_STR_EQUAL(buffer, "11111111")
 
-De momento es la única macro definida en [unittest.h](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/Examples/unittest.h?raw=true)  
+De momento es la única macro definida en [unittest.h](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L17/Examples/unittest.h?raw=true)  
 
 * **Fichero**: unittest.h
 
