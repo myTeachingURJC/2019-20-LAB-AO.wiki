@@ -14,6 +14,9 @@
   * [Liberación de la pila](#liberaci%C3%B3n-de-la-pila)  
   * [Almacenamiento y recuperación en pila de 16 bytes](#almacenamiento-y-recuperaci%C3%B3n-en-pila-de-16-bytes)  
   * [Almacenamiento y recuperación en pila de 32 bytes](#almacenamiento-y-recuperaci%C3%B3n-en-pila-de-32-bytes)  
+* [Tests unitarios](#tests-unaritarios)  
+  * [Biblioteca unittest.s](#biblioteca-unittests)  
+  * [Macros de pruebas: unittest.h](#macros-de-pruebas-unittesth)  
 
 🚧 TODO 🚧
 
@@ -385,7 +388,56 @@ Para el caso de una pila de 32 bytes podemos almacenar hasta 7 registros. Según
   lw %reg5, 20(sp)
 .end_macro
 ```
+
+# Tests unaritarios
+
 🚧 DEBUG 🚧
+
+Siempre que construimos funciones necesitamos un **procedimiento** para garantizar que **funcionan correctamente**. Lo que hacemos es crear una o varias **funciones nuevas**, que llamamos **funciones de test** o **tests unitarios**, que llamen a la función original y comprueben si los resultados devueltos son correctos
+
+Por ejemplo, para comprobar la función que imprime un número en binario, sabemos que si la aplicamos al valor 255, lo que se obtiene es "11111111". Esta sería una prueba a realizar. Si no se obtiene ese resultado, la prueba falla, y sabemos que hay algo mal en la función. Típicamente se suelen probar 4 ó 5 casos. Si bien esto no garantiza al 100% que la función es correcta, nos da una seguridad bastante alta
+
+Si en el futuro hacemos un cambio en la función, basta con pasar los test para comprobar si hemos roto algo o no
+
+Para realizar **las pruebas unitarias** de las funciones de la biblioteca **stdio.s** necesitamos comprobar si la cadena devuelta por ellas (recordemos que vamos a imprimir en memoria) es la esperada. Creamos la función **assert_str_equal(str_result, str_expected)** donde se le pasan dos cadenas: la **devuelta por la función** que estamos probando, y la **cadena esperada** (la correcta). Esta función simplemente las compara, y si son diferentes, es que ha ocurrido un error
+
+## Biblioteca unittest.s
+
+Las funciones para comprobar los resultados de las pruebas las agrupamos dentro del fichero [unittest.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L17/Examples/unittest.s?raw=true)  
+
+De momento, para comprobar las funciones de **stdio.s** lo que necesitamos es la función de **comparar cadenas**:
+
+* **assert_str_equal(str1, str2)**: Comprobar que la **cadena devuelta** por la función es igual a la **cadena esperada**
+
+En este fichero iremos añadiendo, en el futuro, nuevas funciones para realizar las comprobaciones
+
+## Macros de pruebas: unittest.h
+
+Para facilitar la **creación de los test unitarios**, definimos la macro **ASSERT_STR_EQUAL(label, string)** donde le pasamos como parámetros las dos cadenas: la devuelta y la esperada. La esperada se identifica mediante su etiqueta, mientras que la esperada es una cadena litera. Así por ejemplo, para verificar que la conversión de 255 a binario da lugar a `"11111111"`, escribimos `ASSERT_STR_EQUAL(buffer, "11111111")
+
+De momento es la única macro definida en [unittest.h](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L17/Examples/unittest.h?raw=true)  
+
+* **Fichero**: unittest.h
+
+```asm
+#-----------------------------------------
+#-- Comparar que dos cadenas son iguales
+#-- La cadena izquierda es una etiqueta
+#-- La cadena derecha es un literal
+#-----------------------------------------
+.macro ASSERT_STR_EQUAL(%buffer, %str)
+	.data
+ result: .string %str
+
+	.text
+	la a0, %buffer
+	la a1, result
+	jal assert_str_equal
+.end_macro
+```
+
+
+
 
 🚧 TODO 🚧
 
