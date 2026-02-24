@@ -21,10 +21,10 @@ Aprovecharemos también para crear **funciones de verificación** de estas opera
 
 Por el camino introduciremos el fichero **stack.h** que incluye **macros** muy útiles para **trabajar con la pila** y las funciones intermedias. Nos será de mucha utilidad en las sesiones siguientes
 
+# Multiplicación: Algoritmo básico
 
 🚧 TODO 🚧
 
-* Multiplicacion: Algoritmo basico
 * Multiplicacion: Algoritmo mejorado
 * Divisiones mediantes restas sucesivas
 * Diviciones: Algoritmo mejorado
