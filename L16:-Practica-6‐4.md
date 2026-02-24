@@ -16,13 +16,15 @@
 
 Para programar los **sistemas empotrados** desde **cero**, lo primero que necesitamos en un **sistema de entrada/salida de bajo nivel**, que nos permite enviar caracteres a la consola y recibir datos a través del teclado. Esto ya lo tenemos solucionado en la sesión anterior, y tenemos las funciones *puts()* y *gets()* en la biblioteca **stdio.s**
 
-Para seguir ampliando esta biblioteca necesitamos primero implementar las operaciones de **multiplicación** y **división**. Si estamos trabajando con un RV32IM, disponemos de las instrucciones **mul** y **div**. PERO si tenemos un **RV32I**, no disponemos de ellas, y por tanto hay que implementarlas por software. Ese es el objetivo princpal de esta sesión
+Para seguir ampliando esta biblioteca necesitamos primero implementar las operaciones de **multiplicación** y **división**. Si estamos trabajando con un RV32IM, disponemos de las instrucciones **mul** y **div**. PERO si tenemos un **RV32I**, no disponemos de ellas, y por tanto hay que implementarlas por software. Ese es el objetivo principal de esta sesión. Estas funciones, junto a alguna más, las situaremos en la biblioteca **math.s**
 
 Aprovecharemos también para crear **funciones de verificación** de estas operaciones. Es lo que denominamos **tests unitarios**. Desarrollaremos la biblioteca **unittest.s** para este propósito
 
 Por el camino introduciremos el fichero **stack.h** que incluye **macros** muy útiles para **trabajar con la pila** y las funciones intermedias. Nos será de mucha utilidad en las sesiones siguientes
 
 # Multiplicación: Algoritmo básico
+
+Vamos a realizar una primera implementación de la multiplicación basada en la **definición. La expresión *n.v*, donde *n* y *v* son dos números enteros de 32 bits, significa que hay que sumar *v* consigo mismo *n* veces. Es decir, que $$nv=v+v+...+v$$ (n veces)
 
 🚧 TODO 🚧
 
