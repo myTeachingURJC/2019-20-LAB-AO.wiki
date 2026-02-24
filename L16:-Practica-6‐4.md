@@ -176,6 +176,211 @@ Este es el resultado:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/Ej01-mul-basic-1.png)  
 
+# Macros de acceso a la pila: stack.h
+
+Todas las **funciones intermedias** que necesitamos tienen que **crear la pila** para guardar la dirección de retorno, y luego **recupearla** y **liberar** la pila. Es decir, que esta operación de crear y liberar la pila la tenemos que hacer con mucha frecuencia. Por ello, resulta muy cómodo llevarlo a macros
+
+Este es el objetivo del fichero [stack.h](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L17/Examples/stack.h?raw=true): contener todas las macros relacionadas con el acceso a la pila. La utilización de macros **es opcional**. Como estamos programando directamente en ensamblador y es una operación a realizar con mucha frecuencia, es preferible usar las macros. Pero se podría perfectamente implementar las funciones sin estas macros
+
+## Creación de la pila
+
+El tamaño de la pila depende de la cantida de información que necesitemos guardar (incluida la dirección de retorno: registro ra). Típicamente hemos usados dos tamaños, pilas de 16 (4 palabras) y 32 (8 palabras). En ambas hay que guardar la dirección de retorno en los offsets 12 y 28 respectivamente. Estas operaciones las hacemos con las macros **STACK16** y **STACK32**:
+
+```asm
+#-------------------------------------------------------
+#-- Crear una pila de 16 bytes
+#-- Espacio para 4 registros (offsets 0 - 8)
+#-- La direccion de retorno se guarda en el offset 12
+#-------------------------------------------------------
+.macro STACK16
+  addi sp, sp, -16
+  sw ra, 12(sp)
+.end_macro
+
+#-------------------------------------------------------
+#-- Crear una pila de 32 bytes
+#-- Espacio para 8 registros (offsets 0 - 24)
+#-- La direccion de retorno se guarda en el offset 28
+#-------------------------------------------------------
+.macro STACK32
+  addi sp, sp, -32
+  sw ra, 28(sp)
+.end_macro
+```
+
+## Liberación de la pila
+
+Para realizar la operación inversa: recuperar la dirección de retorno y liberar la pila, utilizamos las macros **UNSTACK16** y **UNSTACK32**:
+
+```asm
+#----------------------------------------
+#-- Liberar la pila de 16 bytes
+#-- Recuperar la direccion de retorno
+#-- RETORNAR DE LA FUNCION!
+#----------------------------------------
+.macro UNSTACK16
+  lw ra, 12(sp)
+  addi sp, sp, 16
+  ret
+.end_macro
+
+#----------------------------------------
+#-- Liberar la pila de 32 bytes
+#-- Recuperar la direccion de retorno
+#-- RETORNAR DE LA FUNCION!
+#----------------------------------------
+.macro UNSTACK32
+  lw ra, 28(sp)
+  addi sp, sp, 32
+  ret
+.end_macro
+```
+## Almacenamiento y recuperación en pila de 16 bytes
+
+En las pilas de 16 bytes tenemos espacio sólo para 3 palabras, que se deben situar en los offsets 0, 4 y 8. Para simplificar el depósito de reigostros en esas posiciones, utilizamos las macros PUSH1, PUSH2 y PUSH3. La primera se usa cuando sólo guardamos 1 registros. La segunda si hay que guardar 2. Y la tercera 3. Para recuperar los registros usamos POP1, POP2 y POP3
+
+Estas son las definiciones:
+
+```asm
+#-----------------------------------
+#-- Meter en la pila SOLO 1 registro
+#--   Se gudarda en offset 0
+#-----------------------------------
+.macro PUSH1(%reg)
+  sw %reg, 0(sp)
+.end_macro
+
+#------------------------------------------
+#-- Recuperar de la pila SOLO 1 registro
+#--   Se recupera del offset 0
+#------------------------------------------
+.macro POP1(%reg)
+  lw %reg, 0(sp)
+.end_macro
+
+#----------------------------------------
+#-- Meter en la pila 2 registros
+#--   Offsets 0 y 4
+#----------------------------------------
+.macro PUSH2(%reg0, %reg1)
+  sw %reg0, 0(sp)
+  sw %reg1, 4(sp)
+.end_macro
+
+#-----------------------------------------
+#-- Sacar de la pila 2 registros
+#-- Offsets 0 y 4
+#-----------------------------------------
+.macro POP2(%reg0, %reg1)
+  lw %reg0, 0(sp)
+  lw %reg1, 4(sp)
+.end_macro
+
+#----------------------------------------
+#-- Meter en la pila 3 registros
+#--   Offsets 0, 4 y 8
+#----------------------------------------
+.macro PUSH3(%reg0, %reg1, %reg2)
+  sw %reg0, 0(sp)
+  sw %reg1, 4(sp)
+  sw %reg2, 8(sp)
+.end_macro
+
+#-----------------------------------------
+#-- Sacar de la pila 3 registros
+#-- Offsets 0, 4 y 8
+#-----------------------------------------
+.macro POP3(%reg0, %reg1, %reg2)
+  lw %reg0, 0(sp)
+  lw %reg1, 4(sp)
+  lw %reg2, 8(sp)
+.end_macro
+``` 
+
+## Almacenamiento y recuperación en pila de 32 bytes
+
+Para el caso de una pila de 32 bytes podemos almacenar hasta 7 registros. Según el número de registros a guardar también usamos, PUSH1/POP1, PUSH2/POP2 y PUSH3/POP3. Pero a partir de 4 registros colocamos el prefijo STACK32 para poner de manifiesto que es OBLIGATORIO crear una pila de 32 (y si tenemos una creada de 16 entonces se podroducirán errores!!). Así tenemos estas macros:  STACK32_PUSH4/STACK32_POP4, STACK32_PUSH5/STACK32_POP5...
+
+```asm
+#----------------------------------------
+#-- Meter en la pila 4 registros
+#--   Offsets 0, 4, 8 y 12
+#-- WARNING: Solo es compatible STACK32!
+#----------------------------------------
+.macro STACK32_PUSH4(%reg0, %reg1, %reg2, %reg3)
+  sw %reg0, 0(sp)
+  sw %reg1, 4(sp)
+  sw %reg2, 8(sp)
+  sw %reg3, 12(sp)
+.end_macro
+
+#-----------------------------------------
+#-- Sacar de la pila 4 registros
+#-- Offsets 0, 4, 8 y 12
+#-- WARNING: Solo es compatible con STACK32!
+#-----------------------------------------
+.macro STACK32_POP4(%reg0, %reg1, %reg2, %reg3)
+  lw %reg0, 0(sp)
+  lw %reg1, 4(sp)
+  lw %reg2, 8(sp)
+  lw %reg3, 12(sp)
+.end_macro
+
+#----------------------------------------
+#-- Meter en la pila 5 registros
+#--   Offsets 0, 4, 8, 12, 16
+#-- WARNING: Solo es compatible STACK32!
+#----------------------------------------
+.macro STACK32_PUSH5(%reg0, %reg1, %reg2, %reg3, %reg4)
+  sw %reg0, 0(sp)
+  sw %reg1, 4(sp)
+  sw %reg2, 8(sp)
+  sw %reg3, 12(sp)
+  sw %reg4, 16(sp)
+.end_macro
+
+#-----------------------------------------
+#-- Sacar de la pila 5 registros
+#-- Offsets 0, 4, 8, 12, 16
+#-- WARNING: Solo es compatible con STACK32!
+#-----------------------------------------
+.macro STACK32_POP5(%reg0, %reg1, %reg2, %reg3, %reg4)
+  lw %reg0, 0(sp)
+  lw %reg1, 4(sp)
+  lw %reg2, 8(sp)
+  lw %reg3, 12(sp)
+  lw %reg4, 16(sp)
+.end_macro
+
+#----------------------------------------
+#-- Meter en la pila 6 registros
+#--   Offsets 0, 4, 8, 12, 16, 20
+#-- WARNING: Solo es compatible STACK32!
+#----------------------------------------
+.macro STACK32_PUSH6(%reg0, %reg1, %reg2, %reg3, %reg4, %reg5)
+  sw %reg0, 0(sp)
+  sw %reg1, 4(sp)
+  sw %reg2, 8(sp)
+  sw %reg3, 12(sp)
+  sw %reg4, 16(sp)
+  sw %reg5, 20(sp)
+.end_macro
+
+#-----------------------------------------
+#-- Sacar de la pila 6 registros
+#-- Offsets 0, 4, 8, 12, 16, 20
+#-- WARNING: Solo es compatible con STACK32!
+#-----------------------------------------
+.macro STACK32_POP6(%reg0, %reg1, %reg2, %reg3, %reg4, %reg5)
+  lw %reg0, 0(sp)
+  lw %reg1, 4(sp)
+  lw %reg2, 8(sp)
+  lw %reg3, 12(sp)
+  lw %reg4, 16(sp)
+  lw %reg5, 20(sp)
+.end_macro
+```
+
 
 🚧 TODO 🚧
 
