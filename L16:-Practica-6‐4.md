@@ -185,13 +185,13 @@ Este es el resultado:
 
 Todas las **funciones intermedias** tienen que **crear la pila** para guardar la dirección de retorno, y luego **recupearla** y **liberar** la pila. Es decir, que esta operación de crear y liberar la pila la tenemos que hacer con mucha frecuencia. Por ello, resulta muy cómodo llevarlo a **macros**
 
-🚧 DEBUG 🚧
-
 Este es el objetivo del fichero [stack.h](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L17/Examples/stack.h?raw=true): contener todas las macros relacionadas con el acceso a la pila. La utilización de macros **es opcional**. Como estamos programando directamente en ensamblador y es una operación a realizar con mucha frecuencia, es preferible usar las macros. Pero se podría perfectamente implementar las funciones sin estas macros
 
 ## Creación de la pila
 
-El tamaño de la pila depende de la cantida de información que necesitemos guardar (incluida la dirección de retorno: registro ra). Típicamente hemos usados dos tamaños, pilas de 16 (4 palabras) y 32 (8 palabras). En ambas hay que guardar la dirección de retorno en los offsets 12 y 28 respectivamente. Estas operaciones las hacemos con las macros **STACK16** y **STACK32**:
+🚧 DEBUG 🚧
+
+El tamaño de la pila depende de la cantidad de información que necesitemos guardar (incluida la dirección de retorno: registro ra). Típicamente hemos usados dos tamaños, pilas de 16 (4 palabras) y 32 (8 palabras). En ambas hay que guardar la dirección de retorno en los offsets 12 y 28 respectivamente. Estas operaciones las hacemos con las macros **STACK16** y **STACK32**:
 
 ```asm
 #-------------------------------------------------------
