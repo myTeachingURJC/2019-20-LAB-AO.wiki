@@ -41,6 +41,90 @@ i. Si $$a < b, n=a, v=b$$
 ii. En caso contrario, $$n=b, v=a$$  
 iii. Continuar por el paso 1 del algoritmo  
 
+Esta multiplicación se implementa en la función **mul_basic** dentro del fichero **math.s**
+
+```asm
+    .text
+mul_basic:
+ #----------------------------------------------------------------
+ #-- mul_basic(a,b): Multiplicación de numeros enteros
+ #--
+ #--   * si --> Single Integer (32 bits)
+ #--   * 3 --> Un total de 3 operandos: 2 entradas + resultado
+ #--
+ #--  ENTRADA:
+ #--    - a0 (a): Operador 1
+ #--    - a1 (b): Operador 2
+ #--
+ #--  SALIDA:
+ #--    - a0: Resultado (truncado a 32 bits)
+ #--
+ #-- Algoritmo basico de multiplicacion
+ #----------------------------------------------------------------
+    .global mul_basic
+
+    #-- Implementacion 1: Basado en la definicion de multiplicacion
+    #-- a.b = b + b +...+ b (a veces) = a + a +...+ a + a (b veces)
+
+    #-- De forma generica lo ponemos asi:
+    #--  n: Numero de repeticiones
+    #--  v: Valor a sumar
+    #-- n.v = v + v + v + ... + v (n veces)
+
+    #-- Como la multiplicacion es conmutativa, elegimos la expresión
+    #-- en la que hay que realizar menos sumas
+    #-- Usamos n como el min(a,b)
+
+    #-- Algoritmo:
+    #-- Si a < b, n = a, v = b
+    blt a0, a1, caso1
+
+    #-- else
+    #-- caso 2:
+    #-- t0 = n = b
+    mv t0, a1
+    #-- t1 = v = a
+    mv t1, a0
+    j mul_basic_cont
+
+ caso1:
+ 
+    #-- caso 1:
+    #-- t0 = n = a
+    mv t0, a0
+    #-- t1 = v = b
+    mv t1, a1
+
+ mul_basic_cont:
+
+    #-- Resultado parcial = 0
+    li t2, 0
+
+    #--- Bucle principal
+ mul_basic_loop:
+
+    #-- Si n es 0, hemos terminado
+    beq t0, zero, mul_basic_end
+
+    #-- resultado = resultado + v
+    add t2, t2, t1
+
+    #-- n = n - 1
+    addi t0, t0, -1
+
+    #-- Repetir
+    j mul_basic_loop
+
+ mul_basic_end:
+
+    #-- Devolver resultado
+    mv a0, t2
+    ret
+```
+
+## Ejemplo 1: Tabla de multiplicación del 9
+
+Como ejemplo para probar la multiplicación vamos a hacer un programa que implemente la tabla de multplicar del 9
 
 🚧 TODO 🚧
 
