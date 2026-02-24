@@ -189,8 +189,6 @@ Este es el objetivo del fichero [stack.h](https://github.com/myTeachingURJC/2019
 
 ## Creación de la pila
 
-🚧 DEBUG 🚧
-
 El tamaño de la pila depende de la cantidad de información que necesitemos guardar (incluida la dirección de retorno: registro ra). Típicamente hemos usados dos tamaños, pilas de 16 (4 palabras) y 32 (8 palabras). En ambas hay que guardar la dirección de retorno en los offsets 12 y 28 respectivamente. Estas operaciones las hacemos con las macros **STACK16** y **STACK32**:
 
 ```asm
@@ -217,7 +215,9 @@ El tamaño de la pila depende de la cantidad de información que necesitemos gua
 
 ## Liberación de la pila
 
-Para realizar la operación inversa: recuperar la dirección de retorno y liberar la pila, utilizamos las macros **UNSTACK16** y **UNSTACK32**:
+Para realizar la operación inversa: recuperar la dirección de retorno y liberar la pila, utilizamos las macros **UNSTACK16** y **UNSTACK32**. Además, en estas funciones también se **retorna**:
+
+🚧 DEBUG 🚧
 
 ```asm
 #----------------------------------------
