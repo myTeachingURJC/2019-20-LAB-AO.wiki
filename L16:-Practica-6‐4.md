@@ -13,6 +13,13 @@
 
 # Introducción
 
+Para programar los **sistemas empotrados** desde **cero**, lo primero que necesitamos en un **sistema de entrada/salida de bajo nivel**, que nos permite enviar caracteres a la consola y recibir datos a través del teclado. Esto ya lo tenemos solucionado en la sesión anterior, y tenemos las funciones *puts()* y *gets()* en la biblioteca **stdio.s**
+
+Para seguir ampliando esta biblioteca necesitamos primero implementar las operaciones de **multiplicación** y **división**. Si estamos trabajando con un RV32IM, disponemos de las instrucciones **mul** y **div**. PERO si tenemos un **RV32I**, no disponemos de ellas, y por tanto hay que implementarlas por software. Ese es el objetivo princpal de esta sesión
+
+Aprovecharemos también para crear **funciones de verificación** de estas operaciones. Es lo que denominamos **tests unitarios**. Desarrollaremos la biblioteca **unittest.s** para este propósito
+
+Por el camino introduciremos el fichero **stack.h** que incluye **macros** muy útiles para **trabajar con la pila** y las funciones intermedias. Nos será de mucha utilidad en las sesiones siguientes
 
 
 🚧 TODO 🚧
