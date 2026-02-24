@@ -13,11 +13,14 @@
 
 # Introducción
 
+
+
 🚧 TODO 🚧
 
 * Multiplicacion: Algoritmo basico
 * Multiplicacion: Algoritmo mejorado
 * Divisiones mediantes restas sucesivas
+* Diviciones: Algoritmo mejorado
 * Tests unitarios
 * Fichero: unittest.s
 
