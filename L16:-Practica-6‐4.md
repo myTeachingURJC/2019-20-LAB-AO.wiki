@@ -9,6 +9,11 @@
 
 * [Introducción](#introducci%C3%B3n)  
 * [Multiplicación: Algoritmo básico](#multiplicaci%C3%B3n-algoritmo-b%C3%A1sico)  
+* [Macros de acceso a la pila: stack.h](#macros-de-acceso-a-la-pila-stackh)   
+  * [Creación de la pila](#creaci%C3%B3n-de-la-pila)  
+  * [Liberación de la pila](#liberaci%C3%B3n-de-la-pila)  
+  * [Almacenamiento y recuperación en pila de 16 bytes](#almacenamiento-y-recuperaci%C3%B3n-en-pila-de-16-bytes)  
+  * [Almacenamiento y recuperación en pila de 32 bytes](#almacenamiento-y-recuperaci%C3%B3n-en-pila-de-32-bytes)  
 
 🚧 TODO 🚧
 
