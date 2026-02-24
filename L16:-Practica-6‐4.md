@@ -217,8 +217,6 @@ El tamaño de la pila depende de la cantidad de información que necesitemos gua
 
 Para realizar la operación inversa: recuperar la dirección de retorno y liberar la pila, utilizamos las macros **UNSTACK16** y **UNSTACK32**. Además, en estas funciones también se **retorna**:
 
-🚧 DEBUG 🚧
-
 ```asm
 #----------------------------------------
 #-- Liberar la pila de 16 bytes
@@ -387,7 +385,7 @@ Para el caso de una pila de 32 bytes podemos almacenar hasta 7 registros. Según
   lw %reg5, 20(sp)
 .end_macro
 ```
-
+🚧 DEBUG 🚧
 
 🚧 TODO 🚧
 
