@@ -35,6 +35,11 @@ Por tanto, para hacer la multiplicación basta con hacer un bucle que se repite 
 5. Repetir desde el punto 2
 6. El resultado de la multiplicación está en *m*
 
+El bucle principal se repite *n* veces. Pero como la multiplicación es conmutativa, también podría repetirse *v* veces y en cada pasada sumar *n*. Nos interesa que este bucle tarde lo menos posible por lo que lo podemos mejorar si usamos como *n* el valor **mínimo** entre los dos operandos. Así, antes de realizar la multiplicación $$a.b$$ podemos hacer estos pasos:
+
+0.1. Si $$a < b, n=a, v=b$$
+0.2. En caso contrario, $$n=b, v=a%%
+0.3. Continuar por el paso 1 del algoritmo
 
 
 🚧 TODO 🚧
