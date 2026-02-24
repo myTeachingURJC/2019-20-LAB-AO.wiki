@@ -183,7 +183,7 @@ Este es el resultado:
 
 # Macros de acceso a la pila: stack.h
 
-Todas las **funciones intermedias** tienen que **crear la pila** para guardar la dirección de retorno, y luego **recupearla** y **liberar** la pila. Es decir, que esta operación de crear y liberar la pila la tenemos que hacer con mucha frecuencia. Por ello, resulta muy cómodo llevarlo a macros
+Todas las **funciones intermedias** tienen que **crear la pila** para guardar la dirección de retorno, y luego **recupearla** y **liberar** la pila. Es decir, que esta operación de crear y liberar la pila la tenemos que hacer con mucha frecuencia. Por ello, resulta muy cómodo llevarlo a **macros**
 
 🚧 DEBUG 🚧
 
