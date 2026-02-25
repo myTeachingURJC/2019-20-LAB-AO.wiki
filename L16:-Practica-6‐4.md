@@ -806,6 +806,40 @@ Tarda **3437 ciclos**. Mucho menos que los **7231 ciclos** del algoritmo básico
 
 ## Ejemplo 4: Números grandes
 
+Repetimos el mismo ejemplo de multiplicación de números grandes, pero usando la función `_mul()`:
+
+```asm
+#-- Ejemplo de prueba de multiplicacion
+#-- de un numero grande
+
+	.include "so.h"
+	.include "stdio.h"
+	
+	.text
+	
+	#-- Numeros a multiplicar
+	li s0, 0x10000
+	li s1, 0xFFFF
+	
+	#-- Imprimir operacion a realizar
+	PRINT_INT_HEXR(s0)
+	PRINT_STRINGI(" * ")
+	PRINT_INT_HEXR(s1)
+	PRINT_STRINGI(" = ")
+	
+	#-- Realizar la multiplicacion
+	mv a0, s0
+	mv a1, s1
+	jal _mul
+	mv t0, a0
+	
+	#-- Imprmir resultado
+	PRINT_INT_HEXR(t0)
+	PRINT_CHARI('\n')
+	
+	EXIT
+```
+
 🚧 DEBUG 🚧
 * Encontrar empíricamente exactamente donde está la frontera entre usar un algoritmo u otro
 
