@@ -519,6 +519,12 @@ unittest_mul_basic:
     UNSTACK16
 ```
 
+Este es el resultado al ejecutar este test:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/mul-basic-unit-test-01.png)  
+
+Además de este test, se ejecutan los tests del resto de funciones, pero aquí sólo se muestra el del *mul_basic()*
+
 
 🚧 DEBUG 🚧
 
