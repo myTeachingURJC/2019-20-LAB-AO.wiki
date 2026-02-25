@@ -612,12 +612,15 @@ El programa tarda **262177 ciclos**. ¡Son muchos ciclos para una única multipl
 
 ## Algoritmo avanzado
 
+Este algoritmo se basa en el modo en el que se realiza la multiplicación en binario manualmente. Estos son los pasos a seguir:
+
+1. Inicializar el resultado parcial: R=0
+2. Inicializar el contador de bits: N=32 (Tamaño de los operandos)
+3. Bucle principal
+  3.1. test...
+
+
 🚧 DEBUG 🚧
-
-
-    #-- t0: Resultado parcial
-    #-- t1: Contador de bits (tamaño de los operandos)
-    #-- Bucle principal
     #-- Si contador de bits es 0, terminar
     #-- t2: bit 0 de operando b
     #-- Si el bit es 0, continuar con el algoritmo
