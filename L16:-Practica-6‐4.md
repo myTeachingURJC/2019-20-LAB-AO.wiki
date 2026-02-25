@@ -616,8 +616,8 @@ Este algoritmo se basa en el modo en el que se realiza la multiplicación en bin
 
 1. Inicializar el resultado parcial: R=0
 2. Inicializar el contador de bits: N=32 (Tamaño de los operandos)
-3. Bucle principal
-  3.1. test...
+3. Bucle principal  
+  3.1. test...  
 
 
 🚧 DEBUG 🚧
