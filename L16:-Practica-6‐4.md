@@ -849,8 +849,14 @@ Lo probamos. Este es el resultado:
 
 ## Cuándo usar el básico y cuándo el avanzado
 
+Para saber exactamente cuándo compensa usar un algoritmo u otro, vamos a hacer un experimento. Partimos de los ejemplos 2 y 4, de la multiplicación de números grades. Hacemos la multiplicación aplicando la restricción a = b. Así sabemos exactamente las iteraciones del algoritmo básico. Cuando hacemos la multiplicación 56*56, **Los dos algoritmos tarda exactamente los mismos ciclos**. Los ejemplos 2 y 4 tardan 259
+
+Es decir, que si el operando mínimo es mayor o igual a **56**, compensa más usar el algortimo básico. Pero si el mínimo operando es **mayor a 56**, compensa usar el avanzado
+
+Por supuesto que esto **se puede mejorar**, porque si se sabe que el operando mínimo es menor a 56, podemos modificar el algoritmo avanzado para realizar sólo **6 iteraciones** ya que 56 cabe en 6 bits. En ese caso gana el avanzado por mucho
+
 🚧 DEBUG 🚧
-* Encontrar empíricamente exactamente donde está la frontera entre usar un algoritmo u otro
+
 
 
 
