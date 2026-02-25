@@ -19,6 +19,7 @@
   * [Macros de pruebas: unittest.h](#macros-de-pruebas-unittesth)  
   * [Pruebas unitarias de la función mul_basic()](#pruebas-unitarias-de-la-funcion-mul_basic)  
   * [Ejecutando todos los tests desde la consola](#ejecutando-todos-los-tests-desde-la-consola)  
+* [Multiplicación: Algoritmo avanzado](#multiplicaci%C3%B3n-algoritmo-avanzado)  
 
 🚧 TODO 🚧
 
