@@ -855,6 +855,8 @@ Es decir, que si el operando mínimo es mayor o igual a **56**, compensa más us
 
 Por supuesto que esto **se puede mejorar**, porque si se sabe que el operando mínimo es menor a 56, podemos modificar el algoritmo avanzado para realizar sólo **6 iteraciones** ya que 56 cabe en 6 bits. En ese caso gana el avanzado por mucho
 
+# Desplazamiento de un número de 64 bits
+
 🚧 DEBUG 🚧
 
 
