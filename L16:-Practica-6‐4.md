@@ -744,9 +744,13 @@ Lo probamos y **medimos los ciclos**:
 
 **¡¡Tarda 2851 ciclos!!**. ¡¡Más que con el algoritmo básico!!. ¿Qué está pasando?
 
+Cuando uno de los operandos es pequeño, el algoritmo básico gana. En el caso de la tabla del 9, el dígito usado para las iteraciones (n) es siempre menor o igual a 9. Es decir, se hacen pocas iteraciones
+
+Sin embargo, con el algoritmo avanzado, SIEMPRE se hacen 32 iteraciones, con independencia de si los operandos son grandes o pequeños
+
+Este resultado se puede mejorar. Si sabemos que se usan números pequeños, se pueden representar con menos bits, y por tanto, en el algoritmo avanzando no hace falta iterar 32 veces, sino el número real de bits usados. Para el ejemplo de la tabla del 9, con establecer un **4 iteraciones** (ya que todos los operandos se pueden representar con 4 bits), se mejora muchísimo. Pasamos de 2851 a 696, que está mucho más cerca de los 619 del algoritmo básico. Aún así, sigue siendo ligeramente mejor el básico
 
 🚧 DEBUG 🚧
-* para 4 bits, tarda 696 ciclos, mucho más cercano a los 619 del básico
 
 🚧 TODO 🚧
 * Divisiones mediantes restas sucesivas
