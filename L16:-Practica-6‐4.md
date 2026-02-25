@@ -750,6 +750,8 @@ Sin embargo, con el algoritmo avanzado, SIEMPRE se hacen 32 iteraciones, con ind
 
 Este resultado se puede mejorar. Si sabemos que se usan números pequeños, se pueden representar con menos bits, y por tanto, en el algoritmo avanzando no hace falta iterar 32 veces, sino el número real de bits usados. Para el ejemplo de la tabla del 9, con establecer un **4 iteraciones** (ya que todos los operandos se pueden representar con 4 bits), se mejora muchísimo. Pasamos de 2851 a 696, que está mucho más cerca de los 619 del algoritmo básico. Aún así, sigue siendo ligeramente mejor el básico
 
+## Pruebas unitarias
+
 🚧 DEBUG 🚧
 
 🚧 TODO 🚧
