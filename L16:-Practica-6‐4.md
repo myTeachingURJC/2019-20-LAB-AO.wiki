@@ -738,6 +738,13 @@ fin:
 	EXIT
 ```
 
+Lo probamos y **medimos los ciclos**:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/Ej03-mul-1.png)   
+
+**¡¡Tarda 2851 ciclos!!**. ¡¡Más que con el algoritmo básico!!. ¿Qué está pasando?
+
+
 🚧 DEBUG 🚧
 
 
