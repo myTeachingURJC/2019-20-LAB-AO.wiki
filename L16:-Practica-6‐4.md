@@ -21,6 +21,7 @@
   * [Ejecutando todos los tests desde la consola](#ejecutando-todos-los-tests-desde-la-consola)  
 * [Multiplicación: Algoritmo avanzado](#multiplicaci%C3%B3n-algoritmo-avanzado)  
   * [Midiendo el algoritmo básico de multiplicación](#midiendo-el-algoritmo-b%C3%A1sico-de-multiplicaci%C3%B3n)  
+  * [Ejemplo 2: Multiplicación de números grandes](#ejemplo-2-multiplicaci%C3%B3n-de-n%C3%BAmeros-grandes)  
 
 🚧 TODO 🚧
 
