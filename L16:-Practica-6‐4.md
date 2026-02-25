@@ -840,10 +840,18 @@ Repetimos el mismo ejemplo de multiplicación de números grandes, pero usando l
 	EXIT
 ```
 
+Lo probamos. Este es el resultado:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/Ej03-mul-3.png)    
+
+¡Tarda **274 ciclos** frente a **262177 ciclos** del básico!. Es 3 órdenes de magnitud mejor!!
+
+## Cuando usar el básico y cuándo el avanzado
+
 🚧 DEBUG 🚧
 * Encontrar empíricamente exactamente donde está la frontera entre usar un algoritmo u otro
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/Ej03-mul-3.png)    
+
 
 🚧 TODO 🚧
 * Divisiones mediantes restas sucesivas
