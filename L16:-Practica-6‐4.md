@@ -614,9 +614,24 @@ El programa tarda **262177 ciclos**. ¡Son muchos ciclos para una única multipl
 
 🚧 DEBUG 🚧
 
-🚧 TODO 🚧
 
-* Multiplicacion: Algoritmo mejorado
+    #-- t0: Resultado parcial
+    #-- t1: Contador de bits (tamaño de los operandos)
+    #-- Bucle principal
+    #-- Si contador de bits es 0, terminar
+    #-- t2: bit 0 de operando b
+    #-- Si el bit es 0, continuar con el algoritmo
+    #-- El bit es 1: Actualizar el resultado parcial
+    #-- Desplazar operando 1 un bit a la izquierda
+    #-- a = a << 1
+    #-- Desplazar operando 2 un bit a la derecha
+    #-- b = b >> 1
+    #-- Decrementar contador de bits
+    #-- Repetir
+    #-- Devolver resultado
+
+
+🚧 TODO 🚧
 * Divisiones mediantes restas sucesivas
 * Diviciones: Algoritmo mejorado
 
