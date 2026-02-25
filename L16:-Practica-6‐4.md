@@ -556,9 +556,15 @@ Repetimos el experimento para los **test unitarios**. Si ejecutamos sólo los te
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/mul-basic-unit-test-04.png)  
 
-¿A qué se debe esta diferencia tan grande? Si nos fijamos en el algoritmo, observamos que el bucle principal realiza tantas iteraciones como indica uno de sus operandos. Es decir, que la multiplicación de `a*b` TARDA UN TIEMPO VARIABLE. Si el min(a,b) es un número pequeño, tardará poci, pero si es un número grande tardará mucho. **El tiempo depende de uno de los operandos**
+¿A qué se debe esta diferencia tan grande? Si nos fijamos en el algoritmo, observamos que el bucle principal realiza tantas iteraciones como indica uno de sus operandos. Es decir, que la multiplicación de `a*b` TARDA UN TIEMPO VARIABLE. Si el min(a,b) es un número pequeño, tardará poco, pero si es un número grande tardará mucho. **El tiempo depende de uno de los operandos**
 
 Esto lo podemos comprobar fácilmente con el programa del **ejemplo 2**
+
+## Ejemplo 2: Multiplicación de números grandes
+
+🚧 DEBUG 🚧
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/mul-basic-unit-test-05.png)  
 
 🚧 DEBUG 🚧
 
