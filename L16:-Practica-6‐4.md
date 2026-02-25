@@ -540,6 +540,9 @@ Esto es lo que obtenemos al ejecutarlo directamente desde la termina. Sólo se m
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/mul-basic-unit-test-02.png)  
 
+# Multiplicación: Algoritmo avanzado
+
+
 
 🚧 DEBUG 🚧
 
