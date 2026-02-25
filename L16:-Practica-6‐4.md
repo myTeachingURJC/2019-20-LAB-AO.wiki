@@ -405,9 +405,9 @@ Son **prácticas de buena programación** el hacer **test unitarios** para todas
 
 ## Biblioteca unittest.s
 
-🚧 DEBUG 🚧
+Las funciones para comprobar los resultados de las pruebas las agrupamos dentro del fichero [unittest.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/Examples/unittest.s?raw=true)  
 
-Las funciones para comprobar los resultados de las pruebas las agrupamos dentro del fichero [unittest.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L17/Examples/unittest.s?raw=true)  
+🚧 DEBUG 🚧
 
 De momento, para comprobar las funciones de **stdio.s** lo que necesitamos es la función de **comparar cadenas**:
 
