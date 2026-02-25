@@ -26,6 +26,7 @@
   * [Ejemplo 3: Tabla del 9](#ejemplo-3-tabla-del-9)  
   * [Pruebas unitarias](#pruebas-unitarias)  
   * [Ejemplo 4: Números grandes](#ejemplo-4-n%C3%BAmeros-grandes)  
+  * [Cuándo usar el básico, y cuándo el avanzado](#cuando-usar-el-b%C3%A1sico-y-cu%C3%A1ndo-el-avanzado)  
 
 🚧 TODO 🚧
 
