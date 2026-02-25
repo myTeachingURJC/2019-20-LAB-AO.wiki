@@ -617,7 +617,7 @@ Este algoritmo se basa en el modo en el que se realiza la multiplicación en bin
 1. Inicializar el resultado parcial: R=0  
 2. Inicializar el contador de bits: N=32 (Tamaño de los operandos)  
 3. Bucle principal   
-  3.1. Si N > 0, saltar al punto xx  
+  3.1. Si N > 0, saltar al punto 4 (Terminar)    
   3.2. Obtener el bit0 del operando b (b0)  
   3.3. Si b0==0, saltar al punto 3.5  
   3.4. Actualizar resultado parcial: R = R + a   
