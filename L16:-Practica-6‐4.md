@@ -525,6 +525,7 @@ Este es el resultado al ejecutar este test:
 
 Además de este test, se ejecutan los tests del resto de funciones, pero aquí sólo se muestra el del *mul_basic()*
 
+## Ejecutando todos los tests desde la consola
 
 🚧 DEBUG 🚧
 
