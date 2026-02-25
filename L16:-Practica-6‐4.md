@@ -806,6 +806,91 @@ Lo probamos. Este es el resultado:
 
 Tarda **3437 ciclos**. Mucho menos que los **7231 ciclos** del algoritmo básico. Claro, en estas pruebas unitarias se han probado números más grandes, por eso el algoritmo avanzado gana
 
+Además añadimos otra batería de pruebas unitarias, en la función `unittest_mul_II`, para realizar más pruebas:
+
+```asm
+unittest_mul_II:
+    STACK16
+
+    TEST_TITTLE("----- MUL() II--------\n")
+
+    #------- MUL(1, 0) = 0
+	TEST_NAME("1")
+    _MUL(1, 0)
+	ASSERT_EQUAL(a0, 0)
+
+    #------- MUL(0, 1) = 0
+	TEST_NAME("2")
+    _MUL(0, 1)
+	ASSERT_EQUAL(a0, 0)
+
+    #------- MUL(1, 1) = 1
+	TEST_NAME("3")
+    _MUL(1, 1)
+	ASSERT_EQUAL(a0, 1)
+
+    #------- MUL(2, 1) = 2
+	TEST_NAME("4")
+    _MUL(2, 1)
+	ASSERT_EQUAL(a0, 2)
+
+    #------- MUL(1, 2) = 2
+	TEST_NAME("5")
+    _MUL(1, 2)
+	ASSERT_EQUAL(a0, 2)
+
+    #------- MUL(2, 2) = 4
+	TEST_NAME("6")
+    _MUL(2, 2)
+	ASSERT_EQUAL(a0, 4)
+
+    #------- MUL(3, 2) = 6
+	TEST_NAME("7")
+    _MUL(3, 2)
+	ASSERT_EQUAL(a0, 6)
+
+    #------- MUL(3, 3) = 9
+    TEST_NAME("8")
+    _MUL(3, 3)
+	ASSERT_EQUAL(a0, 9)
+
+    #------- MUL(4, 5) = 20
+    TEST_NAME("9")
+    _MUL(4, 5)
+	ASSERT_EQUAL(a0, 20)
+
+    #------- MUL(7, 7) = 49
+    TEST_NAME("10")
+    _MUL(7, 7)
+	ASSERT_EQUAL(a0, 49)
+
+    #------- MUL(15, 10) = 150
+    TEST_NAME("11")
+    _MUL(15, 10)
+	ASSERT_EQUAL(a0, 150)
+
+    #------- MUL(256, 200) = 51200
+    TEST_NAME("12")
+    _MUL(256, 200)
+	ASSERT_EQUAL(a0, 51200)
+
+    #------- MUL(0x1000, 0x2000) = 0x2000000
+    TEST_NAME("13")
+    _MUL(0x1000, 0x2000)
+	ASSERT_EQUAL(a0, 0x2000000)
+
+    #------- MUL(0x40000000, 0x2) = 0x80000000
+    TEST_NAME("14")
+    _MUL(0x40000000, 0x2)
+	ASSERT_EQUAL(a0, 0x80000000)
+
+    UNSTACK16
+```
+
+Este es el resultado de las pruebas unitarias para la función `_mul()`
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/mul-unit-test-01.png)  
+
 ## Ejemplo 4: Números grandes
 
 Repetimos el mismo ejemplo de multiplicación de números grandes, pero usando la función `_mul()`:
