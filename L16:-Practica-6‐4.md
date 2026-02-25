@@ -1033,6 +1033,8 @@ Y que por supuesto las pasa:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/shift-left-64-1.png)  
 
+Los dos mensajes de **OK** que aparecen asociados a un mismo test es debido a que la función de desplazamiento devuelve 2 registros: uno con el resultado bajo, y otro el alto. Cada OK se corresponde con cada uno de ellos
+
 # División: Algoritmo básico
 
 
