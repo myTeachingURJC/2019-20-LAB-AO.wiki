@@ -418,9 +418,16 @@ En este fichero iremos añadiendo, en el futuro, nuevas funciones para realizar 
 
 🚧 DEBUG 🚧
 
-Para facilitar la **creación de los test unitarios**, definimos la macro **ASSERT_STR_EQUAL(label, string)** donde le pasamos como parámetros las dos cadenas: la devuelta y la esperada. La esperada se identifica mediante su etiqueta, mientras que la esperada es una cadena litera. Así por ejemplo, para verificar que la conversión de 255 a binario da lugar a `"11111111"`, escribimos `ASSERT_STR_EQUAL(buffer, "11111111")
+Para facilitar la **creación de los test unitarios**, definimos la macro **ASSERT_EQUAL(%reg, %val)** donde le pasamos como parámetros las dos cadenas: la devuelta y la esperada. La esperada se identifica mediante su etiqueta, mientras que la esperada es una cadena litera. Así por ejemplo, para verificar que la conversión de 255 a binario da lugar a `"11111111"`, escribimos `ASSERT_STR_EQUAL(buffer, "11111111")
 
 De momento es la única macro definida en [unittest.h](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L17/Examples/unittest.h?raw=true)  
+
+
+
+ASSERT_EQUAL_64(%reg1, %reg0, %w1, %w0)
+
+
+
 
 * **Fichero**: unittest.h
 
