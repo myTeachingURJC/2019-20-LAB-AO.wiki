@@ -755,6 +755,8 @@ Este resultado se puede mejorar. Si sabemos que se usan números pequeños, se p
 
 🚧 DEBUG 🚧
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/Ej03-mul-2.png)  
+
 🚧 TODO 🚧
 * Divisiones mediantes restas sucesivas
 * Diviciones: Algoritmo mejorado
