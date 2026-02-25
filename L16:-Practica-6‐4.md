@@ -455,6 +455,71 @@ Estas macros están definidas en [unittest.h](https://github.com/myTeachingURJC/
 
 ## Pruebas unitarias de la funcion mul_basic()
 
+Las pruebas unitarias de las funciones de la biblioteca **math.s** las situamos en el fichero **test-math.s**. Dado que hay que realizar varias pruebas para cada función, resulta más cómodo **utilizar macros**. Así, para cada función de *math.s*, definimos su propia macro para facilitar su llamada. Estas macros las situamos en **math.h**
+
+Para el caso de la función *mul_basic(a,b)* definimos la macro `MUL_BASIC (%a, %b)`, en el fichero *math.h*:
+
+```asm
+.macro MUL_BASIC (%a, %b)
+    li a0, %a
+    li a1, %b
+    jal mul_basic
+.end_macro
+```
+
+Para las pruebas unitarias hay que elegir pares de valores a comprobar: resultado y valor esperado
+
+```asm
+unittest_mul_basic:
+
+    STACK16
+
+    TEST_TITTLE("----- MUL_BASIC() --------\n")
+
+    #------- MUL_BASIC(0, 1) = 0
+	TEST_NAME("1")
+    MUL_BASIC(0, 1)
+	ASSERT_EQUAL(a0, 0)
+
+    #------- MUL_BASIC(1, 0) = 0
+	TEST_NAME("2")
+    MUL_BASIC(1, 0)
+	ASSERT_EQUAL(a0, 0)
+
+    #------- MUL_BASIC(1, 1) = 1
+	TEST_NAME("3")
+    MUL_BASIC(1, 1)
+	ASSERT_EQUAL(a0, 1)
+
+    #------- MUL_BASIC(3, 100) = 300
+	TEST_NAME("4")
+    MUL_BASIC(3, 100)
+	ASSERT_EQUAL(a0, 300)
+
+    #------- MUL_BASIC(200, 100) = 20000
+	TEST_NAME("5")
+    MUL_BASIC(200, 100)
+	ASSERT_EQUAL(a0, 20000)
+
+    #------- MUL_BASIC(256, 256) = 65536
+	TEST_NAME("5")
+    MUL_BASIC(256, 256)
+	ASSERT_EQUAL(a0, 65536)
+
+    #------- MUL_BASIC(1024, 2048) = 2097152
+	TEST_NAME("6")
+    MUL_BASIC(1024, 2048)
+	ASSERT_EQUAL(a0, 2097152)
+
+    #------- MUL_BASIC(0x40000000, 2) = 0x80000000
+	TEST_NAME("7")
+    MUL_BASIC(0x40000000, 2)
+	ASSERT_EQUAL(a0, 0x80000000)
+
+    UNSTACK16
+```
+
+
 🚧 DEBUG 🚧
 
 
