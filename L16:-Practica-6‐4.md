@@ -24,6 +24,7 @@
   * [Ejemplo 2: Multiplicación de números grandes](#ejemplo-2-multiplicaci%C3%B3n-de-n%C3%BAmeros-grandes)  
   * [Algoritmo avanzado](#algoritmo-avanzado)  
   * [Ejemplo 3: Tabla del 9](#ejemplo-3-tabla-del-9)  
+  * [Pruebas unitarias](#pruebas-unitarias)  
 
 🚧 TODO 🚧
 
