@@ -987,6 +987,55 @@ shift_left1_64:
     ret
 ```
 
+Creamos la **macro SHIFT_LEFT1_64(%val1, %val0, %bit)** para utilizarla en las pruebas unitarias, que son estas:
+
+```asm
+unittest_shift_left1_64:
+    STACK16
+
+    TEST_TITTLE("----- SHIFT_LEFT1_64() --------\n")
+
+    #------- SHIFT_LEFT1_64(0x00, 0x00, 1)
+	TEST_NAME("1")
+    SHIFT_LEFT1_64(0x00, 0x00, 1)
+	ASSERT_EQUAL_64(a1, a0, 0x00, 0x01)
+
+    #------- SHIFT_LEFT1_64(0x00, 0x01, 0)
+	TEST_NAME("2")
+    SHIFT_LEFT1_64(0x00, 0x01, 0)
+	ASSERT_EQUAL_64(a1, a0, 0x00, 0x02)
+
+    #------- SHIFT_LEFT1_64(0x00, 0xFFFFFFFF, 0)
+	TEST_NAME("3")
+    SHIFT_LEFT1_64(0x00, 0xFFFFFFFF, 0)
+	ASSERT_EQUAL_64(a1, a0, 0x01, 0xFFFFFFFE)
+
+    #------- SHIFT_LEFT1_64(0x00, 0xFFFFFFFF, 1)
+	TEST_NAME("4")
+    SHIFT_LEFT1_64(0x00, 0xFFFFFFFF, 1)
+	ASSERT_EQUAL_64(a1, a0, 0x01, 0xFFFFFFFF)
+
+    #------- SHIFT_LEFT1_64(0x80000000, 0x80000000, 1)
+	TEST_NAME("5")
+    SHIFT_LEFT1_64(0x80000000, 0x80000000, 1)
+	ASSERT_EQUAL_64(a1, a0, 0x01, 0x01)
+
+    #------- SHIFT_LEFT1_64(0x80000000, 0x80000000, 0)
+	TEST_NAME("5")
+    SHIFT_LEFT1_64(0x80000000, 0x80000000, 0)
+	ASSERT_EQUAL_64(a1, a0, 0x01, 0x00)
+
+    UNSTACK16
+```
+
+Y que por supuesto las pasa:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/shift-left-64-1.png)  
+
+# División: Algoritmo básico
+
+
+
 🚧 DEBUG 🚧
 
 
