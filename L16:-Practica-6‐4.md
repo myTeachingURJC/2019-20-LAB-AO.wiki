@@ -563,12 +563,53 @@ Esto lo podemos comprobar fácilmente con el programa del **ejemplo 2**
 
 ## Ejemplo 2: Multiplicación de números grandes
 
-🚧 DEBUG 🚧
+Los números más grandes que podemos multiplicar **sin producir desbordamiento** son 0xFFFF y 0x10000. Vamos a multiplicarlos para comprobar cuántos ciclos se tarda
+
+Este es el ejemplo:
+
+* **Fichero**: Ej02-numero-grande.s
+
+```asm
+#-- Ejemplo de prueba de multiplicacion
+#-- de un numero grande
+
+	.include "so.h"
+	.include "stdio.h"
+	
+	.text
+	
+	#-- Numeros a multiplicar
+	li s0, 0x10000
+	li s1, 0xFFFF
+	
+	#-- Imprimir operacion a realizar
+	PRINT_INT_HEXR(s0)
+	PRINT_STRINGI(" * ")
+	PRINT_INT_HEXR(s1)
+	PRINT_STRINGI(" = ")
+	
+	#-- Realizar la multiplicacion
+	mv a0, s0
+	mv a1, s1
+	jal mul_basic
+	mv t0, a0
+	
+	#-- Imprmir resultado
+	PRINT_INT_HEXR(t0)
+	PRINT_CHARI('\n')
+	
+	EXIT
+```
+
+Lo ejecutamos y medimos los ciclos:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/mul-basic-unit-test-05.png)  
 
-🚧 DEBUG 🚧
+El programa tarda **262177 ciclos**. ¡Son muchos ciclos para una única multiplicación!
 
+¿Podemos hacer esta operación de números grandes en menos ciclos? Sí. Esta es la razón por la que necesitamos un **algoritmo mejor**
+
+🚧 DEBUG 🚧
 
 🚧 TODO 🚧
 
