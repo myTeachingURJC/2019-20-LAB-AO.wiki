@@ -609,6 +609,8 @@ El programa tarda **262177 ciclos**. ¡Son muchos ciclos para una única multipl
 
 ¿Podemos hacer esta operación de números grandes en menos ciclos? Sí. Esta es la razón por la que necesitamos un **algoritmo mejor**
 
+## Algoritmo avanzado
+
 🚧 DEBUG 🚧
 
 🚧 TODO 🚧
