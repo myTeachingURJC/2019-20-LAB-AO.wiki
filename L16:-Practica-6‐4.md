@@ -25,6 +25,7 @@
   * [Algoritmo avanzado](#algoritmo-avanzado)  
   * [Ejemplo 3: Tabla del 9](#ejemplo-3-tabla-del-9)  
   * [Pruebas unitarias](#pruebas-unitarias)  
+  * [Ejemplo 4: Números grandes](#ejemplo-4-n%C3%BAmeros-grandes)  
 
 🚧 TODO 🚧
 
