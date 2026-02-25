@@ -391,17 +391,21 @@ Para el caso de una pila de 32 bytes podemos almacenar hasta 7 registros. Según
 
 # Tests unaritarios
 
-🚧 DEBUG 🚧
-
 Siempre que construimos funciones necesitamos un **procedimiento** para garantizar que **funcionan correctamente**. Lo que hacemos es crear una o varias **funciones nuevas**, que llamamos **funciones de test** o **tests unitarios**, que llamen a la función original y comprueben si los resultados devueltos son correctos
 
-Por ejemplo, para comprobar la función que imprime un número en binario, sabemos que si la aplicamos al valor 255, lo que se obtiene es "11111111". Esta sería una prueba a realizar. Si no se obtiene ese resultado, la prueba falla, y sabemos que hay algo mal en la función. Típicamente se suelen probar 4 ó 5 casos. Si bien esto no garantiza al 100% que la función es correcta, nos da una seguridad bastante alta
+Por ejemplo, para probar la función de multiplicación **mul_basic**, hemos usado un programa de ejemplo que calcula la tabla del 9. ¿Cómo sabemos que la multiplicación ha funcionado? Ejecutamos el programa, se genera la tabla del 9 y mediante **inspección visual** comprobamos que los valores son correctos. La idea detrás de los test unitarios es la de **automatizar** este proceso, y que sea el propio programa de prueba el que nos diga si ha funcionado o no
 
-Si en el futuro hacemos un cambio en la función, basta con pasar los test para comprobar si hemos roto algo o no
+Si en el futuro hacemos un cambio en esta función, basta con pasar los test para comprobar si hemos roto algo o no
 
-Para realizar **las pruebas unitarias** de las funciones de la biblioteca **stdio.s** necesitamos comprobar si la cadena devuelta por ellas (recordemos que vamos a imprimir en memoria) es la esperada. Creamos la función **assert_str_equal(str_result, str_expected)** donde se le pasan dos cadenas: la **devuelta por la función** que estamos probando, y la **cadena esperada** (la correcta). Esta función simplemente las compara, y si son diferentes, es que ha ocurrido un error
+Para realizar **las pruebas unitarias** de las funciones de la biblioteca **math.s** necesitamos comprobar si la salida devuelta por ellas es la esperada. Utilizamos la función **assert_equal(result, result_expected)** donde se le pasando dos valores enteros de 32 bits: Uno es el **resultado de la operación**, devuelto por la función, y el otro el **valor esperado**. Estos valores se comparan y si son **diferentes** significa que **el test ha fallado**
+
+Así por ejemplo, una prueba podría ser comprobar el valor generado por *mul_basic(9,9)*, que sabemos que debe 81. Si el valor devuelto es diferente a 81, sabemos que NO ha funcionado
+
+Son **prácticas de buena programación** el hacer **test unitarios** para todas las funciones que tengamos en nuestros proyectos. Cada vez que detectemos un problema, hay que añadir el test correspondiente para garantizar que no vuelta a aparecer. Nuestros proyectos son así más robustos y más fáciles de mantener. También nos permite realizar **integración continua**: cada vez que se hace un cambio y se sube al repositorio, se pasan automáticamente todo los tests para saber de inmediato si este cambio ha roto algo
 
 ## Biblioteca unittest.s
+
+🚧 DEBUG 🚧
 
 Las funciones para comprobar los resultados de las pruebas las agrupamos dentro del fichero [unittest.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L17/Examples/unittest.s?raw=true)  
 
