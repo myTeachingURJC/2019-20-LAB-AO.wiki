@@ -612,26 +612,23 @@ El programa tarda **262177 ciclos**. ¡Son muchos ciclos para una única multipl
 
 ## Algoritmo avanzado
 
-Este algoritmo se basa en el modo en el que se realiza la multiplicación en binario manualmente. Estos son los pasos a seguir:
+Este algoritmo se basa en el modo en el que se realiza la multiplicación en binario manualmente. La multiplicación se realiza entre los operandos `a` y `b`. Estos son los pasos a seguir:
 
 1. Inicializar el resultado parcial: R=0
 2. Inicializar el contador de bits: N=32 (Tamaño de los operandos)
 3. Bucle principal  
-  3.1. test...  
-
+  3.1. Si N > 0, saltar al punto xx
+  3.2. Obtener el bit0 del operando b (b0)
+  3.3. Si b0==0, saltar al punto 3.5
+  3.4. Actualizar resultado parcial: R = R + a  
+  3.5. Desplazar a un bit a la izquierda: a = a << 1
+  3.6. Deksplazar b un bit a la derecha: b = b >> 1
+  3.7. Decrementar contador de bits: N = N - 1
+  3.8. Repetir el bucle
+4. Devolver resultado: R
+5. Fin
 
 🚧 DEBUG 🚧
-    #-- Si contador de bits es 0, terminar
-    #-- t2: bit 0 de operando b
-    #-- Si el bit es 0, continuar con el algoritmo
-    #-- El bit es 1: Actualizar el resultado parcial
-    #-- Desplazar operando 1 un bit a la izquierda
-    #-- a = a << 1
-    #-- Desplazar operando 2 un bit a la derecha
-    #-- b = b >> 1
-    #-- Decrementar contador de bits
-    #-- Repetir
-    #-- Devolver resultado
 
 
 🚧 TODO 🚧
