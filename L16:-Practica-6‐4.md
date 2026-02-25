@@ -528,6 +528,19 @@ Además de este test, se ejecutan los tests del resto de funciones, pero aquí s
 
 ## Ejecutando todos los tests desde la consola
 
+Para **ejecutar** los **tests unitarios** resulta muy cómodo hacerlo desde la consola, en vez de tener que abrir el RARs y cargar los módulos uno a uno. Para **automatizar** esta tarea creamos el **script** `unittests.sh`:
+
+```bash
+#!/bin/bash
+
+java -jar rars1_6.jar test-math.s math.s stdio.s unittest.s io_rars_so.s
+```
+
+Esto es lo que obtenemos al ejecutarlo directamente desde la termina. Sólo se muestran los resultados de la prueba para *mul_basic()*:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/mul-basic-unit-test-02.png)  
+
+
 🚧 DEBUG 🚧
 
 
