@@ -847,7 +847,7 @@ Lo probamos. Este es el resultado:
 
 ¡Tarda **274 ciclos** frente a **262177 ciclos** del básico!. Es 3 órdenes de magnitud mejor!!
 
-## Cuando usar el básico y cuándo el avanzado
+## Cuándo usar el básico y cuándo el avanzado
 
 🚧 DEBUG 🚧
 * Encontrar empíricamente exactamente donde está la frontera entre usar un algoritmo u otro
