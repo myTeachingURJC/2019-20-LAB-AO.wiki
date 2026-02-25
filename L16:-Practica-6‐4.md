@@ -801,7 +801,7 @@ Lo probamos. Este es el resultado:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/Ej03-mul-2.png)  
 
-Tarda **3437 ciclos**. Mucho menos que los 7231 ciclos del algoritmo básico. Claro, en estas pruebas unitarias se han probado números más grandes, por eso el algoritmo avanzado gana
+Tarda **3437 ciclos**. Mucho menos que los **7231 ciclos** del algoritmo básico. Claro, en estas pruebas unitarias se han probado números más grandes, por eso el algoritmo avanzado gana
 
 🚧 DEBUG 🚧
 * Numeros grandes
