@@ -543,6 +543,9 @@ Esto es lo que obtenemos al ejecutarlo directamente desde la termina. Sólo se m
 
 # Multiplicación: Algoritmo avanzado
 
+¿Cómo de bueno es el algoritmo que hemos empleado para multiplicar? El criterio que se usa es el del **rendimiento**. El mejor algoritmo será el que nos produzca un **mayor rendimiento**. Es decir, es aquél que hace que los programas se ejecuten **más rápidamente**. Con el RARs lo que medimos es **el número de ciclos totales**. Cuanto **menos** ciclos tarde, **mejor será el rendimiento**
+
+## Midiendo el algoritmo básico de multiplicación
 
 
 🚧 DEBUG 🚧
