@@ -407,15 +407,16 @@ Son **prácticas de buena programación** el hacer **test unitarios** para todas
 
 Las funciones para comprobar los resultados de las pruebas las agrupamos dentro del fichero [unittest.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/Examples/unittest.s?raw=true)  
 
-🚧 DEBUG 🚧
+De momento, para comprobar las funciones de **math.s** lo que necesitamos son las función de **comparar números sin signo** de 32 y 64 bits:
 
-De momento, para comprobar las funciones de **stdio.s** lo que necesitamos es la función de **comparar cadenas**:
+* **assert_equal(val1, val2)**: Comprobar valores de 32 bits. El valor devuelto por la función (val1) debe ser igual al valor esperado (val2)
+* **assert_equal_64(v0, v1, w0, w1)**: Comparar los valores v y w de 64 bits. v0 y w0 son los 32 bits de menor peso, y v1 y w1 los 32 bits de mayor peso
 
-* **assert_str_equal(str1, str2)**: Comprobar que la **cadena devuelta** por la función es igual a la **cadena esperada**
-
-En este fichero iremos añadiendo, en el futuro, nuevas funciones para realizar las comprobaciones
+En este fichero iremos añadiendo, en el futuro, nuevas funciones para realizar las comprobaciones futuras bibliotecas
 
 ## Macros de pruebas: unittest.h
+
+🚧 DEBUG 🚧
 
 Para facilitar la **creación de los test unitarios**, definimos la macro **ASSERT_STR_EQUAL(label, string)** donde le pasamos como parámetros las dos cadenas: la devuelta y la esperada. La esperada se identifica mediante su etiqueta, mientras que la esperada es una cadena litera. Así por ejemplo, para verificar que la conversión de 255 a binario da lugar a `"11111111"`, escribimos `ASSERT_STR_EQUAL(buffer, "11111111")
 
