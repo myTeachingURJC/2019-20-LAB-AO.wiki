@@ -747,11 +747,55 @@ Lo probamos y **medimos los ciclos**:
 
 Cuando uno de los operandos es pequeño, el algoritmo básico gana. En el caso de la tabla del 9, el dígito usado para las iteraciones (n) es siempre menor o igual a 9. Es decir, se hacen pocas iteraciones
 
-Sin embargo, con el algoritmo avanzado, SIEMPRE se hacen 32 iteraciones, con independencia de si los operandos son grandes o pequeños
+Sin embargo, con el algoritmo avanzado, **SIEMPRE se hacen 32 iteraciones**, con independencia de si los operandos son grandes o pequeños
 
-Este resultado se puede mejorar. Si sabemos que se usan números pequeños, se pueden representar con menos bits, y por tanto, en el algoritmo avanzando no hace falta iterar 32 veces, sino el número real de bits usados. Para el ejemplo de la tabla del 9, con establecer un **4 iteraciones** (ya que todos los operandos se pueden representar con 4 bits), se mejora muchísimo. Pasamos de 2851 a 696, que está mucho más cerca de los 619 del algoritmo básico. Aún así, sigue siendo ligeramente mejor el básico
+Este resultado **se puede mejorar**. Si sabemos que se usan números pequeños, se pueden representar con **menos bits**, y por tanto, en el algoritmo avanzando no hace falta iterar 32 veces, sino el **número real de bits usados**. Para el ejemplo de la tabla del 9, con establecer  **4 iteraciones** (ya que todos los operandos se pueden representar con 4 bits), se mejora muchísimo. Pasamos de 2851 a **696**, que está mucho más cerca de los 619 del algoritmo básico. Aún así, sigue siendo ligeramente mejor el básico
 
 ## Pruebas unitarias
+
+La tabla del 9 está bien, pero es mejor tener unas pruebas unitarias que **automáticamente** nos indiquen si se pasa el test o no. Vamos a hacer dos funciones de pruebas. En la primera se prueban **los mismos** casos que para *mul_basic()*. Esto nos permitirá comparar el rendimiento:
+
+```asm
+unittest_mul:
+
+    STACK16
+
+    TEST_TITTLE("----- MUL() I --------\n")
+
+    TEST_NAME("1")
+    _MUL(0, 1)
+    ASSERT_EQUAL(a0, 0)
+
+    TEST_NAME("2")
+    _MUL(1, 0)
+    ASSERT_EQUAL(a0, 0)
+
+    TEST_NAME("3")
+    _MUL(1, 1)
+    ASSERT_EQUAL(a0, 1)
+
+    TEST_NAME("4")
+    _MUL(3, 100)
+    ASSERT_EQUAL(a0, 300)
+
+    TEST_NAME("5")
+    _MUL(200, 100)
+    ASSERT_EQUAL(a0, 20000)
+
+    TEST_NAME("5")
+    _MUL(256, 256)
+    ASSERT_EQUAL(a0, 65536)
+
+    TEST_NAME("6")
+    _MUL(1024, 2048)
+    ASSERT_EQUAL(a0, 2097152)
+
+    TEST_NAME("7")
+    _MUL(0x40000000, 2)
+    ASSERT_EQUAL(a0, 0x80000000)
+
+    UNSTACK16
+```
 
 🚧 DEBUG 🚧
 
