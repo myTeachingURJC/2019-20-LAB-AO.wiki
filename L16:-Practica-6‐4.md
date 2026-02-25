@@ -1040,8 +1040,8 @@ Los dos mensajes de **OK** que aparecen asociados a un mismo test es debido a qu
 
 
 🚧 DEBUG 🚧
-
-
+* Algoritmo de Euclides de restas sucesivas
+https://es.wikipedia.org/wiki/Algoritmo_de_Euclides
 
 
 🚧 TODO 🚧
