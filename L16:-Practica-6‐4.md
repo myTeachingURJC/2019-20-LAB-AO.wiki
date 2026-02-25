@@ -803,8 +803,9 @@ Lo probamos. Este es el resultado:
 
 Tarda **3437 ciclos**. Mucho menos que los **7231 ciclos** del algoritmo básico. Claro, en estas pruebas unitarias se han probado números más grandes, por eso el algoritmo avanzado gana
 
+## Ejemplo 4: Números grandes
+
 🚧 DEBUG 🚧
-* Numeros grandes
 * Encontrar empíricamente exactamente donde está la frontera entre usar un algoritmo u otro
 
 🚧 TODO 🚧
