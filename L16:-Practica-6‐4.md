@@ -687,6 +687,8 @@ _mul:
     ret
 ```
 
+## Ejemplo 3: Tabla del 9
+
 🚧 DEBUG 🚧
 
 
