@@ -416,39 +416,43 @@ En este fichero iremos añadiendo, en el futuro, nuevas funciones para realizar 
 
 ## Macros de pruebas: unittest.h
 
-🚧 DEBUG 🚧
+Para facilitar la **creación de los test unitarios**, definimos la macro **ASSERT_EQUAL(%reg, %val)** donde le pasamos como parámetros las dos valores: el devuelto y el esperado. El devuelto se obtiene en un registros (que típicamente será el a0), mientras que el esperado es un valor literal. Así por ejemplo, para verificar que la multiplicación 8x9 es correcta escribimos `ASSERT_EQUAL(a0, 72)`
 
-Para facilitar la **creación de los test unitarios**, definimos la macro **ASSERT_EQUAL(%reg, %val)** donde le pasamos como parámetros las dos cadenas: la devuelta y la esperada. La esperada se identifica mediante su etiqueta, mientras que la esperada es una cadena litera. Así por ejemplo, para verificar que la conversión de 255 a binario da lugar a `"11111111"`, escribimos `ASSERT_STR_EQUAL(buffer, "11111111")
+También definimos la macro `ASSERT_EQUAL_64(%reg1, %reg0, %w1, %w0)` para comprobar resultados de 64 bits
 
-De momento es la única macro definida en [unittest.h](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L17/Examples/unittest.h?raw=true)  
-
-
-
-ASSERT_EQUAL_64(%reg1, %reg0, %w1, %w0)
-
-
-
+Estas macros están definidas en [unittest.h](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/Examples/unittest.h?raw=true)  
 
 * **Fichero**: unittest.h
 
 ```asm
-#-----------------------------------------
-#-- Comparar que dos cadenas son iguales
-#-- La cadena izquierda es una etiqueta
-#-- La cadena derecha es un literal
-#-----------------------------------------
-.macro ASSERT_STR_EQUAL(%buffer, %str)
-	.data
- result: .string %str
+#----------------------------------------------------
+#-- Compara que dos valores sean iguales
+#-- El valor izquierdo es el devuelto por la funcion
+#--   ES UN REGISTRO
+#-- El valor derecho es el valor esperado. Es una
+#--   constante
+#----------------------------------------------------
+.macro ASSERT_EQUAL(%reg, %val)
+	mv a0, %reg
+	li a1, %val
+	jal assert_equal
+.end_macro
 
-	.text
-	la a0, %buffer
-	la a1, result
-	jal assert_str_equal
+#-----------------------------------------------------
+#-- Comparar que dos valores de 64 bits son iguales
+#--  Valores izquierdos: son los generados por la funcion
+#--  Valores derechos: Son los resultados esperados
+#------------------------------------------------------
+.macro ASSERT_EQUAL_64(%reg1, %reg0, %w1, %w0)
+	mv a0, %reg0
+	mv a1, %reg1
+	li a2, %w0
+	li a3, %w1
+	jal assert_equal_64
 .end_macro
 ```
 
-
+🚧 DEBUG 🚧
 
 
 🚧 TODO 🚧
@@ -456,6 +460,4 @@ ASSERT_EQUAL_64(%reg1, %reg0, %w1, %w0)
 * Multiplicacion: Algoritmo mejorado
 * Divisiones mediantes restas sucesivas
 * Diviciones: Algoritmo mejorado
-* Tests unitarios
-* Fichero: unittest.s
 
