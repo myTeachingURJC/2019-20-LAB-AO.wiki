@@ -746,7 +746,7 @@ Lo probamos y **medimos los ciclos**:
 
 
 🚧 DEBUG 🚧
-
+* para 4 bits, tarda 696 ciclos, mucho más cercano a los 619 del básico
 
 🚧 TODO 🚧
 * Divisiones mediantes restas sucesivas
