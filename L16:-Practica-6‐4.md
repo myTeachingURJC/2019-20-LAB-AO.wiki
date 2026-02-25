@@ -17,6 +17,7 @@
 * [Tests unitarios](#tests-unaritarios)  
   * [Biblioteca unittest.s](#biblioteca-unittests)  
   * [Macros de pruebas: unittest.h](#macros-de-pruebas-unittesth)  
+  * [Pruebas unitarias de la función mul_basic()](#pruebas-unitarias-de-la-funcion-mul_basic)  
 
 🚧 TODO 🚧
 
