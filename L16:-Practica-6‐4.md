@@ -552,9 +552,10 @@ Para medir el rendimiento utilizamos **programas de prueba**. El primero que med
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/mul-basic-unit-test-03.png)  
 
-Repetimos el experimento para los **test unitarios**. Si ejecutamos śolo los test de *mul_basic()*, tarda un total de xx ciclos
+Repetimos el experimento para los **test unitarios**. Si ejecutamos sólo los test de *mul_basic()*, tarda un total de **7231 ciclos**
 
-(Dibujo)  
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/mul-basic-unit-test-04.png)  
+
 
 
 🚧 DEBUG 🚧
