@@ -1045,6 +1045,5 @@ https://es.wikipedia.org/wiki/Algoritmo_de_Euclides
 
 
 🚧 TODO 🚧
-* Divisiones mediantes restas sucesivas
-* Diviciones: Algoritmo mejorado
+* Divisiones: Algoritmo mejorado
 
