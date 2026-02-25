@@ -455,7 +455,7 @@ Estas macros están definidas en [unittest.h](https://github.com/myTeachingURJC/
 
 ## Pruebas unitarias de la funcion mul_basic()
 
-Las pruebas unitarias de las funciones de la biblioteca **math.s** las situamos en el fichero **test-math.s**. Dado que hay que realizar varias pruebas para cada función, resulta más cómodo **utilizar macros**. Así, para cada función de *math.s*, definimos su propia macro para facilitar su llamada. Estas macros las situamos en **math.h**
+Las **pruebas unitarias** de las funciones de la biblioteca **math.s** las situamos en el fichero **test-math.s**. Dado que hay que realizar varias pruebas para cada función, resulta más cómodo **utilizar macros**. Así, para cada función de *math.s*, definimos su propia macro para facilitar su llamada. Estas macros las situamos en **math.h**
 
 Para el caso de la función *mul_basic(a,b)* definimos la macro `MUL_BASIC (%a, %b)`, en el fichero *math.h*:
 
