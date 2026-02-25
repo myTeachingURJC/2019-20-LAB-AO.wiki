@@ -943,6 +943,50 @@ Por supuesto que esto **se puede mejorar**, porque si se sabe que el operando m�
 
 # Desplazamiento de un número de 64 bits
 
+La operación de **desplazar un número** de **64 bits** un bit hacia la izquierda se utiliza en muchos algoritmos. En un **RISV-V de 32 bits** hay que realizarlo usando dos registros. Uno que contiene la parte baja y otro la parte alta
+
+La función que realiza esta operación es: `shift_left1_64(r0, r1, bit)`. El primer parámetro es la parte baja, el segundo la alta, y el 
+tercero es el bit que se introduce por la derecha, que puede ser `0` ó `1`
+
+Esta función la metemos dentro de **math.s**
+
+```asm
+shift_left1_64:
+ #----------------------------------------------------
+ #-- shift_left1_64(r0,r1, bit):
+ #--
+ #--    Desplazar un bit a la izquierda un registro de 64-bits
+ #--
+ #--      r1 <-- r0 <-- bit 
+ #--
+ #--  ENTRADA:
+ #--   -a0 (r0): Registro 0 (menor peso)
+ #--   -a1 (r1): Registro 1 (mayor peso)
+ #--   -a2 (bit): Bit que se introduce por la derecha
+ #--
+ #--  SALIDA:
+ #--   -a0: (r0) Parte baja desplazada
+ #--   -a1: (r1) Parte alta desplazada
+ #----------------------------------------------------
+    .global shift_left1_64
+
+    #-- t0: bit de mayor peso de r0
+    slt t0, a0, zero
+
+    #-- r1 << 1
+    slli a1, a1, 1
+
+    #-- Añadir el bit t0
+    or a1, a1, t0
+
+    #-- r0 << 1
+    slli a0, a0, 1
+
+    #-- Añadir el bit
+    or a0, a0, a2
+    ret
+```
+
 🚧 DEBUG 🚧
 
 
