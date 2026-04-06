@@ -38,7 +38,7 @@ Este tipo de funciones son ofrecidas por la mayoría de los procesadores de text
 El programa requerido en este ejercicio es una versión simplificada de la automatización de automatizaciones masivas.
 Partiendo de una cadena de texto definida en el segmento de datos que incluya la secuencia "\*n\*", y que podría tener el siguiente contenido:
 
-      "Estimado *n*:\nBienvenido al examen de Arquitectura de Computadores"
+      "Estimado \*n\*:\nBienvenido al examen de Arquitectura de Computadores"
 
 Se ha de requerir al usuario final que inserte un nombre por consola (máximo 20 caracteres), y sobre la cadena anterior se ha de **reemplazar** la secuencia "*n*" por el nombre introducido por el usuario final y finalmente ha de mostrarse por pantalla
 
