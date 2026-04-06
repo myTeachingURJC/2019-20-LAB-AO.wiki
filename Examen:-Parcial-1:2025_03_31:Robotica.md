@@ -36,7 +36,7 @@ Una función muy utilizada en la **automatización de comunicaciones masivas** e
 Este tipo de funciones son ofrecidas por la mayoría de los procesadores de texto, clientes de correo electrónico, etc.
 
 El programa requerido en este ejercicio es una versión simplificada de la automatización de automatizaciones masivas.
-Partiendo de una cadena de texto definida en el segmento de datos que incluya la secuencia "*n*", y que podría tener el siguiente contenido:
+Partiendo de una cadena de texto definida en el segmento de datos que incluya la secuencia "\*n\*", y que podría tener el siguiente contenido:
 
       "Estimado *n*:\nBienvenido al examen de Arquitectura de Computadores"
 
