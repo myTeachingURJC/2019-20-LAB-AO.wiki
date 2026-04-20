@@ -120,7 +120,7 @@ Soluciones a los ejercicios planteados en cada sesión para practicar:
 [Robótica. Parcial 2. 2025-Mar-31](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-1:2025_03_31:Robotica)  
 [Robótica. Parcial 3. 2025-May-19](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-3:2025_05_19:Rob%C3%B3tica)  
 [Robótica. Parcial 1. 2026-Feb-23](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-1:2026_02_23:Robotica)  
-[Robótica. Parcial 1. 2026-Abr-13](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-2:2026_04_13:Robotica)  
+[Robótica. Parcial 2. 2026-Abr-13](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-2:2026_04_13:Robotica)  
 [Datos. Parcial 1. 2023-Oct-09](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-1:2023_10_09:Datos)  
 [Datos. Parcial 2. 2023-Nov-15](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-2:2023_11_15:Datos)  
 [Datos. Parcial 3. 2023-Dic-20](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-3:2023_12_20:Datos)  
