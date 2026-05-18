@@ -9,7 +9,7 @@
   
 ## Contenido
 
-* [Programa (10 Ptos)](#programa-10-ptos)  
+* [Programa](#programa-10-ptos)  
 * [Solución al programa](#soluci%C3%B3n-al-programa)  
 * [Autores](#autores)
 * [Licencia](#licencia)
