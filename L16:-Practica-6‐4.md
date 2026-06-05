@@ -55,7 +55,7 @@ Por tanto, para hacer la multiplicación basta con **implementar un bucle** que 
 5. Repetir desde el punto 2
 6. El resultado de la multiplicación está en *m*
 
-El **bucle principal** se repite `n` veces. Pero como la multiplicación es conmutativa, también podría repetirse `v` veces y en cada pasada sumar `n`. Nos interesa que este bucle tarde lo menos posible por lo que lo podemos mejorar si usamos como `n` el **valor mínimo** entre los dos operandos. Así, antes de realizar la multiplicación $$a.b$$ podemos hacer estos pasos:
+El **bucle principal** se repite `n` veces. Pero como la multiplicación es conmutativa, también podría repetirse `v` veces y en cada pasada sumar `n`. Nos interesa que este bucle tarde lo menos posible por lo que lo podemos mejorar si usamos como `n` el **valor mínimo** entre los dos operandos. Así, antes de realizar la multiplicación $$a.b$$ **añadimos estos pasos**:
 
 i. Si $$a < b, n=a, v=b$$  
 ii. En caso contrario, $$n=b, v=a$$  
