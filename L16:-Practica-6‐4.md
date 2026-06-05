@@ -44,7 +44,7 @@ Por el camino introduciremos el fichero **stack.h** que incluye **macros** muy �
 
 # Multiplicación: Algoritmo básico
 
-Vamos a realizar una primera implementación de la multiplicación basada en la **definición. La expresión *n.v*, donde *n* y *v* son dos números enteros de 32 bits, significa que hay que sumar *v* consigo mismo *n* veces. Es decir, que $$nv=v+v+...+v$$ (n veces). Como la multiplicación es **conmutativa**, esa misma definición es válida para *vn*
+Vamos a realizar una primera implementación de la multiplicación basada en la **definición**. La expresión *n.v*, donde *n* y *v* son dos números enteros de 32 bits, significa que hay que sumar *v* consigo mismo *n* veces. Es decir, que $$nv=v+v+...+v$$ (n veces). Como la multiplicación es **conmutativa**, esa misma definición es válida para *vn*
 
 Por tanto, para hacer la multiplicación basta con hacer un bucle que se repite *n* veces donde en cada pasada se agrege *v* al resultado parcial. Este es el algoritmo:
 
