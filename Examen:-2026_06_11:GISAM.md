@@ -48,11 +48,11 @@ La aplicación se compila con ambos compiladoras A y B. En esta tabla se resume 
 
 Se pide:
 
-**a)** (0.5 pto). ¿Cuantos ciclos tarda en ejecutarse la aplicación cuando se usa el compilador A?
-**b)** (0.5 pto). ¿Cuanto tiempo tarda la aplicación cuando se usa el compilador A?
-**c)** (0.5 pto). ¿Cuantos ciclos tarda en ejecutarse la aplicación cuando se usa el compilador B?
-**d)** (0.5 pto). ¿Cuanto tiempo tarda la aplicación cuando se usa el compilador B?
-**e)** (0.5 pto). Calcula el rendimiento relativo. ¿Qué compilador elegirías?
+**a)** (0.5 pto). ¿Cuantos ciclos tarda en ejecutarse la aplicación cuando se usa el compilador A?  
+**b)** (0.5 pto). ¿Cuanto tiempo tarda la aplicación cuando se usa el compilador A?  
+**c)** (0.5 pto). ¿Cuantos ciclos tarda en ejecutarse la aplicación cuando se usa el compilador B?  
+**d)** (0.5 pto). ¿Cuanto tiempo tarda la aplicación cuando se usa el compilador B?  
+**e)** (0.5 pto). Calcula el rendimiento relativo. ¿Qué compilador elegirías?  
 
 **NOTA**: Justifica todas las respuestas, indicando las ecuaciones y razonamiento usados
 
