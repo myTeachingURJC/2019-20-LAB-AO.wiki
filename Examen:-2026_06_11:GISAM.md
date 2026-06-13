@@ -9,7 +9,7 @@
 
 * [Enunciado](#enunciado)  
   * [Pregunta 1: (2.5 puntos): Rendimiento](#problema-1-25-ptos-rendimiento)  
-  * [Pregunta 2: (2.5 puntos): Repertorio de instrucciones](#problema-2-25-ptos-ordenacionalineaientodireccionamiento)  
+  * [Pregunta 2: (2.5 puntos): Ordenacion/Alineamiento/Direccionamiento](#problema-2-25-ptos-ordenacionalineamientodireccionamiento)  
   * [Pregunta 3: (2.5 puntos): Circuitos lógicos](#pregunta-3-25-puntos-circuitos-l%C3%B3gicos)  
   * [Pregunta 4: (2.5 puntos): NanoRisc-V](#problema-4-25-ptos-computador-nanoriscv)  
 * [Solución al examen](#soluci%C3%B3n-al-examen)  
