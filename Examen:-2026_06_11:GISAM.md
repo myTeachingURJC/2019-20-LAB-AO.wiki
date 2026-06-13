@@ -73,7 +73,7 @@ Este es el contenido de la memoria, a partir de la dirección 0xF000F000. Todos 
 | 0xF000F010     |50 |60 | 70|80 |90 |A0 |B0 | C0| D0| E0| F0| 00|20 |30 |40 | 50| 
 
 
-Resuelve los siguientes apartados, calculando el resultado y justificando cómo lo has obtenido
+Resuelve los siguientes apartados, calculando el resultado y **justificando** cómo lo has obtenido
 
 **a)** (0.5 ptos) Indica el valor de los registros a1 y a2 al ejecutar estas instrucciones
 
