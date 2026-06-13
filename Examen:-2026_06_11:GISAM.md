@@ -196,6 +196,37 @@ El compilador A genera un código que es **1.18 veces más rápido** que el gene
 
 ### Problema 2 (2.5 ptos): Ordenacion/alineaiento/direccionamiento
 
+**a)**
+
+En ambas instrucciones se lee un byte, por lo que no afecta el tipo de ordenación. Los valores de los registros son:
+
+* a1 = 0xBA (Byte en la posición 0xF000F00A)
+* a2 = 0xF0 (Byte en la posicion 0xF000F01A)
+
+**b)**
+
+En estas instrucciones se leen medias palabras (2 bytes), por lo que la ordenación sí afecta. Como es Little endian, el byte situado en la dirección menor será el de menor peso
+
+* a3 = 0x2110 (Media palabra a partir de la dirección 0xF000F000, con ordenación little endian)
+* a4 = 0x6050 (Media palabra a partir de la dirección 0xF000F010, con ordenación little endian)
+
+**c)**
+
+En estas instrucciones se leen palabras (4 bytes), por lo que la ordenación sí afecta. Como es Little endian, el byte situado en la dirección menor será el de menor peso
+
+* a5 = 0x43322110 (Palabra a partir de la dirección 0xF000F000, con ordenación little endian)
+* a6 = 0x60500FFE (Palabra a partir de la dirección 0xF000F00E, con ordenación little endian)
+
+**d)**
+
+Como se trata de la lectura de 1 byte, el concepto de alineación no afecta. Sólo se necesita 1 acceso para leer este byte
+
+**e)**
+
+La instrucción lee una palabra (4 bytes). Pero como la dirección NO está alineada, hay que realizar 2 accesos a memoria. Uno para leer la palabra situada en la dirección alineada anterior (0xF000F00C), y otro para leer la palabra en la dirección alineada posterior (0xF000F010)
+
+
+
 
 
 ### Pregunta 3 (2.5 Puntos): Circuitos lógicos
