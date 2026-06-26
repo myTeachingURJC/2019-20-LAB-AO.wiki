@@ -19,7 +19,6 @@
 * [Ejercicio 1 (5 ptos)](#ejercicio-1-5-ptos)
 * [Ejercicio 2 (5 ptos)](#ejercicio-2-5-ptos)
 * [Evaluación](#evaluaci%C3%B3n)  
-  * [Errata en el enunciado](#errata-en-el-enunciado)  
   * [Test automático](#test-autom%C3%A1tico)  
 * [Autores](#autores)
 * [Licencia](#licencia)
