@@ -14,6 +14,16 @@
 * Utiliza la plantilla que se proporciona: [Plantilla.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2026-06-25-Extra-Teleco/Plantilla/Plantilla.zip)
 * Utiliza el fichero so.s proporcionado para las constantes de los servicios del sistema operativo
 
+## Contenido
+
+
+* [Evaluación](#evaluaci%C3%B3n)  
+  * [Errata en el enunciado](#errata-en-el-enunciado)  
+  * [Test automático](#test-autom%C3%A1tico)  
+* [Autores](#autores)
+* [Licencia](#licencia)
+* [Enlaces](#enlaces)
+
 # Ejercicio 1 (5 ptos)
 
 Estamos desarrollando un proyecto software para un procesador RV32I, que NO incluye la instrucción de multiplicación. Para poder realizar multiplicaciones nuestro jefe de proyecto nos proporciona la funcion `mul2u(a,b)`, que realiza la multiplicación de dos operandos sin signo, y devuelve el resultado. Por ejemplo, `mul2u(2,3)` devuelve `6`
