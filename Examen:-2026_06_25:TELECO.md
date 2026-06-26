@@ -311,6 +311,162 @@ Para comprobar la funcionalidad se utiliza la herramienta [Arquibot](https://git
 
 Para comprobar tu solución sigue estas instrucciones:
 
+1. **Descarga** este fichero: [arquibot-0.7.zip](https://github.com/Obijuan/arquibot/releases/download/v0.7/arquibot-0.7.zip)  
+2. Crea un directorio donde se realizarán las pruebas. Por ejemplo `Extra`
+3. Pon en ese directorio tus soluciones. Ficheros: `main1.s`, `main2.s` y `polinomio.s`, o puedes bajarte los ficheros ya solucionados:  [main1.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2026-06-25-Extra-Teleco/soluciones/main1.s?raw=true), [print_bin.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2026-01-21-P3-Teleco/print_bin.s), [main.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2026-01-21-P3-Teleco/main.s)      
+4. Descomprime en ese directorio el fichero arquibot-0.6.zip
+
+La estructura queda así:
+```
+Parcial3/
+├── arquibot-0.6
+│   ├── 2026-01-21-cadbin_SOL.s
+│   ├── 2026-01-21-cadbin_TB.s
+│   ├── 2026-01-21-print_bin_SOL.s
+│   ├── 2026-01-21-print_bin_TB.s
+│   ├── arquibot
+│   │   ├── ansi.py
+│   │   ├── __pycache__
+│   │   │   ├── ansi.cpython-312.pyc
+│   │   │   ├── rars.cpython-312.pyc
+│   │   │   └── util.cpython-312.pyc
+│   │   ├── rars.py
+│   │   └── util.py
+│   ├── run1.py
+│   ├── run2.py
+│   ├── run3.py
+│   ├── so.h
+│   └── test.h
+├── cadbin.s
+├── main.s
+└── print_bin.s
+```
+
+Ejecutamos el script **run1.py**:
+
+```bash
+obijuan@JANEL:~/Parcial3/arquibot-0.6$ ./run1.py 
+────────────────────────────────────────
+ARQUI-BOT 0.6
+────────────────────────────────────────
+> 🤚 RARS no existe
+  > Descargando RARS
+  > OK! 
+
+> ☑️  RARS EXISTE
+> ✅️ 2026-01-21-cadbin_TB.s existe
+> ✅️ ../cadbin.s existe
+> Probando: 2026-01-21-cadbin_TB.s
+> Ejecutando: java -jar rars1_6.jar x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13 x14 x15 x16 x17 x18 x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30 x31 nc me ic 10000 dump 0x10010000-0x10010100 HexText data.hex dump .text HexText text.hex 2026-01-21-cadbin_TB.s ../cadbin.s
+> ☑️  Hay segmento de datos
+> ✅️ Hay segmento de código
+  ──────── Salida en consola
+* cadbin(cad, 255): OK
+* Convenio: OK
+* cadbin(cad, 2): OK
+* Convenio: OK
+
+  ──────── Resultado
+> ✅️ Test 1 OK
+> ✅️ Test 2 OK
+> ✅️ Test convenio OK
+────────────────────────────────────────
+```
+
+Este script primero comprueba si en el directorio está el fichero rars_1.6.jar. Si no es así, lo baja del repositorio. A continuación analiza los ficheros del programa y muestra en la salida los resultados
+
+* Ejecutamos el script **run2.py**:
+
+```bash
+obijuan@JANEL:~/Parcial3/arquibot-0.6$ ./run2.py 
+────────────────────────────────────────
+ARQUI-BOT 0.6
+────────────────────────────────────────
+> ☑️  RARS EXISTE
+> ✅️ 2026-01-21-print_bin_TB.s existe
+> ✅️ ../print_bin.s existe
+> ✅️ 2026-01-21-cadbin_SOL.s existe
+> Probando: 2026-01-21-print_bin_TB.s
+> Ejecutando: java -jar rars1_6.jar x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13 x14 x15 x16 x17 x18 x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30 x31 nc me ic 10000 dump 0x10010000-0x10010100 HexText data.hex dump .text HexText text.hex 2026-01-21-print_bin_TB.s ../print_bin.s 2026-01-21-cadbin_SOL.s
+> ☑️  Hay segmento de datos
+> ✅️ Hay segmento de código
+  ──────── Salida en consola
+0b11111111
+* Convenio: OK
+0b00000010
+* Convenio: OK
+
+  ──────── Resultado
+> ✅️ prueba 1 OK!
+> ✅️ prueba 2 OK!
+> ✅️ Uso correcto de registros estaticos
+> ✅️ PERFECTO!!
+  ──────── Comprobaciones finales
+> ✅️ Se termina con EXIT
+> Instrucciones totales: 233
+> Ciclos de ejecución: 391
+────────────────────────────────────────
+```
+
+* Ejecutamos el script **run3.py**
+
+```bash
+obijuan@JANEL:~/Parcial3/arquibot-0.6$ ./run3.py 
+────────────────────────────────────────
+ARQUI-BOT 0.6
+────────────────────────────────────────
+> ☑️  RARS EXISTE
+> ✅️ ../main.s existe
+> ✅️ 2026-01-21-print_bin_SOL.s existe
+> ✅️ 2026-01-21-cadbin_SOL.s existe
+> Probando: ../main.s
+> Ejecutando: java -jar rars1_6.jar x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13 x14 x15 x16 x17 x18 x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30 x31 nc me ic 10000 dump 0x10010000-0x10010100 HexText data.hex dump .text HexText text.hex ../main.s 2026-01-21-print_bin_SOL.s 2026-01-21-cadbin_SOL.s
+> ☑️  Hay segmento de datos
+> ✅️ Hay segmento de código
+  ──────── Salida en consola
+0b00000000
+0b00000001
+0b00000010
+0b00000011
+0b00000100
+0b00000101
+0b00000110
+0b00000111
+0b00001000
+0b00001001
+0b00001010
+0b00001011
+0b00001100
+0b00001101
+0b00001110
+0b00001111
+
+  ──────── Comprobando salida en consola
+0b00000000
+0b00000001
+0b00000010
+0b00000011
+0b00000100
+0b00000101
+0b00000110
+0b00000111
+0b00001000
+0b00001001
+0b00001010
+0b00001011
+0b00001100
+0b00001101
+0b00001110
+0b00001111
+
+> ✅️ ¡Salida exacta!
+  ──────── Comprobaciones finales
+> ✅️ Se termina con EXIT
+> Instrucciones totales: 45
+> Ciclos de ejecución: 1764
+────────────────────────────────────────
+```
+
 🚧 TODO 🚧
 
 
