@@ -51,4 +51,206 @@ Se pide:
 
 **b)** (2 ptos) Implementar el programa de pruebas para evaluar el polinomio en el fichero `main2.s`
 
+# SOLUCIONES
 
+## Ejercicio 1
+
+* **Fichero**: `main1.s`
+
+```asm
+
+	#-- Servicios del sistema operativo
+	.include "so.s"
+
+		.data
+msg1:	.string "\nIntroduzca numero a: "
+msg2:   .string "Introduzca numero b: "
+msg3:   .string " * "
+msg4:   .string " = "
+
+	.text
+
+bucle:
+	# -------- Pedir numero a
+	la a0, msg1
+	li a7, PRINT_STRING
+	ecall
+
+	# -- Lectura del numero
+	li a7, READ_INT
+	ecall
+
+	# -- s0: Primero numero
+	mv s0, a0
+
+	# --- Si a < 0, terminar
+	blt s0, zero, fin
+
+
+	# ------- Pedir numero b
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+
+	# -- Lectura del numero
+	li a7, READ_INT
+	ecall
+
+	# -- s1: Segundo numero
+	mv s1, a0
+
+	# --- Si b < 0, terminar
+	blt s1, zero, fin
+
+	# -- Llamar a mul(a,b)
+	mv a0, s0
+	mv a1, s1
+	jal mul2u
+
+	# -- Guardar resultado en s2
+	mv s2, a0
+
+	# -- Imprimir el operando a
+	mv a0, s0
+	li a7, PRINT_INT
+	ecall
+
+	# -- Imprimir el simbolo de multiplicacion
+	la a0, msg3
+	li a7, PRINT_STRING
+	ecall
+
+	# -- Imprimir el operando b
+	mv a0, s1
+	li a7, PRINT_INT
+	ecall
+
+	# -- Imprimir el simbolo de igualdad
+	la a0, msg4
+	li a7, PRINT_STRING
+	ecall
+
+	# -- Imprimir el resultado
+	mv a0, s2
+	li a7, PRINT_INT
+	ecall
+
+	# -- Repetir
+	j bucle
+
+	#-- Terminar
+fin:
+	li a7, EXIT
+	ecall
+```
+
+## Ejercicio 2
+
+* **Fichero**: `polinomio.s`
+```asm
+
+	.globl polinomio
+
+	.text
+# --------------------------------------------
+# -- polinomio. Funcion para evaluar el polinomio 
+# --  p(x) = x² + x + 1
+# --
+# -- ENTRADAS:
+# --  a0: x
+# -- SALIDAS:
+# --- a0: p(x)
+polinomio:
+
+	# -- Se trata de una funcion intermdia
+	# -- Hay que crear la pila y guardar la direccion de retorno
+	addi sp, sp, -16
+	sw ra, 12(sp)
+
+	# -- Calcular p = x² + x + 1
+	# --          t1  t0  s0
+	#-- a0 = x
+	
+	# -- s0: x
+	mv s0, a0
+	
+	#-- t0 = x²
+	mv a1, a0
+	jal mul2u
+	
+	#-- t1 guarda el resultado parcial
+	# -- t1 = x² + x
+	add t1, a0, s0
+	
+	#-- Resultado final
+	addi t1, t1, 1
+	
+	# -- Devolver resultado
+	mv a0, t1
+	
+	# -- Recuerar direccion de retorno
+	# -- y liberar la pila
+	lw ra, 12(sp)
+	addi sp, sp, 16
+	
+	ret
+```
+
+* **Fichero**: `main2.s`
+```asm
+	#-- Servicios del sistema operativo
+	.include "so.s"
+
+	.eqv MAX 5
+
+		.data
+msg1:	.string "\nEvaluando polinomio para x="
+msg2:   .string " ---> P(x)="
+
+	.text
+
+
+	# -- Contador
+	li s0, 0
+
+bucle:
+	# -- Imprimir mensaje
+	li a7, PRINT_STRING
+	la a0, msg1
+	ecall
+	
+	# -- Imprimir el contador
+	mv a0, s0
+	li a7, PRINT_INT
+	ecall
+
+	# -- Imprimir mensaje del resultado
+	la a0, msg2
+	li a7, PRINT_STRING
+	ecall
+
+	# --- Calcular P(2)
+	mv a0, s0
+	jal polinomio
+	
+	#-- Imprimir resultado
+	li a7, PRINT_INT
+	ecall
+	
+	# -- Comprobar si hemos llegado al valor maximo
+	# -- de x
+	li t0, MAX
+	beq s0, t0, fin
+	
+	# -- Incrementar contador
+	addi s0, s0, 1
+	
+	#-- Repetir
+	j bucle
+
+
+	#-- Terminar
+fin:
+	li a7, EXIT
+	ecall
+```
