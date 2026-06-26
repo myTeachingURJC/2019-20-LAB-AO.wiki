@@ -11,7 +11,6 @@
   * Del ejercicio 2:
     - **polinomio.s**
     - **main2.s**
-
 * Utiliza la plantilla que se proporciona: plantilla.zip
 * Utiliza el fichero so.s proporcionado para las constantes de los servicios del sistema operativo
 
