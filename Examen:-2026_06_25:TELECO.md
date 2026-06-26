@@ -158,7 +158,6 @@ fin:
 
 * **Fichero**: `polinomio.s`
 ```asm
-
 	.globl polinomio
 
 	.text
@@ -176,6 +175,9 @@ polinomio:
 	# -- Hay que crear la pila y guardar la direccion de retorno
 	addi sp, sp, -16
 	sw ra, 12(sp)
+
+	# -- Guardar el registros s0 en la pila
+	sw s0, 0(sp)
 
 	# -- Calcular p = x² + x + 1
 	# --          t1  t0  s0
@@ -198,6 +200,9 @@ polinomio:
 	# -- Devolver resultado
 	mv a0, t1
 	
+	# -- Recuperar el registro s0 de la pila
+	lw s0, 0(sp)
+
 	# -- Recuerar direccion de retorno
 	# -- y liberar la pila
 	lw ra, 12(sp)
