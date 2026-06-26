@@ -11,7 +11,7 @@
   * Del ejercicio 2:
     - **polinomio.s**
     - **main2.s**
-* Utiliza la plantilla que se proporciona: plantilla.zip
+* Utiliza la plantilla que se proporciona: [Plantilla.zip](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2026-06-25-Extra-Teleco/Plantilla/Plantilla.zip)
 * Utiliza el fichero so.s proporcionado para las constantes de los servicios del sistema operativo
 
 # Ejercicio 1 (5 ptos)
@@ -31,7 +31,7 @@ El jefe de proyecto necesita que implementemos **un programa principal** para co
 
 En este pantallazo se muestra un ejemplo de funcionamiento de este programa, cuando el usuario realiza las operaciones `2 * 3`, `8 * 4` y luego introduce `-1` para terminar
 
-![alt text](Ej1.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2026-06-25-Extra-Teleco/Ej1.png)
 
 Se pide:
 
@@ -43,7 +43,7 @@ Ahora que ya sabemos que `mul2u(a,b)` funciona, nuestro jefe de proyecto necesit
 
 Para comprobar que `polinomio(x)` funciona, se necesita un programa principal de prueba que evalúe el polinomio para los valores desde `x=0` hasta `x=5`. La salida en la consola de este programa debe ser como se indica en este pantallazo:
 
-![alt text](Ej2.png)
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2026-06-25-Extra-Teleco/Ej2.png)
 
 Se pide:
 
