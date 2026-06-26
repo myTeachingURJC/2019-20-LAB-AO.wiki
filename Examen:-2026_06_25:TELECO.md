@@ -318,8 +318,7 @@ Para comprobar tu solución sigue estas instrucciones:
 
 La estructura queda así:
 ```
-Parcial3/
-Extra
+Extra/
 ├── arquibot-0.7
 │   ├── 2026-06-25-mul2u.s
 │   ├── 2026-06-25-polinomio_SOL.s
