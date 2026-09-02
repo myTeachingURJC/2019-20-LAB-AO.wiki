@@ -133,4 +133,3 @@ Soluciones a los ejercicios planteados en cada sesión para practicar:
 [Datos. Parcial 2. 2025-Nov-19](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-2:2025_11_19:Datos)  
 
  
-https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-1:2026_02_23:Robotica
