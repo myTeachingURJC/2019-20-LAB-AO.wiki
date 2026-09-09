@@ -92,7 +92,8 @@ Las prácticas se realizan en los [Laboratorios Linux](https://labs.eif.urjc.es/
 
 ## Profesorado
 
-Esta información sólo concierne al **profesorado**
+> [!NOTE]
+> La información de este apartado es para el **profesorado**
 
 La sesión la puedes dar a tu manera, como mejor te venga. Puedes utilizar **un ordenador portátil** conectado al proyector, o bien puedes usar **el ordenador Linux del puesto del profesorado**
 
