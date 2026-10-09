@@ -33,7 +33,7 @@ El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** 
 
 Un rayo cósmico ha bloqueado los sistemas de tu nave. Desarrolla un programa en RISC-V para recuperar el comando de reinicio y mostrarlo en el display de control.
 
-Descarga [Reinicio-de-emergencia-enunciado.pdf](), donde encontrarás el enunciado completo y las instrucciones de entrega.
+Descarga [Reinicio-de-emergencia-enunciado.pdf](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2026-10-09-P1-Teleco/Reinicio-de-emergencia-enunciado-2.pdf?raw=true), donde encontrarás el enunciado completo y las instrucciones de entrega.
 
 🚧 TODO 🚧
 
