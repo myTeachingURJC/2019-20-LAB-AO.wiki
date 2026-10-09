@@ -32,7 +32,7 @@ El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** 
 
 ### Programa (5 ptos)
 
-
+🚧 TODO 🚧
 
 
 ## Solución al programa
@@ -44,6 +44,8 @@ El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** 
 ```
 
 ## Evaluación
+
+🚧 TODO 🚧
 
 La **evaluación** del programa se hace en **dos fases**:
 
