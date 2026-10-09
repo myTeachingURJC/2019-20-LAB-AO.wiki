@@ -40,10 +40,10 @@ Descarga [Reinicio-de-emergencia-enunciado.pdf](https://github.com/myTeachingURJ
 
 ## Solución al programa
 
-* **FICHERO**: .s  (ESPECIFICACIONES)
+* **FICHERO**: reinicio.s  (ESPECIFICACIONES)
 
 ```asm
-
+🚧 TODO 🚧
 ```
 
 ## Evaluación
