@@ -103,6 +103,7 @@ Soluciones a los ejercicios planteados en cada sesión para practicar:
 [TELECO. Parcial 2. 2025-Nov-13](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-2:2025_11_13:TELECO)  
 [TELECO. Parcial 3. 2026-Ene-21](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-2:2026_01_21:TELECO)  
 [TELECO. Extra. 2026-Jun-25](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-2026_06_25:TELECO)  
+[TELECO. Parcial 1. 2026-Oct-09](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-1:2026_10_09:TELECO)  
 [Robótica. Ordinario. 2020-Jun-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-2020_06_01:Rob%C3%B3tica)  
 [Robótica. Extra. 2020-Jul-13](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-2020_07_13:Rob%C3%B3tica)  
 [Robótica. Ordinario. 2021-Mayo-20](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-2021_05_20:Rob%C3%B3tica)  
