@@ -35,8 +35,6 @@ Un rayo cósmico ha bloqueado los sistemas de tu nave. Desarrolla un programa en
 
 Descarga [Reinicio-de-emergencia-enunciado.pdf](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2026-10-09-P1-Teleco/Reinicio-de-emergencia-enunciado-2.pdf?raw=true), donde encontrarás el enunciado completo y las instrucciones de entrega.
 
-🚧 TODO 🚧
-
 
 ## Solución al programa
 
