@@ -31,6 +31,10 @@ El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** 
 
 ### Programa (5 ptos)
 
+Un rayo cósmico ha bloqueado los sistemas de tu nave. Desarrolla un programa en RISC-V para recuperar el comando de reinicio y mostrarlo en el display de control.
+
+Descarga [Reinicio-de-emergencia-enunciado.pdf](), donde encontrarás el enunciado completo y las instrucciones de entrega.
+
 🚧 TODO 🚧
 
 
