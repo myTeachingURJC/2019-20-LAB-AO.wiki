@@ -41,7 +41,71 @@ Descarga [Reinicio-de-emergencia-enunciado.pdf](https://github.com/myTeachingURJ
 * **FICHERO**: reinicio.s  (ESPECIFICACIONES)
 
 ```asm
-🚧 TODO 🚧
+#-- Reinicio de emergencia
+#-- Comando recuperado: BOOT, representado como bOOt en el display.
+#-- Ejecutar paso a paso con Digital Lab Sim conectado para ver la secuencia.
+
+#-- Dirección del display derecho: cada bit del byte enviado controla
+#-- un segmento. Este identificador representa una constante, no una variable.
+    .eqv DISP_R 0xFFFF0010
+
+    .data
+#-- Cada pareja contiene: valor alterado, corrección que debemos restarle.
+#-- Cada .word ocupa 4 bytes; cada pareja ocupa 8 y la tabla completa, 32.
+comando:
+    .word 0x81, 0x05
+    .word 0x49, 0x0A
+    .word 0x42, 0x03
+    .word 0x80, 0x08
+
+    .text
+#-- Guardar las direcciones de lectura y escritura.
+#-- x5 apunta al inicio de la tabla; x6 contiene la dirección del display.
+#-- Ambos registros mantienen estas direcciones durante todo el programa.
+    la x5, comando
+    li x6, DISP_R
+
+#-- Primera pareja: recuperar y mostrar b.
+#-- Los desplazamientos se expresan en bytes: la segunda palabra empieza
+#-- 4 bytes después de la primera. lw carga los datos, sin modificar x5.
+    lw x10, 0(x5)       # Valor alterado: 0x81.
+    lw x11, 4(x5)      # Corrección: 0x05.
+
+#-- El orden importa: resultado = valor alterado - corrección.
+#-- 0x81 - 0x05 = 0x7C: activa los segmentos c, d, e, f y g.
+    sub x12, x10, x11
+
+#-- El display necesita un byte: sb escribe los 8 bits inferiores de x12.
+#-- El valor enviado es un patrón de segmentos, no un código ASCII.
+    sb x12, 0(x6)
+
+#-- Segunda pareja: recuperar y mostrar O.
+#-- Empieza en el desplazamiento 8, después de las dos primeras palabras.
+#-- Reutilizamos x10, x11 y x12 porque el carácter anterior ya se ha mostrado.
+    lw x10, 8(x5)      # Valor alterado: 0x49.
+    lw x11, 12(x5)     # Corrección: 0x0A.
+    sub x12, x10, x11  # 0x49 - 0x0A = 0x3F: patrón de O.
+    sb x12, 0(x6)
+
+#-- Tercera pareja: recuperar y mostrar otra O.
+#-- Aunque los datos son distintos, obtenemos el mismo patrón (0x3F).
+#-- Esta escritura se ejecuta, pero no cambia la imagen del display.
+    lw x10, 16(x5)     # Valor alterado: 0x42.
+    lw x11, 20(x5)     # Corrección: 0x03.
+    sub x12, x10, x11  # 0x42 - 0x03 = 0x3F: patrón de O.
+    sb x12, 0(x6)
+
+#-- Cuarta pareja: recuperar y mostrar t.
+#-- La última palabra comienza en el desplazamiento 28 y ocupa hasta el 31.
+    lw x10, 24(x5)     # Valor alterado: 0x80.
+    lw x11, 28(x5)     # Corrección: 0x08.
+    sub x12, x10, x11  # 0x80 - 0x08 = 0x78: activa d, e, f y g.
+    sb x12, 0(x6)
+
+#-- Terminar: a7 selecciona el servicio de salida de RARS y ecall lo solicita.
+#-- La última escritura deja el patrón de t en el display.
+    li a7, 10
+    ecall
 ```
 
 ## Evaluación
