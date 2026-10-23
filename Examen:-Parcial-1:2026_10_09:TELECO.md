@@ -110,8 +110,6 @@ comando:
 
 ## Evaluación
 
-🚧 TODO 🚧
-
 La **evaluación** del programa se hace en **dos fases**:
 
 * **Funcionalidad** (2.5 ptos): Se comprueba si el programa funciona, y si **cumple con las especificaciones** (Nombre del fichero correcto, ensablado sin errores, sin errores en tiempo de ejecución, resultado correcto, variables definidas en sus posiciones de memoria especificadas, etc). Esto se hace mediante un **script de test**, que automatiza el proceso. Se quitan puntos según los **errores** encontrados:
@@ -136,6 +134,53 @@ La **evaluación** del programa se hace en **dos fases**:
   * Error en calculos (-0.5)
   * No hay comentarios, o son muy escasos (-0.5)
 
+
+La **evaluación del programa** se realiza en **dos fases**, con una puntuación máxima de **5 puntos**.
+
+Cada criterio incumplido supone una penalización de **0,5 puntos**, aplicada una sola vez aunque el error se repita. La puntuación mínima de cada fase es **0 puntos**.
+
+### Funcionalidad (2,5 puntos)
+
+Se comprueba que el programa ensambla, se ejecuta correctamente y cumple las especificaciones del enunciado. Un **script de test** automatiza parte de estas comprobaciones; el resultado se completa mediante revisión docente.
+
+| Código | Criterio de penalización | Descuento |
+| --- | --- | --- |
+| **F01** | **Nombre del fichero incorrecto:** la entrega debe llamarse `reinicio.s`. | −0,5 |
+| **F02** | **El programa no ensambla:** contiene errores que impiden generar el programa ejecutable. | −0,5 |
+| **F03** | **Falta el segmento de código:** no incluye la directiva `.text`. | −0,5 |
+| **F04** | **Error en tiempo de ejecución:** el simulador interrumpe el programa por un acceso inválido a memoria u otro error. | −0,5 |
+| **F05** | **Secuencia incorrecta o incompleta:** no envía al display derecho los cuatro patrones esperados, en orden: `0x7C`, `0x3F`, `0x3F`, `0x78`. Las dos O requieren dos escrituras, aunque el display mantenga su aspecto. | −0,5 |
+| **F06** | **No termina de forma controlada:** no alcanza una llamada al servicio EXIT (`li a7, 10` y `ecall`). | −0,5 |
+| **F07** | **Entrega fuera de plazo:** según la información registrada en Aula Virtual. | −0,5 |
+
+### Código (2,5 puntos)
+
+Se revisa el código fuente para comprobar el uso de los datos, las instrucciones y los registros, así como la claridad y coherencia de los comentarios.
+
+| Código | Criterio de penalización | Descuento |
+| --- | --- | --- |
+| **C01** | **Datos incorrectos o incompletos:** modifica u omite datos de la tabla `comando`, altera su orden o incumple su definición mediante palabras `.word`. | −0,5 |
+| **C02** | **Constante del display incorrecta:** no define mediante `.eqv` el identificador `DISP_R` con el valor `0xFFFF0010`. | −0,5 |
+| **C03** | **Constantes en lugar de lecturas de memoria:** introduce directamente valores que el enunciado exige obtener de la tabla. | −0,5 |
+| **C04** | **Lecturas incorrectas o incompletas:** utiliza direcciones, desplazamientos o parejas incorrectos; pierde valores necesarios; o sobrescribe el puntero y después lo reutiliza para leer. | −0,5 |
+| **C05** | **Cálculo incorrecto o incumplimiento de la operación exigida:** no utiliza `sub`, invierte los operandos u omite alguna resta. Debe calcular el valor alterado menos la corrección. | −0,5 |
+| **C06** | **Escrituras incorrectas o incompletas:** no utiliza `sb`, omite alguna escritura, envía un registro equivocado o utiliza una dirección distinta de la del display derecho. | −0,5 |
+| **C07** | **Uso de bucles o saltos condicionales:** incumple la restricción del enunciado. | −0,5 |
+| **C08** | **Uso de registros sin inicializar:** emplea un registro como dato o dirección sin haberle asignado previamente el valor necesario. | −0,5 |
+| **C09** | **Código sin relación con el ejercicio:** añade instrucciones, directivas u operaciones ajenas a lo solicitado, sin una justificación explícita. | −0,5 |
+| **C10** | **Comentarios contradictorios o incoherentes:** describen una operación distinta de la realizada o muestran una interpretación incorrecta del código. Las erratas aisladas se señalan como observaciones cuando el resto permite entender correctamente la solución. | −0,5 |
+| **C11** | **Comentarios ausentes o muy escasos:** no permiten seguir las principales fases de la solución. | −0,5 |
+| **C12** | **Comando recuperado ausente, incorrecto o incompleto:** falta identificar `BOOT` o `bOOt` en un comentario. Se aceptan representaciones reconocibles de los caracteres o descripciones correctas de sus segmentos. | −0,5 |
+
+### Aplicación de los criterios
+
+- **Se distinguen el funcionamiento y la implementación.** Un resultado incorrecto puede suponer F05 y, además, el criterio de código que explica su causa, como C05 o C06.
+- **Se evitan penalizaciones redundantes dentro de la revisión del código.** Un mismo defecto no se cuenta bajo varios criterios que describan la misma causa.
+- **Si el programa no ensambla**, no se añaden errores de ejecución, de resultado o de terminación que no se hayan podido comprobar. Sí se revisan los defectos visibles en el código.
+- **Si ocurre un error de ejecución**, no se penaliza automáticamente también la falta de EXIT. Una secuencia parcial requiere revisión antes de aplicar F05.
+- **El comentario del comando no añade otra penalización cuando su error refleja directamente un cálculo o una salida incorrectos ya penalizados.** Cuando el programa muestra correctamente la secuencia, pero el comentario no identifica el comando, se aplica C12.
+- **La ausencia total de comentarios se penaliza mediante C11**, sin añadir C12 por esa misma ausencia.
+- **Los comentarios suficientes pueden explicar el programa por bloques.** No es necesario comentar cada instrucción ni repetir la misma explicación en las cuatro parejas.
 
 
 # Autores
