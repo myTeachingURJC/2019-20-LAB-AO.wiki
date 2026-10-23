@@ -175,7 +175,7 @@ Lo **ensamblamos** y lo **ejecutamos**. En la consola vemos la cadena "En un lab
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L06/string-06.png)
 
-**¡¡Ahora ya entendemos totalmente el [ejemplo "Hola Mundo"](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1#probando-el-hola-mundo) que simulamos en la sesión 1!!**. El círculo se ha cerrado, mi joven Padawan... (recuerda que .string es un alias de .asciiz)
+**¡¡Ahora ya entendemos totalmente el [ejemplo "Hola Mundo"](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1#ejecutando-el-hola-mundo) que simulamos en la sesión 1!!**. El círculo se ha cerrado, mi joven Padawan... (recuerda que .string es un alias de .asciiz)
 
 ## Leyendo cadenas introducidas por el usuario
 
