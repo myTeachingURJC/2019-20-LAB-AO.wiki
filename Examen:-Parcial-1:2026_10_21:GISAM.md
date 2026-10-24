@@ -89,7 +89,7 @@ f:      .word 0 #-- Especificaciones
 	#-- Almacenar el resultado en f
 	sw x10, 16(x1)
 	
-        #-- BONUS!
+	#-- BONUS!
 	#-- Escribir f en el display de 7 segmentos
 	#-- Metermos en x1 la direccion del display
 	li x1, DISP_R
