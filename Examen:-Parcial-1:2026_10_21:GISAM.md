@@ -94,7 +94,7 @@ f:      .word 0 #-- Especificaciones
 	#-- Metermos en x1 la direccion del display
 	li x1, DISP_R
 	sw x10, 0(x1)
-        #-- En el display de 7 segmentos aparece "4."
+	#-- En el display de 7 segmentos aparece "4."
 	#-- (el dígito 4 y el punto)
 	
 	#-- Terminar
