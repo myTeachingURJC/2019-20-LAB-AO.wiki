@@ -41,7 +41,7 @@ Conseguirás este bonus si has obtenido la máxima puntuación (programa perfect
 ## Solución al programa
 
 ```asm
-
+```
 
 Este programa tiene **11 instrucciones** por lo que se cumple el BONUS! 🏅
 
