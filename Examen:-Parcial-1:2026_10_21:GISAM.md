@@ -48,6 +48,8 @@ Este programa tiene **11 instrucciones** por lo que se cumple el BONUS! 🏅
 
 ## Evaluación
 
+🚧 TODO 🚧
+
 La **evaluación** del programa se hace en **dos fases**:
 
 * **Funcionalidad** (2.5 ptos): Se comprueba si el programa funciona, y si **cumple con las especificaciones** (Nombre del fichero correcto, ensablado sin errores, sin errores en tiempo de ejecución, resultado correcto, variables definidas en sus posiciones de memoria especificadas, etc). Esto se hace mediante un **script de test**, que automatiza el proceso. Se quitan puntos según los **errores** encontrados:
@@ -74,6 +76,7 @@ La **evaluación** del programa se hace en **dos fases**:
 
 
 # Autores
+* [Ismael Gómez Talal](https://servicios.urjc.es/pdi/ver/ismael.gomez.talal)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
 ![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
