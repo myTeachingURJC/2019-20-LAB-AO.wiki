@@ -165,7 +165,7 @@ Estas son las **herramientas** que se han usado para la **preparación del curso
 # Profesorado
 * [Juan González-Gómez](https://obijuan.github.io/) (Obijuan)
 * [Miguel Ángel de Miguel Paraíso](https://github.com/midemig)  
-* [Jesús Antonio García-Parrado Alameda](https://github.com/orgs/myTeachingURJC/people/jesusgpa)  
+* [Jesús Antonio García-Parrado Alameda](https://github.com/jesusgpa)  
 * [Ismael Gómez Talal](https://github.com/isma98igt)  
 * [Javier Macias del Campo](https://github.com/javierMaciasGMAIL)  
 * [Juan Ignacio Pérez](https://github.com/jipandres)  
