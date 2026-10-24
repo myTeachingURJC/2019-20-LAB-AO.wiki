@@ -102,8 +102,6 @@ f:      .word 0 #-- Especificaciones
 	ecall
 ```
 
-Este programa tiene **11 instrucciones** por lo que se cumple el BONUS! 🏅
-
 
 ## Evaluación
 
