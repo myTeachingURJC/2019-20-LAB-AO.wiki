@@ -166,6 +166,7 @@ Estas son las **herramientas** que se han usado para la **preparación del curso
 * [Juan González-Gómez](https://obijuan.github.io/) (Obijuan)
 * [Miguel Ángel de Miguel Paraíso](https://github.com/midemig)  
 * Jesús Antonio García-Parrado Alameda  
+* [Ismael Gómez Talal](https://github.com/isma98igt)  
 * [Javier Macias del Campo](https://github.com/javierMaciasGMAIL)  
 * [Juan Ignacio Pérez](https://github.com/jipandres)  
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)  
