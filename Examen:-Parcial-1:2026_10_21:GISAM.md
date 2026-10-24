@@ -32,15 +32,72 @@ El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** 
 
 ### Programa (5 ptos)
 
+Escribe un programa en ensamblador del RISC-V, en el fichero **expresion.s**, que calcule la siguiente expresion:
 
+```
+f =  a  + b + c + d + 0x80
+```
+
+Donde `a`, `b`, `c`, `d` y `f` son cinco variables almacenadas en memoria, consecutivamente, siendo `a` la primera variable del segmento de datos
+
+Los valores iniciales del segmento de datos son 2, 4, 0x20, 0x40 y 0, que se corresponden con las 5 variables anteriores
+
+El programa debe leer las variables a,b,c y d de memoria, evaluar la expresión y almacenar el resultado en la variable `f`
 
 
 ## BONUS: 
-Conseguirás este bonus si has obtenido la máxima puntuación (programa perfecto) y si tu programa tiene **11 instrucciones o menos**
+Conseguirás este bonus si envías el valor de `f` al display de 7 segmentos derecho e indicas en los comentarios del programa lo que aparece en él
 
 ## Solución al programa
 
 ```asm
+#-- Solucion
+
+	#-- BONUS: Direccion del display de 7 segmentos derecho
+	.eqv DISP_R 0xFFFF0010
+
+	.data
+a:	.word 2     #-- Especificaciones
+b:	.word 4     #-- Especificaciones
+c:	.word 0x20  #-- Especificaciones
+d:	.word 0x40  #-- Especificaciones
+f:      .word 0 #-- Especificaciones
+
+
+	.text
+	
+	
+	#-- x1: Puntero de acceso a memoria
+	la x1, a
+	
+	#-- f =  a  + b + c + d + 0x80
+	#-- x10  x5  x6   x7  x8
+	
+	#-- Lectura de las variables:a, b, c y d de memoria
+	lw x5, 0(x1)
+	lw x6, 4(x1)
+	lw x7, 8(x1)
+	lw x8, 12(x1)
+	
+	#-- Calcular la expresion f = a + b + c + d + 0x80
+	#-- x10 = x5 + x6 + x7 + x8 + 0x80
+	add x10, x5, x6
+	add x10, x10, x7
+	add x10, x10, x8
+	addi x10, x10, 0x80
+	
+	#-- Almacenar el resultado en f
+	sw x10, 16(x1)
+	
+    #-- BONUS!
+	#-- Escribir f en el display de 7 segmentos
+	#-- Metermos en x1 la direccion del display
+	li x1, DISP_R
+	sw x10, 0(x1)
+	
+	#-- Terminar
+	li a7, 10
+	ecall
 ```
 
 Este programa tiene **11 instrucciones** por lo que se cumple el BONUS! 🏅
