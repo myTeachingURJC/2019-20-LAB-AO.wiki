@@ -50,7 +50,7 @@ nums:
     .word 48, XX, 6, 128
 ```
 
-    Observa la siguiente imagen y calcula el valor necesario para encender exactamente esos segmentos en el visualizador. Debes sustituir XX en tu código por el número calculado.
+Observa la siguiente imagen y calcula el valor necesario para encender exactamente esos segmentos en el visualizador. Debes sustituir XX en tu código por el número calculado.
 
 <img width="63" height="111" alt="Screenshot from 2026-10-20 12-20-51" src="https://github.com/user-attachments/assets/316a19ca-4773-4cf1-831c-9b536e3f026b" />
 
