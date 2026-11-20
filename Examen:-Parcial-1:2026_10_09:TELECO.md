@@ -159,7 +159,7 @@ Se revisa el código fuente para comprobar el uso de los datos, las instruccione
 
 
 # Autores
-* Jesús Antonio García-Parrado Alameda
+* [Jesús Antonio García-Parrado Alameda](https://github.com/jesusgpa)  
 
 ![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
