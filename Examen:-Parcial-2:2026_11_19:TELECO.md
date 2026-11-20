@@ -175,7 +175,7 @@ Por especificaciones, las constantes del sistema operativo las debes situar en e
 	.eqv EXIT         10
 ```
 
-Este programa tarda 86 ciclos. ¡Cumple los BONUS!
+Este programa tarda **86 ciclos**. ¡Cumple los BONUS!
 
 ## Evaluación
 
