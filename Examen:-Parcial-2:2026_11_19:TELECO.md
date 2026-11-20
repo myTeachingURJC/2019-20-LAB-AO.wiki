@@ -38,7 +38,7 @@ El programa debe estar en el fichero **hextoHEX.s**. Las constantes de los servi
 
 En la memoria se almacenan dos cadenas, la origen y la destino, con un tamaño de como máximo 20 caracteres. El funcionamiento del programa se muestra en esta **animación**. El usuario introduce la cadena con el número hexadecimal, con dígitos en minúscula. Este número se transforma a mayúsculas, se almacena en la cadena destino y se imprime en la consola
 
-![Animacion FIG](Animacion.gif)  
+![Animacion FIG](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2026-11-19-P2-Teleco/Animacion.gif)  
 
 El programa debe implementarse **siguiente este algoritmo**:
 
