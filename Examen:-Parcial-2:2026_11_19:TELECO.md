@@ -105,6 +105,7 @@ Este programa tarda **86 ciclos**, por lo que se cumple el BONUS!
 
 # Autores
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+* [Jesús Antonio García-Parrado Alameda](https://github.com/jesusgpa)  
 
 ![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
