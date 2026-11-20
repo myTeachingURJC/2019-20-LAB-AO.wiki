@@ -70,7 +70,7 @@ Lo más importante es **CUMPLIR LAS ESPECIFICACIONES** dadas. No se trata de que
 
 El gif animado proporcionado ES UNA ESPECIFICACIÓN. Te indica los mensajes que debes utilizar para comunicarte con el usuario. No te los puedes inventar. ¡Debes usar los que se especifican!
 
-* **Fichero**: hextoHEX.s
+* **Fichero**: [hextoHEX.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2026-11-19-P2-Teleco/hextoHEX.s)
 
 ```asm
 #-- Convertir un numero hexadecimal a mayúsculas
@@ -158,7 +158,7 @@ punto_11:
 
 Por especificaciones, las constantes del sistema operativo las debes situar en el fichero **system.s**
 
-* **Fichero**: system.s
+* **Fichero**: [system.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2026-11-19-P2-Teleco/system.s)
 
 ```asm
 #-- Código de los servicios del sistema operativo
