@@ -69,91 +69,82 @@ Obtendrás este bonus si tienes el programa perfecto (Ningún error en la correc
 
 ## Solución al programa
 
-* **Fichero**: `sep.s`
+* **Fichero**: `bcdtostring.s`
 
 ```asm
 
-	#-- Servicios del sistema operativo 
-	.include "system.s"  # ESPECIFICACION
+#-- Conversion de digitos BCD a cadenas
 
-	#-- Tamaño maximo de la palabra
-	.eqv MAX 12   # ESPECIFICACION
+	.include "services.s"
+
+        #-- Tamaño maximo de la cadena
+	.eqv MAX 10
 
 	.data
-cad:    .space MAX    # Cadena en la primera posicion (ESPECIFICACION)
-msg:	.string "Escribe una palabra: "   # ESPECIFICACION
-msg2:   .string "Caracteres: "            # ESPECIFICACION
+	
+	#-- Numeros en memoria
+bcd:	.byte 0, 1, 2, 3, 0xc, 0xa, 0xf, 0xe, 0x10
+cad:    .space MAX
 
 	.text
 	
-	#-- 1. Imprimir mensaje en la consola
-	la a0, msg
-	li a7, PRINT_STRING
-	ecall
+	#-- t0: Puntero de acceso a los numeros
+	la t0, bcd
 	
-	#-- 2. Pedir palabra al usuario
-	la a0, cad
-	li a1, MAX
-	li a7, READ_STRING
-	ecall
+	#-- t1: Puntero a la cadena generada
+	la t1, cad
 	
-	#-- t0: Puntero a la cadena
-	mv t0, a0
+punto_1:
+	#-- 1.  Leer byte actual (num)
+	lb t2, 0(t0)
 	
-	#-- 3. Imprimir segundo mensaje en la consola
-	la a0, msg2
-	li a7, PRINT_STRING
-	ecall
+	#-- 2. Si el byte es 0x10, saltar al punto 11
+	li t3, 0x10
+	beq t2, t3, punto_11
 	
-	#-- BONUS: Sacar los valores constantes
-	#-- fuera del bucle para reducir el 
-	#-- numero de ciclos
-	li t2, '*'
-	li t3, '\n'
+	#-- 3. Si num<=9, saltar al punto 6
+	li t3, 9
+	ble t2,t3, punto_6
 	
-bucle:
-	#-- 4. Leer el caracter de la cadena
-	lb t1, 0(t0)
+	#-- 4. Convertir digito hexadecimal a caracter. num = num + 55
+	addi t2, t2, 55
 	
-	#-- 5. Si el caracter es '*', saltar al punto 11
-	beq t1, t2, punto11
+	#-- 5. Saltar al punto 7
+	j punto_7
 	
-	#-- 6. Si el caractere es '\n', saltar al punto 13
-	beq t1, t3, fin
+punto_6:
+	#-- 6. Convertir digito a caracter. num = num + '0'
+	addi t2, t2, '0'
+		
+punto_7:
+	#-- 7. Almacenar num en la cadena destino
+	sb t2, 0(t1)
 	
-	#-- 7. Imprimir caracter actual
-	mv a0, t1
-	li a7, PRINT_CHAR
-	ecall
-	
-	#-- 8. Imprimir caracter '-'
-	li a0, '-'
-	ecall
-	
-	#-- 9. Pasar al siguiente caracter
+	#-- 8. Apuntar al siguiente numero
 	addi t0, t0, 1
 	
-	#-- 10. Saltar al punto 4
-	j bucle
+	#-- 9. Apuntar al siguiente caracter de la cadena destino
+	addi t1, t1, 1
 	
+	#-- 10. Saltar al punto 1
+	j punto_1
 	
-punto11:
-	#-- 11. Imprimir un '*'
-	li a0, '*'
-	li a7, PRINT_CHAR
+punto_11:
+	#-- 11. Escribir '\n' en la cadena destino
+	li t3, '\n'
+	sb t3, 0(t1)
+
+	#-- 12. Imprimir cadena destino
+	la a0, cad
+	li a7, PRINT_STRING
 	ecall
 	
-	#-- 12. Imprimir un salto de linea
-	li a0, '\n'
-	ecall
-	
-fin:
-	#-- 13. Terminar
+	#-- 13 Terminar
 	li a7, EXIT
 	ecall
 ```
 
-* **Fichero**: `system.s`
+* **Fichero**: `services.s`
 
 ```asm
     .eqv PRINT_INT    1
@@ -165,7 +156,7 @@ fin:
     .eqv EXIT         10
 ```
 
-Este programa tarda **64 ciclos** en ejecutarse, por tanto se comple el BONUS! 🏅
+Este programa tarda **83 ciclos** en ejecutarse, por tanto se comple el BONUS! 🏅
 
 
 
