@@ -157,9 +157,9 @@ punto_11:
 
 Este programa tarda **83 ciclos** en ejecutarse, por tanto se comple el BONUS! 🏅
 
-
-
 ## Evaluación
+
+🚧 TODO 🚧
 
 La **evaluación** del programa se hace en **dos fases**:
 
@@ -185,72 +185,8 @@ La **evaluación** del programa se hace en **dos fases**:
   * Error en calculos (-0.5)
   * No hay comentarios, o son muy escasos (-0.5)
 
-### TEST automático
-
-Para comprobar la funcionalidad se utiliza la herramienta [Arquibot](https://github.com/Obijuan/arquibot), que son un conjunto de programas **python** que ejecutan el simulador RARS en línea de comando y comprueban el funcionamiento correcto del programa en ensamblador entregado por el estudiantado
-
-Para comprobar tu solución sigue estas instrucciones:
-
-1. **Descarga** este fichero: [arquibot-0.4.zip](https://github.com/Obijuan/arquibot/releases/download/v0.4/arquibot-0.4.zip)  
-2. Crea un directorio donde se realizarán las pruebas. Por ejemplo Parcial2
-3. Pon en ese directorio el programa realizado. Ficheros `sep.s` y `system.s`, o puedes bajarte los ficheros ya solucionados:  [sep.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2025-11-19-P2-GISAM/sep.s), [system.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/refs/heads/master/wiki/Examenes/2025-11-19-P2-GISAM/system.s)    
-4. Descomprime en ese directorio el fichero arquibot-0.4.zip
-
-La estructura queda así:
-```
-Parcial2/
-├── arquibot-0.4
-│   ├── 2025-11-19-P2-run.py
-│   └── arquibot
-│       ├── ansi.py
-│       ├── rars.py
-│       └── util.py
-├── sep.s
-└── system.s
-```
-
-Ejecutamos el script **2025-11-19-P2-run.py**:
-
-```bash
-obijuan@JANEL:~/tmp/Parcial2/arquibot-0.4$ python3 2025-11-19-P2-run.py 
-────────────────────────────────────────
-ARQUI-BOT 0.4
-────────────────────────────────────────
-> 🤚 RARS no existe
-  > Descargando RARS
-  > OK! 
-
-> ☑️  RARS EXISTE
-> ✅️ ../sep.s existe
-> ✅️ ../system.s existe
-> Probando: ../sep.s
-> Ejecutando: java -jar rars1_6.jar x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13 x14 x15 x16 x17 x18 x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30 x31 nc me ic 10000 dump 0x10010000-0x10010100 HexText data.hex dump .text HexText text.hex ../sep.s
-> ✅️ Hay segmento de datos
-> ✅️ Hay segmento de código
-  ──────── Comprobando cadenas
-> ✅️ Origen: "test*\n" 
-  ──────── Comprobando salida en consola
-Escribe una palabra: Caracteres: t-e-s-t-*
-
-> ✅️ ¡Salida exacta!
-  ──────── Comprobaciones finales
-> ✅️ Se termina con EXIT
-> Instrucciones totales: 33
-> Ciclos de ejecución: 64
-> Comprobando BONUS...
-  > ✅️ Máximo de 64 ciclos
-  > 🎖️  BONUS CONSEGUIDO!!!
-────────────────────────────────────────
-
-obijuan@JANEL:~/tmp/Parcial2/arquibot-0.4$
-```
-
-Este script primero comprueba si en el directorio está el fichero rars_1.6.jar. Si no es así, lo baja del repositorio. A continuación analiza los ficheros del programa y muestra en la salida los resultados
-
-El script es muy básico, y no detecta toda la casuistica, pero sí permite detectar las **violaciones de las ESPECIFICACIONES**
-
-
 # Autores
+* [Ismael Gómez Talal](https://servicios.urjc.es/pdi/ver/ismael.gomez.talal)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
 ![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
