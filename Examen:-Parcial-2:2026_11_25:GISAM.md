@@ -42,7 +42,7 @@ Estos bytes se convertirán a una cadena destino, almacenada a continuación de 
 
 La salida del programa, tras ejecutar el algoritmo, es la siguiente:
 
-![alt text](pantallazo.png)
+![Pantallazo](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Examenes/2026-11-25-P2-GISAM/pantallazo.png)
 
 Se debe utilizar este **algoritmo**:
 
