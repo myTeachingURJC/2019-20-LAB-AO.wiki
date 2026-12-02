@@ -59,7 +59,7 @@ Este algoritmo supone que el usuario SIEMPRE va a introducir números hexadecima
 
 ## Bonus: Optimizacion en tiempo
 
-Obtendrás este bonus si tienes el programa perfecto (Ningún error en la correccion) y tarda **MENOS de 87 ciclos** en ejecutarse cuando se 
+Obtendrás este bonus si tienes el programa perfecto (Ningún error en la corrección) y tarda **MENOS de 89 ciclos** en ejecutarse cuando se 
 reproduce el ejemplo de la animación. Puedes comprobar los ciclos en el registro **cycle** de la pestaña **Control and Status** en la parte  
 derecha del RARs
 
@@ -179,7 +179,39 @@ Este programa tarda **86 ciclos**. ¡Cumple los BONUS!
 
 ## Evaluación
 
-🚧 TODO 🚧
+La **evaluación del programa** tiene una puntuación máxima de **5 puntos**: **2,5 de funcionalidad** y **2,5 de código**. Se utiliza `a1b2c3d4` como cadena de prueba y se revisa el código fuente para comprobar el cumplimiento del enunciado. Cada defecto se valora una sola vez dentro de su apartado, con descuentos de **0,5 puntos** y un mínimo de **0 puntos por apartado**. Una salida incorrecta puede afectar a funcionalidad y al criterio de código que explica su causa.
+
+### Funcionalidad (2,5 puntos)
+
+| Código | Criterio de penalización | Descuento |
+| --- | --- | --- |
+| **F01** | **Nombre de fichero incorrecto:** el programa debe llamarse `hextoHEX.s` y las constantes deben estar en `system.s`. | −0,5 |
+| **F02** | **No ensambla:** errores de sintaxis, directivas, etiquetas, constantes o inclusión de ficheros impiden ejecutar la entrega. | −0,5 |
+| **F03** | **Falta el segmento de código:** no incluye `.text`. | −0,5 |
+| **F04** | **Error en tiempo de ejecución:** RARS interrumpe el programa, por ejemplo, por un acceso inválido a memoria. | −0,5 |
+| **F05** | **Salida incorrecta o incompleta:** con `a1b2c3d4` no muestra `A1B2C3D4` como cadena convertida. | −0,5 |
+| **F06** | **No termina de forma controlada:** no llega a la llamada al servicio EXIT. | −0,5 |
+| **F07** | **Entrega fuera de plazo:** según el registro de Aula Virtual. | −0,5 |
+
+### Código (2,5 puntos)
+
+| Código | Criterio de penalización | Descuento |
+| --- | --- | --- |
+| **C01** | **Cadenas o tamaño incorrectos:** no reserva origen y destino independientes, no utiliza un tamaño adecuado para las cadenas o modifica el origen en lugar de construir el destino. Se aceptan tamaños de reserva de 20, 21 o 22 bytes. | −0,5 |
+| **C02** | **Servicios del sistema incorrectos:** no sitúa las constantes de los servicios en `system.s`, no lo incluye correctamente o emplea números de servicio equivocados. | −0,5 |
+| **C03** | **Lectura o recorrido incorrectos:** no lee la entrada, pierde el puntero al origen, utiliza una dirección incorrecta o no avanza por sus caracteres. | −0,5 |
+| **C04** | **Condición de fin incorrecta:** no detecta el salto de línea según el algoritmo y no detiene correctamente el recorrido. | −0,5 |
+| **C05** | **Comparación de dígitos incorrecta:** no conserva los caracteres entre `'0'` y `'9'`, incluido el propio `'9'`; confunde el código ASCII de `'9'` con el número 9 o salta a una instrucción equivocada. | −0,5 |
+| **C06** | **Conversión incorrecta:** omite la resta de 32, suma 32 o aplica la conversión a caracteres que debe conservar. | −0,5 |
+| **C07** | **Escritura o impresión incorrectas:** guarda en una dirección distinta del destino, pierde su puntero, no avanza por él o no imprime la cadena convertida. | −0,5 |
+| **C08** | **Registros sin inicializar o sobrescritos:** utiliza como dato o dirección un registro sin el valor necesario o destruye un valor que todavía necesita. | −0,5 |
+| **C09** | **Código ajeno o contradictorio:** añade operaciones sin relación con el ejercicio o comentarios que describen algo distinto de lo implementado. Las erratas aisladas se indican como observación. | −0,5 |
+
+### Aplicación de los criterios y bonus
+
+- Si el programa **no ensambla**, se valora el trabajo visible en el código, pero no se presuponen resultados ni ciclos de una ejecución inexistente. El mismo error no se descuenta varias veces dentro de un apartado.
+- Se acepta la salida **con o sin salto de línea final**. La solución de referencia no escribe explícitamente el carácter nulo al terminar la cadena destino: no se penaliza su ausencia si la prueba y el algoritmo exigido funcionan correctamente.
+- El bonus exige una solución **sin errores de corrección** y **menos de 89 ciclos**, medidos con el ejemplo de la animación. **89 ciclos exactos no cumplen** el umbral. El bonus se registra aparte de los 5 puntos del programa.
 
 # Autores
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
