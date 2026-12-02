@@ -164,8 +164,6 @@ Este programa tarda **83 ciclos** en ejecutarse, por tanto se comple el BONUS! �
 
 ## Evaluación
 
-🚧 TODO 🚧
-
 La **evaluación** del programa se hace en **dos fases**:
 
 * **Funcionalidad** (2.5 ptos): Se comprueba si el programa funciona, y si **cumple con las especificaciones** (Nombre del fichero correcto, ensablado sin errores, sin errores en tiempo de ejecución, resultado correcto, variables definidas en sus posiciones de memoria especificadas, etc). Esto se hace mediante un **script de test**, que automatiza el proceso. Se quitan puntos según los **errores** encontrados:
@@ -189,6 +187,13 @@ La **evaluación** del programa se hace en **dos fases**:
   * Dato inventado (-0.5). El código añade algo, o supone algo que no tiene sentido según lo que dice el enunciado
   * Error en calculos (-0.5)
   * No hay comentarios, o son muy escasos (-0.5)
+
+
+* **Otras consoderacioens**:
+  * Si un mismo error provoca varios fallos, solo descuenta una vez. Por ejemplo, no entregar services.s cuenta como violación de especificaciones, pero no además como "no ensambla".
+  * Los programas sin implementar o vacíos puntúan como 0
+  * No reservar espacio con .space para la cadena se indica como sugerencia y no resta.
+
 
 # Autores
 * [Ismael Gómez Talal](https://servicios.urjc.es/pdi/ver/ismael.gomez.talal)
