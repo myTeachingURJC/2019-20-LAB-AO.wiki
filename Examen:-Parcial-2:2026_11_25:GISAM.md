@@ -93,17 +93,22 @@ cad:    .space MAX
 	#-- t1: Puntero a la cadena generada
 	la t1, cad
 	
+	#-- BONUS
+	#-- Sacamos los registros constantes fuera del bucle
+	#-- para consumir menos registros
+	li t3, 0x10
+	li t4, 9
+	
 punto_1:
 	#-- 1.  Leer byte actual (num)
 	lb t2, 0(t0)
 	
 	#-- 2. Si el byte es 0x10, saltar al punto 11
-	li t3, 0x10
+	
 	beq t2, t3, punto_11
 	
 	#-- 3. Si num<=9, saltar al punto 6
-	li t3, 9
-	ble t2,t3, punto_6
+	ble t2,t4, punto_6
 	
 	#-- 4. Convertir digito hexadecimal a caracter. num = num + 55
 	addi t2, t2, 55
