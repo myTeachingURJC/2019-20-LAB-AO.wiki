@@ -136,4 +136,4 @@ Soluciones a los ejercicios planteados en cada sesión para practicar:
 [Datos. Parcial 1. 2025-Oct-15](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-1:2025_10_15:Datos)  
 [Datos. Parcial 2. 2025-Nov-19](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-2:2025_11_19:Datos)  
 [Datos. Parcial 1. 2026-Oct-28](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-1:2026_10_28:Datos)  
- 
+[Datos. Parcial 2. 2026-Nov-25](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Examen:-Parcial-2:2026_11_25:Datos)   
