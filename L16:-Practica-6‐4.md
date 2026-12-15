@@ -1212,7 +1212,15 @@ Este es el resultado de las pruebas:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/div-basic-unit-test.png)  
 
+Estas pruebas tardan **5514 ciclos**
+
 # División: Algoritmo mejorado
+
+El algoritmo de Euclides es muy sencillo, pero tiene un problema: el **número de ciclos es variable** y depende de la diferencia de tamaño del divisor y el dividendo. Así por ejemplo, para dividir 1000 entre 2 hay que realizar 500 iteraciones del bucle!
+
+Hay una forma mucho mejor, que sólo tarda **32 ciclos** para divisiones entre **números de 32 bits**. Se basa en el **algoritmo de división manual**, que todos conocemos, pero en binario
+
+
 
 🚧 TODO 🚧
 
