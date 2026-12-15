@@ -1051,7 +1051,55 @@ Este es el algoritmo:
 8. D contiene el resto
 9. Salida: (result, D)
 
+La división está implementada en la función *div_basic* dentro del fichero *math.s*
 
+```asm
+#----------- div_basic(a,b) ---------
+div_basic:
+  #------------------------------------------------
+  #-- div_basic(a,b):
+  #--
+  #--   Calcular la division entre enteros a / b
+  #--
+  #--  ENTRADAS:
+  #--   -a0 (a): Dividendo
+  #--   -a1 (b): Divisor
+  #--
+  #--  SALIDAS:
+  #--   -a0: Resultado (cociente)
+  #--   -a1: Resto
+  #-------------------------------------------------
+    .global div_basic
+
+
+   #-- t0: Resultado parcial
+   li  t0, 0
+
+   #-- Si Dividendo es menor que divisor, hemos terminado
+_div_basic_loop:
+	blt a0, a1, _div_basic_cont
+
+	#-- Actualizar dividendo: Dividento = Dividendo - divisor
+	sub a0, a0, a1
+	
+	#-- Incrementar resultado parcial
+	addi t0, t0, 1
+	
+	#-- Siguiente iteracion
+	j _div_basic_loop
+
+_div_basic_cont:
+
+   # -- Resto esta en a0
+   # -- Devolver resto
+   mv a1, a0
+
+   # -- Devolver resultado
+   mv a0, t0
+
+    ret
+#------------------------------------
+```
 
 
 🚧 TODO 🚧
