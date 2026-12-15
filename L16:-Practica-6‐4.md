@@ -1250,6 +1250,26 @@ Vamos primero a hacer divisiones manuales en decimal, como recordatorio
   20
 ```
 
+Ahora lo practicamos en binario
+
+* 100 / 13
+
+```
+ 1100100  | 1101
+-0000     --------
+ ----       0111
+ 11001
+ -1101
+ -----
+  11000
+  -1101
+  -----
+   10110
+   -1101
+   -----
+    1001
+```
+
 
 🚧 TODO 🚧
 
