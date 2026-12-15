@@ -1309,3 +1309,8 @@ el resultado es P2 (cociente) y P1 (resto)
 * Implementar la funcion _div
 * Ejemplo 6: Dividiendo el número 10
 * Pruebas unitarias
+
+# Conclusiones
+
+🚧 TODO 🚧
+
