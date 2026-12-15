@@ -1220,6 +1220,29 @@ El algoritmo de Euclides es muy sencillo, pero tiene un problema: el **número d
 
 Hay una forma mucho mejor, que sólo tarda **32 ciclos** para divisiones entre **números de 32 bits**. Se basa en el **algoritmo de división manual**, que todos conocemos, pero en binario
 
+Vamos primero a hacer divisiones manuales en decimal, como recordatorio
+
+* 500 / 3:
+
+```
+ Dividendo   Divisor
+ 500       | 3
+-3         --------
+--           166 (Cociente)
+ 20
+-18
+---
+  20
+ -18
+ ---
+  20 (Resto)
+```
+
+* 500 / 32
+
+```
+
+```
 
 
 🚧 TODO 🚧
