@@ -1041,11 +1041,16 @@ Una forma sencilla de realizar la división es utilizar [el algoritmo de Euclide
 
 Este es el algoritmo: 
 
+1. Entradas: D = Dividendo. d = divisor
+2. Inicializar resultado parcial: result = 0
+3. Si Dividendo < divisor, saltar al paso 7
+4. Recalcular dividendo: D = D - d
+5. Actualizar resultado parcial: result = result + 1
+6. Repetir. Saltar al paso 3
+7. result contiene el resultado final (cociente)
+8. D contiene el resto
+9. Salida: (result, D)
 
-
-
-🚧 DEBUG 🚧
-* Algoritmo de Euclides de restas sucesivas
 
 
 
