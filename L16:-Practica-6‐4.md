@@ -1164,6 +1164,8 @@ Este es el resultado:
 
 ## Pruebas unitarias
 
+Estas son las pruebas unitarias para comprobar la función *div_basic*. Se encuentran en el fichero **test-math.s**
+
 ```asm
 #----------------------------------------
 unittest_div_basic:
@@ -1204,6 +1206,10 @@ unittest_div_basic:
     UNSTACK16
 #----------------------------------------
 ```
+
+Este es el resultado de las pruebas:
+
+
 
 🚧 TODO 🚧
 * Divisiones: Algoritmo mejorado
