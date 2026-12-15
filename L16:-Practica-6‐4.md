@@ -1211,8 +1211,8 @@ Este es el resultado de las pruebas:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/div-basic-unit-test.png)  
 
-
+# División: Algoritmo mejorado
 
 🚧 TODO 🚧
-* Divisiones: Algoritmo mejorado
+
 
