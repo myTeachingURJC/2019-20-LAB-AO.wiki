@@ -30,6 +30,7 @@
   * [Cuándo usar el básico, y cuándo el avanzado](#cu%C3%A1ndo-usar-el-b%C3%A1sico-y-cu%C3%A1ndo-el-avanzado)  
 * [Desplazamiento de un número de 64 bits](#desplazamiento-de-un-n%C3%BAmero-de-64-bits)  
 * [División: Algoritmo básico](#divisi%C3%B3n-algoritmo-b%C3%A1sico)  
+  * [Ejemplo 5: Dividiendo el número 10](#ejemplo-5-dividiendo-el-n%C3%BAmero-10)  
 
 🚧 TODO 🚧
 
