@@ -1037,11 +1037,16 @@ Los dos mensajes de **OK** que aparecen asociados a un mismo test es debido a qu
 
 # División: Algoritmo básico
 
+Una forma sencilla de realizar la división es utilizar [el algoritmo de Euclides](https://es.wikipedia.org/wiki/Algoritmo_de_Euclides), que se basa en realizar **restas** sucesivas entre el **dividendo** y el **divisor** hasta que el resultado sea menor al divisor
+
+Este es el algoritmo: 
+
+
 
 
 🚧 DEBUG 🚧
 * Algoritmo de Euclides de restas sucesivas
-https://es.wikipedia.org/wiki/Algoritmo_de_Euclides
+
 
 
 🚧 TODO 🚧
