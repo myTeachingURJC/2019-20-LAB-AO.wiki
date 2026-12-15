@@ -1241,7 +1241,13 @@ Vamos primero a hacer divisiones manuales en decimal, como recordatorio
 * 500 / 32
 
 ```
-
+ 500  | 32
+-32   -------
+ --     15
+ 180
+-160
+ ---
+  20
 ```
 
 
