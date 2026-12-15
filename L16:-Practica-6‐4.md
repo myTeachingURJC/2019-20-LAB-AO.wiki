@@ -1294,17 +1294,19 @@ Ahora lo practicamos en binario
 🚧 TODO 🚧
 
 * Algoritmo:
-dar valores iniciales: (P1, P2) = dividendo, i=0;
-hacer lo siguiente mientras i <= n:
-  Si P1 mayor o igual que divisor entonces
-    restar divisor de P1;
-    bitcoc = 1;
-  Si P1 menor que divisor entonces
-    bitcoc = 0;
-  desplazar (P1, P2) a la izquierda;
-  hacer bit 0 de P2 = bitcoc;
-  incrementar i en una unidad;
-el resultado es P2 (cociente) y P1 (resto)
+```
+dar valores iniciales: (P1, P2) = dividendo, i=0;  
+hacer lo siguiente mientras i <= n:  
+  Si P1 mayor o igual que divisor entonces  
+    restar divisor de P1;  
+    bitcoc = 1;  
+  Si P1 menor que divisor entonces  
+    bitcoc = 0;  
+  desplazar (P1, P2) a la izquierda;  
+  hacer bit 0 de P2 = bitcoc;  
+  incrementar i en una unidad;  
+el resultado es P2 (cociente) y P1 (resto)  
+```
 
 * Implementar la funcion _div
 * Ejemplo 6: Dividiendo el número 10
