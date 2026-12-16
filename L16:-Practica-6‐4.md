@@ -1291,7 +1291,7 @@ Ahora lo practicamos en binario
           0 1 1
 ```
 
-Utilizamos este último ejemplo para descomponer la división de 103 / 5 en estos pasos:
+Utilizamos este último ejemplo para descomponer la división de 103 / 5 en estos **8 pasos**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/div-01-diagrama-algoritmo.svg)
 
