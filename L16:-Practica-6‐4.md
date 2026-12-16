@@ -1295,6 +1295,13 @@ Utilizamos este último ejemplo para descomponer la división de 103 / 5 en esto
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/div-01-diagrama-algoritmo.svg)
 
+Se usan dos registros parciales, R1 y R0, con los valores iniciales de 0 y el Divisor. En cada iteración se desplaza el par de registros (R1, R0) hacia la izquierda un bit. Si el valor de R1 es mayor o igual que el divisor, se realiza la operación R1=R1-d y se pone a 1 el bit de menor peso de R0
+
+Este es el algoritmo para dividir dos números positivos de **n bits**
+
+```
+```
+
 🚧 TODO 🚧
 
 * Algoritmo:
