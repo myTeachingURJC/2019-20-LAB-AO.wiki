@@ -269,7 +269,7 @@ buffer:  .space MAX_BUFFER
 
 Este es el resultado:
 
-
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L17/Ej03-01-sputs_char-hola.png)  
 
 🚧 TODO 🚧
 * Mostrar resultado en el rars
