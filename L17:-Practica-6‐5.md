@@ -182,6 +182,39 @@ Las funciones que imprimen en memoria comienzan con el prefijo `s` de **string**
 
 ## Función sputs_char(buffer, char)
 
+Esta función permite imprimir un carácter en un buffer de memoria. Este buffer, posteriormente, se puede imprimir usando **puts()**. 
+Una de los objetivos de las funciones de impresión en memoria es que se puedan **encadenar** fácilmente. Por ello, la función devuelve el puntero al final de la cadena. De esta forma se puede volver a llamar a la función *sputs_char* sin tener que asignar el puntero al buffer en a0
+
+* Función sputs_char(buffer, char)
+
+```asm
+#------------ sputs_char(buffer, car) ------------------------
+sputs_char:
+	#-------------------------------------------------------------
+	#-- sputs_char(buffer, car): Imprimir un caracter en un buffer
+	#--
+	#-- ENTRADA:
+	#--   - a0 (buffer): Puntero al buffer donde escribir el caracter
+	#--   - a1 (car): Caracter a escribir
+	#-- SALIDA:
+	#--   - a0: Puntero al siguiente byte del buffer
+	#-------------------------------------------------------------
+	.global sputs_char
+
+	#-- Escribir el caracter en el buffer
+	sb a1, 0(a0)
+
+	#-- Apuntar a la siguiente posicion
+	addi a0, a0, 1
+
+	#-- Escribir un \0
+	sb zero, 0(a0)
+
+	#-- Devolver la direccion del final del buffer
+	ret
+#-------------------------------------------------------------
+``` 
+
 🚧 TODO 🚧
 
 # Dígitos BCD
