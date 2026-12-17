@@ -560,6 +560,60 @@ Este es el resultado al ejecutarlo:
 
 ### Pruebas unitarias
 
+```asm
+#----------------------
+unittest_sputs:
+	#-------------------------------------------
+	#-- Pruebas unitarias de sputs()
+	#-------------------------------------------
+	STACK16
+
+	TEST_TITTLE("----- sputs()--------\n")
+
+	#-- Imprimir una cadena vacia
+	TEST_NAME("1")
+	SPUTSI(buffer, "")
+	ASSERT_STR_EQUAL(buffer, "")
+
+	#-- Imprimir una cadena de un caracter
+	TEST_NAME("2")
+	SPUTSI(buffer, "A")
+	ASSERT_STR_EQUAL(buffer, "A")
+
+	#-- Imprimir una cadena de varios caracteres
+	TEST_NAME("3")
+	SPUTSI(buffer, "Hola Mundo!")
+	ASSERT_STR_EQUAL(buffer, "Hola Mundo!")
+
+	#-- Concatenar dos cadenas
+	TEST_NAME("4")
+	SPUTSI(buffer, "A")
+	SPUTSI("B")
+	ASSERT_STR_EQUAL(buffer, "AB")
+
+	#-- Concatenar dos cadenas
+	TEST_NAME("5")
+	SPUTSI(buffer, "Test1-")
+	SPUTSI("Test2")
+	ASSERT_STR_EQUAL(buffer, "Test1-Test2")
+
+	#-- Concatenar caracter + cadena
+	TEST_NAME("6")
+	SPUTS_CHARI(buffer, '*')
+	SPUTSI("HOLA")
+	ASSERT_STR_EQUAL(buffer, "*HOLA")
+
+	#-- Concatenar cadena + caracter
+	TEST_NAME("7")
+	SPUTSI(buffer, "HOLA")
+	SPUTS_CHARI('*')
+	ASSERT_STR_EQUAL(buffer, "HOLA*")
+
+	UNSTACK16
+	ret
+#----------------------
+```
+
 🚧 TODO 🚧
 
 # Codificación BCD
