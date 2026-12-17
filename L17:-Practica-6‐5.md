@@ -273,9 +273,25 @@ Este es el resultado:
 
 ### Macros
 
-🚧 TODO 🚧
+Estas son las dos macros para imprimir un carácter en memoria. La primera toma los mismos dos parámetros de *sputs_char()*: el buffer y el carácter. Sin embargo, la segunda sólo toma un carácter. Es la que permite encadenar varias llamadas
+
+```asm
+#---------------------- SPUTS_CHAR ----------------------
+.macro SPUTS_CHARI(%buffer, %char)
+  la a0, %buffer
+  li a1, %char
+  jal sputs_char
+.end_macro
+
+.macro SPUTS_CHARI(%char)
+  li a1, %char
+  jal sputs_char
+.end_macro
+```
 
 ### Ejemplo 4: Imprimiendo caracteres en memoria usando macros
+
+Este es el mismo ejemplo anterior, que imprime "HOLA" en memoria carácter a carácter, pero usando las MACROS
 
 🚧 TODO 🚧
 
