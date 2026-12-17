@@ -1300,26 +1300,18 @@ Se usan dos registros parciales, R1 y R0, con los valores iniciales de 0 y el Di
 Este es el algoritmo para dividir dos números positivos de **n bits**
 
 ```
-Inicialización: R1=0, R0=Dividendo, i=n
-
+1. Inicialización: R1=0, R0=Dividendo, i=n
+2. Desplazar a la izquierda: R1🡐R0🡐0
+3. Si R1 ≥ divisor, saltar al paso 6
+4. R1 = R1 - divisor
+5. Poner bit de menor peso de R0 a 1
+6. Decrementar i en 1
+7. Si i > 0 saltar al punto 2
+8. R0 contiene el resultado final (cociente)
+9. R1 contiene el resto
 ```
 
 🚧 TODO 🚧
-
-* Algoritmo:
-```
-dar valores iniciales: (P1, P2) = dividendo, i=0;  
-hacer lo siguiente mientras i <= n:  
-  Si P1 mayor o igual que divisor entonces  
-    restar divisor de P1;  
-    bitcoc = 1;  
-  Si P1 menor que divisor entonces  
-    bitcoc = 0;  
-  desplazar (P1, P2) a la izquierda;  
-  hacer bit 0 de P2 = bitcoc;  
-  incrementar i en una unidad;  
-el resultado es P2 (cociente) y P1 (resto)  
-```
 
 * Implementar la funcion _div
 * Ejemplo 6: Dividiendo el número 10
