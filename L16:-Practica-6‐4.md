@@ -1489,8 +1489,11 @@ unittest_div:
 #----------------------------------------
 ```
 
-🚧 TODO 🚧
+Este es el resultado de las pruebas:
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L16/div-unit-test.png)  
+
+Estas pruebas tardan **4246 ciclos**
 
 # Conclusiones
 
