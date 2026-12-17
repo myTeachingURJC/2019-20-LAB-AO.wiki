@@ -1301,7 +1301,7 @@ Este es el **algoritmo** para dividir dos números positivos de **n bits**
 
 1. Inicialización: R1=0, R0=Dividendo, i=n
 2. Desplazar a la izquierda: R1🡐R0🡐0
-3. Si R1 ≥ divisor, saltar al paso 6
+3. Si R1 < divisor, saltar al paso 6
 4. R1 = R1 - divisor
 5. Poner bit de menor peso de R0 a 1
 6. Decrementar i en 1
