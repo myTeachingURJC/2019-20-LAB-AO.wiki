@@ -180,6 +180,9 @@ PERO por otro este enfoque nos permite utilizar **TESTS UNITARIOS** para **verif
 
 Las funciones que imprimen en memoria comienzan con el prefijo `s` de **string**, precisamente para indicar que su salida es una impresión en memoria en vez de en consola. Así, por ejemplo la función *sputs()* imprime una cadena en memoria, en vez de en la consola
 
+## Función sputs_char(buffer, char)
+
+🚧 TODO 🚧
 
 # Dígitos BCD
 
