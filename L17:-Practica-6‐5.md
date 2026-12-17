@@ -222,8 +222,26 @@ sputs_char:
 Este es un ejemplo de utilización de la función *sputs_char()*, en la que se imprime la cadena "HOLA" en memoria, carácter a carácter. Luego se llama a *puts()* para mostrarla en la consola
 
 🚧 TODO 🚧
+* Mostrar ejemplo
+* Mostrar resultado en el rars
 
-# Dígitos BCD
+### Macros
+
+🚧 TODO 🚧
+
+### Ejemplo 4: Imprimiendo caracteres en memoria usando macros
+
+🚧 TODO 🚧
+
+### Pruebas unitarias
+
+🚧 TODO 🚧
+
+## Función puts(buffer, char)
+
+🚧 TODO 🚧
+
+# Codificación BCD
 
 
 
