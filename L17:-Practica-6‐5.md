@@ -560,6 +560,8 @@ Este es el resultado al ejecutarlo:
 
 ### Pruebas unitarias
 
+Estas son las pruebas unitarias, alojadas en el fichero test-studio.s*
+
 ```asm
 #----------------------
 unittest_sputs:
