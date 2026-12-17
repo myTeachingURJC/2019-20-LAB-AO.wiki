@@ -334,6 +334,44 @@ Este es el resultado:
 
 ### Pruebas unitarias
 
+Estas son las pruebas unitarias, alojadas en el fichero *test-studio.s**
+
+```asm
+#----------------------
+unittest_sputs_char:
+  #-------------------------------------------
+  #-- Pruebas unitarias de sputs_char()
+  #-------------------------------------------
+
+	STACK16
+
+	TEST_TITTLE("----- sputs_char()--------\n")
+
+	#------- Impresion de un caracter
+	TEST_NAME("1")
+	SPUTS_CHARI(buffer, 'A')
+	ASSERT_STR_EQUAL(buffer, "A")
+
+	#--------- Impresion de dos caracteres
+	TEST_NAME("2")
+	SPUTS_CHARI(buffer, 'X')
+	SPUTS_CHARI('Y')
+	ASSERT_STR_EQUAL(buffer, "XY")
+
+	#---- Impresion de tres caracteres
+	TEST_NAME("3")
+	SPUTS_CHARI(buffer, '1')
+	SPUTS_CHARI('2')
+	SPUTS_CHARI('3')
+	ASSERT_STR_EQUAL(buffer, "123")
+
+	UNSTACK16
+	ret
+#----------------------
+```
+
+
+
 🚧 TODO 🚧
 
 ## Función puts(buffer, char)
