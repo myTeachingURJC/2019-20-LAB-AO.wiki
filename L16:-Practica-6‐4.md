@@ -1498,5 +1498,21 @@ Estas pruebas tardan **4246 ciclos**
 
 # Conclusiones
 
-🚧 TODO 🚧
+Ya tenemos implementadas las operaciones de multiplicación y división en nuestro sistema creado desde cero. Para comprobar su funcionamiento utilizamos los **test unitarios**
+
+Estas son las bibliotecas que tenemos implementadas hasta el momento:
+
+* **math.s** (math.h): Funciones matemáticas
+  * _mul(): Multiplicación de dos números positivos de 32 bits
+  * _div(): División de dos números positivos de 32 bits
+  * shift_left1_64(): Desplazamiento de un registro de 64 bits (compuesto por 2 de 32 bits) un bit hacia la izquierda
+* **test-math.s**: Pruebas unitarias para las funciones matemáticas
+* **stdio.s** (stdio.h): Acceso a la consola a alto nivel. Necesita de las funciones de bajo nivel putchar() y getchar()
+  * puts(): Mostrar una cadena en la consola
+  * gets(): Leer una cadena de la consola
+* **unittest.s** (unittest.h): Funciones para realizar tests unitarios
+* **stack.h**: Macros para facilitar el uso de la pila
+* **io_rars_so.s** (so.h): Funciones de bajo nivel para acceder a la consola (putchar y getchar). Se utilizan llamadas al sistema operativo del rars
+
+En la siguiente sesión ampliaremos **stdio.s** para imprimir por la salida números enteros en binario, octal y hexadecimal
 
