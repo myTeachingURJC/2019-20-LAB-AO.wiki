@@ -216,6 +216,8 @@ sputs_char:
 #-------------------------------------------------------------
 ``` 
 
+### Ejemplo 3: Imprimiendo caracteres en memoria
+
 🚧 TODO 🚧
 
 # Dígitos BCD
