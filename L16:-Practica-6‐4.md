@@ -1300,6 +1300,8 @@ Se usan dos registros parciales, R1 y R0, con los valores iniciales de 0 y el Di
 Este es el algoritmo para dividir dos números positivos de **n bits**
 
 ```
+Inicialización: R1=0, R0=Dividendo, i=n
+
 ```
 
 🚧 TODO 🚧
