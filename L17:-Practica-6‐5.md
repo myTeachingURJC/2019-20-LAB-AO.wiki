@@ -494,7 +494,27 @@ Este es el resultado:
 
 ### Macros
 
-🚧 TODO 🚧
+Estas son las dos macros para imprimir una cadena en memoria. La primera toma los mismos dos parámetros de *sputs()*: el buffer y la cadena. Sin embargo, la segunda sólo toma la cdena. Es la que permite encadenar varias llamadas
+
+```asm
+#---------------------- SPUTS ----------------------
+.macro SPUTSI(%buffer, %str)
+  .data
+msg: .string %str
+  .text
+  la a0, %buffer
+  la a1, msg
+  jal sputs
+.end_macro
+
+.macro SPUTSI(%str)
+  .data
+msg: .string %str
+  .text
+  la a1, msg
+  jal sputs
+.end_macro
+```
 
 ### Ejemplo 6: Concatenando cadenas con macros
 
