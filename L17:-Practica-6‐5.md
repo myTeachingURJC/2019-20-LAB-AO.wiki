@@ -616,7 +616,22 @@ unittest_sputs:
 #----------------------
 ```
 
-🚧 TODO 🚧
+Este es el resultado:
+
+```bash
+obijuan@JANEL:~/Develop/MyTeachingURJC/2019-20-LAB-AO/wiki/L17/Examples$ ./unittests.sh 
+RARS 1.6  Copyright 2003-2019 Pete Sanderson and Kenneth Vollmar
+
+----- sputs()--------
+> TEST 1....OK!
+> TEST 2....OK!
+> TEST 3....OK!
+> TEST 4....OK!
+> TEST 5....OK!
+> TEST 6....OK!
+> TEST 7....OK!
+obijuan@JANEL:~/Develop/MyTeachingURJC/2019-20-LAB-AO/wiki/L17/Examples$ 
+```
 
 # Codificación BCD
 
