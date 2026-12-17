@@ -491,6 +491,17 @@ Este es el resultado:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L17/Ej05-01-sputs_concat.png)
 
+### Macros
+
+🚧 TODO 🚧
+
+### Ejemplo 6: Concatenando cadenas con macros
+
+🚧 TODO 🚧
+
+### Pruebas unitarias
+
+🚧 TODO 🚧
 
 # Codificación BCD
 
