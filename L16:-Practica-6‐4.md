@@ -1384,9 +1384,11 @@ _div:
 
 Para realizar el desplazamiento de los registros R1 y R0 se llama a la función **shift_left1_64**. Si bien esto no produce un ahorro de ciclos (al final hay que usar más instrucciones), sí es bueno desde el punto de vista de la abstracción
 
-🚧 TODO 🚧
+## Ejemplo 6: Dividiendo el número 10
 
-* Ejemplo 6: Dividiendo el número 10
+Vamos a probar el mismo ejemplo anterior, de la tabla de división del 10, pero con el algoritmo avanzado
+
+🚧 TODO 🚧
 * Pruebas unitarias
 
 # Conclusiones
