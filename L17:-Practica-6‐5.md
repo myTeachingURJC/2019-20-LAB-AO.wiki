@@ -219,6 +219,8 @@ sputs_char:
 
 ### Ejemplo 3: Imprimiendo caracteres en memoria
 
+Este es un ejemplo de utilización de la función *sputs_char()*, en la que se imprime la cadena "HOLA" en memoria, carácter a carácter. Luego se llama a *puts()* para mostrarla en la consola
+
 🚧 TODO 🚧
 
 # Dígitos BCD
