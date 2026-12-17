@@ -24,6 +24,7 @@
     * [Pruebas unitarias](#pruebas-unitarias)  
   * [Función sputs(buffer,char)](#funci%C3%B3n-sputsbuffer-char)  
     * [Ejemplo 5: Concatenando cadenas](#ejemplo-5-concatenando-cadenas)  
+    * [Macros](#macros-1)  
 
 
 🚧 TODO 🚧
