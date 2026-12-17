@@ -383,10 +383,7 @@ RARS 1.6  Copyright 2003-2019 Pete Sanderson and Kenneth Vollmar
 obijuan@JANEL:~/Develop/MyTeachingURJC/2019-20-LAB-AO/wiki/L17/Examples$ 
 ```
 
-
-🚧 TODO 🚧
-
-## Función puts(buffer, char)
+## Función sputs(buffer, char)
 
 🚧 TODO 🚧
 
