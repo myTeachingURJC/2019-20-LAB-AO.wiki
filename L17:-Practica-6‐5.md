@@ -27,6 +27,7 @@
     * [Macros](#macros-1)  
     * [Ejemplo 6: Concatenando cadenas con macros](#ejemplo-6-concatenando-cadenas-con-macros)  
     * [Pruebas unitarias](#pruebas-unitarias-1)  
+* [Codificación BCD](#codificaci%C3%B3n-bcd)  
 
 
 🚧 TODO 🚧
