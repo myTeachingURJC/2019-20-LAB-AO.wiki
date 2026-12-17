@@ -23,6 +23,7 @@
     * [Ejemplo 4: Imprimiendo caracteres en memoria usando macros](#ejemplo-4-imprimiendo-caracteres-en-memoria-usando-macros)  
     * [Pruebas unitarias](#pruebas-unitarias)  
   * [Función sputs(buffer,char)](#funci%C3%B3n-sputsbuffer-char)  
+    * [Ejemplo 5: Concatenando cadenas](#ejemplo-5-concatenando-cadenas)  
 
 
 🚧 TODO 🚧
