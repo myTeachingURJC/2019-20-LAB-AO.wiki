@@ -1309,10 +1309,83 @@ Este es el **algoritmo** para dividir dos números positivos de **n bits**
 8. R0 contiene el resultado final (cociente)
 9. R1 contiene el resto
 
+Esta es su implementación en el fichero **math.s**:
+
+```asm
+#----------- _div(a,b) --------------
+_div:
+ #-----------------------------------------------------
+ #-- _div(a,b)
+ #--
+ #--   Dividir dos numeros enteros sin signo a / b
+ #--
+ #--  ENTRADAS:
+ #--   -a0 (a): Dividendo
+ #--   -a1 (b): Divisor
+ #--
+ #--  SALIDA:
+ #--   -a0 (a): Resultado
+ #--   -a1 (b): Resto
+ #----------------------------------------------------
+   .global _div
+
+   # -- Guardar en la pila todos los registros estaticos usados
+   STACK32
+   STACK32_PUSH4(s0, s1, s2, s3)
+
+   #-- 1. Inicialización: R1=0, R0=Dividendo, i=n
+   #    s0 = R0, s1 = R1, s2 = divisor, s3=i
+   li s1, 0   #-- R1=0
+   mv s0, a0  #-- R0= dividendo
+   mv s2, a1  #-- Divisor
+   li s3, 32  #-- s3: Contador i=32
+
+   #-- Bucle principal
+ _div_loop:
+
+   #-- 2. Desplazar a la izquierda: R1🡐R0🡐0
+   mv a0, s0
+   mv a1, s1
+   li a2, 0
+   jal shift_left1_64
+   mv s0, a0
+   mv s1, a1
+
+   #-- 3. Si R1 < divisor, saltar al paso 6
+   bltu s1, s2, _div_next
+
+   #-- 4. R1 = R1 - divisor
+   sub s1, s1, s2
+
+   #-- 5. Poner bit de menor peso de R0 a 1
+   ori s0, s0, 1
+  
+ _div_next:
+
+   #-- 6. Decrementar i en 1
+   addi s3, s3, -1
+   
+   #-- 7. Si i > 0 saltar al punto 2
+   bgt s3, zero, _div_loop
+
+   #-- 8. R0 contiene el resultado final (cociente)
+   mv a0, s0
+
+   #-- 9. R1 contiene el resto
+   mv a1, s1
+
+   #-- Recuperar registros estaticos de la pila
+   STACK32_POP4(s0, s1, s2, s3)
+   UNSTACK32
+
+   ret
+#------------------------------------
+```
+
+Para realizar el desplazamiento de los registros R1 y R0 se llama a la función **shift_left1_64**. Si bien esto no produce un ahorro de ciclos (al final hay que usar más instrucciones), sí es bueno desde el punto de vista de la abstracción
 
 🚧 TODO 🚧
 
-* Implementar la funcion _div
 * Ejemplo 6: Dividiendo el número 10
 * Pruebas unitarias
 
