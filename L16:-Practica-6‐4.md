@@ -1446,7 +1446,48 @@ Este es el resultado:
 
 ## Pruebas unitarias
 
+Estas son las pruebas unitarias para comprobar la función _div. Son las mismas que para la división básica. Se encuentran en el fichero **test-math.s**
 
+```asm
+#----------------------------------------
+unittest_div:
+    STACK16
+
+    TEST_TITTLE("----- _DIV() --------\n")
+
+    #------- DIV(2, 1) = 2
+	TEST_NAME("1")
+    _DIV(2, 1)
+	ASSERT_EQUAL(a0, 2)
+
+    #------ DIV(3, 2) = 1
+	TEST_NAME("2")
+    _DIV(3, 2)
+	ASSERT_EQUAL(a0, 1)
+
+    #------ DIV(10, 3) = 3
+	TEST_NAME("3")
+    _DIV(10, 3)
+	ASSERT_EQUAL(a0, 3)
+
+    #------ DIV(100, 40) = 2
+	TEST_NAME("4")
+    _DIV(100, 40)
+	ASSERT_EQUAL(a0, 2)
+
+    #------ DIV(0x4000, 0x10) = 0x400
+	TEST_NAME("5")
+    _DIV(0x4000, 0x10)
+	ASSERT_EQUAL(a0, 0x400)
+
+    #------ DIV(12000, 600) = 20
+	TEST_NAME("6")
+    _DIV(12000, 600)
+	ASSERT_EQUAL(a0, 20)
+
+    UNSTACK16
+#----------------------------------------
+```
 
 🚧 TODO 🚧
 
