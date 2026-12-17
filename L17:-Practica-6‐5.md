@@ -519,6 +519,10 @@ msg: .string %str
 
 ### Ejemplo 6: Concatenando cadenas con macros
 
+Este es el mismo ejemplo que el 5, pero utilizando macros para concatenar las cadenas
+
+* Fichero: 
+
 🚧 TODO 🚧
 
 ### Pruebas unitarias
