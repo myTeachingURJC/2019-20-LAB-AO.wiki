@@ -19,7 +19,7 @@
 * [Imprimiendo en memoria](#imprimiendo-en-memoria)  
   * [Función sputs_char(buffer, char)](#funci%C3%B3n-sputs_charbuffer-char)  
     * [Ejemplo 3: Imprimiendo caracteres en memoria](#ejemplo-3-imprimiendo-caracteres-en-memoria)  
-* [Dígitos BCD](#d%C3%ADgitos-bcd)  
+
 
 🚧 TODO 🚧
 
