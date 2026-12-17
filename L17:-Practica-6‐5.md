@@ -295,7 +295,41 @@ Estas son las dos macros para imprimir un carácter en memoria. La primera toma 
 
 Este es el mismo ejemplo anterior, que imprime "HOLA" en memoria carácter a carácter, pero usando las MACROS
 
-🚧 TODO 🚧
+* Fichero: **Ej04-sputs-macros.s**
+
+```asm
+	.include "so.h"
+	.include "stdio.h"
+
+	# -- Tamaño maximo del buffer
+	.eqv MAX_BUFFER 255
+
+	.data
+
+	# -- Buffer donde realizar las impresiones
+buffer:  .space MAX_BUFFER
+
+
+	.text
+	
+	# -- Imprimir caracter en el buffer
+	SPUTS_CHARI(buffer, 'H')
+	
+	#-- Imprimir resto de caracteres en el buffer
+	SPUTS_CHARI('O')
+	SPUTS_CHARI('L')
+	SPUTS_CHARI('A')
+	
+	#-- Imprimir buffer en la consola
+	PUTSL(buffer)
+	
+	#-- Terminar
+	EXIT
+```
+
+Este es el resultado:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L17/Ej04-01-sputs_char-macro-hola.png)  
 
 ### Pruebas unitarias
 
