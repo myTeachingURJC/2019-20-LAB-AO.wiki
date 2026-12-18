@@ -639,7 +639,14 @@ obijuan@JANEL:~/Develop/MyTeachingURJC/2019-20-LAB-AO/wiki/L17/Examples$
 
 
 🚧 TODO 🚧
+* Explicación del código BCD, y de la nomeclatura
+  * BCD empaquedado: packed BCD
+  * BCD desempaquetado: unpacked BCD
+* Función BCD_to_ascii(): Convertir un digito bcd (4-bits) en su caracter ascii correspondiente
+* Ejemplo 7: Uso de BCD_to_ascii --> Tabla de conversion: 0,1,2...'A'..'F'
 
+
+🚧 TODO 🚧
 * valor --> BCD -->  cadena
 * Tamaño del BCD es variable
   - binario: 1
