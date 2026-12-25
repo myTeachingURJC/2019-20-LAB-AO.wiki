@@ -638,7 +638,9 @@ obijuan@JANEL:~/Develop/MyTeachingURJC/2019-20-LAB-AO/wiki/L17/Examples$
 
 
 
+
 🚧 TODO 🚧
+* Codificación de hasta 16 símbolos
 * Explicación del código BCD, y de la nomeclatura
   * BCD empaquedado: packed BCD
   * BCD desempaquetado: unpacked BCD
@@ -661,6 +663,8 @@ obijuan@JANEL:~/Develop/MyTeachingURJC/2019-20-LAB-AO/wiki/L17/Examples$
   - BCD_get_digit(0b10011001, 7, 1) = 1. Digito binario de la posicion 7
   - BCD_get_digit(0o764, 2, 3) = 7. Digito octal de la posicion 2
 
+🚧 TODO 🚧
 
+* https://obijuan.github.io/book_arquitectura_y_sistemas_operativos/Apendices/Apendice-A/index.html
 
 
