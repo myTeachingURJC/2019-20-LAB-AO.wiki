@@ -659,6 +659,11 @@ Como paso intermedio, los dígitos los representaremos usando el **código BCD n
 |  1110      |  E     |
 |  1111      |  F     |
 
+Para representar números de más de 1 dígito se agrupan estos grupos de 4 bits de diferentes maneras, dando lugar a 2 tipos de códigos: El **BCD empaquetado** (packed BCD) y el **BCD desempaquetado** (unpacked BCD)
+
+## BCD desempaquetado
+
+
 
 🚧 TODO 🚧
 * Conversion numero --> string. Paso intermedio BCD
