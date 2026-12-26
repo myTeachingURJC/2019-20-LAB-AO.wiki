@@ -636,8 +636,11 @@ obijuan@JANEL:~/Develop/MyTeachingURJC/2019-20-LAB-AO/wiki/L17/Examples$
 
 # Codificación BCD
 
+Para realizar la **conversión** de un número a una **cadena de caracteres ASCII** lo primero es obtener los **dígitos** de manera individual. Así por ejemplo, si en un registro de la cpu tenemos almacenado el número '73', hay que obtener los dígitos '7' y '3', y con ellos construir la cadena ascii "73", que es la que se imprime en la consola
 
 
+🚧 TODO 🚧
+* Conversion numero --> string. Paso intermedio BCD
 
 🚧 TODO 🚧
 * Codificación de hasta 16 símbolos
