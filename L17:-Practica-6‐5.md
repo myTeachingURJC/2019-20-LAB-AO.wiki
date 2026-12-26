@@ -662,36 +662,14 @@ Como paso intermedio, los dígitos los representaremos usando el **código BCD n
 
 Para representar números de más de 1 dígito se agrupan estos grupos de 4 bits de diferentes maneras, dando lugar a 2 tipos de códigos: El **BCD empaquetado** (packed BCD) y el **BCD desempaquetado** (unpacked BCD)
 
+## BCD empaquetado
+🚧 TODO 🚧
+
+
 ## BCD desempaquetado
 
-
-
 🚧 TODO 🚧
-* Conversion numero --> string. Paso intermedio BCD
 
-🚧 TODO 🚧
-* Codificación de hasta 16 símbolos
-* Explicación del código BCD, y de la nomeclatura
-  * BCD empaquedado: packed BCD
-  * BCD desempaquetado: unpacked BCD
-* Función BCD_to_ascii(): Convertir un digito bcd (4-bits) en su caracter ascii correspondiente
-* Ejemplo 7: Uso de BCD_to_ascii --> Tabla de conversion: 0,1,2...'A'..'F'
-
-
-🚧 TODO 🚧
-* valor --> BCD -->  cadena
-* Tamaño del BCD es variable
-  - binario: 1
-  - octal: 3
-  - decimal: 4
-  - hexa: 4
-* BCD_get_digit(value, pos, size): Obtener el digito BCD situado en la posicion pos. Los digitos bcd son de tamaño size
-  - BCD_get_digit(0x1F, 0, 4) = 0xF. Digito hexa de la posicion 0
-  - BCD_get_digit(0xCAFEBACA, 7, 4) = 0xC. Digito hexa de la posicion 7
-  - BCD_get_digit(0b10011001, 3, 1) = 1. Digito binario de la posicion 3
-  - BCD_get_digit(0b10011001, 4, 1) = 1. Digito binario de la posicion 4
-  - BCD_get_digit(0b10011001, 7, 1) = 1. Digito binario de la posicion 7
-  - BCD_get_digit(0o764, 2, 3) = 7. Digito octal de la posicion 2
 
 🚧 TODO 🚧
 
