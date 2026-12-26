@@ -675,6 +675,8 @@ El número 12345678 se almacena en una palabra (32-bits), y se codifica como `00
 
 En esta figura se muestran gráficamente los 3 números anteriores representados usando BCD empaquetado
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L17/bcd-01-numeros.svg)  
+
 🚧 TODO 🚧
 
 
