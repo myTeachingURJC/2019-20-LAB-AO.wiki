@@ -638,6 +638,27 @@ obijuan@JANEL:~/Develop/MyTeachingURJC/2019-20-LAB-AO/wiki/L17/Examples$
 
 Para realizar la **conversión** de un número a una **cadena de caracteres ASCII** lo primero es obtener los **dígitos** de manera individual. Así por ejemplo, si en un registro de la cpu tenemos almacenado el número '73', hay que obtener los dígitos '7' y '3', y con ellos construir la cadena ascii "73", que es la que se imprime en la consola
 
+Como paso intermedio, los dígitos los representaremos usando el **código BCD natural**, en el que se usan **4 bits** para cada dígito, y el sistema binario. Como se usan 4 bits, podemos representar un total de **16 dígitos**. En el sistema decimal (base 10) sólo usamos 10 dígitos (del 0 al 9) pero en el hexadecimal 16. Por ello, la codificación BCD nos permite representar los dígitos de los números de base 2 (binarios) hasta base 16 (hexadecimales)
+
+| Código BCD | Dígito |
+|------------|--------|
+|  0000      |  0     |
+|  0001      |  1     |
+|  0010      |  2     |
+|  0011      |  3     |
+|  0100      |  4     |
+|  0101      |  5     |
+|  0110      |  6     |
+|  0111      |  7     |
+|  1000      |  8     |
+|  1001      |  9     |
+|  1010      |  A     |
+|  1011      |  B     |
+|  1100      |  C     |
+|  1101      |  D     |
+|  1110      |  E     |
+|  1111      |  F     |
+
 
 🚧 TODO 🚧
 * Conversion numero --> string. Paso intermedio BCD
