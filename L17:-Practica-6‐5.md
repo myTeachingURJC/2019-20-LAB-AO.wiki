@@ -664,6 +664,17 @@ Como paso intermedio, los dígitos los representaremos usando el **código BCD n
 Para representar números de más de 1 dígito se agrupan estos grupos de 4 bits de diferentes maneras, dando lugar a 2 tipos de códigos: El **BCD empaquetado** (packed BCD) y el **BCD desempaquetado** (unpacked BCD)
 
 ## BCD empaquetado
+
+En el BCD empaquetado los dígitos se agrupan en 2 o más, y se almacenan en un byte, media palabra o palabra. Como el tamaño de cada dígito es de 4 bits, en un byte se almacenan 2 dígitos, en una media palabra 4 y en una palabra 8
+
+Siguiendo con el ejemplo anterior, el número '73' se almacena en byte, donde los 4 bits de mayor peso representan el dígito 7, y los 4 de menor peso el dígito 3. Por tanto se codifica así: `01110011`
+
+El número 2026 se almacena en una media palabra (16-bits), y se codifica como `0010000000100110`
+
+El número 12345678 se almacena en una palabra (32-bits), y se codifica como `00010010001101000101011001111000`
+
+En esta figura se muestran gráficamente los 3 números anteriores representados usando BCD empaquetado
+
 🚧 TODO 🚧
 
 
